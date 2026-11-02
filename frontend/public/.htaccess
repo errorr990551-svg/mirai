@@ -57,6 +57,12 @@ Options -Indexes
   RewriteRule ^electronic-component-distributor-in-bellary/?$ /electronic-component-distributor-in-ballari [R=301,L,NC]
   RewriteRule ^electronic-component-distributor-in-shimoga/?$ /electronic-component-distributor-in-shivamogga [R=301,L,NC]
   RewriteRule ^electronic-component-distributor-in-gulbarga/?$ /electronic-component-distributor-in-kalaburagi [R=301,L,NC]
+  RewriteRule ^electronic-components/?$ /products [R=301,L,NC]
+  RewriteRule ^products/electronic-components/?$ /products [R=301,L,NC]
+  RewriteRule ^product/electronic-components/(.*)$ /product/integrated-circuit/$1 [R=301,L,NC]
+  RewriteRule ^products/microcontrollers/?$ /products/microcontroller [R=301,L,NC]
+  RewriteRule ^products/diodes-rectifiers/?$ /products/diode [R=301,L,NC]
+  RewriteRule ^products/optocouplers/?$ /optocoupler-distributor [R=301,L,NC]
 
   # 8. Serve prerendered static .html files if they exist (both flat /slug.html and nested /slug/index.html)
   RewriteCond %{DOCUMENT_ROOT}/$1.html -f

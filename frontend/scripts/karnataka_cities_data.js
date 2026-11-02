@@ -2029,23 +2029,23 @@ export const karnatakaCitiesData = [
       },
       {
         "text": "Microcontrollers",
-        "url": "/products/microcontrollers"
+        "url": "/products/microcontroller"
       },
       {
         "text": "Capacitors",
-        "url": "/products/passive-components"
+        "url": "/products/capacitor"
       },
       {
         "text": "Resistors",
-        "url": "/products/passive-components"
+        "url": "/products/resistor"
       },
       {
         "text": "Diodes",
-        "url": "/products/diodes-rectifiers"
+        "url": "/products/diode"
       },
       {
         "text": "Relays",
-        "url": "/products/optocouplers"
+        "url": "/products/relay"
       },
       {
         "text": "Bengaluru",
@@ -3287,23 +3287,23 @@ export const karnatakaCitiesData = [
       },
       {
         "text": "Microcontrollers",
-        "url": "/products/microcontrollers"
+        "url": "/products/microcontroller"
       },
       {
         "text": "Capacitors",
-        "url": "/products/passive-components"
+        "url": "/products/capacitor"
       },
       {
         "text": "Resistors",
-        "url": "/products/passive-components"
+        "url": "/products/resistor"
       },
       {
         "text": "Diodes",
-        "url": "/products/diodes-rectifiers"
+        "url": "/products/diode"
       },
       {
         "text": "Relays",
-        "url": "/products/optocouplers"
+        "url": "/products/relay"
       },
       {
         "text": "Hosur",

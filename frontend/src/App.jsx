@@ -48,8 +48,8 @@ function SitemapRedirect() {
 function Home() {
   useEffect(() => {
     updateMeta(
-      'Electronic Components Distributor in Mumbai, India | Mirai Technologies',
-      'Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.',
+      'Electronic Components Distributor India | Mirai Tech',
+      'Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers & passives with CoC, GST bill & pan-India delivery.',
       'electronic components distributor India, semiconductor distributor Mumbai, buy electronic components India',
       'Mirai Technologies',
       'Mirai Technologies'

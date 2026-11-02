@@ -64,6 +64,14 @@ export const redirectsMap = {
   "/electronic-component-distributor-in-maheshtala": "/electronic-component-distributor-in-kolkata",
   "/electronic-component-distributor-in-tirupati": "/electronic-component-distributor-in-tirupati-sri-city",
   "/electronic-component-distributor-in-nandyal": "/electronic-component-distributor-in-kurnool",
+  "/electronic-components": "/products",
+  "/products/electronic-components": "/products",
+  "/product/electronic-components/cd74hc4514e": "/product/integrated-circuit/cd74hc4514e",
+  "/product/electronic-components/hcf4075bey": "/product/integrated-circuit/hcf4075bey",
+  "/product/electronic-components/hcf4097be": "/product/integrated-circuit/hcf4097be",
+  "/products/microcontrollers": "/products/microcontroller",
+  "/products/diodes-rectifiers": "/products/diode",
+  "/products/optocouplers": "/optocoupler-distributor",
 };
 
 // Default fallback redirect for unknown city pages

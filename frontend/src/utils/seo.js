@@ -1,5 +1,18 @@
+function truncateToWordBoundary(text, maxLen) {
+  if (!text || text.length <= maxLen) return text || '';
+  const truncated = text.slice(0, maxLen);
+  const lastSpace = truncated.lastIndexOf(' ');
+  if (lastSpace > 0) return truncated.slice(0, lastSpace).trim();
+  return truncated.trim();
+}
+
 export function updatePageSEO(title, description, canonical, robots, ogTitle, ogDescription, keywords, author, publisher) {
-  document.title = title || 'Mirai Technologies';
+  let finalTitle = title || 'Mirai Technologies';
+  if (finalTitle.length > 60) finalTitle = truncateToWordBoundary(finalTitle, 60);
+  document.title = finalTitle;
+
+  let finalDesc = description || '';
+  if (finalDesc.length > 160) finalDesc = truncateToWordBoundary(finalDesc, 157) + '...';
 
   let metaDesc = document.querySelector('meta[name="description"]');
   if (!metaDesc) {
@@ -7,7 +20,7 @@ export function updatePageSEO(title, description, canonical, robots, ogTitle, og
     metaDesc.name = 'description';
     document.head.appendChild(metaDesc);
   }
-  metaDesc.content = description || '';
+  metaDesc.content = finalDesc;
 
   let metaRobots = document.querySelector('meta[name="robots"]');
   if (!metaRobots) {

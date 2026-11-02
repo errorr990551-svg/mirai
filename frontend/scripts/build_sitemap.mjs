@@ -104,6 +104,7 @@ console.log(`✅ Generated sitemap.xml with ${seenUrls.size} unique URLs.`);
 // 2. Generate robots.txt content
 const robotsTxt = `User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
 
 # Host preference (Strictly HTTPS, Non-WWW)
 Host: ${BASE_URL}

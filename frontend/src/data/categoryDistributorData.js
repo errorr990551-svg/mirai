@@ -161,7 +161,7 @@ export const categoryDistributorData = {
 
   'diode-rectifier-distributor': {
     slug: 'diode-rectifier-distributor',
-    categorySlug: 'electronic-components',
+    categorySlug: 'diode',
     title: 'Diode & Rectifier Distributor in India | Genuine Stock',
     metaTitle: 'Diode & Rectifier Distributor in India | Genuine Stock — Mirai Technologies',
     metaDescription: 'Authorized diode & rectifier distributor for OEM and EMS buyers. Genuine parts, GST invoice, low MOQ, pan-India delivery.',
@@ -194,7 +194,7 @@ export const categoryDistributorData = {
 
   'optocoupler-distributor': {
     slug: 'optocoupler-distributor',
-    categorySlug: 'electronic-components',
+    categorySlug: 'integrated-circuit',
     title: 'Optocoupler Distributor in India | Authorized Stockist',
     metaTitle: 'Optocoupler Distributor in India | Authorized Stockist — Mirai Technologies',
     metaDescription: 'Authorized optocoupler distributor for OEM & EMS design teams. Genuine parts, low MOQ, GST invoice, same-day quotation.',
@@ -227,7 +227,7 @@ export const categoryDistributorData = {
 
   'igbt-distributor': {
     slug: 'igbt-distributor',
-    categorySlug: 'igbts',
+    categorySlug: 'integrated-circuit',
     title: 'IGBT Distributor in India | Modules & Discrete IGBTs',
     metaTitle: 'IGBT Distributor India | Modules & Discrete IGBTs — Mirai Technologies',
     metaDescription: 'Authorized IGBT distributor for EV, solar inverter & industrial motor drive applications. Genuine stock, low MOQ, GST invoice.',

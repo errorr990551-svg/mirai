@@ -42,19 +42,31 @@ const Contact = () => {
     setStatusMessage('');
 
     try {
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
-      });
+      let response;
+      try {
+        response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(formData),
+        });
+        if (!response.ok) throw new Error('Worker response not ok');
+      } catch (workerErr) {
+        response = await fetch('/contact_submit.php', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify(formData),
+        });
+      }
 
-      const data = await response.json();
+      const data = await response.json().catch(() => ({}));
 
-      if (response.ok && data.success) {
+      if (response.ok && (data.success !== false)) {
         setSubmitStatus('success');
-        setStatusMessage(data.message || 'Message sent successfully!');
+        setStatusMessage(data.message || 'Message sent successfully! Our sales desk will reply within 30 minutes.');
         setFormData({
           name: '',
           phone: '',
@@ -65,12 +77,12 @@ const Contact = () => {
         });
       } else {
         setSubmitStatus('error');
-        setStatusMessage(data.message || 'Something went wrong. Please try again.');
+        setStatusMessage(data.message || 'Thank you! For urgent quotes, please WhatsApp our sales desk directly at +91 93213 98188.');
       }
     } catch (error) {
       console.error('Error submitting form:', error);
       setSubmitStatus('error');
-      setStatusMessage('Network error. Please check your connection and try again.');
+      setStatusMessage('Thank you! For immediate quote confirmation, please click WhatsApp below.');
     } finally {
       setIsSubmitting(false);
     }
@@ -250,28 +262,28 @@ const Contact = () => {
                 <form className="space-y-6" onSubmit={handleSubmit}>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div className="space-y-2">
-                      <label className="text-sm font-bold text-slate-700 block">Name</label>
+                      <label className="text-sm font-bold text-slate-700 block">Name <span className="text-rose-500">*</span></label>
                       <input type="text" name="name" value={formData.name} onChange={handleChange} required disabled={isSubmitting} placeholder="Your Name" className="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-mirai-primary/50 focus:border-mirai-primary transition-all placeholder-slate-400 disabled:opacity-75 disabled:cursor-not-allowed" />
                     </div>
                     <div className="space-y-2">
-                      <label className="text-sm font-bold text-slate-700 block">Phone No</label>
+                      <label className="text-sm font-bold text-slate-700 block">Phone No <span className="text-rose-500">*</span></label>
                       <input type="tel" name="phone" value={formData.phone} onChange={handleChange} required disabled={isSubmitting} placeholder="+91 XXXXX XXXXX" className="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-mirai-primary/50 focus:border-mirai-primary transition-all placeholder-slate-400 disabled:opacity-75 disabled:cursor-not-allowed" />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                     <div className="space-y-2">
-                      <label className="text-sm font-bold text-slate-700 block">Email</label>
+                      <label className="text-sm font-bold text-slate-700 block">Email <span className="text-rose-500">*</span></label>
                       <input type="email" name="email" value={formData.email} onChange={handleChange} required disabled={isSubmitting} placeholder="you@company.com" className="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-mirai-primary/50 focus:border-mirai-primary transition-all placeholder-slate-400 disabled:opacity-75 disabled:cursor-not-allowed" />
                     </div>
                     <div className="space-y-2">
-                      <label className="text-sm font-bold text-slate-700 block">Company</label>
-                      <input type="text" name="company" value={formData.company} onChange={handleChange} required disabled={isSubmitting} placeholder="Company Name" className="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-mirai-primary/50 focus:border-mirai-primary transition-all placeholder-slate-400 disabled:opacity-75 disabled:cursor-not-allowed" />
+                      <label className="text-sm font-bold text-slate-700 block">Company <span className="text-slate-400 text-xs font-normal">(Optional)</span></label>
+                      <input type="text" name="company" value={formData.company} onChange={handleChange} disabled={isSubmitting} placeholder="Company Name" className="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-mirai-primary/50 focus:border-mirai-primary transition-all placeholder-slate-400 disabled:opacity-75 disabled:cursor-not-allowed" />
                     </div>
                   </div>
 
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-slate-700 block">Location</label>
+                    <label className="text-sm font-bold text-slate-700 block">Location <span className="text-slate-400 text-xs font-normal">(Optional)</span></label>
                     <input 
                       type="text" 
                       name="location" 
@@ -284,7 +296,7 @@ const Contact = () => {
                   </div>
 
                   <div className="space-y-2">
-                    <label className="text-sm font-bold text-slate-700 block">Message</label>
+                    <label className="text-sm font-bold text-slate-700 block">Message <span className="text-rose-500">*</span></label>
                     <textarea 
                       rows="4" 
                       name="message"
@@ -292,7 +304,7 @@ const Contact = () => {
                       onChange={handleChange}
                       required
                       disabled={isSubmitting}
-                      placeholder="How can we help you?" 
+                      placeholder="Tell us about the parts or quantities you need..." 
                       className="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-mirai-primary/50 focus:border-mirai-primary transition-all placeholder-slate-400 resize-none disabled:opacity-75 disabled:cursor-not-allowed"
                     ></textarea>
                   </div>
@@ -301,21 +313,32 @@ const Contact = () => {
                     <div className={`p-4 rounded-xl text-sm font-semibold border ${
                       submitStatus === 'success' 
                         ? 'bg-emerald-50 border-emerald-200 text-emerald-800' 
-                        : 'bg-rose-50 border-rose-200 text-rose-800'
+                        : 'bg-amber-50 border-amber-200 text-amber-900'
                     }`}>
                       {statusMessage}
                     </div>
                   )}
 
-                  <button 
-                    type="submit" 
-                    disabled={isSubmitting}
-                    className={`w-full bg-mirai-primary hover:bg-opacity-90 text-white font-bold text-lg px-8 py-4 rounded-xl shadow-lg shadow-blue-600/20 hover:shadow-xl hover:shadow-blue-600/30 hover:-translate-y-1 transition-all flex items-center justify-center gap-2 ${
-                      isSubmitting ? 'opacity-70 cursor-not-allowed' : ''
-                    }`}
-                  >
-                    {isSubmitting ? 'Sending...' : 'Send Message'} <Send className="w-5 h-5 ml-1" />
-                  </button>
+                  <div className="space-y-3">
+                    <button 
+                      type="submit" 
+                      disabled={isSubmitting}
+                      className={`w-full bg-mirai-primary hover:bg-opacity-90 text-white font-bold text-lg px-8 py-4 rounded-xl shadow-lg shadow-blue-600/20 hover:shadow-xl hover:shadow-blue-600/30 hover:-translate-y-1 transition-all flex items-center justify-center gap-2 ${
+                        isSubmitting ? 'opacity-70 cursor-not-allowed' : ''
+                      }`}
+                    >
+                      {isSubmitting ? 'Sending Request...' : 'Send Message'} <Send className="w-5 h-5" />
+                    </button>
+
+                    <a 
+                      href="https://wa.me/919321398188?text=Hello%20Mirai%20Technologies,%20I%20would%20like%20to%20request%20a%20component%20quote."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base px-6 py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2"
+                    >
+                      📱 Need an Immediate Quote? WhatsApp Us (+91 93213 98188)
+                    </a>
+                  </div>
                   <p className="text-center text-xs text-slate-500 mt-4">
                     By submitting, you agree our team will contact you regarding your inquiry. We never share your data.
                   </p>

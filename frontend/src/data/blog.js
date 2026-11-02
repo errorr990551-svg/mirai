@@ -6,7 +6,7 @@ export const blogPosts = [
     "id": 1,
     "title": "What Is a Semiconductor Distributor and Why OEMs Need One",
     "slug": "what-is-a-semiconductor-distributor",
-    "seoTitle": "What Is a Semiconductor Distributor? Authorized vs. Independent Explained (2026)",
+    "seoTitle": "Semiconductor Distributor Guide: Authorized vs Independent",
     "metaDescription": "Authorized vs. independent semiconductor distribution explained — what OEMs and EMS buyers in India need to know before sourcing components.",
     "primaryKeyword": "semiconductor distributor",
     "secondaryKeywords": [

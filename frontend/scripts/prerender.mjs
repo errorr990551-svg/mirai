@@ -1,9 +1,10 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { categories, products } from '../src/data/products.js';
+import { categories, products, getProductsByCategory } from '../src/data/products.js';
 import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
+import { categoryDistributorData } from '../src/data/categoryDistributorData.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -335,11 +336,19 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
 
   let html = baseTemplate;
 
-  // Replace Title
-  html = html.replace(/<title>.*?<\/title>/i, `<title>${seoDetails.title}</title>`);
+  // Replace Title (strict max 60 chars)
+  let pageTitle = (seoDetails.title || 'Mirai Technologies').trim();
+  if (pageTitle.length > 60) {
+    pageTitle = truncateToWordBoundary(pageTitle, 60);
+  }
+  html = html.replace(/<title>.*?<\/title>/i, `<title>${pageTitle}</title>`);
 
-  // Replace Meta Description
-  const descTag = `<meta name="description" content="${seoDetails.description.replace(/"/g, '&quot;')}" />`;
+  // Replace Meta Description (strict max 160 chars)
+  let pageDesc = (seoDetails.description || '').trim();
+  if (pageDesc.length > 160) {
+    pageDesc = truncateToWordBoundary(pageDesc, 157) + '...';
+  }
+  const descTag = `<meta name="description" content="${pageDesc.replace(/"/g, '&quot;')}" />`;
   if (html.match(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i)) {
     html = html.replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i, descTag);
   } else {
@@ -782,7 +791,7 @@ const homeBody = `
     <h2>Talk to Our Sourcing Team in Mumbai</h2>
     <p>Planning a production run? Send your RFQ, BOM or part number list and we'll respond within 24 hours.</p>
     <p><strong>Phone / WhatsApp:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
-    <p><strong>Email:</strong> sales@miraitechnologies.net</p>
+    <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
     <p style="margin-top: 20px;"><a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold;">Get a Quote</a></p>
@@ -790,8 +799,8 @@ const homeBody = `
 `;
 
 prerenderPage('/', {
-  title: 'Electronic Components Distributor in Mumbai, India | Mirai Technologies',
-  description: 'Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.'
+  title: 'Electronic Components Distributor India | Mirai Tech',
+  description: 'Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers & passives with CoC, GST bill & pan-India delivery.'
 }, homeBody, [ORG_SCHEMA, LOCAL_BUSINESS_SCHEMA, HOME_FAQ_SCHEMA]);
 console.log('✅ Prerendered: / (Homepage)');
 
@@ -980,7 +989,7 @@ const aboutBody = `
     <h2>Let's Talk About Your Next Production Run</h2>
     <p>Send your RFQ, BOM or part number list. We'll respond within 24 hours.</p>
     <p><strong>Phone / WhatsApp:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
-    <p><strong>Email:</strong> sales@miraitechnologies.net</p>
+    <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
     <p style="margin-top: 20px;">
@@ -991,8 +1000,8 @@ const aboutBody = `
 `;
 
 prerenderPage('/about', {
-  title: 'About Mirai Technologies | Authorized Electronic Components Distributor in Mumbai Since 1999',
-  description: 'Mirai Technologies has supplied genuine, traceable active and passive electronic components from Mumbai since 1999. ISO 9001:2015 certified, ESD-safe handling, RoHS/REACH verified.'
+  title: 'About Us | Electronic Components Distributor Since 1999',
+  description: 'Mirai Technologies supplies genuine, factory-traceable electronic components from Mumbai since 1999. ISO 9001:2015 certified with pan-India delivery.'
 }, aboutBody, [ORG_SCHEMA, ABOUT_FAQ_SCHEMA]);
 console.log('✅ Prerendered: /about');
 
@@ -1003,15 +1012,15 @@ const contactBody = `
   
   <h2>Contact Information</h2>
   <p><strong>Phone:</strong> +91 93213 98188 / +91 98201 22744 / +91 91368 10360</p>
-  <p><strong>Email Address:</strong> sales@miraitechnologies.net / nehas@miraitechnologies.net</p>
+  <p><strong>Email Address:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
   
   <h2>Corporate & Shipping Addresses</h2>
   <p><strong>Office / Shipping:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
   <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
 `;
 prerenderPage('/contact', {
-  title: 'Contact Us | Get a Quote | Mirai Technologies Mumbai',
-  description: 'Get in touch with Mirai Technologies, authorized semiconductor distributor in Mumbai. Call +91 93213 98188 or request a quote online for genuine electronic components with pan-India shipping.'
+  title: 'Contact Mirai Technologies | RFQ & Sourcing',
+  description: 'Contact Mirai Technologies Mumbai. Call +91 93213 98188 or send your BOM for fast RFQ pricing on genuine active and passive electronic components.'
 }, contactBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /contact');
 
@@ -1025,8 +1034,8 @@ const certBody = `
   <p>We handle and pack all semiconductor chips in full compliance with ANSI/ESD S20.20 standards to prevent static damage during storage and transit.</p>
 `;
 prerenderPage('/certificate', {
-  title: 'Quality Certifications & Compliance | Mirai Technologies',
-  description: 'View ISO 9001:2015 registration, ANSI/ESD S20.20 compliance, and RoHS/REACH statements for Mirai Technologies. We ensure 100% genuine and traceable components.'
+  title: 'Quality Certificates & Compliance | Mirai Tech',
+  description: 'ISO 9001:2015 certified, ANSI/ESD S20.20 compliant & RoHS/REACH verified. Mirai Technologies guarantees 100% genuine and traceable components.'
 }, certBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /certificate');
 
@@ -1049,25 +1058,136 @@ const brandsBody = `
   </ul>
 `;
 prerenderPage('/authorized-distributor-brands', {
-  title: 'Authorized Distributor Brands | STMicroelectronics, Infineon, TI & More — Mirai Technologies',
-  description: 'Mirai Technologies is an authorized distributor for STMicroelectronics, Infineon, NXP, ON Semiconductor, Vishay, Rohm, IR, UTC, Texas Instruments & Microchip.'
+  title: 'Authorized Distributor Brands | Mirai Technologies',
+  description: 'Authorized distributor for STMicroelectronics, Infineon, NXP, ON Semi, Vishay, Rohm, IR, TI & Microchip. Genuine stock, CoC, GST invoice & pan-India dispatch.'
 }, brandsBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /authorized-distributor-brands');
 
 // 4c. Category Distributor Pillar Pages
 const distributorPages = [
-  { slug: 'mosfet-distributor', title: 'Power MOSFET Distributor in India | Authorized Stockist — Mirai Technologies', desc: 'Authorized Power MOSFET distributor for OEMs & EMS companies across India. Genuine stock from Infineon, ON Semi, STMicroelectronics, Vishay & IR.' },
-  { slug: 'transistor-distributor', title: 'Transistor Distributor in India | BJT & Power Transistors — Mirai Technologies', desc: 'Bulk transistor distributor for OEM and EMS buyers in India. Genuine BJT & power transistors, GST invoice, low MOQ.' },
-  { slug: 'microcontroller-distributor', title: 'Microcontroller Distributor in India | Authorized MCU Supplier — Mirai Technologies', desc: 'Authorized microcontroller distributor for OEM & EMS design teams. Genuine MCUs, low MOQ, same-day quotation, GST invoicing.' },
-  { slug: 'voltage-regulator-distributor', title: 'Voltage Regulator IC Distributor in India — Mirai Technologies', desc: 'Authorized voltage regulator distributor for OEMs. Genuine linear & switching regulator ICs, low MOQ, GST invoice, pan-India delivery.' },
-  { slug: 'diode-rectifier-distributor', title: 'Diode & Rectifier Distributor in India | Genuine Stock — Mirai Technologies', desc: 'Authorized diode & rectifier distributor for OEM and EMS buyers. Genuine parts, GST invoice, low MOQ, pan-India delivery.' },
-  { slug: 'optocoupler-distributor', title: 'Optocoupler Distributor in India | Authorized Stockist — Mirai Technologies', desc: 'Authorized optocoupler distributor for OEM & EMS design teams. Genuine parts, low MOQ, GST invoice, same-day quotation.' },
-  { slug: 'igbt-distributor', title: 'IGBT Distributor India | Modules & Discrete IGBTs — Mirai Technologies', desc: 'Authorized IGBT distributor for EV, solar inverter & industrial motor drive applications. Genuine stock, low MOQ, GST invoice.' },
-  { slug: 'ic-distributor', title: 'IC Distributor India | Integrated Circuits — Op-Amps, Comparators, RTCs — Mirai Technologies', desc: 'Authorized IC distributor stocking 279+ integrated circuits — op-amps, voltage comparators, real-time clocks, waveform generators & more.' }
+  { slug: 'mosfet-distributor', title: 'Power MOSFET Distributor India | Mirai Tech', desc: 'Authorized Power MOSFET distributor for OEMs & EMS across India. Genuine stock from Infineon, ON Semi, ST & Vishay. Low MOQ, GST invoice & fast quotation.' },
+  { slug: 'transistor-distributor', title: 'BJT & Power Transistor Distributor | Mirai Tech', desc: 'Bulk transistor distributor for OEM and EMS buyers in India. Genuine BJT & power transistors, GST invoice, low MOQ and same-day technical quotation.' },
+  { slug: 'microcontroller-distributor', title: 'Microcontroller Distributor India | Mirai Tech', desc: 'Authorized microcontroller distributor for OEM & EMS design teams. Genuine MCUs, low MOQ, same-day quotation, GST invoicing and pan-India delivery.' },
+  { slug: 'voltage-regulator-distributor', title: 'Voltage Regulator IC Distributor | Mirai Tech', desc: 'Authorized voltage regulator distributor for OEMs. Genuine linear & switching regulator ICs, low MOQ, GST invoice and fast pan-India delivery.' },
+  { slug: 'diode-rectifier-distributor', title: 'Diode & Rectifier Distributor | Mirai Tech', desc: 'Authorized diode & rectifier distributor for OEM and EMS buyers. Genuine parts, GST invoice, low MOQ and reliable pan-India delivery.' },
+  { slug: 'optocoupler-distributor', title: 'Optocoupler Distributor in India | Mirai Tech', desc: 'Authorized optocoupler distributor for OEM & EMS design teams. Genuine parts, low MOQ, GST invoice and same-day quotation across India.' },
+  { slug: 'igbt-distributor', title: 'IGBT Modules & Discrete Distributor | Mirai Tech', desc: 'Authorized IGBT distributor for EV, solar inverter & industrial motor drive applications. Genuine stock, low MOQ, GST invoice & pan-India dispatch.' },
+  { slug: 'ic-distributor', title: 'Integrated Circuits (IC) Distributor | Mirai Tech', desc: 'Authorized IC distributor stocking genuine op-amps, comparators, timers and interface ICs. CoC, GST invoice, low MOQ and pan-India shipping.' }
 ];
 
 distributorPages.forEach(p => {
-  prerenderPage(`/${p.slug}`, { title: p.title, description: p.desc }, `<h1>${p.title}</h1><p>${p.desc}</p>`, [ORG_SCHEMA]);
+  const data = categoryDistributorData[p.slug] || {};
+  const sectionsHtml = (data.sections || []).map(s => `
+    <section style="margin-top: 32px;">
+      <h2>${s.heading}</h2>
+      <p style="margin-top: 12px; line-height: 1.7; color: #334155;">${s.content}</p>
+    </section>
+  `).join('\n');
+
+  const packageTableHtml = (data.packageTable || []).length > 0 ? `
+    <section style="margin-top: 32px;">
+      <h2>Standard Package Types & Form Factors</h2>
+      <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #cbd5e1; margin-top: 16px;">
+        <thead>
+          <tr style="background-color: #f8fafc;">
+            <th>Package</th>
+            <th>Mounting</th>
+            <th>Power Rating</th>
+            <th>Typical Application</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${data.packageTable.map(pkg => `
+            <tr>
+              <td><strong>${pkg.packageType}</strong></td>
+              <td>${pkg.mounting}</td>
+              <td>${pkg.powerRating}</td>
+              <td>${pkg.typicalUse}</td>
+            </tr>
+          `).join('\n')}
+        </tbody>
+      </table>
+    </section>
+  ` : '';
+
+  const featuredPartsHtml = (data.featuredParts || []).length > 0 ? `
+    <section style="margin-top: 32px;">
+      <h2>Featured ${data.h1 || p.title} Sourcing Inventory</h2>
+      <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #cbd5e1; margin-top: 16px;">
+        <thead>
+          <tr style="background-color: #f8fafc;">
+            <th>Part Number</th>
+            <th>Specifications</th>
+            <th>Manufacturer</th>
+            <th>Recommended Circuit / Application</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${data.featuredParts.map(part => `
+            <tr>
+              <td><strong>${part.partNumber}</strong></td>
+              <td>${part.specs}</td>
+              <td>${part.brand}</td>
+              <td>${part.application}</td>
+            </tr>
+          `).join('\n')}
+        </tbody>
+      </table>
+    </section>
+  ` : '';
+
+  const faqsHtml = (data.faqs || []).length > 0 ? `
+    <section style="margin-top: 32px;">
+      <h2>Frequently Asked Questions</h2>
+      ${data.faqs.map(faq => `
+        <div style="margin-top: 16px;">
+          <h3 style="font-size: 18px; color: #0f172a;">${faq.q}</h3>
+          <p style="margin-top: 6px; line-height: 1.6; color: #475569;">${faq.a}</p>
+        </div>
+      `).join('\n')}
+    </section>
+  ` : '';
+
+  const pillarBody = `
+    <h1>${data.h1 || p.title}</h1>
+    <p style="font-size: 18px; line-height: 1.6; color: #1e293b; margin-top: 12px;"><strong>${data.intro || p.desc}</strong></p>
+    <div style="margin-top: 20px;">
+      <a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; margin-right: 12px;">Request a Quote</a>
+      <a href="/products/${data.categorySlug || 'integrated-circuit'}" style="display: inline-block; padding: 10px 20px; border: 1px solid #2563eb; color: #2563eb; text-decoration: none; border-radius: 6px; font-weight: bold;">Browse Catalog</a>
+    </div>
+    <hr style="margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0;" />
+    ${sectionsHtml}
+    ${packageTableHtml}
+    ${featuredPartsHtml}
+    <hr style="margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0;" />
+    ${faqsHtml}
+    <hr style="margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0;" />
+    <section style="margin-top: 32px;">
+      <h2>B2B Procurement & Sourcing Support</h2>
+      <p style="line-height: 1.7; color: #334155;">Mirai Technologies supplies OEM and EMS manufacturers across India with factory-direct traceability, Certificate of Conformance (CoC), and full GST invoicing. Send your complete Bill of Materials (BOM) or list of part numbers for rapid pricing and stock reservation within 2 to 24 hours.</p>
+      <p style="margin-top: 12px;"><strong>Phone / WhatsApp:</strong> +91 93213 98188 | <strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
+      <p style="margin-top: 12px;"><a href="/contact" style="color: #2563eb; font-weight: bold; text-decoration: underline;">Submit Your RFQ Online &rarr;</a></p>
+    </section>
+  `;
+
+  const schemas = [ORG_SCHEMA];
+  if (data.faqs && data.faqs.length > 0) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": data.faqs.map(f => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    });
+  }
+
+  prerenderPage(`/${p.slug}`, {
+    title: p.title,
+    description: p.desc,
+    canonical: `https://miraitechnologies.net/${p.slug}`
+  }, pillarBody, schemas);
 });
 console.log(`✅ Prerendered: ${distributorPages.length} category distributor pillar pages`);
 
@@ -1079,6 +1199,10 @@ const applicationsBody = `
     ${applicationsData.map(app => `<li><a href="/applications/${app.slug}"><strong>${app.title}</strong></a> - ${app.metaDescription}</li>`).join('\n')}
   </ul>
 `;
+prerenderPage('/applications', {
+  title: 'B2B Component Guides & BOM Specs | Mirai Tech',
+  description: 'B2B application guides for solar inverters, welding machines, EV chargers, motor drives & SMPS. Component BOM specifications and direct RFQ sourcing.'
+}, applicationsBody, [ORG_SCHEMA]);
 prerenderPage('/applications', {
   title: 'B2B Engineering Application Guides & BOM Specifications | Mirai Tech',
   description: 'Technical application guides for solar inverters, welding machines, SMPS repair, EV chargers, motor drives & UPS systems. Component BOM specifications and direct RFQ sourcing.'
@@ -1121,18 +1245,18 @@ const productsBody = `
   </ul>
 `;
 prerenderPage('/products', {
-  title: 'Electronic Components Catalog – Mirai Technologies Mumbai',
-  description: 'Shop 83+ genuine electronic components – ICs, MOSFETs, transistors, microcontrollers, optocouplers. Authorized distributor since 1999. Pan-India delivery. GST invoice.'
+  title: 'Electronic Components Catalog India | Mirai Tech',
+  description: 'Shop genuine electronic components – ICs, MOSFETs, microcontrollers, capacitors, resistors. Authorized distributor since 1999. Pan-India delivery & GST invoice.'
 }, productsBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /products');
 
 // 6. Category Pages
 categories.forEach(category => {
-  const catProducts = products.filter(p => p.category === category.slug);
+  const catProducts = getProductsByCategory(category.slug);
   if (catProducts.length === 0) return;
   const catBody = `
-    <h1>${category.h1}</h1>
-    <p>${category.description}</p>
+    <h1>${category.h1 || category.name}</h1>
+    <p>${category.description || ''}</p>
     
     <h2>Products in ${category.name}</h2>
     <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #e2e8f0;">
@@ -1146,13 +1270,13 @@ categories.forEach(category => {
         </tr>
       </thead>
       <tbody>
-        ${catProducts.map(p => `
+        ${catProducts.slice(0, 100).map(p => `
           <tr>
             <td><a href="/product/${p.fullSlug}"><strong>${p.partNumber}</strong></a></td>
-            <td>${p.shortDescription}</td>
-            <td>${p.brand}</td>
-            <td>${p.package}</td>
-            <td>${p.stockStatus}</td>
+            <td>${p.shortDescription || p.name || ''}</td>
+            <td>${p.brand || ''}</td>
+            <td>${p.package || ''}</td>
+            <td>${p.stockStatus || 'In Stock'}</td>
           </tr>
         `).join('\n')}
       </tbody>
@@ -1164,7 +1288,7 @@ categories.forEach(category => {
     "@type": "ItemList",
     "name": category.name,
     "description": category.description,
-    "itemListElement": catProducts.map((p, idx) => ({
+    "itemListElement": catProducts.slice(0, 50).map((p, idx) => ({
       "@type": "ListItem",
       "position": idx + 1,
       "url": `https://miraitechnologies.net/product/${p.fullSlug}`
@@ -1190,12 +1314,12 @@ categories.forEach(category => {
     ]
   };
 
-  let catTitle = category.metaTitle || `${category.name} — Buy Online India | Mirai Technologies`;
+  let catTitle = category.metaTitle || `${category.name} Distributor India | Mirai Tech`;
   if (catTitle.length > 60) {
     catTitle = truncateToWordBoundary(catTitle, 60);
   }
   
-  let catDesc = category.metaDescription || `Buy ${category.name} online from Mirai Technologies. Genuine components, low MOQs, and fast delivery in India. GST invoice available.`;
+  let catDesc = category.metaDescription || `Buy genuine ${category.name} online from Mirai Technologies India. Factory original parts, low MOQ, GST billing and pan-India shipping.`;
   if (catDesc.length > 160) {
     catDesc = truncateToWordBoundary(catDesc, 157) + '...';
   } else if (catDesc.length < 140) {
@@ -1207,7 +1331,8 @@ categories.forEach(category => {
 
   prerenderPage(`/products/${category.slug}`, {
     title: catTitle,
-    description: catDesc
+    description: catDesc,
+    canonical: `https://miraitechnologies.net/products/${category.slug}`
   }, catBody, [itemListSchema, breadcrumbSchema]);
 });
 console.log(`✅ Prerendered: ${categories.length} category listing pages`);
@@ -1347,7 +1472,7 @@ const blogIndexBody = `
   </div>
 `;
 prerenderPage('/blog', {
-  title: 'Semiconductor Sourcing & Quality Blog | Mirai Technologies',
+  title: 'Semiconductor Sourcing & Quality Blog | Mirai Tech',
   description: 'Read expert guides on electronic component sourcing, semiconductor lead times, counterfeit mitigation, and importing in India from the Mirai Technologies team.'
 }, blogIndexBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /blog');

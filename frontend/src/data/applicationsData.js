@@ -4,7 +4,7 @@ export const applicationsData = [
   {
     slug: 'solar-inverter-components',
     title: 'Solar Inverter Power Semiconductors & Component BOM Guide',
-    metaTitle: 'Solar Inverter Components & Power Semiconductors | Mirai Tech',
+    metaTitle: 'Solar Inverter Components & Semiconductors | Mirai Tech',
     metaDescription: 'Complete technical BOM guide for string solar inverters: High-voltage MOSFETs (1500V), IGBT modules, MPPT controllers, optocouplers & comparators.',
     primaryKeyword: 'components for solar inverter',
     secondaryKeywords: 'solar inverter mosfet, solar inverter igbt india, mppt power components, string inverter bom',
@@ -188,7 +188,7 @@ export const applicationsData = [
   {
     slug: 'mosfet-igbt-for-ev',
     title: 'MOSFETs & IGBTs for EV Design | Distributor for EV Manufacturers',
-    metaTitle: 'MOSFETs & IGBTs for EV Design | Distributor for EV Manufacturers — Mirai Technologies',
+    metaTitle: 'MOSFETs & IGBTs for EV Design & Chargers | Mirai Tech',
     metaDescription: 'Power MOSFET & IGBT distributor for EV motor drives, chargers & battery management systems. Genuine stock from Infineon, ON Semi & more. RFQ-based pricing.',
     primaryKeyword: 'MOSFET IGBT distributor for EV manufacturers',
     secondaryKeywords: 'power electronics components for EV design, ev charger mosfet india, ev traction inverter igbt',
@@ -218,7 +218,7 @@ export const applicationsData = [
   {
     slug: 'components-for-renewable-energy',
     title: 'Electronic Components for Renewable Energy & Solar Inverters',
-    metaTitle: 'Electronic Components for Renewable Energy & Solar Inverters — Mirai Technologies',
+    metaTitle: 'Renewable Energy & Solar Inverter Parts | Mirai Tech',
     metaDescription: 'MOSFET, IGBT & IC distributor for solar inverter and renewable energy manufacturers in India. Genuine stock, low MOQ, GST invoice.',
     primaryKeyword: 'electronic components for renewable energy projects',
     secondaryKeywords: 'solar inverter MOSFET IGBT supplier India, MPPT components, grid tie inverter power semiconductors',
@@ -248,7 +248,7 @@ export const applicationsData = [
   {
     slug: 'industrial-automation-components',
     title: 'Electronic Components for Industrial Automation & Control',
-    metaTitle: 'Electronic Components for Industrial Automation — Mirai Technologies',
+    metaTitle: 'Industrial Automation Electronic Components | Mirai',
     metaDescription: 'Distributor of microcontrollers, ICs, optocouplers & MOSFETs for industrial automation and PLC manufacturers in India.',
     primaryKeyword: 'industrial automation components distributor India',
     secondaryKeywords: 'PLC components supplier India, sensor components, industrial control ICs, optocouplers for automation',

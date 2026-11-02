@@ -111,11 +111,13 @@ function cleanMetaDescription(desc, partNumber, specs) {
 }
 
 function normalizeProductSlug(urlSlug, catSlug, partNum) {
-  let slug = urlSlug || `${catSlug}/${partNum.toLowerCase().replace(/[^a-z0-9]/g, '')}`;
+  let effectiveCat = catSlug === 'electronic-components' ? 'integrated-circuit' : catSlug;
+  let slug = urlSlug || `${effectiveCat}/${partNum.toLowerCase().replace(/[^a-z0-9]/g, '')}`;
   const productId = slug.split('/').pop();
   if (slug.startsWith('integrated-circuits/') || 
       slug.startsWith('ic-chip/') || 
       slug.startsWith('ic/') || 
+      slug.startsWith('electronic-components/') || 
       slug.startsWith('integrated-circuit/')) {
     slug = `integrated-circuit/${productId}`;
   }
@@ -198,7 +200,7 @@ const CATEGORY_SLUG_MAP = {
   'Microcontroller':      'microcontroller',
   'IC Chip':              'integrated-circuit',
   'Ic':                   'integrated-circuit',
-  'Electronic Components':'electronic-components',
+  'Electronic Components':'integrated-circuit',
 };
 
 const REGULATOR_PARTS = new Set(['LM2596R5', 'LM2576ADJ', 'LM2596R5v2', 'L7824CV']);
