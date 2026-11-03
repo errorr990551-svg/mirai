@@ -77,12 +77,12 @@ const Contact = () => {
         });
       } else {
         setSubmitStatus('error');
-        setStatusMessage(data.message || 'Thank you! For urgent quotes, please WhatsApp our sales desk directly at +91 93213 98188.');
+        setStatusMessage(data.message || 'Thank you! If you need urgent quotes, please call our sales desk directly at +91 93213 98188.');
       }
     } catch (error) {
       console.error('Error submitting form:', error);
       setSubmitStatus('error');
-      setStatusMessage('Thank you! For immediate quote confirmation, please click WhatsApp below.');
+      setStatusMessage('Thank you! For immediate quote confirmation, please call our sales desk directly at +91 93213 98188.');
     } finally {
       setIsSubmitting(false);
     }
@@ -329,15 +329,6 @@ const Contact = () => {
                     >
                       {isSubmitting ? 'Sending Request...' : 'Send Message'} <Send className="w-5 h-5" />
                     </button>
-
-                    <a 
-                      href="https://wa.me/919321398188?text=Hello%20Mirai%20Technologies,%20I%20would%20like%20to%20request%20a%20component%20quote."
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base px-6 py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2"
-                    >
-                      📱 Need an Immediate Quote? WhatsApp Us (+91 93213 98188)
-                    </a>
                   </div>
                   <p className="text-center text-xs text-slate-500 mt-4">
                     By submitting, you agree our team will contact you regarding your inquiry. We never share your data.

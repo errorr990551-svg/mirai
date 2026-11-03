@@ -708,7 +708,7 @@ const homeBody = `
     <h2>From BOM to Delivery in Three Simple Steps</h2>
     <div style="margin-top: 16px;">
       <h3>1. Send Your RFQ</h3>
-      <p>Share your BOM, part number list or requirement by email, WhatsApp or the quote form.</p>
+      <p>Share your BOM, part number list or requirement by email or the quote form.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>2. Get Your Quote Within 24 Hours</h3>
@@ -790,7 +790,7 @@ const homeBody = `
   <section>
     <h2>Talk to Our Sourcing Team in Mumbai</h2>
     <p>Planning a production run? Send your RFQ, BOM or part number list and we'll respond within 24 hours.</p>
-    <p><strong>Phone / WhatsApp:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
+    <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
     <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
@@ -988,7 +988,7 @@ const aboutBody = `
   <section>
     <h2>Let's Talk About Your Next Production Run</h2>
     <p>Send your RFQ, BOM or part number list. We'll respond within 24 hours.</p>
-    <p><strong>Phone / WhatsApp:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
+    <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
     <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
@@ -1165,7 +1165,7 @@ distributorPages.forEach(p => {
     <section style="margin-top: 32px;">
       <h2>B2B Procurement & Sourcing Support</h2>
       <p style="line-height: 1.7; color: #334155;">Mirai Technologies supplies OEM and EMS manufacturers across India with factory-direct traceability, Certificate of Conformance (CoC), and full GST invoicing. Send your complete Bill of Materials (BOM) or list of part numbers for rapid pricing and stock reservation within 2 to 24 hours.</p>
-      <p style="margin-top: 12px;"><strong>Phone / WhatsApp:</strong> +91 93213 98188 | <strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
+      <p style="margin-top: 12px;"><strong>Phone:</strong> +91 93213 98188 | <strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
       <p style="margin-top: 12px;"><a href="/contact" style="color: #2563eb; font-weight: bold; text-decoration: underline;">Submit Your RFQ Online &rarr;</a></p>
     </section>
   `;
@@ -1811,7 +1811,7 @@ cityPages.forEach(page => {
     const contactInfoHtml = page.contactInfo ? `
       <section style="margin-top: 32px; background-color: #f8fafc; padding: 20px; border-radius: 8px;">
         <h2>Contact & Dispatch Details</h2>
-        <p><strong>Phone / WhatsApp:</strong> ${page.contactInfo.phones?.join(' | ') || '+91 93213 98188'}</p>
+        <p><strong>Phone:</strong> ${page.contactInfo.phones?.join(' | ') || '+91 93213 98188'}</p>
         <p><strong>Office / Shipping:</strong> ${page.contactInfo.office || ''}</p>
         <p><strong>Registered Address:</strong> ${page.contactInfo.registered || ''}</p>
       </section>

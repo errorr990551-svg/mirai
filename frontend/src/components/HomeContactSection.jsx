@@ -25,7 +25,7 @@ const HomeContactSection = () => {
               <div className="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-5">
                 <Phone className="w-6 h-6" />
               </div>
-              <h3 className="text-lg font-heading font-bold text-white mb-3">Phone / WhatsApp</h3>
+              <h3 className="text-lg font-heading font-bold text-white mb-3">Phone Support</h3>
               {isUnlocked ? (
                 <div className="space-y-2 text-sm text-slate-300">
                   <p><a href="tel:+919321398188" className="hover:text-blue-400 transition-colors">+91 93213 98188</a></p>

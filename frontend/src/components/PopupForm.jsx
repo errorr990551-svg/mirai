@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Send, PhoneCall, CheckCircle2, MessageCircle } from 'lucide-react';
+import { X, Send, PhoneCall, CheckCircle2 } from 'lucide-react';
 
 const PopupForm = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -143,12 +143,12 @@ const PopupForm = () => {
         }, 3000);
       } else {
         setSubmitStatus('error');
-        setStatusMessage('Thank you! If you need instant pricing, please WhatsApp our sales desk directly at +91 93213 98188.');
+        setStatusMessage('Thank you! If you need urgent quotes, please call our sales desk directly at +91 93213 98188.');
       }
     } catch (error) {
       console.error('Error submitting form:', error);
       setSubmitStatus('error');
-      setStatusMessage('Thank you! For fastest response, please tap below to send your BOM on WhatsApp.');
+      setStatusMessage('Thank you! If you need urgent assistance, please call our sales desk directly at +91 93213 98188.');
     } finally {
       setIsSubmitting(false);
     }
@@ -294,7 +294,7 @@ const PopupForm = () => {
                   </div>
                 )}
 
-                <div className="pt-1 space-y-2">
+                <div className="pt-1">
                   <button 
                     type="submit" 
                     disabled={isSubmitting}
@@ -304,15 +304,6 @@ const PopupForm = () => {
                   >
                     {isSubmitting ? 'Sending Request...' : 'Get Instant GST Quote'} <Send className="w-4 h-4" />
                   </button>
-
-                  <a 
-                    href="https://wa.me/919321398188?text=Hello%20Mirai%20Technologies,%20I%20would%20like%20to%20request%20a%20component%20quote."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs px-4 py-2.5 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2"
-                  >
-                    <MessageCircle className="w-4 h-4" /> Or Quick RFQ on WhatsApp (+91 93213 98188)
-                  </a>
                 </div>
 
                 <p className="text-[10px] text-slate-400 text-center pt-1 leading-normal">

@@ -113,7 +113,7 @@ const HomeQualityAndDelivery = () => {
                 1. Send Your RFQ
               </h3>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
-                Share your BOM, part number list or requirement by email, WhatsApp or the quote form.
+                Share your BOM, part number list or requirement by email or the quote form.
               </p>
             </div>
 

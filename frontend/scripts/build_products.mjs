@@ -24,7 +24,11 @@ function parseAEOFAQ(faqStr) {
   parts.forEach(p => {
     const qMatch = p.match(/Q:\s*(.*?)\s*A:\s*(.*)/i);
     if (qMatch) {
-      faqs.push({ q: qMatch[1].trim(), a: qMatch[2].trim() });
+      let a = qMatch[2].trim()
+        .replace(/Contact via WhatsApp \+?\d+ or fill our enquiry form\./gi, 'Submit an RFQ online or contact our sales desk.')
+        .replace(/WhatsApp \+?\d+/gi, 'phone or email')
+        .replace(/via WhatsApp/gi, 'via quote form');
+      faqs.push({ q: qMatch[1].trim(), a });
     }
   });
   return faqs;
@@ -165,8 +169,8 @@ if (fs.existsSync(excelPath)) {
       priceDisplay:    r['IndiaMART Price'] || null,
       moq:             r['MOQ (pcs)'] || '10',
       stockStatus:     r['Stock Status'] || 'In Stock',
-      whatsappUrl:     r['WhatsApp CTA URL'] || '',
-      whatsappMsg:     r['WhatsApp Pre-filled Message'] || '',
+      whatsappUrl:     '',
+      whatsappMsg:     '',
       bulkNote:        r['Bulk Pricing Note'] || '',
       gstRate:         r['GST Rate'] || '18% GST applicable',
     };
@@ -277,14 +281,14 @@ const masterProducts = masterData.map(raw => {
     priceDisplay:    price.priceDisplay || null,
     moq:             price.moq || '10',
     stockStatus:     price.stockStatus || 'In Stock',
-    whatsappUrl:     price.whatsappUrl || `https://wa.me/917942964662?text=Hi%2C%20I%20want%20to%20buy%20${encodeURIComponent(partNum)}`,
-    whatsappMsg:     price.whatsappMsg || `Hi, I want to buy ${partNum}. Please share best price and availability.`,
+    whatsappUrl:     '',
+    whatsappMsg:     '',
     bulkNote:        price.bulkNote || '',
     gstRate:         price.gstRate || '18% GST applicable',
     faqs: [
-      { q: raw['FAQ Q1'] || '', a: raw['FAQ A1'] || '' },
-      { q: raw['FAQ Q2'] || '', a: raw['FAQ A2'] || '' },
-      { q: raw['FAQ Q3'] || '', a: raw['FAQ A3'] || '' },
+      { q: raw['FAQ Q1'] || '', a: (raw['FAQ A1'] || '').replace(/Contact via WhatsApp \+?\d+ or fill our enquiry form\./gi, 'Submit an RFQ online or contact our sales desk.').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
+      { q: raw['FAQ Q2'] || '', a: (raw['FAQ A2'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
+      { q: raw['FAQ Q3'] || '', a: (raw['FAQ A3'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
     ].filter(faq => faq.q),
     heroImage: {
       filename: raw['Hero Image Filename'] || '',
@@ -358,8 +362,8 @@ if (fs.existsSync(batch2Path)) {
       priceDisplay: null,
       moq: '100',
       stockStatus: 'In Stock',
-      whatsappUrl: `https://wa.me/917942964662?text=Hi%2C%20I%20want%20to%20buy%20${encodeURIComponent(r['Product Name'])}`,
-      whatsappMsg: `Hi, I want to buy ${r['Product Name']}. Please share best price and availability.`,
+      whatsappUrl: '',
+      whatsappMsg: '',
       bulkNote: 'Contact for bulk tape & reel / OEM rates',
       gstRate: '18% GST applicable',
       faqs: parseAEOFAQ(r['FAQ Block (AEO Schema)']),
@@ -413,8 +417,8 @@ if (fs.existsSync(batch2Path)) {
       priceDisplay: null,
       moq: '50',
       stockStatus: 'In Stock',
-      whatsappUrl: `https://wa.me/917942964662?text=Hi%2C%20I%20want%20to%20buy%20${encodeURIComponent(r['Product Name'])}`,
-      whatsappMsg: `Hi, I want to buy ${r['Product Name']}. Please share best price and availability.`,
+      whatsappUrl: '',
+      whatsappMsg: '',
       bulkNote: 'Contact for bulk pack / OEM rates',
       gstRate: '18% GST applicable',
       faqs: parseAEOFAQ(r['FAQ Block (AEO Schema)']),
@@ -480,8 +484,8 @@ if (fs.existsSync(batch1Path)) {
       priceDisplay: null,
       moq: '100',
       stockStatus: 'In Stock',
-      whatsappUrl: `https://wa.me/917942964662?text=Hi%2C%20I%20want%20to%20buy%20${encodeURIComponent(r['Product Name'])}`,
-      whatsappMsg: `Hi, I want to buy ${r['Product Name']}. Please share best price and availability.`,
+      whatsappUrl: '',
+      whatsappMsg: '',
       bulkNote: 'Contact for bulk tape & reel / OEM rates',
       gstRate: '18% GST applicable',
       faqs: parseAEOFAQ(r['FAQ Block (AEO Schema)']),
@@ -536,8 +540,8 @@ function mapGenericProduct(r, defaultPrefix, categoryId, categoryGroup, defaultM
     priceDisplay: null,
     moq: defaultMoq,
     stockStatus: 'In Stock',
-    whatsappUrl: `https://wa.me/917942964662?text=Hi%2C%20I%20want%20to%20buy%20${encodeURIComponent(r['Product Name'])}`,
-    whatsappMsg: `Hi, I want to buy ${r['Product Name']}. Please share best price and availability.`,
+    whatsappUrl: '',
+    whatsappMsg: '',
     bulkNote: 'Contact for bulk / OEM rates',
     gstRate: '18% GST applicable',
     faqs: parseAEOFAQ(r['FAQ Block (AEO Schema)']),

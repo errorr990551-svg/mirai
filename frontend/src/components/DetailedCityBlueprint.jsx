@@ -679,7 +679,7 @@ const DetailedCityBlueprint = ({
                 <div className="p-4 bg-slate-50 rounded-2xl flex flex-col justify-between">
                   <div>
                     <div className="flex items-center gap-2 text-slate-900 font-bold mb-2">
-                      <Phone className="w-4 h-4 text-mirai-primary" /> Phone / WhatsApp
+                      <Phone className="w-4 h-4 text-mirai-primary" /> Phone
                     </div>
                     {isUnlocked ? (
                       <p className="font-mono text-xs text-slate-700">{page.contactInfo.phones?.join(' | ') || "+91 93213 98188"}</p>
@@ -796,7 +796,7 @@ const DetailedCityBlueprint = ({
                   required
                   type="tel"
                   name="phone"
-                  placeholder="Phone / WhatsApp Number *"
+                  placeholder="Phone Number *"
                   value={formData?.phone || ''}
                   onChange={handleInputChange}
                   disabled={isSubmitting}

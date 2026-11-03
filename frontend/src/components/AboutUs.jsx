@@ -642,7 +642,7 @@ const AboutUs = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
             <div className="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between">
               <div>
-                <h3 className="font-heading font-bold text-lg text-white mb-3">Phone / WhatsApp</h3>
+                <h3 className="font-heading font-bold text-lg text-white mb-3">Phone Support</h3>
                 {isUnlocked ? (
                   <div className="space-y-2 text-sm text-slate-300">
                     <p><a href="tel:+919321398188" className="hover:text-blue-400">+91 93213 98188</a></p>
