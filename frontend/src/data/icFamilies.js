@@ -280,6 +280,25 @@ export const icFamilies = [
   "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])"
  },
  {
+  "id": "uc384x",
+  "url": "/product/integrated-circuit/uc3842",
+  "name": "UC3842 / UC3843 / UC3844 / UC3845 current-mode PWM controllers",
+  "h1": "UC3842, UC3843, UC3844 and UC3845 Current-Mode PWM Controllers: Differences, Pinout, Frequency and Order Codes",
+  "summary": "The UC3842, UC3843, UC3844 and UC3845 are fixed-frequency, current-mode PWM controllers for off-line and DC-DC switching power supplies, with a gate driver that drives a power MOSFET directly. The four differ only in their undervoltage-lockout thresholds and maximum duty cycle. This guide compares TI's original and A versions with onsemi's and ST's B versions from their datasheets: which number to choose, the temperature grades, pinout, oscillator, current sensing, feedback, start-up and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Power management: current-mode PWM controller for off-line and DC-DC switching power supplies",
+  "makers": [
+   "Texas Instruments",
+   "onsemi",
+   "STMicroelectronics"
+  ],
+  "metaTitle": "UC3842 vs UC3843, UC3844 & UC3845: Pinout, Specs | Mirai",
+  "metaDescription": "UC3842, UC3843, UC3844 and UC3845 from TI, onsemi and ST datasheets: UVLO and duty-cycle differences, A and B versions, pinout, RT/CT frequency, order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^UC[123]84[2-5](?![0-9])"
+ },
+ {
   "id": "uln2003",
   "url": "/product/integrated-circuit/uln2003",
   "name": "ULN2003",

@@ -1,0 +1,677 @@
+{
+ "id": "uc384x",
+ "status": "published",
+ "url": "/product/integrated-circuit/uc3842",
+ "category": "integrated-circuit",
+ "subcategory": "Power management: current-mode PWM controller for off-line and DC-DC switching power supplies",
+ "name": "UC3842 / UC3843 / UC3844 / UC3845 current-mode PWM controllers",
+ "h1": "UC3842, UC3843, UC3844 and UC3845 Current-Mode PWM Controllers: Differences, Pinout, Frequency and Order Codes",
+ "metaTitle": "UC3842 vs UC3843, UC3844 & UC3845: Pinout, Specs | Mirai",
+ "metaDescription": "UC3842, UC3843, UC3844 and UC3845 from TI, onsemi and ST datasheets: UVLO and duty-cycle differences, A and B versions, pinout, RT/CT frequency, order codes.",
+ "keywords": [
+  "UC3842",
+  "UC3843",
+  "UC3844",
+  "UC3845",
+  "UC3842 pinout",
+  "UC3842 datasheet",
+  "UC3842 vs UC3843",
+  "UC3842 vs UC3844",
+  "UC3842A",
+  "UC3842B",
+  "UC3845B",
+  "UC3842 frequency calculation",
+  "UC3842 price India"
+ ],
+ "summary": "The UC3842, UC3843, UC3844 and UC3845 are fixed-frequency, current-mode PWM controllers for off-line and DC-DC switching power supplies, with a gate driver that drives a power MOSFET directly. The four differ only in their undervoltage-lockout thresholds and maximum duty cycle. This guide compares TI's original and A versions with onsemi's and ST's B versions from their datasheets: which number to choose, the temperature grades, pinout, oscillator, current sensing, feedback, start-up and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^UC[123]84[2-5](?![0-9])",
+ "related": [
+  "tl494",
+  "tl431",
+  "lm2596",
+  "lm358"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "UCx84x Current-Mode PWM Controllers (UC1842 to UC3845)",
+   "docNumber": "SLUS223H",
+   "revision": "April 1997, revised October 2024",
+   "url": "https://www.ti.com/lit/ds/symlink/uc3842.pdf"
+  },
+  {
+   "id": "tia",
+   "maker": "Texas Instruments",
+   "title": "UCx84xA Current-Mode PWM Controller (UC1842A to UC3845A)",
+   "docNumber": "SLUS224H",
+   "revision": "September 1994, revised October 2024",
+   "url": "https://www.ti.com/lit/ds/symlink/uc3842a.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "UC3842B, UC3843B, UC2842B, UC2843B High Performance Current Mode Controllers",
+   "docNumber": "UC3842B/D",
+   "revision": "Rev. 18, August 2021",
+   "url": "https://www.onsemi.com/pdf/datasheet/uc3842b-d.pdf"
+  },
+  {
+   "id": "onsemi45",
+   "maker": "onsemi",
+   "title": "UC3844B, UC3845B, UC2844B, UC2845B High Performance Current Mode Controllers",
+   "docNumber": "UC3844B/D",
+   "revision": "Rev. 12, April 2025",
+   "url": "https://www.onsemi.com/pdf/datasheet/uc3844b-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "UC2842B/3B/4B/5B, UC3842B/3B/4B/5B High Performance Current Mode PWM Controller",
+   "revision": "March 1999",
+   "url": "https://www.st.com/resource/en/datasheet/uc3842b.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Fixed-frequency, current-mode PWM controller: oscillator, 5 V reference, error amplifier, current-sense comparator, PWM latch and a 1 A totem-pole gate driver, in 8 or 14 pins",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "UC3842 and UC3844",
+   "value": "Undervoltage lockout turns on at 16 V and off at 10 V (typical), suited to off-line supplies",
+   "sources": [
+    "ti",
+    "onsemi45",
+    "st"
+   ]
+  },
+  {
+   "label": "UC3843 and UC3845",
+   "value": "Undervoltage lockout turns on at 8.4 V and off at 7.6 V (typical), suited to DC-DC converters with a regulated input",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Maximum duty cycle",
+   "value": "Up to 100 % for the UC3842 and UC3843; under 50 % for the UC3844 and UC3845, whose output switches at half the oscillator frequency",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Oscillator",
+   "value": "RT from VREF and CT to ground: f ≈ 1.72/(RT × CT) for RT of 5 kΩ or more; up to 500 kHz",
+   "sources": [
+    "ti",
+    "onsemi45"
+   ]
+  },
+  {
+   "label": "Current sense",
+   "value": "Peak current limited when ISENSE reaches 1 V (0.9 V to 1.1 V), so Ipk(max) = 1 V/RS",
+   "sources": [
+    "ti",
+    "onsemi45"
+   ]
+  },
+  {
+   "label": "Gate drive",
+   "value": "Totem-pole output, ±1 A peak, typical rise and fall times 25 ns (TI) or 50 ns (onsemi, ST) into 1 nF",
+   "sources": [
+    "ti",
+    "onsemi45",
+    "st"
+   ]
+  },
+  {
+   "label": "Start-up current",
+   "value": "Under 1 mA for TI's original UCx84x; 0.5 mA maximum for TI's A versions and for onsemi's and ST's B versions",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Temperature grades",
+   "value": "UC3842 0 to 70 °C; UC2842 −40 to 85 °C (TI) or −25 to 85 °C (onsemi, ST B versions); UC1842 −55 to 125 °C (TI)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "8-pin PDIP and SOIC from all three makers; 14-pin SOIC with separate output-stage supply and ground (TI, onsemi)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the UC3842 family works",
+   "sources": [
+    "ti",
+    "onsemi45"
+   ],
+   "paragraphs": [
+    "These controllers regulate a switching power supply by controlling the peak current in the power switch on every cycle. The oscillator turns the gate drive (OUTPUT) on at the start of each cycle. The current in the MOSFET is converted to a voltage by a sense resistor RS and fed to ISENSE, and the PWM latch turns the output off when that voltage reaches a level set by the error amplifier output, COMP. The latch allows only one pulse per oscillator cycle.",
+    "In onsemi's description, the COMP voltage is offset by two diode drops (about 1.4 V) and divided by three before it reaches the current-sense comparator, so the peak current is Ipk = (V(COMP) − 1.4 V)/(3 × RS). If the output is overloaded or the feedback is lost, the comparator threshold is clamped at 1 V and the peak current cannot exceed 1 V/RS.",
+    "The error amplifier's non-inverting input is held at 2.5 V internally and is not brought out to a pin; VFB is its inverting input. A converter is therefore regulated either by dividing its output down to 2.5 V at VFB, or, in isolated supplies, by driving COMP or VFB through an optocoupler."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "UC3842 vs UC3843 vs UC3844 vs UC3845",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "onsemi45",
+    "st"
+   ],
+   "intro": "The last digit sets two things: the undervoltage-lockout (UVLO) thresholds and the maximum duty cycle. The same split applies to the A and B versions and to every temperature grade.",
+   "columns": [
+    "Device",
+    "UVLO on / off, typical",
+    "Maximum duty cycle",
+    "Output frequency",
+    "Intended use"
+   ],
+   "rows": [
+    [
+     "UC3842",
+     "16 V / 10 V",
+     "Up to 100 % (typical 96 to 97 %)",
+     "Equal to the oscillator",
+     "Off-line supplies, started from the rectified mains through a resistor"
+    ],
+    [
+     "UC3843",
+     "8.4 V / 7.6 V",
+     "Up to 100 % (typical 96 to 97 %)",
+     "Equal to the oscillator",
+     "DC-DC converters with a regulated input"
+    ],
+    [
+     "UC3844",
+     "16 V / 10 V",
+     "Under 50 % (typical 48 %)",
+     "Half the oscillator",
+     "Off-line supplies that need a 50 % duty-cycle limit"
+    ],
+    [
+     "UC3845",
+     "8.4 V / 7.6 V",
+     "Under 50 % (typical 48 %)",
+     "Half the oscillator",
+     "DC-DC converters that need a 50 % duty-cycle limit"
+    ]
+   ],
+   "note": "Values are from the electrical-characteristics tables. The front pages of onsemi's and ST's B-version datasheets round the UCx843B/UCx845B turn-on threshold to 8.5 V, and ST's front page gives 7.9 V for turn-off. The UC3844 and UC3845 reach the 50 % limit with an internal toggle flip-flop that blanks the output every other oscillator cycle, which TI notes suits most flyback and forward converters."
+  },
+  {
+   "type": "table",
+   "title": "Temperature grades: UC1842, UC2842 and UC3842",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "onsemi45",
+    "st"
+   ],
+   "intro": "The first digit is the temperature grade. The ranges differ by maker for the UC284x.",
+   "columns": [
+    "Grade",
+    "TI UCx84x and UCx84xA",
+    "onsemi UCx84xB",
+    "ST UCx84xB"
+   ],
+   "rows": [
+    [
+     "UC184x",
+     "−55 to 125 °C",
+     "Not offered",
+     "Not offered"
+    ],
+    [
+     "UC284x",
+     "−40 to 85 °C",
+     "−25 to 85 °C",
+     "−25 to 85 °C"
+    ],
+    [
+     "UC384x",
+     "0 to 70 °C",
+     "0 to 70 °C",
+     "0 to 70 °C"
+    ],
+    [
+     "Extended",
+     "UC284xAQ: −40 to 125 °C",
+     "UC384xBV: −40 to 105 °C; NCV3845BV: −40 to 125 °C",
+     "Not offered"
+    ]
+   ],
+   "note": "onsemi also lists the UC2843DD1R2G and UC2843DDR2G at −40 to 85 °C."
+  },
+  {
+   "type": "table",
+   "title": "Original, A and B versions compared",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "onsemi45",
+    "st"
+   ],
+   "intro": "TI makes the original UCx84x and the A versions, which it describes as pin-for-pin compatible improved versions. onsemi and ST make B versions. All use the same pinout, but these datasheet figures differ.",
+   "columns": [
+    "Parameter",
+    "TI UCx84x",
+    "TI UCx84xA",
+    "onsemi UCx84xB",
+    "ST UCx84xB"
+   ],
+   "rows": [
+    [
+     "Start-up current, typical / maximum",
+     "0.5 / 1 mA",
+     "0.3 / 0.5 mA",
+     "0.3 / 0.5 mA",
+     "0.3 / 0.5 mA"
+    ],
+    [
+     "Oscillator discharge current at 25 °C",
+     "Not specified (about 6 mA typical, per the text)",
+     "7.8 / 8.3 / 8.8 mA (trimmed)",
+     "7.8 / 8.3 / 8.8 mA",
+     "7.8 / 8.3 / 8.8 mA"
+    ],
+    [
+     "Frequency at RT 10 kΩ, CT 3.3 nF, 25 °C",
+     "47 / 52 / 57 kHz",
+     "47 / 52 / 57 kHz",
+     "49 / 52 / 55 kHz",
+     "49 / 52 / 55 kHz"
+    ],
+    [
+     "Frequency at RT 6.2 kΩ, CT 1 nF, 25 °C",
+     "Not specified",
+     "Not specified",
+     "225 / 250 / 275 kHz",
+     "225 / 250 / 275 kHz"
+    ],
+    [
+     "Output during undervoltage lockout",
+     "Not specified; TI suggests a gate-source bleeder resistor",
+     "Sinks 10 mA at 0.7 V typical, 1.2 V maximum (VCC 5 V)",
+     "Held low: 1.1 V maximum at 1 mA (VCC 6 V); no pull-down resistor needed",
+     "1.1 V maximum at 1 mA (VCC 6 V)"
+    ],
+    [
+     "Maximum duty cycle, UCx842/UCx843",
+     "92 / 97 / 100 %",
+     "92 / 96 / 100 %",
+     "94 / 96 % (minimum / typical)",
+     "94 / 96 / 100 %"
+    ],
+    [
+     "ISENSE and VFB input range, absolute maximum",
+     "−0.3 V to 6.3 V",
+     "−0.3 V to 6.3 V",
+     "−0.3 V to 5.5 V",
+     "−0.3 V to 5.5 V"
+    ],
+    [
+     "VCC, absolute maximum",
+     "30 V from a low-impedance source; self-limiting below 30 mA",
+     "30 V from a low-impedance source",
+     "30 V (UC3842B/43B) or 36 V (UC3844B/45B), total supply and Zener current 30 mA",
+     "30 V from a low-impedance source; self-limiting below 30 mA"
+    ],
+    [
+     "Operating supply current, typical / maximum",
+     "11 / 17 mA",
+     "11 / 17 mA",
+     "12 / 17 mA",
+     "12 / 17 mA"
+    ],
+    [
+     "ESD, human-body model",
+     "±3000 V",
+     "±2000 V",
+     "4000 V",
+     "Not stated"
+    ]
+   ],
+   "note": "Minimum / typical / maximum unless marked. If parts from different makers may be fitted, design to the worse figure, for example the 6.3 V and 5.5 V input limits."
+  },
+  {
+   "type": "table",
+   "title": "UC3842 pinout (8-pin and 14-pin)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "All makers use the same 8-pin layout. In the 14-pin SOIC, the output stage has its own supply (VC) and ground (PWRGND), which keeps gate-drive current out of the signal ground.",
+   "columns": [
+    "8-pin",
+    "14-pin",
+    "Name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "1",
+     "COMP",
+     "Error-amplifier output for loop compensation; also sets the peak-current level. Forcing it to ground gives zero duty cycle."
+    ],
+    [
+     "2",
+     "3",
+     "VFB",
+     "Error-amplifier inverting input; the non-inverting input is 2.5 V internally"
+    ],
+    [
+     "3",
+     "5",
+     "ISENSE",
+     "Current-sense input from the sense resistor; ends the output pulse at the level set by COMP, at most about 1 V"
+    ],
+    [
+     "4",
+     "7",
+     "RT/CT",
+     "Oscillator: RT to VREF, CT to ground"
+    ],
+    [
+     "5",
+     "9",
+     "GROUND",
+     "Ground; on 8-pin parts, both signal and power ground"
+    ],
+    [
+     "—",
+     "8",
+     "PWRGND",
+     "Power ground for the output stage (14-pin only)"
+    ],
+    [
+     "6",
+     "10",
+     "OUTPUT",
+     "Totem-pole gate drive, up to 1 A peak source and sink"
+    ],
+    [
+     "—",
+     "11",
+     "VC",
+     "Supply for the output stage (14-pin only)"
+    ],
+    [
+     "7",
+     "12",
+     "VCC",
+     "Supply"
+    ],
+    [
+     "8",
+     "14",
+     "VREF",
+     "5 V reference output; supplies the timing current through RT"
+    ],
+    [
+     "—",
+     "2, 4, 6, 13",
+     "NC",
+     "No connection"
+    ]
+   ],
+   "note": "TI also makes 16-pin SOIC, 14-pin CFP and 20-pin LCCC and PLCC versions for some grades, with different pin numbers; check the datasheet for those."
+  },
+  {
+   "type": "text",
+   "title": "Setting the oscillator frequency",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "onsemi45"
+   ],
+   "paragraphs": [
+    "RT goes from VREF to RT/CT and CT from RT/CT to ground. CT charges through RT towards the 5 V reference until it reaches about 2.8 V, then an internal current sink discharges it to about 1.2 V (onsemi). The output is held off during each discharge, which sets a minimum dead time.",
+    "For RT of 5 kΩ or more, TI and onsemi give f ≈ 1.72/(RT × CT). With the test values RT = 10 kΩ and CT = 3.3 nF this gives 52.1 kHz (our arithmetic), matching the 52 kHz typical in every datasheet here. In TI's flyback design example, RT = 15.4 kΩ and CT = 1000 pF give about 110 kHz. The UC3842 and UC3843 switch at the oscillator frequency; the UC3844 and UC3845 switch at half of it, so they need twice the oscillator frequency for the same switching frequency.",
+    "The makers' limits on RT differ. TI's UCx84x datasheet says never to use RT below 5 kΩ, because lower values make the frequency drift with temperature, tolerances and process variation, and recommends RT of 5 kΩ to 100 kΩ with CT of 1 nF to 100 nF; TI's A datasheet recommends CT of 470 pF to 4.7 nF. onsemi's UC3842B datasheet says RT sets the maximum duty cycle and gives 680 Ω as the absolute minimum: below about 542 Ω the charging current exceeds the discharge current and the oscillator latches in an undefined state. An RT between 5 kΩ and 100 kΩ meets all of these.",
+    "TI's UCx84x datasheet recommends CT of at least about 1000 pF so that the noise spike from the power switch turning off cannot trip the oscillator early, and a Schottky diode from GROUND to OUTPUT if the output is pulled below ground at turn-off. It also says the dead time should not exceed 15 % of the oscillator period for optimum performance. onsemi notes that on the UC3844B and UC3845B, many RT and CT pairs give the same frequency but only one gives a particular output dead time, from 50 % to 70 %.",
+    "To synchronize to an external clock, TI puts a small resistor in series with CT and applies the sync pulse across it, with the oscillator set about 20 % below the sync frequency for a 0.5 V pulse; onsemi sets the free-running frequency about 10 % below the clock."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Current sensing, current limit and shutdown",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi45"
+   ],
+   "paragraphs": [
+    "The sense resistor sets the maximum peak switch current: Ipk(max) = 1 V/RS. For a 2 A limit, RS = 1 V ÷ 2 A = 0.5 Ω; with the 0.9 V to 1.1 V threshold tolerance, the actual limit then lies between 1.8 A and 2.2 A (our arithmetic). TI's 48 W flyback example uses a 0.75 Ω resistor for a primary peak current of about 1.36 A.",
+    "A narrow spike usually appears on the leading edge of the current signal, caused by transformer capacitance and rectifier recovery. onsemi adds an RC filter on ISENSE with a time constant close to the spike duration; TI notes that a small RC filter can be needed to suppress switch transients. The delay from ISENSE to the output is 150 ns typical and 300 ns maximum.",
+    "For duty cycles above 50 %, current-mode converters need slope compensation. TI adds a fraction of the oscillator ramp to the current-sense signal through resistors; in its flyback example, a 24.9 kΩ ramp resistor and a 4.2 kΩ filter resistor give 44.74 mV/µs. The same pin can run the chip in voltage mode, by feeding the oscillator sawtooth into ISENSE instead of the switch current.",
+    "To shut the controller down, raise ISENSE above 1 V or pull COMP below two diode drops above ground. The PWM latch keeps the output low until the next clock cycle after the shutdown signal is removed. TI shows a latched shutdown with an SCR that resets when VCC is cycled below the UVLO off threshold."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Feedback: VFB divider or optocoupler with TL431",
+   "sources": [
+    "ti",
+    "onsemi45"
+   ],
+   "paragraphs": [
+    "In a non-isolated converter, divide the output down so that VFB sits at 2.5 V at the target voltage, and put the compensation network between VFB and COMP. The error amplifier has 90 dB typical DC gain and 1 MHz unity-gain bandwidth. onsemi points out that its input bias current of up to −2 µA flows in the divider and adds an output error, and that the amplifier's minimum 0.5 mA source current limits the feedback resistor to at least about 8.8 kΩ.",
+    "In isolated supplies the reference is usually a TL431 on the secondary side, with an optocoupler carrying the error signal across the isolation barrier. TI's datasheet shows two ways to connect it. In the first, VFB is tied to ground, which forces COMP high with a source current of typically 0.8 mA, and the optocoupler transistor pulls COMP down directly; it must sink more than that current. In TI's 48 W flyback example, the optocoupler's collector goes to VREF and its emitter to VFB, so the error amplifier stays in the loop."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Supply, start-up and gate drive",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "onsemi45",
+    "st"
+   ],
+   "paragraphs": [
+    "In an off-line supply, a high-value start-up resistor from the rectified mains charges the VCC capacitor while the controller draws only its start-up current. When VCC reaches the turn-on threshold (16 V typical for the UC3842 and UC3844), the controller starts switching, and an auxiliary transformer winding then supplies VCC. Until that winding's voltage builds up, the VCC capacitor must hold enough energy to stay above the turn-off threshold; the 6 V hysteresis of the UC3842 and UC3844 leaves room for this and, TI says, prevents VCC oscillations during power sequencing. TI's flyback example uses 100 kΩ, made of two 50 kΩ resistors in series for voltage and power rating, to give 1 mA at low line, and a 120 µF VCC capacitor for a start-up time of about 2 seconds.",
+    "The lower start-up current of the A and B versions, 0.5 mA maximum, allows a larger start-up resistor and less power lost in it; TI says the A versions cut start-up current by 50 % compared with the original UCx84x.",
+    "VCC has an internal Zener clamp rated 30 V minimum in every datasheet here (typical 39 V in TI's tables, 36 V in onsemi's and ST's). The absolute maximum is 30 V from a low-impedance source; fed through a resistor that limits the current below 30 mA, the supply is self-limiting (TI, ST). TI's recommended VCC range for the UCx84x is 12 V to 28 V.",
+    "Bypass VCC with a ceramic capacitor, typically 0.1 µF, close to the pins, plus a capacitor at least ten times the MOSFET's gate capacitance; bypass VREF with at least 0.1 µF ceramic (TI). The gate drive adds Qg × fSW to the supply current, so a MOSFET with 30 nC of gate charge at 100 kHz adds 3 mA (our arithmetic). TI's A datasheet calls for a gate resistor to limit the 1 A drive current. On the 14-pin SOIC, onsemi notes that a Zener clamp is typically connected to the separate VC input when driving MOSFETs in systems where VCC is above 20 V.",
+    "TI says the UCx84x has no internal soft start and shows an external R/C network with a transistor that controls COMP so that the pulse width rises gradually from zero at power-up; onsemi's B datasheets also show an external soft-start circuit."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "onsemi45",
+    "st"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "Package, packing and status"
+   ],
+   "rows": [
+    [
+     "UC3842D8 / UC3844D8",
+     "Texas Instruments",
+     "SOIC-8, 75 per tube, 0 to 70 °C"
+    ],
+    [
+     "UC3843D8TR / UC3845D8TR",
+     "Texas Instruments",
+     "SOIC-8, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "UC3842D / UC3844D / UC3845D",
+     "Texas Instruments",
+     "SOIC-14, 50 per tube, 0 to 70 °C"
+    ],
+    [
+     "UC3844N",
+     "Texas Instruments",
+     "PDIP-8, 50 per tube, 0 to 70 °C"
+    ],
+    [
+     "UC3842N / UC3843N / UC3845N",
+     "Texas Instruments",
+     "PDIP-8, 50 per tube; not recommended for new designs"
+    ],
+    [
+     "UC3842AD8TR / UC3843AD8TR / UC3845AD8TR",
+     "Texas Instruments",
+     "A version, SOIC-8, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "UC3843AN / UC3845AN",
+     "Texas Instruments",
+     "A version, PDIP-8, 50 per tube, 0 to 70 °C"
+    ],
+    [
+     "UC3842AN / UC3844AN",
+     "Texas Instruments",
+     "A version, PDIP-8, 50 per tube; not recommended for new designs"
+    ],
+    [
+     "UC3842BNG / UC3843BNG",
+     "onsemi",
+     "PDIP-8, 0 to 70 °C"
+    ],
+    [
+     "UC3842BD1R2G / UC3843BD1R2G",
+     "onsemi",
+     "SOIC-8, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "UC3844BD1R2G / UC3845BD1R2G",
+     "onsemi",
+     "SOIC-8, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "UC3844BNG / UC3845BNG",
+     "onsemi",
+     "PDIP-8, 50 per rail, 0 to 70 °C"
+    ],
+    [
+     "UC3842BVD1R2G / UC3843BVD1R2G",
+     "onsemi",
+     "SOIC-8, 2500 per reel, −40 to 105 °C"
+    ],
+    [
+     "UC3842BN / UC3843BN / UC3844BN / UC3845BN",
+     "STMicroelectronics",
+     "8-pin DIP (Minidip), 0 to 70 °C"
+    ],
+    [
+     "UC3842BD1 / UC3843BD1 / UC3844BD1 / UC3845BD1",
+     "STMicroelectronics",
+     "SO-8, 0 to 70 °C"
+    ]
+   ],
+   "note": "UC284x parts use the same package suffixes. onsemi lists the tube- and rail-packed versions of several UC3844B and UC3845B parts, such as the UC3844BD1G and UC3845BD1G, as discontinued, and TI lists the UC3845D8, UC3842AD8, UC3843AD8 and UC3845AD8 as obsolete. Microchip (Microsemi) military versions, older Unitrode-marked parts and other makers' 384x-type controllers have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between the UC3842 and UC3843?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "Only the undervoltage lockout. The UC3842 turns on at 16 V and off at 10 V (typical), for off-line supplies started through a resistor from the mains; the UC3843 turns on at 8.4 V and off at 7.6 V, for DC-DC converters with a regulated input. Both have the same pins and a maximum duty cycle approaching 100 %."
+  },
+  {
+   "q": "Can a UC3843 replace a UC3842?",
+   "sources": [
+    "ti"
+   ],
+   "a": "Not without checking the supply design. The pins match, but a UC3842 fitted in place of a UC3843 may never start if VCC stays below its 16 V turn-on threshold, and a UC3843 in an off-line UC3842 design loses the 6 V hysteresis that the start-up circuit relies on. Replace like with like unless you have checked VCC over start-up and load."
+  },
+  {
+   "q": "What is the difference between the UC3842 and UC3844?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "The UC3844 has an internal toggle flip-flop that blanks every other oscillator cycle, so its maximum duty cycle is under 50 % and its output switches at half the oscillator frequency. To keep the same switching frequency, its oscillator must run twice as fast. The UVLO thresholds are the same."
+  },
+  {
+   "q": "What is the difference between the UC3842, UC3842A and UC3842B?",
+   "sources": [
+    "ti",
+    "tia",
+    "onsemi",
+    "st"
+   ],
+   "a": "All have the same pins and function. TI's UC3842A lowers the start-up current to 0.5 mA maximum (from 1 mA), trims the oscillator discharge current to 8.3 mA and holds the output low during undervoltage lockout. onsemi's and ST's UC3842B also have a 0.5 mA maximum start-up current and a trimmed oscillator guaranteed at 250 kHz, but their ISENSE and VFB inputs are rated to 5.5 V rather than 6.3 V."
+  },
+  {
+   "q": "How do I calculate the UC3842 frequency?",
+   "sources": [
+    "ti",
+    "onsemi45"
+   ],
+   "a": "Use f ≈ 1.72/(RT × CT) with RT of 5 kΩ or more. RT = 10 kΩ and CT = 3.3 nF give about 52 kHz. The UC3842 and UC3843 switch at this frequency; the UC3844 and UC3845 switch at half of it."
+  },
+  {
+   "q": "What is the UC3842 pinout?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "On the 8-pin package: 1 COMP, 2 VFB, 3 ISENSE, 4 RT/CT, 5 GROUND, 6 OUTPUT, 7 VCC, 8 VREF. The 14-pin SOIC adds a separate output-stage supply (VC, pin 11) and power ground (pin 8)."
+  },
+  {
+   "q": "What supply voltage does the UC3842 need?",
+   "sources": [
+    "ti"
+   ],
+   "a": "It starts at 16 V typical (14.5 V to 17.5 V for the UC3842) and keeps running down to 10 V typical (8.5 V to 11.5 V). TI's recommended operating range is 12 V to 28 V, and the absolute maximum is 30 V from a low-impedance source."
+  },
+  {
+   "q": "What do the 1, 2 and 3 in UC1842, UC2842 and UC3842 mean?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "They are temperature grades. UC3842 parts are rated 0 to 70 °C; UC2842 parts −40 to 85 °C from TI or −25 to 85 °C for onsemi's and ST's B versions; TI's UC1842 parts −55 to 125 °C."
+  }
+ ]
+}
