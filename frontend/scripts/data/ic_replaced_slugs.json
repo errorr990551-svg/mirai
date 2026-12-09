@@ -13,6 +13,7 @@
  "integrated-circuit/lm393",
  "integrated-circuit/max232",
  "integrated-circuit/ne555",
+ "integrated-circuit/pcf8574",
  "integrated-circuit/tl431",
  "integrated-circuit/tl494",
  "integrated-circuit/uc3842",

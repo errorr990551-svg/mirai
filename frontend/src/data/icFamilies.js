@@ -261,6 +261,23 @@ export const icFamilies = [
   "partRegex": "^(NE|SA|SE|NA|LM)555(?![0-9])"
  },
  {
+  "id": "pcf8574",
+  "url": "/product/integrated-circuit/pcf8574",
+  "name": "PCF8574 / PCF8574A I2C I/O expander",
+  "h1": "PCF8574 and PCF8574A I2C 8-Bit I/O Expander: Addresses, Pinout, Wiring and Order Codes",
+  "summary": "The PCF8574 adds eight input/output pins to a microcontroller over the two-wire I2C bus. The PCF8574A is the same device with different fixed address bits, so eight of each, sixteen in all, can share one bus. This guide covers TI's PCF8574 and PCF8574A from their datasheets: addresses in 7-bit and 8-bit form, pinout, how the quasi-bidirectional ports and the interrupt output work, I2C pull-up sizing, driving LEDs and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Interface: 8-bit quasi-bidirectional I/O expander for the I2C bus",
+  "makers": [
+   "Texas Instruments"
+  ],
+  "metaTitle": "PCF8574 vs PCF8574A: I2C Address, Pinout & Wiring | Mirai",
+  "metaDescription": "PCF8574 and PCF8574A I2C I/O expander from TI datasheets: 0x20–0x27 vs 0x38–0x3F addresses, pinout, quasi-bidirectional ports, INT pin, pull-ups, order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^PCF8574(?![0-9])"
+ },
+ {
   "id": "tl431",
   "url": "/product/integrated-circuit/tl431",
   "name": "TL431 / TL432",
