@@ -15,6 +15,7 @@
  "transistor/lm2596r5",
  "transistor/lm2596r5v2",
  "voltage-regulator/78xx",
+ "voltage-regulator/lm1117",
  "voltage-regulator/lm2596",
  "voltage-regulator/lm317"
 ]

@@ -1,0 +1,507 @@
+{
+ "id": "lm1117",
+ "status": "published",
+ "url": "/product/voltage-regulator/lm1117",
+ "category": "voltage-regulator",
+ "subcategory": "Low-dropout (LDO) linear regulator",
+ "name": "LM1117 / NCP1117 / LD1117 (1117 LDO)",
+ "h1": "LM1117, NCP1117 and LD1117 (1117 LDO Regulator): Specs, Pinout and Order Codes",
+ "metaTitle": "LM1117, NCP1117 & LD1117 LDO: Specs & Pinout | Mirai",
+ "metaDescription": "1117 LDO regulators from TI, onsemi and ST compared from their datasheets: 800 mA vs 1 A, dropout, pinout, capacitor ESR limits, heatsinking and order codes.",
+ "keywords": [
+  "LM1117",
+  "LM1117 pinout",
+  "NCP1117",
+  "LD1117",
+  "1117 regulator",
+  "LM1117 3.3V",
+  "LD1117S33",
+  "NCP1117ST33T3G",
+  "LDO regulator",
+  "LM1117 price India"
+ ],
+ "summary": "The 1117 is a family of low-dropout positive regulators sold by several makers under their own names: TI's LM1117, onsemi's NCP1117 and ST's LD1117. All have a 1.25 V reference, fixed and adjustable versions, and the same pin order, but they differ in output current, input limit and, importantly, the output capacitor they need. This guide compares the three datasheets side by side.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(LM1117|NCP1117|NCV1117|LD1117)(?![0-9])",
+ "related": [
+  "lm317",
+  "78xx",
+  "lm2596"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "LM1117 800-mA, Low-Dropout Linear Regulator",
+   "docNumber": "SNOS412Q",
+   "revision": "revised January 2023",
+   "url": "https://www.ti.com/lit/ds/symlink/lm1117.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "1.0 A Low-Dropout Positive Fixed and Adjustable Voltage Regulators: NCP1117, NCP1117I, NCV1117",
+   "docNumber": "NCP1117/D",
+   "revision": "Rev. 31, August 2021",
+   "url": "https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "LD1117: Adjustable and fixed low drop positive voltage regulator",
+   "docNumber": "DocID2572",
+   "revision": "Rev 38, January 2025",
+   "url": "https://www.st.com/resource/en/datasheet/ld1117.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Low-dropout positive linear regulator with a 1.25 V reference; fixed and adjustable versions",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Output current",
+   "value": "800 mA (TI LM1117, ST LD1117); more than 1.0 A (onsemi NCP1117), but no more than 1.0 A with the input above 12 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Dropout at 800 mA",
+   "value": "1.2 V typical, 1.3 V maximum (TI); 1.07 V typical, 1.20 V maximum (onsemi); 1.10 V typical, 1.2 V maximum (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Fixed outputs",
+   "value": "1.8, 2.5, 3.3 and 5 V (TI); 1.5, 1.8, 1.9, 2.0, 2.5, 2.85, 3.3, 5.0 and 12 V (onsemi); 1.2, 1.8, 2.5, 3.3 and 5.0 V (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Adjustable output",
+   "value": "1.25 V to 13.8 V (TI), 18.8 V (onsemi) or 15 V (ST); reference 1.238 V to 1.262 V at 25 °C",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Accuracy",
+   "value": "±1 % at 25 °C; about ±2 % over line, load and 0 to 125 °C. The −40 °C grades of TI (LM1117I) and ST (C versions) are looser, up to about ±4 %",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input voltage",
+   "value": "15 V recommended maximum and 20 V absolute maximum (TI); up to 20 V (onsemi); 15 V maximum, 18 V below 20 mA load (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Output capacitor",
+   "value": "10 µF tantalum, ESR 0.3 Ω to 22 Ω (TI); 4.7 µF or more, ESR 33 mΩ to 2.2 Ω, ceramic allowed (onsemi); 10 µF minimum (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Quiescent current",
+   "value": "5 mA typical, 10 mA maximum (TI, ST); 3.6 mA to 6.0 mA typical, 10 mA maximum (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Junction temperature",
+   "value": "0 to 125 °C standard; −40 to 125 °C for LM1117I (TI), NCP1117I and NCV1117 (onsemi) and the C versions (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "SOT-223, TO-252 (DPAK), TO-263, TO-220 and WSON-8 (TI); SOT-223 and DPAK (onsemi); SOT-223, DPAK, SO-8 and TO-220 (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the 1117 is",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "The 1117 is a low-dropout regulator built around a 1.25 V reference between its output and adjust pins, the same scheme as the LM317. onsemi describes the NCP1117 as pin compatible with the older LM317 and its derivatives, with a much lower dropout and better accuracy. The fixed versions have the divider resistors inside; the adjustable version uses two external resistors.",
+    "ST's LD1117 uses an NPN pass transistor, and ST points out that, unlike a PNP design, its quiescent current then flows mostly into the load. Dropout is roughly 1 V to 1.2 V across the three datasheets, so the input has to stay at least that far above the output. All three makers build in current limiting and thermal shutdown; onsemi adds safe-operating-area compensation and rates the output as able to withstand a short circuit indefinitely.",
+    "Each maker sells its 1117 under its own name, and the details differ. TI itself suggests the newer TLV1117 as a drop-in alternative to the LM1117. Other 1117-type parts, such as the AMS1117 or AZ1117, come from makers not covered here; check their own datasheets, because ratings and capacitor requirements are not guaranteed to match."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "LM1117 vs NCP1117 vs LD1117: where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Parameter",
+    "TI LM1117",
+    "onsemi NCP1117",
+    "ST LD1117"
+   ],
+   "rows": [
+    [
+     "Rated output current",
+     "800 mA",
+     "More than 1.0 A (1.0 A max above 12 V in)",
+     "800 mA"
+    ],
+    [
+     "Current limit (5 V across, 25 °C)",
+     "800 / 1200 / 1500 mA",
+     "1000 / 1500 / 2200 mA",
+     "800 / 950 / 1300 mA"
+    ],
+    [
+     "Dropout at 800 mA, typical / maximum",
+     "1.2 V / 1.3 V",
+     "1.07 V / 1.20 V",
+     "1.10 V / 1.2 V"
+    ],
+    [
+     "Maximum input",
+     "15 V recommended, 20 V absolute",
+     "20 V",
+     "15 V (18 V below 20 mA)"
+    ],
+    [
+     "Adjustable range",
+     "1.25 V to 13.8 V",
+     "1.25 V to 18.8 V",
+     "1.25 V to 15 V"
+    ],
+    [
+     "Minimum load, adjustable version (max)",
+     "5 mA",
+     "5 mA (fixed versions need none)",
+     "5 mA"
+    ],
+    [
+     "Output capacitor",
+     "≥ 10 µF tantalum, ESR 0.3 Ω to 22 Ω; 22 µF with an adjust capacitor",
+     "≥ 4.7 µF, ESR 33 mΩ to 2.2 Ω; ceramic, tantalum or aluminium",
+     "≥ 10 µF"
+    ],
+    [
+     "Ripple rejection at 120 Hz (typical)",
+     "75 dB (3 V across, 1 Vpp)",
+     "73 dB adjustable, 64 dB 3.3 V, 61 dB 5 V (500 mA)",
+     "75 dB (40 mA, 1 Vpp)"
+    ],
+    [
+     "SOT-223 thermal resistance, junction to ambient",
+     "61.6 °C/W on TI's JEDEC test board; 66 to 136 °C/W by copper area",
+     "160 °C/W on a minimum-size pad",
+     "110 °C/W"
+    ],
+    [
+     "Automotive version",
+     "LM1117-Q1 (listed by TI as another qualified version)",
+     "NCV1117 (AEC-Q100, PPAP capable)",
+     "Not listed"
+    ]
+   ],
+   "note": "Current limit is shown as minimum / typical / maximum. Thermal resistance figures come from different test boards, so they are not directly comparable; more copper under the tab lowers all of them."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "All three makers use this order in SOT-223, DPAK / TO-252, TO-263 and TO-220.",
+   "columns": [
+    "Pin",
+    "Name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "ADJ / GND",
+     "Adjust pin on the adjustable version; ground on fixed versions"
+    ],
+    [
+     "2 and tab",
+     "VOUT",
+     "Output"
+    ],
+    [
+     "3",
+     "VIN",
+     "Input"
+    ]
+   ],
+   "note": "The 8-pin packages differ: TI's WSON-8 has pin 1 ADJ/GND, pins 2 to 4 VIN and pins 5 to 7 VOUT, and ST's SO-8 has pin 1 ADJ/GND, pins 2, 3, 6 and 7 VOUT, pin 4 VIN and pins 5 and 8 not connected. This is not the 78xx pin order (see our 78xx guide), so a 1117 cannot simply replace a 7805."
+  },
+  {
+   "type": "text",
+   "title": "Capacitors: the difference that matters most",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "The output capacitor sets the regulator's frequency compensation, so its value and ESR (equivalent series resistance) decide whether the output is stable. The three datasheets set different limits, and they are the most common reason one maker's 1117 behaves differently from another's on the same board."
+   ],
+   "bullets": [
+    "TI LM1117: at least 10 µF tantalum, with an ESR between 0.3 Ω and 22 Ω; use 22 µF tantalum when the adjust pin is bypassed. Check a ceramic capacitor's ESR against this window: low-ESR ceramics usually fall below 0.3 Ω.",
+    "onsemi NCP1117: at least 4.7 µF with an ESR from 33 mΩ (typical) to 2.2 Ω, which ceramic, tantalum and aluminium electrolytic capacitors can all meet; the limits must hold over the whole temperature range.",
+    "ST LD1117: 10 µF minimum for stability.",
+    "Input: TI recommends 10 µF tantalum, onsemi 10 µF ceramic or tantalum mounted right across the input and ground pins, especially when the regulator is more than a few inches from the supply.",
+    "Adjust-pin capacitor (adjustable versions): it restores ripple rejection when the output is set high. Its reactance at the ripple frequency must be below R1; with R1 = 120 Ω at 120 Hz that means at least 11.1 µF (onsemi), and TI's example with R1 = 124 Ω gives more than 11 µF. ST suggests 10 µF across R2."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Setting the adjustable version",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "VOUT = 1.25 V × (1 + R2 / R1) + IADJ × R2, with R1 from VOUT to ADJ and R2 from ADJ to ground. R1 is normally 100 Ω to 200 Ω (TI, onsemi), and ST normally uses 120 Ω. With 120 Ω, R1 also draws about 10.4 mA, above the 5 mA maximum minimum-load current. We calculated the values below with R1 = 120 Ω and the 60 µA typical adjust current (TI, ST).",
+   "columns": [
+    "Target output",
+    "Exact R2 (ignoring IADJ)",
+    "Nearest E96 R2",
+    "Calculated output"
+   ],
+   "rows": [
+    [
+     "1.8 V",
+     "52.8 Ω",
+     "52.3 Ω",
+     "1.80 V"
+    ],
+    [
+     "2.5 V",
+     "120 Ω",
+     "118 Ω",
+     "2.49 V"
+    ],
+    [
+     "3.3 V",
+     "196.8 Ω",
+     "196 Ω",
+     "3.30 V"
+    ],
+    [
+     "5 V",
+     "360 Ω",
+     "357 Ω",
+     "4.99 V"
+    ],
+    [
+     "9 V",
+     "744 Ω",
+     "732 Ω",
+     "8.92 V"
+    ],
+    [
+     "12 V",
+     "1.032 kΩ",
+     "1.02 kΩ",
+     "11.94 V"
+    ]
+   ],
+   "note": "Place R1 right at the OUT and ADJ pins and return R2 to the load's ground for the best load regulation (TI, onsemi, ST)."
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "LM1117MP-3.3/NOPB / LM1117MPX-3.3/NOPB",
+     "Texas Instruments",
+     "3.3 V, SOT-223, 1000 or 2000 per reel"
+    ],
+    [
+     "LM1117DT-3.3/NOPB / LM1117DTX-3.3/NOPB",
+     "Texas Instruments",
+     "3.3 V, TO-252, 75 per tube or 2500 per reel"
+    ],
+    [
+     "LM1117IMP-3.3/NOPB",
+     "Texas Instruments",
+     "LM1117I (−40 to 125 °C), SOT-223"
+    ],
+    [
+     "LM1117T-ADJ/NOPB / LM1117S-ADJ/NOPB",
+     "Texas Instruments",
+     "Adjustable, TO-220 or TO-263, 45 per tube"
+    ],
+    [
+     "LM1117LD-3.3/NOPB",
+     "Texas Instruments",
+     "3.3 V, WSON-8, 1000 per reel"
+    ],
+    [
+     "NCP1117ST33T3G / NCP1117STAT3G",
+     "onsemi",
+     "3.3 V or adjustable, SOT-223, 4000 per reel"
+    ],
+    [
+     "NCP1117DT33G / NCP1117DT33RKG",
+     "onsemi",
+     "3.3 V, DPAK, 75 per rail or 2500 per reel"
+    ],
+    [
+     "NCP1117IST33T3G",
+     "onsemi",
+     "NCP1117I (−40 to 125 °C), SOT-223"
+    ],
+    [
+     "NCV1117ST33T3G",
+     "onsemi",
+     "Automotive NCV1117, 3.3 V, SOT-223"
+    ],
+    [
+     "LD1117S33TR / LD1117S33CTR",
+     "STMicroelectronics",
+     "3.3 V, SOT-223; C = −40 to 125 °C"
+    ],
+    [
+     "LD1117DT33TR / LD1117D33TR",
+     "STMicroelectronics",
+     "3.3 V, DPAK or SO-8, tape and reel"
+    ],
+    [
+     "LD1117V33 / LD1117V33-DG",
+     "STMicroelectronics",
+     "3.3 V, TO-220 or TO-220 dual gauge"
+    ],
+    [
+     "LD1117STR / LD1117V",
+     "STMicroelectronics",
+     "Adjustable, SOT-223 or TO-220"
+    ]
+   ],
+   "note": "The voltage is part of the code: 18, 25, 33 and 50 (onsemi, ST) or -1.8, -2.5, -3.3 and -5.0 (TI) for 1.8 V to 5 V; A or ADJ, or no number at all on ST's codes, marks the adjustable version. Watch the 12: on ST codes (LD1117S12TR) it means 1.2 V, on onsemi codes (NCP1117ST12T3G) it means 12 V."
+  },
+  {
+   "type": "text",
+   "title": "Heat: how much current can a SOT-223 1117 really deliver?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "TI's method: power PD = (VIN − VOUT) × ILOAD + VIN × IGROUND, allowed temperature rise = 125 °C − maximum ambient, and the highest thermal resistance you can accept = rise ÷ PD. TI's copper-area table for the SOT-223 runs from 136 °C/W with almost no copper to 66 °C/W with 1 in² of 1 oz copper under the tab.",
+    "Worked example (our arithmetic): with 1 in² of copper and 50 °C ambient, the SOT-223 can dissipate about 1.14 W. Allowing 10 mA of ground current, a 3.3 V 1117 fed from 12 V can then deliver only about 120 mA, while from 5 V it can deliver about 640 mA. The regulator protects itself with thermal shutdown (onsemi: about 175 °C), which makes an overheated output switch off and on, so design for the dissipation rather than relying on it."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the 1117 regulator pinout?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "In SOT-223, DPAK, TO-263 and TO-220: pin 1 is ADJ on the adjustable version and GND on fixed versions, pin 2 and the tab are VOUT, and pin 3 is VIN. TI, onsemi and ST all use this order. The 8-pin WSON and SO-8 versions are different; see the pin table above."
+  },
+  {
+   "q": "Can I use a ceramic output capacitor with a 1117?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "It depends on the maker. onsemi allows ceramic on the NCP1117 as long as the capacitance is at least 4.7 µF and the ESR stays between 33 mΩ and 2.2 Ω. TI asks for at least 10 µF tantalum with an ESR of 0.3 Ω to 22 Ω on the LM1117, so a low-ESR ceramic alone does not meet TI's limits."
+  },
+  {
+   "q": "What input voltage does a 3.3 V 1117 need?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "All three makers specify the 3.3 V version from 4.75 V input across the full 0 to 800 mA load. Typical dropout is 1.07 V to 1.2 V at 800 mA and 0.95 V to 1.1 V even at 100 mA, so a supply that sags below about 4.5 V will not hold 3.3 V at full load. The top end is 15 V for TI and ST, 20 V for onsemi."
+  },
+  {
+   "q": "How much current can I take from 12 V to 3.3 V?",
+   "sources": [
+    "ti"
+   ],
+   "a": "Far less than 800 mA in a SOT-223. Each 100 mA dissipates 0.87 W at that 8.7 V drop. Using TI's numbers (66 °C/W with 1 in² of copper, 125 °C junction, 50 °C ambient) the limit is about 120 mA. For more current, step down first with a switching regulator such as the LM2596, or use a lower input voltage."
+  },
+  {
+   "q": "Does the fixed-voltage 1117 need a minimum load?",
+   "sources": [
+    "onsemi",
+    "ti",
+    "st"
+   ],
+   "a": "onsemi states that its fixed NCP1117 versions have no minimum load requirement. The adjustable versions of all three need up to 5 mA, which a 120 Ω R1 already supplies."
+  },
+  {
+   "q": "Can a 1117 replace an LM317?",
+   "sources": [
+    "onsemi",
+    "ti"
+   ],
+   "a": "Often, in low-voltage circuits: onsemi describes the NCP1117 as pin compatible with the LM317, and both use a 1.25 V reference between output and adjust. But the 1117's input is limited to 15 V to 20 V and its output to 800 mA to 1 A, and it needs the output capacitor described above. Compare both datasheets; our LM317 guide lists its ratings."
+  }
+ ]
+}
