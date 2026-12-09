@@ -1,0 +1,444 @@
+{
+ "id": "ir2110",
+ "status": "published",
+ "url": "/product/integrated-circuit/ir2110",
+ "category": "integrated-circuit",
+ "subcategory": "Power management: 500 V / 600 V high- and low-side gate driver for MOSFETs and IGBTs",
+ "name": "IR2110 / IR2113 high- and low-side gate driver",
+ "h1": "IR2110 and IR2113 High- and Low-Side Gate Driver: Pinout, Bootstrap Supply, Logic Levels and Order Codes",
+ "metaTitle": "IR2110 vs IR2113: Pinout, Bootstrap & 3.3 V Logic | Mirai",
+ "metaDescription": "IR2110 and IR2113 half-bridge gate driver from Infineon's datasheet: 500 V vs 600 V, pinout, bootstrap capacitor sizing, 3.3 V logic wiring, order codes.",
+ "keywords": [
+  "IR2110",
+  "IR2113",
+  "IR2110 pinout",
+  "IR2110 datasheet",
+  "IR2110 vs IR2113",
+  "IR2110 bootstrap capacitor",
+  "IR2110 gate driver",
+  "IR2110S",
+  "IR2110PBF",
+  "half bridge driver IC",
+  "IR2110 price India"
+ ],
+ "summary": "The IR2110 drives the gates of two N-channel MOSFETs or IGBTs from logic signals: a low-side one referenced to ground and a high-side one that floats on the switching node of a bridge. The IR2113 is the same driver rated for a 600 V offset instead of 500 V. This guide covers Infineon's IR2110(S)PbF/IR2113(S)PbF datasheet and its application note on switching transients: pinout for the 14-pin DIP and 16-pin SOIC, logic supply and input thresholds, the bootstrap supply for the high side, shutdown, undervoltage lockout, negative VS spikes, heat and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^IR211[03](?![0-9])",
+ "related": [
+  "tl494",
+  "uc384x",
+  "78xx",
+  "lm317"
+ ],
+ "sources": [
+  {
+   "id": "ds",
+   "maker": "Infineon Technologies",
+   "title": "IR2110(S)PbF/IR2113(S)PbF High and Low Side Driver",
+   "docNumber": "PD60147",
+   "revision": "Rev. V, June 2019",
+   "url": "https://www.infineon.com/dgdl/Infineon-IR2110-DataSheet-v01_00-EN.pdf?fileId=5546d462533600a4015355c80333167e"
+  },
+  {
+   "id": "tn",
+   "maker": "Infineon Technologies",
+   "title": "Managing Transients in Control IC Driven Power Stages",
+   "kind": "application note",
+   "revision": "Revision 1.01, 2024-11-20",
+   "url": "https://www.infineon.com/assets/row/public/documents/24/42/infineon-managing-transients-in-control-ic-driven-power-stages-applicationnotes-en.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Gate driver with one ground-referenced output (LO) and one floating output (HO) for N-channel power MOSFETs or IGBTs, controlled by logic inputs HIN, LIN and SD",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "High-side offset voltage",
+   "value": "IR2110: up to 500 V; IR2113: up to 600 V (VS, recommended maximum). VB absolute maximum 525 V and 625 V",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Gate-drive supplies",
+   "value": "VCC 10 V to 20 V; floating supply VB 10 V to 20 V above VS (recommended); VCC absolute maximum 25 V",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Logic supply",
+   "value": "VDD from VSS + 3 V to VSS + 20 V (the front page says 3.3 V to 20 V); logic ground VSS within ±5 V of COM",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Output current",
+   "value": "2 A minimum, 2.5 A typical, source and sink (pulsed for 10 µs or less, 15 V bias)",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Propagation delay",
+   "value": "Turn-on 120 ns typical, 150 ns maximum; turn-off 94 ns typical, 125 ns maximum; shutdown 110 ns typical, 140 ns maximum",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Delay matching",
+   "value": "High side to low side: 10 ns maximum (IR2110), 20 ns maximum (IR2113)",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Rise and fall time",
+   "value": "Rise 25 ns typical, 35 ns maximum; fall 17 ns typical, 25 ns maximum, into 1000 pF",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Undervoltage lockout",
+   "value": "VCC: 8.5 V rising, 8.2 V falling (typical); VBS: 8.6 V rising, 8.2 V falling (typical)",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Offset slew rate",
+   "value": "dVs/dt 50 V/ns absolute maximum",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Temperature",
+   "value": "Ambient −40 to 125 °C (recommended); junction 150 °C maximum",
+   "sources": [
+    "ds"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "14-lead PDIP (IR2110, IR2113); 16-lead wide-body SOIC (IR2110S, IR2113S)",
+   "sources": [
+    "ds"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the IR2110 works",
+   "sources": [
+    "ds"
+   ],
+   "paragraphs": [
+    "The IR2110 takes logic signals on HIN and LIN and drives two gates: LO, referenced to COM, for the low-side transistor, and HO, which floats on the switching node, for the high-side transistor. Each output is in phase with its input, so HIN high drives HO high and LIN high drives LO high. The inputs are CMOS Schmitt triggers with pull-downs, powered from their own logic supply (VDD, referenced to VSS).",
+    "The high-side channel sits between VS, its return, which connects to the switching node, and VB, its supply, which must stay 10 V to 20 V above VS. Infineon designed this floating channel for bootstrap operation: a capacitor from VB to VS, charged from VCC through a diode, powers HO while VS swings up to the 500 V (IR2110) or 600 V (IR2113) bus. In Infineon's block diagram, the HIN signal reaches the floating channel as pulses, through a high-voltage level shifter and a pulse filter that set and reset a latch.",
+    "The datasheet describes the two channels as independent and shows no dead-time or interlock circuit; its timing diagram (Figure 1) draws HIN and LIN together, with HO and LO both following. If both inputs are high, both outputs are high, so in a half bridge the controller must leave a gap between turning one transistor off and the other on. Infineon matches the propagation delays of the two channels (10 ns maximum mismatch for the IR2110, 20 ns for the IR2113) “to simplify use in high frequency applications”."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "IR2110 pinout",
+   "sources": [
+    "ds"
+   ],
+   "intro": "Pin numbers for both packages, from Infineon's lead-assignment drawing. The IR2113 uses the same pinout.",
+   "columns": [
+    "Pin",
+    "14-pin PDIP (IR2110, IR2113)",
+    "16-pin SOIC (IR2110S, IR2113S)",
+    "Function"
+   ],
+   "rows": [
+    [
+     "LO",
+     "1",
+     "1",
+     "Low-side gate drive output"
+    ],
+    [
+     "COM",
+     "2",
+     "2",
+     "Low-side return"
+    ],
+    [
+     "VCC",
+     "3",
+     "3",
+     "Low-side supply, 10 V to 20 V"
+    ],
+    [
+     "VS",
+     "5",
+     "6",
+     "High-side floating supply return; connects to the switching node"
+    ],
+    [
+     "VB",
+     "6",
+     "7",
+     "High-side floating supply, 10 V to 20 V above VS"
+    ],
+    [
+     "HO",
+     "7",
+     "8",
+     "High-side gate drive output"
+    ],
+    [
+     "VDD",
+     "9",
+     "11",
+     "Logic supply"
+    ],
+    [
+     "HIN",
+     "10",
+     "12",
+     "Logic input for HO, in phase"
+    ],
+    [
+     "SD",
+     "11",
+     "13",
+     "Logic input for shutdown"
+    ],
+    [
+     "LIN",
+     "12",
+     "14",
+     "Logic input for LO, in phase"
+    ],
+    [
+     "VSS",
+     "13",
+     "15",
+     "Logic ground"
+    ],
+    [
+     "No signal",
+     "4, 8, 14",
+     "4, 5, 9, 10, 16",
+     "No signal assigned"
+    ]
+   ],
+   "note": "Only LO, COM and VCC keep the same pin numbers in both packages, so check which package a schematic symbol was drawn for. On the SOIC, the two leads between VS and VCC carry no number in Infineon's drawing; calling them pins 4 and 5 is our numbering by position."
+  },
+  {
+   "type": "table",
+   "title": "IR2110 vs IR2113",
+   "sources": [
+    "ds"
+   ],
+   "intro": "One datasheet covers both chips. These are the only lines in it that differ:",
+   "columns": [
+    "Parameter",
+    "IR2110 / IR2110S",
+    "IR2113 / IR2113S"
+   ],
+   "rows": [
+    [
+     "High-side offset VS, recommended maximum",
+     "500 V",
+     "600 V"
+    ],
+    [
+     "VB, absolute maximum",
+     "525 V",
+     "625 V"
+    ],
+    [
+     "Delay matching, high side vs low side",
+     "10 ns maximum",
+     "20 ns maximum"
+    ],
+    [
+     "Test voltage for offset leakage (50 µA maximum) and for turn-off and shutdown delays",
+     "500 V",
+     "600 V"
+    ]
+   ],
+   "note": "Reading the table: an IR2113 fits an IR2110 footprint and covers its voltage, with looser delay matching (20 ns against 10 ns); an IR2110 can replace an IR2113 only where VS never exceeds 500 V."
+  },
+  {
+   "type": "text",
+   "title": "Logic inputs: driving the IR2110 from 3.3 V or 5 V",
+   "sources": [
+    "ds"
+   ],
+   "paragraphs": [
+    "HIN, LIN and SD are referenced to VSS and powered from VDD, which can be anywhere from 3 V to 20 V above VSS. The switching thresholds follow VDD. The electrical tables, measured with VDD at 15 V, guarantee a logic 1 only at 9.5 V or more and a logic 0 only at 6.0 V or less; Infineon's graphs of threshold against VDD (Figures 12B and 13B) show both falling roughly in proportion as VDD is lowered.",
+    "So, with a 3.3 V or 5 V microcontroller, power VDD from the controller's own supply rail, not from the 15 V gate supply. With VDD at 15 V, a 3.3 V or 5 V logic high is far below the 9.5 V threshold and is not guaranteed to register.",
+    "Each input has a pull-down: the input current is 20 µA typical, 40 µA maximum, at VIN = VDD. An input that is not driven, for example while a microcontroller is held in reset, is therefore pulled low and its output stays off. VSS may sit up to 5 V above or below COM (Infineon lists “logic and power ground ±5V offset” as a feature); with VDD below 5 V, VSS may go no lower than −VDD (datasheet Note 2). The electrical tables are measured with VSS connected to COM."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Bootstrap supply for the high side",
+   "sources": [
+    "ds",
+    "tn"
+   ],
+   "paragraphs": [
+    "In a bootstrap circuit, a capacitor between VB and VS charges from VCC through a diode while the low-side transistor is on and VS is near COM. When the high side turns on, VS rises to the bus voltage and the capacitor rises with it, powering the HO output stage. The diode then blocks the full bus voltage, so its reverse voltage rating must exceed the bus voltage.",
+    "The capacitor has to supply three things (datasheet values at 15 V bias): the high-side transistor's gate charge at every turn-on, the floating channel's quiescent current IQBS (125 µA typical, 230 µA maximum) and the offset leakage ILK (up to 50 µA at 500 V or 600 V). It must do this without letting VBS fall to the undervoltage lockout, which disables the high side below 8.2 V typical (anywhere from 7.0 V to 9.4 V) and enables it again only above 8.6 V typical (up to 9.7 V).",
+    "A first estimate (our arithmetic, using Q = C × ΔV): with a hypothetical MOSFET that needs 100 nC of gate charge at your gate voltage and a 50 µs on-time, the charge taken per cycle is about 100 nC + (230 µA + 50 µA) × 50 µs = 114 nC. Allowing the capacitor to droop by 1 V needs at least 114 nC ÷ 1 V = 0.114 µF; a larger capacitor droops less. Diode and capacitor leakage add to this. Take the gate charge from your transistor's datasheet.",
+    "Infineon's transients application note adds two capacitor rules: make the bootstrap capacitor larger, with at least one low-ESR capacitor, to reduce overcharging when VS undershoots; and fit a second low-ESR capacitor from VCC to COM of at least ten times the bootstrap value, because VCC feeds both the low-side output stage and the bootstrap recharge. If you put a resistor in series with the bootstrap diode, check that VB never falls below COM, especially at start-up and at extremes of frequency and duty cycle. For detailed component selection, the note points to Infineon's design tip DT98-2.",
+    "Charging through the low side has two consequences. After power-up, the high side cannot switch until the low side has been on long enough to charge the capacitor above the VBS turn-on threshold (9.7 V maximum). And a bootstrap supply cannot hold HO on indefinitely: the quiescent current and leakage keep draining the capacitor, which recharges only when the low side turns on again. For 100 % duty cycle or very long on-times, power VB to VS from an isolated floating supply instead; Infineon's note mentions a low-impedance auxiliary supply in place of a bootstrap circuit."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Shutdown (SD) and undervoltage lockout",
+   "sources": [
+    "ds"
+   ],
+   "paragraphs": [
+    "Taking SD high turns both outputs off, with a shutdown propagation delay of 110 ns typical, 140 ns maximum. Infineon calls the shutdown logic cycle-by-cycle and edge-triggered: in the datasheet's timing diagram (Figure 1), when SD returns low in the middle of an input pulse, the output stays off for the rest of that pulse and turns on again only at the next rising edge of its input. SD has the same thresholds and pull-down as HIN and LIN.",
+    "Undervoltage lockout watches both the VCC supply and the floating VBS supply. Typical thresholds are 8.5 V rising and 8.2 V falling for VCC (limits 7.4 V to 9.6 V rising, 7.0 V to 9.4 V falling) and 8.6 V rising and 8.2 V falling for VBS (7.5 V to 9.7 V rising, 7.0 V to 9.4 V falling). The recommended minimum for both supplies is 10 V."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Negative VS spikes and layout",
+   "sources": [
+    "ds",
+    "tn"
+   ],
+   "paragraphs": [
+    "When the high-side transistor turns off into an inductive load, the load current moves to the low-side diode, and stray inductance in the bridge pushes VS below COM for a moment. Infineon's transients application note calls this VS undershoot and names it one of the main problems parasitics cause for these drivers.",
+    "The IR2110 datasheet (Note 1) says the logic keeps working for VS from −4 V up to +500 V, and that for VS between −4 V and −VBS the logic state is held: the high-side output does not respond to its input until VS recovers. Infineon's note says this does not damage the IC as long as VS stays within its absolute maximum ratings. Damage comes from latch-up instead: with VCC at 15 V, an undershoot of more than 10 V would overcharge the bootstrap capacitor past 25 V, the floating supply's absolute maximum (VS may not go lower than VB − 25 V), risking breakdown and latch-up.",
+    "Infineon's layout advice: use thick, direct tracks between the two power switches, place the switches close together and the driver as close to them as possible; connect VS and COM straight to the power transistors' terminals, as Figure 6 of the note shows; and mount the VB-to-VS and VCC-to-COM decoupling capacitors directly across those pins (Figure 7). If undershoot is still too high, the note suggests snubbing or a larger gate resistance to slow switching, or fast anti-parallel clamp diodes. It also gives two ways to protect the IC: a resistor of around 5 Ω or less between the VS pin and the bridge midpoint, or a resistor between COM and the low-side source. With either one, keep the total gate-drive resistance of the two sides equal."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Power dissipation and switching frequency",
+   "sources": [
+    "ds"
+   ],
+   "paragraphs": [
+    "The datasheet sets no single maximum switching frequency. The limit is heat: the junction may not exceed 150 °C, and the package ratings are 1.6 W for the 14-lead PDIP and 1.25 W for the 16-lead SOIC at 25 °C ambient, with junction-to-ambient thermal resistance of 75 °C/W and 100 °C/W (board-mounted, still air).",
+    "Infineon's Figures 28 to 35 plot the driver's junction temperature against switching frequency for four example MOSFETs (IRFBC20 to IRFPE50, with gate resistors from 33 Ω down to 10 Ω) at 10 V, 140 V and 320 V on the bridge, with VCC at 15 V. The temperature climbs with frequency, with bus voltage and with the size of the transistor driven, and the SOIC curves (Figures 32 to 35) run hotter than the PDIP ones. Check the driver's temperature at your own frequency, transistor and bus voltage."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ds"
+   ],
+   "intro": "The four codes in the datasheet's order table, which says the parts are only available lead-free:",
+   "columns": [
+    "Order code",
+    "Chip",
+    "Package"
+   ],
+   "rows": [
+    [
+     "IR2110PbF",
+     "IR2110 (500 V)",
+     "14-lead PDIP"
+    ],
+    [
+     "IR2110SPbF",
+     "IR2110S (500 V)",
+     "16-lead SOIC, wide body"
+    ],
+    [
+     "IR2113PbF",
+     "IR2113 (600 V)",
+     "14-lead PDIP"
+    ],
+    [
+     "IR2113SPbF",
+     "IR2113S (600 V)",
+     "16-lead SOIC, wide body"
+    ]
+   ],
+   "note": "Codes that do not appear in this datasheet revision, such as IR2110STRPBF, IR2110-1PBF, IR2110-2PBF and IR2113-1PBF, are not covered here; check them against Infineon's current documentation. Infineon is not one of Mirai Technologies' authorized lines, so ask us about the source and paperwork for the exact parts when you request a quote."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between the IR2110 and the IR2113?",
+   "sources": [
+    "ds"
+   ],
+   "a": "The offset voltage and the delay matching. The IR2110 works with VS up to 500 V (VB absolute maximum 525 V) and matches its high- and low-side delays within 10 ns; the IR2113 works up to 600 V (625 V absolute maximum) with 20 ns matching. Both share one datasheet, pinout, set of packages and all other ratings."
+  },
+  {
+   "q": "Can a 3.3 V or 5 V microcontroller drive the IR2110 directly?",
+   "sources": [
+    "ds"
+   ],
+   "a": "Yes, if VDD comes from the microcontroller's supply rail. The input thresholds scale with VDD: with VDD at 15 V the datasheet guarantees a logic 1 only at 9.5 V or more, so a 3.3 V signal is not enough. VDD may be 3 V to 20 V above VSS, and Infineon describes the inputs as compatible with logic down to 3.3 V."
+  },
+  {
+   "q": "How do I size the IR2110 bootstrap capacitor?",
+   "sources": [
+    "ds",
+    "tn"
+   ],
+   "a": "Add up the charge it must deliver while the high side is on: the MOSFET's gate charge, plus the IR2110's quiescent current IQBS (230 µA maximum) and leakage ILK (50 µA maximum) multiplied by the on-time. Divide by the voltage droop you can accept, keeping VBS well above the lockout threshold (9.4 V worst case falling). Infineon also recommends at least one low-ESR bootstrap capacitor and a VCC-to-COM capacitor at least ten times larger."
+  },
+  {
+   "q": "Can the IR2110 hold the high-side MOSFET on continuously?",
+   "sources": [
+    "ds",
+    "tn"
+   ],
+   "a": "Not with a plain bootstrap supply. The floating channel draws up to 230 µA plus up to 50 µA of leakage, and the bootstrap capacitor recharges only while the low side is on, so VBS eventually falls to the undervoltage lockout and HO turns off. For 100 % duty cycle, power VB to VS from an isolated floating supply."
+  },
+  {
+   "q": "Does the IR2110 add dead time between HO and LO?",
+   "sources": [
+    "ds"
+   ],
+   "a": "No dead-time or interlock circuit appears in the datasheet, and the two channels are described as independent: if HIN and LIN are both high, both outputs are high. The controller must provide the dead time. The matched delays (10 ns maximum mismatch for the IR2110, 20 ns for the IR2113) keep the controller's timing nearly unchanged at the gates."
+  },
+  {
+   "q": "What does the SD pin of the IR2110 do?",
+   "sources": [
+    "ds"
+   ],
+   "a": "SD high turns both outputs off within 140 ns (110 ns typical). The shutdown is edge-triggered: after SD goes low again, an output that was cut off stays off until its input next rises. SD has an internal pull-down, like HIN and LIN."
+  },
+  {
+   "q": "What gate voltage does the IR2110 deliver?",
+   "sources": [
+    "ds"
+   ],
+   "a": "LO swings between COM and VCC, and HO between VS and VB, so the gate sees roughly the supply you give each channel: 10 V to 20 V recommended. With no load, the high level is within 1.2 V of the supply and the low level within 0.1 V of the return. The peak output current is 2 A minimum, 2.5 A typical."
+  },
+  {
+   "q": "What is the maximum switching frequency of the IR2110?",
+   "sources": [
+    "ds"
+   ],
+   "a": "The datasheet gives no fixed limit. The driver's own losses rise with frequency, bus voltage and the size of the transistor it drives, and its junction must stay below 150 °C. Infineon's Figures 28 to 35 show junction temperature against frequency for example MOSFETs at 10 V, 140 V and 320 V."
+  },
+  {
+   "q": "Why does the IR2110 high-side output not switch?",
+   "sources": [
+    "ds",
+    "tn"
+   ],
+   "a": "Check these datasheet limits first: VBS has not reached its turn-on threshold (up to 9.7 V) because the bootstrap capacitor has not charged through the low side; the input high level is below the threshold because VDD is higher than the logic level; SD is high; or VS is undershooting below COM, which holds the high-side logic state. Measure VB to VS, VDD, SD and the VS waveform at the IC pins."
+  }
+ ]
+}

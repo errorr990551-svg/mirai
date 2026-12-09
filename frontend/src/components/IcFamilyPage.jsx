@@ -17,7 +17,7 @@ function SourceRefs({ ids, sources }) {
   return (
     <p className="mt-2 text-xs text-slate-500">
       Source: {list.map((s, i) => (
-        <span key={s.id}>{i > 0 && '; '}<a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-mirai-primary">{s.maker} {s.docNumber || 'datasheet'}</a></span>
+        <span key={s.id}>{i > 0 && '; '}<a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-mirai-primary">{s.maker} {s.docNumber || s.kind || 'datasheet'}</a></span>
       ))}
     </p>
   );
@@ -91,7 +91,7 @@ export default function IcFamilyPage({ id }) {
             <Link to={quoteHref} className="inline-flex items-center gap-2 bg-mirai-primary hover:bg-mirai-accent text-white font-bold px-5 py-2.5 rounded-xl transition-colors">
               Request a quote <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link to={`/ic-part-search?q=${encodeURIComponent(id.toUpperCase())}`} className="inline-flex items-center gap-2 border border-slate-300 hover:border-mirai-primary text-slate-700 font-semibold px-4 py-2.5 rounded-xl transition-colors">
+            <Link to={`/ic-part-search?q=${encodeURIComponent(meta.searchQuery || id.toUpperCase())}`} className="inline-flex items-center gap-2 border border-slate-300 hover:border-mirai-primary text-slate-700 font-semibold px-4 py-2.5 rounded-xl transition-colors">
               <Search className="w-4 h-4" /> Find an exact part number
             </Link>
           </div>
@@ -155,11 +155,11 @@ export default function IcFamilyPage({ id }) {
 
             <section className="mb-10 bg-slate-50 border border-slate-200 rounded-xl p-5" aria-labelledby="sources">
               <h2 id="sources" className="text-xl font-black text-slate-900 mb-3 flex items-center gap-2"><FileText className="w-5 h-5" /> Sources</h2>
-              <p className="text-sm text-slate-600 mb-3">Every specification on this page is taken from the manufacturers' datasheets below. Check the latest datasheet before you finalise a design. Last reviewed: {fam.lastReviewed}.</p>
+              <p className="text-sm text-slate-600 mb-3">Every specification on this page is taken from the manufacturers' documents listed below. Check the latest datasheet before you finalise a design. Last reviewed: {fam.lastReviewed}.</p>
               <ul className="space-y-2 text-sm">
                 {sources.map(s => (
                   <li key={s.id}><a href={s.url} target="_blank" rel="noopener noreferrer" className="font-semibold text-mirai-primary underline">{s.maker}: {s.title}</a>
-                    <span className="text-slate-500"> — {s.docNumber ? `${s.docNumber}, ` : ''}{s.revision}</span></li>
+                    <span className="text-slate-500"> — {s.docNumber || s.kind ? `${s.docNumber || s.kind}, ` : ''}{s.revision}</span></li>
                 ))}
               </ul>
             </section>

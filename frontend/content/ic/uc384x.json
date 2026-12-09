@@ -27,6 +27,7 @@
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
  "replaces": [],
+ "searchQuery": "UC384",
  "partRegex": "^UC[123]84[2-5](?![0-9])",
  "related": [
   "tl494",

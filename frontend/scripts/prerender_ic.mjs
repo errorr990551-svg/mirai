@@ -24,7 +24,7 @@ function table(columns, rows) {
 function srcLine(ids, sources) {
   const list = (ids || []).map(id => sources.find(s => s.id === id)).filter(Boolean);
   if (!list.length) return '';
-  return `<p><small>Source: ${list.map(s => `<a href="${esc(s.url)}" rel="noopener">${esc(s.maker)} ${esc(s.docNumber || 'datasheet')}</a>`).join('; ')}</small></p>`;
+  return `<p><small>Source: ${list.map(s => `<a href="${esc(s.url)}" rel="noopener">${esc(s.maker)} ${esc(s.docNumber || s.kind || 'datasheet')}</a>`).join('; ')}</small></p>`;
 }
 
 export function renderIcFamily(meta) {
@@ -63,8 +63,8 @@ export function renderIcFamily(meta) {
   if (related.length) {
     parts.push(`<h2>Related chip families</h2><ul>${related.map(r => `<li><a href="${r.url}">${esc(r.name)}</a> — ${esc(r.subcategory)}</li>`).join('')}</ul>`);
   }
-  parts.push(`<h2>Sources</h2>\n<p>Every specification on this page is taken from the manufacturers' datasheets below. Check the latest datasheet before you finalise a design. Last reviewed: ${esc(f.lastReviewed)}.</p>`);
-  parts.push(`<ul>${sources.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.maker)}: ${esc(s.title)}</a> — ${s.docNumber ? esc(s.docNumber) + ', ' : ''}${esc(s.revision)}</li>`).join('')}</ul>`);
+  parts.push(`<h2>Sources</h2>\n<p>Every specification on this page is taken from the manufacturers' documents listed below. Check the latest datasheet before you finalise a design. Last reviewed: ${esc(f.lastReviewed)}.</p>`);
+  parts.push(`<ul>${sources.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.maker)}: ${esc(s.title)}</a> — ${s.docNumber || s.kind ? esc(s.docNumber || s.kind) + ', ' : ''}${esc(s.revision)}</li>`).join('')}</ul>`);
 
   const url = BASE + meta.url;
   const schemas = [

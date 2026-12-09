@@ -17,7 +17,8 @@ export const icFamilies = [
   "metaTitle": "74HC595 Shift Register: Pinout, Specs & HC vs HCT | Mirai",
   "metaDescription": "74HC595 shift register from TI, onsemi and ST compared from their datasheets: pinout, cascading, LED current limits, 3.3 V use, HC vs HCT and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(SN|SNJ|CD|MC|NLV|XNLV|SC|MM|M|TC|PT|NTE)?(54|74)HCT?595(?![0-9])"
+  "partRegex": "^(SN|SNJ|CD|MC|NLV|XNLV|SC|MM|M|TC|PT|NTE)?(54|74)HCT?595(?![0-9])",
+  "searchQuery": "74HC595"
  },
  {
   "id": "78xx",
@@ -36,7 +37,8 @@ export const icFamilies = [
   "metaTitle": "7805, 7812 & 78xx Regulators: Pinout, Order Codes | Mirai",
   "metaDescription": "7805, 7809, 7812, 7815 and 7824 regulators from ST, onsemi and TI compared from their datasheets: input limits, 2% and 4% grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])"
+  "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])",
+  "searchQuery": "7805"
  },
  {
   "id": "cd4011",
@@ -54,7 +56,8 @@ export const icFamilies = [
   "metaTitle": "CD4011 Quad NAND Gate: Pinout, Specs & B vs UB | Mirai",
   "metaDescription": "CD4011 quad 2-input CMOS NAND gate from TI and onsemi datasheets: pinout, 3 V to 18 V supply, output current, B vs UB, why a 74HC00 is not a drop-in swap.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4011(?![0-9])"
+  "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4011(?![0-9])",
+  "searchQuery": "CD4011"
  },
  {
   "id": "cd4017",
@@ -72,7 +75,8 @@ export const icFamilies = [
   "metaTitle": "CD4017 Decade Counter: Pinout, Timing & Divide-by-N | Mirai",
   "metaDescription": "CD4017 decade counter from TI and onsemi datasheets: pinout in count order, clock and reset timing, divide-by-N, cascading, LED drive limits, order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4017(?![0-9])"
+  "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4017(?![0-9])",
+  "searchQuery": "CD4017"
  },
  {
   "id": "cd4051",
@@ -90,7 +94,26 @@ export const icFamilies = [
   "metaTitle": "CD4051 Multiplexer: Pinout, Truth Table & 74HC4051 | Mirai",
   "metaDescription": "CD4051 8-channel analog multiplexer from TI and onsemi datasheets: pinout, truth table, ON resistance, negative signals via VEE, 3.3 V logic, order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^((CD|HEF|HCF|MC1|NLV1|TC|BU|NTE)4051|(SN|SNJ|CD|MC|M|MM|TC|HD)?(54|74)HCT?4051|NLVHC4051)(?![0-9])"
+  "partRegex": "^((CD|HEF|HCF|MC1|NLV1|TC|BU|NTE)4051|(SN|SNJ|CD|MC|M|MM|TC|HD)?(54|74)HCT?4051|NLVHC4051)(?![0-9])",
+  "searchQuery": "CD4051"
+ },
+ {
+  "id": "ir2110",
+  "url": "/product/integrated-circuit/ir2110",
+  "name": "IR2110 / IR2113 high- and low-side gate driver",
+  "h1": "IR2110 and IR2113 High- and Low-Side Gate Driver: Pinout, Bootstrap Supply, Logic Levels and Order Codes",
+  "summary": "The IR2110 drives the gates of two N-channel MOSFETs or IGBTs from logic signals: a low-side one referenced to ground and a high-side one that floats on the switching node of a bridge. The IR2113 is the same driver rated for a 600 V offset instead of 500 V. This guide covers Infineon's IR2110(S)PbF/IR2113(S)PbF datasheet and its application note on switching transients: pinout for the 14-pin DIP and 16-pin SOIC, logic supply and input thresholds, the bootstrap supply for the high side, shutdown, undervoltage lockout, negative VS spikes, heat and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Power management: 500 V / 600 V high- and low-side gate driver for MOSFETs and IGBTs",
+  "makers": [
+   "Infineon Technologies"
+  ],
+  "metaTitle": "IR2110 vs IR2113: Pinout, Bootstrap & 3.3 V Logic | Mirai",
+  "metaDescription": "IR2110 and IR2113 half-bridge gate driver from Infineon's datasheet: 500 V vs 600 V, pinout, bootstrap capacitor sizing, 3.3 V logic wiring, order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^IR211[03](?![0-9])",
+  "searchQuery": "IR2110"
  },
  {
   "id": "lm1117",
@@ -109,7 +132,8 @@ export const icFamilies = [
   "metaTitle": "LM1117, NCP1117 & LD1117 LDO: Specs & Pinout | Mirai",
   "metaDescription": "1117 LDO regulators from TI, onsemi and ST compared from their datasheets: 800 mA vs 1 A, dropout, pinout, capacitor ESR limits, heatsinking and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM1117|NCP1117|NCV1117|LD1117)(?![0-9])"
+  "partRegex": "^(LM1117|NCP1117|NCV1117|LD1117)(?![0-9])",
+  "searchQuery": "LM1117"
  },
  {
   "id": "lm2596",
@@ -127,7 +151,8 @@ export const icFamilies = [
   "metaTitle": "LM2596 Buck Regulator: Specs, Pinout & Order Codes | Mirai",
   "metaDescription": "LM2596 3 A, 150 kHz buck regulator from TI and onsemi compared from their datasheets: versions, pinout, inductor and diode choice, resistors and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^LM2596(?![0-9]|HV)"
+  "partRegex": "^LM2596(?![0-9]|HV)",
+  "searchQuery": "LM2596"
  },
  {
   "id": "lm317",
@@ -146,7 +171,8 @@ export const icFamilies = [
   "metaTitle": "LM317 Adjustable Regulator: Specs & Order Codes | Mirai",
   "metaDescription": "LM317 from TI, onsemi and ST compared from their datasheets: 1.25 V to 37 V, 1.5 A, resistor values for common outputs, pinout, minimum load and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM317|LM217|NCV317)(?![0-9]|L|M|HV|A)"
+  "partRegex": "^(LM317|LM217|NCV317)(?![0-9]|L|M|HV|A)",
+  "searchQuery": "LM317"
  },
  {
   "id": "lm324",
@@ -165,7 +191,8 @@ export const icFamilies = [
   "metaTitle": "LM324 / LM2902 Quad Op-Amp: Versions & Order Codes | Mirai",
   "metaDescription": "LM324, LM324A, LM324B and LM2902 from TI, onsemi and ST compared from their datasheets: supply, offset, ESD, temperature grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM[123]24|LM2902|NCV2902)(?![0-9]|LV)"
+  "partRegex": "^(LM[123]24|LM2902|NCV2902)(?![0-9]|LV)",
+  "searchQuery": "LM324"
  },
  {
   "id": "lm339",
@@ -184,7 +211,8 @@ export const icFamilies = [
   "metaTitle": "LM339 / LM2901 Quad Comparator: Specs & Order Codes | Mirai",
   "metaDescription": "LM339, LM339A, LM339B and LM2901 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302)(?![0-9]|LV)"
+  "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302)(?![0-9]|LV)",
+  "searchQuery": "LM339"
  },
  {
   "id": "lm358",
@@ -203,7 +231,8 @@ export const icFamilies = [
   "metaTitle": "LM358 / LM2904 Dual Op-Amp: Versions & Order Codes | Mirai",
   "metaDescription": "LM358, LM358A, LM358B and LM2904 from TI, onsemi and ST compared using their datasheets: supply range, offset, temperature grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM[123]58|LM2904|NCV2904)(?![0-9]|LV)"
+  "partRegex": "^(LM[123]58|LM2904|NCV2904)(?![0-9]|LV)",
+  "searchQuery": "LM358"
  },
  {
   "id": "lm393",
@@ -222,7 +251,8 @@ export const icFamilies = [
   "metaTitle": "LM393 / LM2903 Dual Comparator: Specs & Order Codes | Mirai",
   "metaDescription": "LM393, LM393A, LM393B and LM2903 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)"
+  "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)",
+  "searchQuery": "LM393"
  },
  {
   "id": "max232",
@@ -240,7 +270,8 @@ export const icFamilies = [
   "metaTitle": "MAX232 Pinout, Capacitor Values, MAX202 & ST232 | Mirai",
   "metaDescription": "MAX232 RS-232 driver/receiver from TI and ST datasheets: pinout, 1 µF vs 0.1 µF capacitors, MAX232E and MAX202 ESD versions, ST232, UART wiring, order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(MAX232|MAX202|ST232|ICL232|SP232|HIN232|ADM232)(?![0-9])"
+  "partRegex": "^(MAX232|MAX202|ST232|ICL232|SP232|HIN232|ADM232)(?![0-9])",
+  "searchQuery": "MAX232"
  },
  {
   "id": "ne555",
@@ -258,7 +289,8 @@ export const icFamilies = [
   "metaTitle": "NE555 Timer IC: Pinout, Formulas & Order Codes | Mirai",
   "metaDescription": "NE555, SA555, SE555 and LM555 compared from TI and onsemi datasheets: 4.5 to 16 V supply, 200 mA output, grades, pinout, timing formulas, order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(NE|SA|SE|NA|LM)555(?![0-9])"
+  "partRegex": "^(NE|SA|SE|NA|LM)555(?![0-9])",
+  "searchQuery": "NE555"
  },
  {
   "id": "pcf8574",
@@ -275,7 +307,8 @@ export const icFamilies = [
   "metaTitle": "PCF8574 vs PCF8574A: I2C Address, Pinout & Wiring | Mirai",
   "metaDescription": "PCF8574 and PCF8574A I2C I/O expander from TI datasheets: 0x20–0x27 vs 0x38–0x3F addresses, pinout, quasi-bidirectional ports, INT pin, pull-ups, order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^PCF8574(?![0-9])"
+  "partRegex": "^PCF8574(?![0-9])",
+  "searchQuery": "PCF8574"
  },
  {
   "id": "tl431",
@@ -294,7 +327,8 @@ export const icFamilies = [
   "metaTitle": "TL431 Shunt Regulator: Grades, Pinouts, Order Codes | Mirai",
   "metaDescription": "TL431 and TL432 from TI, onsemi and ST compared using their datasheets: 0.5%, 1% and 2% grades, temperature suffixes, pinouts and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(TL43[12]|NCV431|SCV431)(?![0-9])"
+  "partRegex": "^(TL43[12]|NCV431|SCV431)(?![0-9])",
+  "searchQuery": "TL431"
  },
  {
   "id": "tl494",
@@ -312,7 +346,8 @@ export const icFamilies = [
   "metaTitle": "TL494 PWM Controller: Pinout, Frequency & Dead Time | Mirai",
   "metaDescription": "TL494 PWM controller from TI and onsemi datasheets: pinout, RT/CT frequency, dead time and soft start, push-pull vs single-ended, KA7500C, order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])"
+  "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])",
+  "searchQuery": "TL494"
  },
  {
   "id": "uc384x",
@@ -331,7 +366,8 @@ export const icFamilies = [
   "metaTitle": "UC3842 vs UC3843, UC3844 & UC3845: Pinout, Specs | Mirai",
   "metaDescription": "UC3842, UC3843, UC3844 and UC3845 from TI, onsemi and ST datasheets: UVLO and duty-cycle differences, A and B versions, pinout, RT/CT frequency, order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^UC[123]84[2-5](?![0-9])"
+  "partRegex": "^UC[123]84[2-5](?![0-9])",
+  "searchQuery": "UC384"
  },
  {
   "id": "uln2003",
@@ -349,7 +385,8 @@ export const icFamilies = [
   "metaTitle": "ULN2003 Darlington Driver: Pinout & Order Codes | Mirai",
   "metaDescription": "ULN2003A from TI and ST compared using their datasheets: seven 500 mA, 50 V Darlington outputs, input versions, temperature grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
-  "partRegex": "^UL[NQ]200[1-4](?![0-9]|LV|V12)"
+  "partRegex": "^UL[NQ]200[1-4](?![0-9]|LV|V12)",
+  "searchQuery": "ULN2003"
  }
 ];
 

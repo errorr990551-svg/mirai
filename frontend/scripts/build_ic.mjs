@@ -42,6 +42,7 @@ function validate(f, file) {
   for (const s of f.sources || []) {
     if (!s.id || !s.maker || !s.title || !s.url || !s.revision) err(id, `source incomplete: ${JSON.stringify(s).slice(0, 80)}`);
     if (s.url && !/^https:\/\//.test(s.url)) err(id, `source url must be https: ${s.url}`);
+    if (s.kind !== undefined && !['datasheet', 'application note', 'errata', 'user guide'].includes(s.kind)) err(id, `source ${s.id} has unknown kind ${s.kind}`);
   }
   const checkSrc = (where, list) => {
     if (!list || list.length === 0) err(id, `${where} has no sources`);
@@ -61,6 +62,7 @@ function validate(f, file) {
   for (const r of f.replaces || []) if (!/^\/product\/[a-z0-9-]+\/[a-z0-9-]+$/.test(r)) err(id, `bad replaces ${r}`);
   if ((f.replaces || []).includes(f.url)) err(id, 'replaces must not list the page\'s own url (a product at the same url is taken over automatically)');
   if (f.partRegex) { try { new RegExp(f.partRegex, 'i'); } catch (e) { err(id, `bad partRegex: ${e.message}`); } }
+  if (f.searchQuery !== undefined && !/^[A-Za-z0-9]{3,20}$/.test(f.searchQuery)) err(id, `searchQuery must be 3-20 letters or digits: ${f.searchQuery}`);
   const blob = JSON.stringify(f);
   if (/aggregateRating|reviewCount|we tested|our tests|customers say/i.test(blob)) err(id, 'contains rating/review/testing claims');
 }
@@ -90,6 +92,8 @@ const index = published.map(f => ({
   makers: [...new Set((f.sources || []).map(s => s.maker))],
   metaTitle: f.metaTitle, metaDescription: f.metaDescription, lastReviewed: f.lastReviewed,
   partRegex: f.partRegex || null,
+  // Seed query for the part-number search link (the id itself is not always a searchable prefix, e.g. "78xx").
+  searchQuery: (f.searchQuery || f.id).toUpperCase(),
 }));
 const redirects = {};
 for (const f of published) for (const r of f.replaces || []) {
