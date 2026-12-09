@@ -1,0 +1,464 @@
+{
+ "id": "cd4017",
+ "status": "published",
+ "url": "/product/integrated-circuit/cd4017b",
+ "category": "integrated-circuit",
+ "subcategory": "Logic: CMOS decade counter with 10 decoded outputs (4000 series)",
+ "name": "CD4017B / MC14017B decade counter",
+ "h1": "CD4017 Decade Counter (CD4017B, MC14017B): Pinout, Timing and Order Codes",
+ "metaTitle": "CD4017 Decade Counter: Pinout, Timing & Divide-by-N | Mirai",
+ "metaDescription": "CD4017 decade counter from TI and onsemi datasheets: pinout in count order, clock and reset timing, divide-by-N, cascading, LED drive limits, order codes.",
+ "keywords": [
+  "CD4017",
+  "CD4017BE",
+  "CD4017 pinout",
+  "CD4017 decade counter",
+  "MC14017B",
+  "CD4017 datasheet",
+  "4017 LED chaser",
+  "Johnson counter IC",
+  "HEF4017",
+  "CD4017 price India"
+ ],
+ "summary": "The CD4017 is a 4000-series CMOS decade counter with ten decoded outputs: on each clock pulse the next output goes high, so it steps through ten states without any external decoding. This guide compares TI's CD4017B with onsemi's MC14017B from their datasheets: pinout in count order, clock and reset timing, divide-by-N use, cascading, output current and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4017(?![0-9])",
+ "related": [
+  "ne555",
+  "cd4011",
+  "uln2003",
+  "74hc595"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "CD4017B, CD4022B Types: CMOS Counter/Dividers",
+   "docNumber": "SCHS027C",
+   "revision": "revised February 2004",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4017b.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "MC14017B Decade Counter",
+   "docNumber": "MC14017B/D",
+   "revision": "Rev. 10, August 2025",
+   "url": "https://www.onsemi.com/pdf/datasheet/mc14017b-d.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "5-stage Johnson decade counter with ten decoded outputs and a carry output, 4000-series CMOS, 16 pins",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Supply voltage",
+   "value": "3 V to 18 V recommended; absolute maximum 20 V (TI) or 18 V (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Counting",
+   "value": "Advances on the rising edge of CLOCK while CLOCK INHIBIT (clock enable) is low; a high on RESET returns it to Q0",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Maximum clock frequency",
+   "value": "Guaranteed 2.5 MHz at 5 V (TI) or 2.0 MHz (onsemi); 5 MHz at 10 V; typical 5 MHz at 5 V",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Clock input",
+   "value": "Schmitt-trigger action (TI): no limit on clock rise and fall times",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Carry output",
+   "value": "High for counts 0 to 4 and low for 5 to 9: one full cycle every 10 clock pulses, for cascading",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Quiescent current",
+   "value": "5 µA maximum per package at 5 V and 25 °C; 150 µA maximum at 125 °C",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Output current at 5 V",
+   "value": "At least 0.51 mA with the output within 0.4 V of the rail (25 °C); 1.6 mA (TI) or 2.4 mA (onsemi) source with the output at 2.5 V",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Operating temperature",
+   "value": "−55 to 125 °C",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "PDIP-16, ceramic DIP-16, SOIC-16, SOP-16 and TSSOP-16 (TI); SOIC-16 (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the CD4017 counts",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "Inside is a 5-stage Johnson counter followed by a decoder. The ten decoded outputs, Q0 to Q9, are normally low; only the output for the current count is high, and it stays high for one full clock cycle. Each rising edge on CLOCK (pin 14) moves the high to the next output, as long as CLOCK INHIBIT (pin 13; onsemi calls it clock enable) is low. A high on RESET (pin 15) clears the counter back to Q0.",
+    "TI notes that the Johnson design gives spike-free decoded outputs, and that anti-lock gating ensures the proper counting sequence. The counter is fully static, so it can be clocked as slowly as you like or stopped indefinitely.",
+    "The carry output (pin 12) is high for counts 0 to 4 and low for counts 5 to 9 (onsemi's truth table), so it completes one cycle every ten clock pulses: a divide-by-10 output that can clock the next counter in a chain.",
+    "Pin 13 can also act as a second clock input: with pin 14 held high, the counter advances on the falling edge of a clock applied to pin 13 (TI)."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Pinout in count order",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "intro": "The decoded outputs are not on consecutive pins, which is the most common wiring mistake with this chip. TI and onsemi use the same pin-out; this table lists the outputs in the order they go high.",
+   "columns": [
+    "Count",
+    "Output",
+    "Pin"
+   ],
+   "rows": [
+    [
+     "1st (after reset)",
+     "Q0",
+     "3"
+    ],
+    [
+     "2nd",
+     "Q1",
+     "2"
+    ],
+    [
+     "3rd",
+     "Q2",
+     "4"
+    ],
+    [
+     "4th",
+     "Q3",
+     "7"
+    ],
+    [
+     "5th",
+     "Q4",
+     "10"
+    ],
+    [
+     "6th",
+     "Q5",
+     "1"
+    ],
+    [
+     "7th",
+     "Q6",
+     "5"
+    ],
+    [
+     "8th",
+     "Q7",
+     "6"
+    ],
+    [
+     "9th",
+     "Q8",
+     "9"
+    ],
+    [
+     "10th",
+     "Q9",
+     "11"
+    ],
+    [
+     "—",
+     "Carry out",
+     "12"
+    ],
+    [
+     "—",
+     "Clock inhibit / clock enable (active high inhibits)",
+     "13"
+    ],
+    [
+     "—",
+     "Clock (rising edge)",
+     "14"
+    ],
+    [
+     "—",
+     "Reset (active high)",
+     "15"
+    ],
+    [
+     "—",
+     "VSS (ground)",
+     "8"
+    ],
+    [
+     "—",
+     "VDD (positive supply)",
+     "16"
+    ]
+   ],
+   "note": "TI's CD4022B, in the same datasheet, is an octal (8-output) version with a different pin-out for its outputs; do not swap it for a CD4017."
+  },
+  {
+   "type": "text",
+   "title": "Counting to fewer than ten (divide-by-N)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "Both makers list divide-by-N counting as an application. Because a high on RESET clears the counter immediately, connecting output Qn back to RESET makes the counter return to Q0 as soon as it reaches n: it then cycles through Q0 to Qn−1, giving n states, for any n from 2 to 9. For example, Q4 (pin 10) wired to RESET (pin 15) gives a four-step sequence on Q0 to Q3.",
+    "The output used for the reset only appears as a very short pulse, so take the sequence from Q0 to Qn−1. When nothing else drives RESET, tie it to VSS (ground), because unused inputs must never float (onsemi)."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Cascading counters",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "TI describes the carry output as the signal that ripple-clocks the next device in a multi-device counting chain: connect carry out (pin 12) of the first counter to CLOCK (pin 14) of the second, and the second advances once every ten input pulses, so two counters divide by 100.",
+    "onsemi also shows a counter-expansion circuit that gives more decoded outputs than one chip has: several MC14017Bs share one clock line, with an AND gate between stages, and the first stage provides nine decoded outputs and each further stage eight. onsemi notes that the decoded outputs then follow each other within and between stages with no dead time apart from propagation delay."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CD4017B vs MC14017B",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "intro": "onsemi sells the MC14017B as a pin-for-pin replacement for the CD4017B. The datasheets agree on supply range, input levels, quiescent current and output current near the rails, but the timing limits differ. Figures are at 25 °C with a 50 pF load.",
+   "columns": [
+    "Parameter",
+    "TI CD4017B",
+    "onsemi MC14017B"
+   ],
+   "rows": [
+    [
+     "Supply, absolute maximum",
+     "20 V",
+     "18 V"
+    ],
+    [
+     "Maximum clock frequency at 5 V / 10 V / 15 V (guaranteed)",
+     "2.5 / 5 / 5.5 MHz",
+     "2.0 / 5.0 / 6.7 MHz"
+    ],
+    [
+     "Maximum clock frequency at 5 V, typical",
+     "5 MHz",
+     "5.0 MHz"
+    ],
+    [
+     "Minimum clock pulse width at 5 V",
+     "200 ns",
+     "250 ns"
+    ],
+    [
+     "Minimum reset pulse width at 5 V",
+     "260 ns",
+     "500 ns"
+    ],
+    [
+     "Minimum reset removal time at 5 V",
+     "400 ns",
+     "750 ns"
+    ],
+    [
+     "Clock inhibit (enable) setup time at 5 V",
+     "230 ns",
+     "350 ns"
+    ],
+    [
+     "Clock to decoded output at 5 V, typical / maximum",
+     "325 / 650 ns",
+     "500 / 1000 ns"
+    ],
+    [
+     "Clock to carry out at 5 V, typical / maximum",
+     "300 / 600 ns",
+     "400 / 800 ns"
+    ],
+    [
+     "Clock rise and fall time",
+     "Unlimited on pin 14; 15 µs or less when clocking on pin 13",
+     "No limit"
+    ],
+    [
+     "Automotive version",
+     "Not listed",
+     "NLV14017BDR2G (AEC-Q100 qualified, PPAP capable)"
+    ]
+   ],
+   "note": "Design to the slower of the two figures if parts from either maker may be fitted. onsemi notes that its typical values are not for design use."
+  },
+  {
+   "type": "text",
+   "title": "Driving LEDs from a CD4017",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "The outputs are ordinary 4000-series CMOS outputs, and they are weak. At a 5 V supply, TI and onsemi guarantee only 0.51 mA with the output within 0.4 V of the rail (25 °C), and 1.6 mA (TI) or 2.4 mA (onsemi) of source current with the output pulled down to 2.5 V. At 10 V the guarantee is 1.3 mA with the output 0.5 V from the rail, and at 15 V it is 3.4 mA with 1.5 V.",
+    "An LED and series resistor on each output will light, but at a few milliamps at most, and more at higher supply voltages. Since only one decoded output is high at a time, a single resistor in the common cathode return of all ten LEDs sets the current for whichever LED is on. For brighter LEDs, lamps or relays, buffer the outputs with transistors or a driver array such as the ULN2003 (see our ULN2003 guide).",
+    "The Schmitt-trigger clock input accepts slow or noisy edges, so the clock can come from an RC circuit or a timer such as the 555 (see our NE555 guide). Keep inputs within VSS and VDD for proper operation (onsemi)."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "Package and packing"
+   ],
+   "rows": [
+    [
+     "CD4017BE",
+     "Texas Instruments",
+     "PDIP-16 (DIP), 25 per tube"
+    ],
+    [
+     "CD4017BM96",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel"
+    ],
+    [
+     "CD4017BNSR",
+     "Texas Instruments",
+     "SOP-16, 2000 per reel"
+    ],
+    [
+     "CD4017BPWR",
+     "Texas Instruments",
+     "TSSOP-16, 2000 per reel"
+    ],
+    [
+     "CD4017BF / CD4017BF3A",
+     "Texas Instruments",
+     "Ceramic DIP-16, 25 per tube"
+    ],
+    [
+     "MC14017BDG / MC14017BDR2G",
+     "onsemi",
+     "SOIC-16, 48 per rail / 2500 per reel"
+    ],
+    [
+     "NLV14017BDR2G",
+     "onsemi",
+     "Automotive (AEC-Q100), SOIC-16, 2500 per reel"
+    ]
+   ],
+   "note": "All are rated −55 to 125 °C. TI lists CD4017BM and CD4017BPW as obsolete; onsemi lists NLV14017BDG as discontinued. Other makers' 4017s, such as Nexperia's HEF4017B or ST's HCF4017B, have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the CD4017 pinout?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "VDD is pin 16 and VSS (ground) pin 8. Clock is pin 14, clock inhibit pin 13, reset pin 15 and carry out pin 12. The outputs in count order are Q0 pin 3, Q1 pin 2, Q2 pin 4, Q3 pin 7, Q4 pin 10, Q5 pin 1, Q6 pin 5, Q7 pin 6, Q8 pin 9 and Q9 pin 11."
+  },
+  {
+   "q": "Why does my CD4017 not count?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Check the two control inputs first. CLOCK INHIBIT (pin 13) must be low, and RESET (pin 15) must be low; a high on either stops the count, and a floating input can do the same at random. Then check that the clock reaches pin 14 with a high above 3.5 V on a 5 V supply."
+  },
+  {
+   "q": "How do I make a CD4017 count to less than 10?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Connect the output one step beyond the last one you need to RESET (pin 15). For example, Q6 (pin 5) to RESET gives six steps, Q0 to Q5. The counter resets the moment Q6 goes high, so Q6 itself only shows a very short pulse."
+  },
+  {
+   "q": "What is the maximum clock frequency of the CD4017?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "At a 5 V supply TI guarantees 2.5 MHz and onsemi 2.0 MHz (both typically 5 MHz); at 10 V both guarantee 5 MHz. The counter is fully static, so there is no minimum frequency."
+  },
+  {
+   "q": "What voltage does the CD4017 work on?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "3 V to 18 V, recommended by both TI and onsemi. The absolute maximum is 20 V for TI's CD4017B and 18 V for onsemi's MC14017B. A 9 V or 12 V supply gives more output current and speed than 5 V."
+  },
+  {
+   "q": "What is the carry out pin used for?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Carry out (pin 12) is high for counts 0 to 4 and low for 5 to 9, so it gives one pulse every ten clocks. Connect it to the clock input of a second CD4017 to count tens, or use it on its own as a divide-by-10 output."
+  },
+  {
+   "q": "Can a CD4022 replace a CD4017?",
+   "sources": [
+    "ti"
+   ],
+   "a": "No. TI's CD4022B is in the same datasheet but counts to eight and has a different pin-out for its outputs, so it is not a drop-in substitute."
+  }
+ ]
+}

@@ -57,6 +57,24 @@ export const icFamilies = [
   "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4011(?![0-9])"
  },
  {
+  "id": "cd4017",
+  "url": "/product/integrated-circuit/cd4017b",
+  "name": "CD4017B / MC14017B decade counter",
+  "h1": "CD4017 Decade Counter (CD4017B, MC14017B): Pinout, Timing and Order Codes",
+  "summary": "The CD4017 is a 4000-series CMOS decade counter with ten decoded outputs: on each clock pulse the next output goes high, so it steps through ten states without any external decoding. This guide compares TI's CD4017B with onsemi's MC14017B from their datasheets: pinout in count order, clock and reset timing, divide-by-N use, cascading, output current and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Logic: CMOS decade counter with 10 decoded outputs (4000 series)",
+  "makers": [
+   "Texas Instruments",
+   "onsemi"
+  ],
+  "metaTitle": "CD4017 Decade Counter: Pinout, Timing & Divide-by-N | Mirai",
+  "metaDescription": "CD4017 decade counter from TI and onsemi datasheets: pinout in count order, clock and reset timing, divide-by-N, cascading, LED drive limits, order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4017(?![0-9])"
+ },
+ {
   "id": "lm1117",
   "url": "/product/voltage-regulator/lm1117",
   "name": "LM1117 / NCP1117 / LD1117 (1117 LDO)",
