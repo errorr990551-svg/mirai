@@ -20,6 +20,25 @@ export const icFamilies = [
   "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])"
  },
  {
+  "id": "lm317",
+  "url": "/product/voltage-regulator/lm317",
+  "name": "LM317 / LM317B / LM217",
+  "h1": "LM317 Adjustable Voltage Regulator: Specs, Resistor Values and Order Codes",
+  "summary": "The LM317 is a three-terminal adjustable positive regulator: two resistors set its output anywhere from about 1.25 V to 37 V, and it supplies 1.5 A or more with internal current limiting and thermal protection. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets, gives resistor values for common outputs, and decodes the order codes.",
+  "category": "voltage-regulator",
+  "categoryLabel": "Voltage Regulators",
+  "subcategory": "Adjustable positive linear regulator",
+  "makers": [
+   "Texas Instruments",
+   "onsemi",
+   "STMicroelectronics"
+  ],
+  "metaTitle": "LM317 Adjustable Regulator: Specs & Order Codes | Mirai",
+  "metaDescription": "LM317 from TI, onsemi and ST compared from their datasheets: 1.25 V to 37 V, 1.5 A, resistor values for common outputs, pinout, minimum load and order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(LM317|LM217|NCV317)(?![0-9]|L|M|HV|A)"
+ },
+ {
   "id": "lm324",
   "url": "/product/integrated-circuit/lm324",
   "name": "LM324 / LM2902",

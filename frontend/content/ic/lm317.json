@@ -1,0 +1,494 @@
+{
+ "id": "lm317",
+ "status": "published",
+ "url": "/product/voltage-regulator/lm317",
+ "category": "voltage-regulator",
+ "subcategory": "Adjustable positive linear regulator",
+ "name": "LM317 / LM317B / LM217",
+ "h1": "LM317 Adjustable Voltage Regulator: Specs, Resistor Values and Order Codes",
+ "metaTitle": "LM317 Adjustable Regulator: Specs & Order Codes | Mirai",
+ "metaDescription": "LM317 from TI, onsemi and ST compared from their datasheets: 1.25 V to 37 V, 1.5 A, resistor values for common outputs, pinout, minimum load and order codes.",
+ "keywords": [
+  "LM317",
+  "LM317 pinout",
+  "LM317 voltage regulator",
+  "LM317T",
+  "LM317 adjustable regulator",
+  "LM317 formula",
+  "LM317 datasheet",
+  "LM317D2T",
+  "LM317DCYR",
+  "LM317 price India"
+ ],
+ "summary": "The LM317 is a three-terminal adjustable positive regulator: two resistors set its output anywhere from about 1.25 V to 37 V, and it supplies 1.5 A or more with internal current limiting and thermal protection. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets, gives resistor values for common outputs, and decodes the order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(LM317|LM217|NCV317)(?![0-9]|L|M|HV|A)",
+ "related": [
+  "78xx",
+  "tl431",
+  "lm2596"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "LM317 3-Pin Adjustable Regulator",
+   "docNumber": "SLVS044Z",
+   "revision": "revised April 2025",
+   "url": "https://www.ti.com/lit/ds/symlink/lm317.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "Voltage Regulator – Adjustable Output, Positive 1.5 A: LM317, NCV317",
+   "docNumber": "LM317/D",
+   "revision": "Rev. 18, September 2026",
+   "url": "https://www.onsemi.com/pdf/datasheet/lm317-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "LM217, LM317: 1.2 V to 37 V adjustable voltage regulators",
+   "docNumber": "DS0433",
+   "revision": "Rev 22, December 2021",
+   "url": "https://www.st.com/resource/en/datasheet/lm317.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Adjustable three-terminal positive linear regulator; two external resistors set the output",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Output voltage",
+   "value": "1.25 V to 37 V (TI); 1.2 V to 37 V (onsemi, ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Output current",
+   "value": "1.5 A; all three makers describe it as able to supply more than 1.5 A. Current limit 1.5 A minimum and 2.2 A typical with 15 V or less across the regulator, 0.4 A typical at 40 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Reference voltage",
+   "value": "1.25 V typical; 1.2 V to 1.3 V over line, load and temperature",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input–output differential",
+   "value": "3 V to 40 V for the specified performance; 40 V absolute maximum",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Adjust pin current",
+   "value": "50 µA typical, 100 µA maximum",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Minimum load current",
+   "value": "3.5 mA typical, 10 mA maximum with 40 V across the regulator (ST LM217: 5 mA maximum)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Regulation at 25 °C (LM317)",
+   "value": "Line 0.01 %/V typical, 0.04 %/V maximum; load 0.1 % typical, 0.5 % maximum for outputs of 5 V or more",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Ripple rejection at 120 Hz",
+   "value": "65 dB typical with no adjust-pin capacitor and 80 dB typical with 10 µF from ADJUST to ground (onsemi, ST, TI new chip); 57 dB and 64 dB typical for TI's legacy chip",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Junction temperature range",
+   "value": "0 to 125 °C (LM317); −40 to 125 °C (LM317B from ST and onsemi); −25 to 150 °C (ST LM217); −55 to 150 °C (onsemi NCV317B)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "SOT-223, TO-263 and TO-220 (TI); TO-220, TO-220FP, D²PAK and SOT223 (ST); TO-220 and D2PAK-3 (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the LM317 is",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "The LM317 is a three-terminal adjustable positive regulator. Two resistors set the output anywhere from about 1.25 V to 37 V, so one part can stand in for a range of fixed regulators, and it supplies 1.5 A or more when the voltage across it and the power it dissipates allow. Current limiting, thermal overload protection and safe-operating-area protection are built in. TI notes that the overload protection still works if the ADJUST pin is disconnected, and onsemi calls the device essentially blow-out proof.",
+    "The regulator floats: it only sees the voltage between its input and output. TI points out that supplies of several hundred volts can therefore be regulated as long as that difference stays within the 40 V limit, which is also why the output must not be short-circuited in such a circuit. With a fixed resistor between ADJUST and OUTPUT the LM317 becomes a precision current regulator, and clamping ADJUST to ground drops the output to 1.25 V, which TI describes as an electronic shutdown."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Setting the output voltage",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "The makers give VOUT = 1.25 V × (1 + R2 / R1) + IADJ × R2, with R1 from OUTPUT to ADJUST and R2 from ADJUST to ground; TI's and onsemi's standard circuits use R1 = 240 Ω. We calculated the values below from that formula with R1 = 240 Ω. The exact R2 ignores the adjust current; the last two columns pick the nearest 1 % (E96) resistor and show the output it gives with the 50 µA typical adjust current included.",
+   "columns": [
+    "Target output",
+    "Exact R2 (R1 = 240 Ω)",
+    "IADJ × R2 at 50 µA",
+    "Nearest E96 R2",
+    "Calculated output"
+   ],
+   "rows": [
+    [
+     "3.3 V",
+     "393.6 Ω",
+     "20 mV",
+     "392 Ω",
+     "3.31 V"
+    ],
+    [
+     "5 V",
+     "720 Ω",
+     "36 mV",
+     "715 Ω",
+     "5.01 V"
+    ],
+    [
+     "9 V",
+     "1488 Ω",
+     "74 mV",
+     "1.47 kΩ",
+     "8.98 V"
+    ],
+    [
+     "12 V",
+     "2064 Ω",
+     "103 mV",
+     "2.05 kΩ",
+     "12.03 V"
+    ],
+    [
+     "15 V",
+     "2640 Ω",
+     "132 mV",
+     "2.61 kΩ",
+     "14.97 V"
+    ],
+    [
+     "24 V",
+     "4368 Ω",
+     "218 mV",
+     "4.32 kΩ",
+     "23.97 V"
+    ]
+   ],
+   "note": "These are typical values. The 1.2 V to 1.3 V reference tolerance moves the output by up to about ±4 %, so trim with a potentiometer if you need a closer setting. The adjust current is 100 µA at most, so its error term is at most twice the figure shown."
+  },
+  {
+   "type": "table",
+   "title": "Same part name, different maker: where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Parameter",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "Output voltage range",
+     "1.25 V to 37 V",
+     "1.2 V to 37 V",
+     "1.2 V to 37 V"
+    ],
+    [
+     "Wider-temperature versions",
+     "None in this datasheet (0 to 125 °C)",
+     "LM317B: −40 to 125 °C; NCV317B: −55 to 150 °C",
+     "LM317B: −40 to 125 °C; LM217: −25 to 150 °C"
+    ],
+    [
+     "Packages",
+     "SOT-223 (DCY), TO-263 (KTT), TO-220 (KCS, legacy chip only)",
+     "TO-220, D2PAK-3",
+     "TO-220, TO-220FP, D²PAK, SOT223"
+    ],
+    [
+     "Ripple rejection, CADJ = 10 µF, 120 Hz",
+     "80 dB typical, 66 dB minimum (new chip); 64 dB typical, 62 dB minimum (legacy chip)",
+     "80 dB typical, 66 dB minimum",
+     "80 dB typical, 66 dB minimum"
+    ],
+    [
+     "Load regulation, VOUT ≥ 5 V, 25 °C",
+     "0.1 % typical, 0.5 % maximum",
+     "0.1 % typical, 0.5 % maximum",
+     "0.1 % typical, 0.5 % maximum (LM217: 0.3 % maximum)"
+    ],
+    [
+     "Minimum load current, maximum at 40 V",
+     "10 mA",
+     "10 mA",
+     "10 mA (LM217: 5 mA)"
+    ],
+    [
+     "ESD, human body model",
+     "±2500 V (legacy chip), ±3000 V (new chip)",
+     "Not stated",
+     "Not stated"
+    ],
+    [
+     "Automotive version",
+     "Not listed",
+     "NCV317B (AEC-Q100 qualified, PPAP capable)",
+     "Not listed"
+    ]
+   ],
+   "note": "TI ships the LM317 with one of two dies. The new chip adds output safe-area compensation and 80 dB ripple rejection with a 10 µF adjust capacitor. Either die can be inside a TI part; the CSO code on the reel label tells which (SHE for the legacy chip, FFAB for the new chip). The TO-220 part, LM317KCS, uses the legacy chip, and TI marks it not recommended for new designs."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "TI and onsemi number the pins as below. ST's drawings show the same order in TO-220, TO-220FP, D²PAK and SOT223, with the tab on OUTPUT.",
+   "columns": [
+    "Pin",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "ADJUST: connect to the resistor divider"
+    ],
+    [
+     "2 and tab",
+     "OUTPUT"
+    ],
+    [
+     "3",
+     "INPUT"
+    ]
+   ],
+   "note": "The tab or heatsink surface is connected to OUTPUT, so insulate the regulator from a heatsink shared with parts at another voltage."
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "LM317DCYR",
+     "Texas Instruments",
+     "LM317, SOT-223 (DCY), 2500 per reel"
+    ],
+    [
+     "LM317DCY",
+     "Texas Instruments",
+     "LM317, SOT-223, 80 per tube"
+    ],
+    [
+     "LM317KTTR",
+     "Texas Instruments",
+     "LM317, TO-263 (KTT), 500 per reel"
+    ],
+    [
+     "LM317KCS",
+     "Texas Instruments",
+     "LM317, TO-220 (KCS), 50 per tube; not recommended for new designs"
+    ],
+    [
+     "LM317TG",
+     "onsemi",
+     "LM317, TO-220, 50 per rail, 0 to 125 °C"
+    ],
+    [
+     "LM317D2TG / LM317D2TR4G",
+     "onsemi",
+     "LM317, D2PAK-3, 50 per rail or 800 per reel"
+    ],
+    [
+     "LM317BTG / LM317BD2TR4G",
+     "onsemi",
+     "LM317B, −40 to 125 °C, TO-220 or D2PAK-3"
+    ],
+    [
+     "NCV317BTG / NCV317BD2TR4G",
+     "onsemi",
+     "Automotive NCV317B, −55 to 150 °C, TO-220 or D2PAK-3"
+    ],
+    [
+     "LM317T / LM317T-DG",
+     "STMicroelectronics",
+     "LM317, TO-220, single or double gauge"
+    ],
+    [
+     "LM317D2T-TR",
+     "STMicroelectronics",
+     "LM317, D²PAK, tape and reel"
+    ],
+    [
+     "LM317P",
+     "STMicroelectronics",
+     "LM317, TO-220FP"
+    ],
+    [
+     "LM317S-TR",
+     "STMicroelectronics",
+     "LM317, SOT223, tape and reel"
+    ],
+    [
+     "LM317BT / LM317BS-TR",
+     "STMicroelectronics",
+     "LM317B, −40 to 125 °C, TO-220 or SOT223"
+    ],
+    [
+     "LM217T / LM217T-DG / LM217D2T-TR",
+     "STMicroelectronics",
+     "LM217, −25 to 150 °C, TO-220 or D²PAK"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "These points come from the characteristics and application sections of the TI, onsemi and ST datasheets. Where a number is worked out, the arithmetic is ours."
+   ],
+   "bullets": [
+    "Input capacitor: 0.1 µF or 1 µF, ceramic or tantalum, is enough for most circuits. TI says it is needed when the regulator is more than 6 inches from the input filter capacitors.",
+    "Output capacitor: not needed for stability, but it improves transient response (TI, onsemi). onsemi and ST suggest 1 µF tantalum or 25 µF aluminium electrolytic; onsemi notes that this also swamps the ringing that some capacitance values can cause.",
+    "Adjust capacitor: 10 µF from ADJUST to ground improves ripple rejection by about 15 dB (onsemi, ST), from 65 dB to 80 dB typical, because it stops the ripple being amplified when the output is set higher (TI, onsemi).",
+    "Protection diodes: TI recommends one when an adjust capacitor is used and one when an output capacitor is used, so the capacitors discharge around the regulator rather than into it. onsemi recommends them above 25 V output or with large capacitors (CO above 25 µF, CADJ above 10 µF) and shows 1N4002 diodes.",
+    "Minimum load: all of the regulator's operating current returns through the output, so if the load draws too little the output voltage rises (onsemi, ST). The divider current counts as load: with R1 = 240 Ω it is 1.25 V ÷ 240 Ω ≈ 5.2 mA, above the 3.5 mA typical but below the 10 mA worst case at 40 V across the regulator. With a light load and a large input–output difference, R1 = 120 Ω (≈ 10.4 mA, with R2 halved) covers the worst case.",
+    "Load regulation: mount R1 close to the regulator and return the ground end of R2 near the load's ground (onsemi, ST).",
+    "Current limit falls as the voltage across the regulator rises: 2.2 A typical at 15 V or less, 0.4 A typical at 40 V (TI, onsemi, ST)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "How do I calculate the LM317 output voltage?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "VOUT = 1.25 V × (1 + R2 / R1) + IADJ × R2, where R1 goes from OUTPUT to ADJUST and R2 from ADJUST to ground. With R1 = 240 Ω, R2 = 720 Ω gives 5 V, plus about 36 mV from the 50 µA typical adjust current. The adjust current is held below 100 µA, so onsemi and ST say this error term can usually be neglected."
+  },
+  {
+   "q": "How much input voltage does the LM317 need?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "TI's recommended operating conditions put the input at least 3 V above the output, and the makers specify line regulation from 3 V to 40 V across the regulator. For a 5 V output that means an input of 8 V or more. The input-to-output difference must never exceed 40 V."
+  },
+  {
+   "q": "What is the difference between LM317, LM317B and LM217?",
+   "sources": [
+    "onsemi",
+    "st"
+   ],
+   "a": "Mainly the temperature range. The LM317 is specified for a 0 to 125 °C junction temperature. The LM317B from ST and onsemi extends that to −40 to 125 °C, ST's LM217 to −25 to 150 °C, and onsemi's automotive NCV317B to −55 to 150 °C. ST's LM217 also has tighter limits: 0.02 %/V line regulation, 0.3 % load regulation and a 5 mA maximum minimum-load current, against 0.04 %/V, 0.5 % and 10 mA for the LM317."
+  },
+  {
+   "q": "Can the LM317 be used as a constant-current source?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes. A fixed resistor between ADJUST and OUTPUT makes it a precision current regulator (TI, onsemi, ST). The current is the reference voltage divided by that resistor: TI's current-limiter figure gives 1.2 V ÷ R1, so 12 Ω sets roughly 100 mA, and the resistor then dissipates about 0.12 W."
+  },
+  {
+   "q": "Does the LM317 need a heatsink?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Work it out as TI does: power PD ≈ (VIN − VOUT) × IOUT, allowed temperature rise = maximum junction temperature − maximum ambient, and the largest thermal resistance you can live with = rise ÷ PD. For 12 V in, 5 V out at 0.5 A, PD = 3.5 W; at 40 °C ambient and a 125 °C junction limit that allows about 24 °C/W. A TO-220 on its own is rated 65 °C/W by onsemi and 50 °C/W by ST, so this circuit needs a heatsink."
+  },
+  {
+   "q": "Are LM317 parts from TI, onsemi and ST interchangeable?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "In the same package, usually yes: all three put ADJUST, OUTPUT and INPUT in the same order with the tab on OUTPUT, and all have a 1.25 V typical reference, so the same R1 and R2 give the same nominal output. Check the temperature grade and package before you substitute."
+  }
+ ]
+}

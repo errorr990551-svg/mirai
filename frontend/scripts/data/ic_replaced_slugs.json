@@ -12,5 +12,6 @@
  "integrated-circuit/uln2003d",
  "integrated-circuit/uln2003ld16t",
  "mosfet-transistor/l7824cv",
- "voltage-regulator/78xx"
+ "voltage-regulator/78xx",
+ "voltage-regulator/lm317"
 ]
