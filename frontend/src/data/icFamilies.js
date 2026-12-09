@@ -20,6 +20,24 @@ export const icFamilies = [
   "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])"
  },
  {
+  "id": "lm2596",
+  "url": "/product/voltage-regulator/lm2596",
+  "name": "LM2596 (3.3 V, 5 V, 12 V and adjustable)",
+  "h1": "LM2596 3 A Step-Down Switching Regulator: Specs, Design Values and Order Codes",
+  "summary": "The LM2596 is a 3 A step-down (buck) switching regulator with the power switch built in. It runs at a fixed 150 kHz from inputs up to 40 V and comes in 3.3 V, 5 V, 12 V and adjustable versions. This guide compares the Texas Instruments and onsemi datasheets and pulls out the design values you need: inductor, diode, capacitors, feedback resistors and heatsinking.",
+  "category": "voltage-regulator",
+  "categoryLabel": "Voltage Regulators",
+  "subcategory": "Step-down (buck) switching regulator",
+  "makers": [
+   "Texas Instruments",
+   "onsemi"
+  ],
+  "metaTitle": "LM2596 Buck Regulator: Specs, Pinout & Order Codes | Mirai",
+  "metaDescription": "LM2596 3 A, 150 kHz buck regulator from TI and onsemi compared from their datasheets: versions, pinout, inductor and diode choice, resistors and order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^LM2596(?![0-9]|HV)"
+ },
+ {
   "id": "lm317",
   "url": "/product/voltage-regulator/lm317",
   "name": "LM317 / LM317B / LM217",
@@ -173,6 +191,8 @@ export const icFamilies = [
 
 export const icRedirects = {
  "/product/mosfet-transistor/l7824cv": "/product/voltage-regulator/78xx",
+ "/product/transistor/lm2596r5": "/product/voltage-regulator/lm2596",
+ "/product/transistor/lm2596r5v2": "/product/voltage-regulator/lm2596",
  "/product/integrated-circuit/lm2902dt": "/product/integrated-circuit/lm324",
  "/product/integrated-circuit/lm339ld14t": "/product/integrated-circuit/lm339",
  "/product/integrated-circuit/lm358ld08t": "/product/integrated-circuit/lm358",

@@ -541,17 +541,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/transistor/lm2596r5</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://miraitechnologies.net/product/transistor/lm2576adj</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://miraitechnologies.net/product/transistor/lm2596r5v2</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -20077,6 +20067,12 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/voltage-regulator/78xx</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/voltage-regulator/lm2596</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

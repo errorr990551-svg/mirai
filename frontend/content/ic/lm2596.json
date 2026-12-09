@@ -1,0 +1,550 @@
+{
+ "id": "lm2596",
+ "status": "published",
+ "url": "/product/voltage-regulator/lm2596",
+ "category": "voltage-regulator",
+ "subcategory": "Step-down (buck) switching regulator",
+ "name": "LM2596 (3.3 V, 5 V, 12 V and adjustable)",
+ "h1": "LM2596 3 A Step-Down Switching Regulator: Specs, Design Values and Order Codes",
+ "metaTitle": "LM2596 Buck Regulator: Specs, Pinout & Order Codes | Mirai",
+ "metaDescription": "LM2596 3 A, 150 kHz buck regulator from TI and onsemi compared from their datasheets: versions, pinout, inductor and diode choice, resistors and order codes.",
+ "keywords": [
+  "LM2596",
+  "LM2596 pinout",
+  "LM2596 datasheet",
+  "LM2596S-5.0",
+  "LM2596S-ADJ",
+  "LM2596T-ADJ",
+  "LM2596 adjustable",
+  "LM2596 inductor",
+  "buck converter IC",
+  "LM2596 price India"
+ ],
+ "summary": "The LM2596 is a 3 A step-down (buck) switching regulator with the power switch built in. It runs at a fixed 150 kHz from inputs up to 40 V and comes in 3.3 V, 5 V, 12 V and adjustable versions. This guide compares the Texas Instruments and onsemi datasheets and pulls out the design values you need: inductor, diode, capacitors, feedback resistors and heatsinking.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/transistor/lm2596r5",
+  "/product/transistor/lm2596r5v2"
+ ],
+ "partRegex": "^LM2596(?![0-9]|HV)",
+ "related": [
+  "lm317",
+  "78xx",
+  "tl494"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "LM2596 SIMPLE SWITCHER Power Converter 150-kHz 3-A Step-Down Voltage Regulator",
+   "docNumber": "SNVS124G",
+   "revision": "revised March 2023",
+   "url": "https://www.ti.com/lit/ds/symlink/lm2596.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "LM2596: 3.0 A, Step-Down Switching Regulator",
+   "docNumber": "LM2596/D",
+   "revision": "Rev. 2, November 2026",
+   "url": "https://www.onsemi.com/pdf/datasheet/lm2596-d.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Step-down (buck) switching regulator with internal 3 A switch, fixed-frequency oscillator and internal loop compensation",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Versions",
+   "value": "3.3 V, 5 V, 12 V and adjustable (TI); adjustable only (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Input voltage",
+   "value": "4.5 V to 40 V operating; 45 V absolute maximum",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Adjustable output",
+   "value": "1.2 V to 37 V (TI), 1.23 V to 37 V (onsemi), within ±4 % over the specified line and load conditions",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Feedback reference",
+   "value": "1.23 V typical; 1.193 V to 1.267 V at 25 °C, 1.18 V to 1.28 V from −40 to 125 °C",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Output current",
+   "value": "3 A load; peak switch current limit 4.5 A typical (TI) or 5.6 A typical (onsemi), 3.4 A or 3.5 A minimum over temperature",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Switching frequency",
+   "value": "150 kHz typical; 110 to 173 kHz (TI) or 120 to 180 kHz (onsemi) over temperature",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Quiescent current",
+   "value": "5 mA typical, 10 mA maximum running; 80 µA typical, 200 µA maximum at 25 °C in standby",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Junction temperature",
+   "value": "−40 to 125 °C operating; 150 °C maximum",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "5-pin TO-220 (several lead-bend options) and 5-pin TO-263 / D2PAK; the tab is ground",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "ESD",
+   "value": "2 kV human body model",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the LM2596 is",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "The LM2596 is a monolithic buck regulator: it contains the 3 A power switch, a 150 kHz oscillator, the error amplifier and the loop compensation, so a fixed-voltage version needs only four external parts, namely an inductor, a catch diode and the input and output capacitors (TI). Because it switches instead of dropping the excess voltage, onsemi notes that it is significantly more efficient than three-terminal linear regulators (such as the LM317 or 78xx), especially at higher input voltages.",
+    "Protection is built in: cycle-by-cycle current limiting of the switch and thermal shutdown (onsemi). Under an overload or short circuit the switching frequency drops; onsemi gives about 30 kHz once the output has fallen by roughly 40 %. An ON/OFF pin shuts the regulator down to about 80 µA of supply current.",
+    "This guide covers the TI and onsemi parts. LM2596 parts from other makers can use other suffixes and ratings, so check that maker's own datasheet. LM2596HV parts are not covered here."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Fixed-output versions at a glance (TI)",
+   "sources": [
+    "ti"
+   ],
+   "intro": "TI's output tolerance and typical efficiency for each version, at a 0.2 A to 3 A load and the input range shown.",
+   "columns": [
+    "Version",
+    "Input range for the specification",
+    "Output, 25 °C",
+    "Output, −40 to 125 °C",
+    "Typical efficiency at 3 A"
+   ],
+   "rows": [
+    [
+     "LM2596-3.3",
+     "4.75 V to 40 V",
+     "3.168 V to 3.432 V",
+     "3.135 V to 3.465 V",
+     "73 % (12 V in)"
+    ],
+    [
+     "LM2596-5.0",
+     "7 V to 40 V",
+     "4.8 V to 5.2 V",
+     "4.75 V to 5.25 V",
+     "80 % (12 V in)"
+    ],
+    [
+     "LM2596-12",
+     "15 V to 40 V",
+     "11.52 V to 12.48 V",
+     "11.4 V to 12.6 V",
+     "90 % (25 V in)"
+    ],
+    [
+     "LM2596-ADJ",
+     "4.5 V to 40 V",
+     "Feedback 1.193 V to 1.267 V",
+     "Feedback 1.18 V to 1.28 V",
+     "73 % (12 V in, 3 V out)"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Starting inductor values for a 3 A load (TI)",
+   "sources": [
+    "ti"
+   ],
+   "intro": "An extract from TI's quick-design table for the fixed versions. Pick the row whose maximum input voltage covers your supply. The capacitor shown is one of TI's through-hole electrolytic suggestions (Panasonic HFQ series).",
+   "columns": [
+    "Output",
+    "Maximum input",
+    "Inductance",
+    "Output capacitor"
+   ],
+   "rows": [
+    [
+     "3.3 V",
+     "7 V",
+     "22 µH",
+     "560 µF / 35 V"
+    ],
+    [
+     "3.3 V",
+     "10 V",
+     "22 µH",
+     "680 µF / 35 V"
+    ],
+    [
+     "3.3 V",
+     "40 V",
+     "33 µH",
+     "560 µF / 35 V"
+    ],
+    [
+     "5 V",
+     "10 V",
+     "22 µH",
+     "560 µF / 25 V"
+    ],
+    [
+     "5 V",
+     "15 V",
+     "33 µH",
+     "330 µF / 35 V"
+    ],
+    [
+     "5 V",
+     "40 V",
+     "47 µH",
+     "330 µF / 35 V"
+    ],
+    [
+     "12 V",
+     "18 V",
+     "33 µH",
+     "330 µF / 25 V"
+    ],
+    [
+     "12 V",
+     "30 V",
+     "68 µH",
+     "180 µF / 25 V"
+    ],
+    [
+     "12 V",
+     "40 V",
+     "68 µH",
+     "180 µF / 35 V"
+    ]
+   ],
+   "note": "TI's worked example (5 V out, 12 V maximum in, 3 A) lands on 33 µH. For the adjustable version TI uses a volt-microsecond chart instead; its 20 V output example from 28 V comes to 34.2 V·µs."
+  },
+  {
+   "type": "table",
+   "title": "Feedback resistors for the adjustable version",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "intro": "VOUT = 1.23 V × (1 + R2 / R1), with R1 from FEEDBACK to ground and R2 from the output to FEEDBACK. TI recommends R1 between 240 Ω and 1.5 kΩ (lower values pick up less noise) and 1 % metal-film resistors; its example uses R1 = 1 kΩ. We calculated the values below with R1 = 1 kΩ and the 1.23 V typical reference.",
+   "columns": [
+    "Target output",
+    "Exact R2",
+    "Nearest E96 R2",
+    "Calculated output"
+   ],
+   "rows": [
+    [
+     "3.3 V",
+     "1.68 kΩ",
+     "1.69 kΩ",
+     "3.31 V"
+    ],
+    [
+     "5 V",
+     "3.07 kΩ",
+     "3.09 kΩ",
+     "5.03 V"
+    ],
+    [
+     "9 V",
+     "6.32 kΩ",
+     "6.34 kΩ",
+     "9.03 V"
+    ],
+    [
+     "12 V",
+     "8.76 kΩ",
+     "8.66 kΩ",
+     "11.88 V"
+    ],
+    [
+     "15 V",
+     "11.20 kΩ",
+     "11.3 kΩ",
+     "15.13 V"
+    ],
+    [
+     "24 V",
+     "18.51 kΩ",
+     "18.7 kΩ",
+     "24.23 V"
+    ]
+   ],
+   "note": "The feedback bias current (10 nA typical from TI, 25 nA from onsemi) is too small to matter with these values: under 1 mV of error. TI adds a feed-forward capacitor across R2 when the output is above 10 V or the output capacitor has very low ESR."
+  },
+  {
+   "type": "table",
+   "title": "Same part name, different maker: where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "columns": [
+    "Parameter",
+    "Texas Instruments",
+    "onsemi"
+   ],
+   "rows": [
+    [
+     "Versions",
+     "3.3 V, 5 V, 12 V, adjustable",
+     "Adjustable only"
+    ],
+    [
+     "Switch saturation voltage at 3 A",
+     "1.16 V typical, 1.4 V maximum (1.5 V over temperature)",
+     "1.5 V typical, 1.8 V maximum (2.0 V over temperature)"
+    ],
+    [
+     "Peak current limit",
+     "3.6 / 4.5 / 6.9 A minimum / typical / maximum",
+     "4.2 / 5.6 / 6.9 A minimum / typical / maximum"
+    ],
+    [
+     "Oscillator at 25 °C",
+     "127 to 173 kHz",
+     "135 to 165 kHz"
+    ],
+    [
+     "Maximum duty cycle",
+     "100 %",
+     "95 %"
+    ],
+    [
+     "ON/OFF threshold",
+     "1.3 V typical; on below 0.6 V, off above 2.0 V over temperature; pin rated to 25 V",
+     "1.6 V typical; on below 0.8 V, off above 2.4 V over temperature; pin rated to VIN"
+    ],
+    [
+     "Output leakage, output at 0 V, VIN = 40 V",
+     "50 µA maximum",
+     "0.5 mA typical, 2.0 mA maximum"
+    ],
+    [
+     "Thermal resistance, junction to ambient",
+     "TO-220: 50 °C/W (no heatsink, about 1 in² of copper); TO-263: 50, 30 or 20 °C/W with 0.5 in², 2.5 in² or double-sided copper",
+     "TO-220: 65 °C/W; D2PAK: 70 °C/W"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Pin connections",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "intro": "Same in the TO-220 and TO-263 / D2PAK packages from both makers.",
+   "columns": [
+    "Pin",
+    "Name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "VIN",
+     "Input supply; needs an input bypass capacitor right at the pin"
+    ],
+    [
+     "2",
+     "OUTPUT",
+     "Internal switch (switch node); keep its copper area small"
+    ],
+    [
+     "3 and tab",
+     "GND",
+     "Ground"
+    ],
+    [
+     "4",
+     "FEEDBACK",
+     "Senses the output (fixed versions) or the divider (adjustable)"
+    ],
+    [
+     "5",
+     "ON/OFF",
+     "High shuts the regulator down; ground it or leave it open to run"
+    ]
+   ],
+   "note": "Unlike the LM317, the tab is ground, so a TO-220 can usually be bolted to a grounded heatsink."
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "LM2596S-3.3/NOPB, -5.0/NOPB, -12/NOPB, -ADJ/NOPB",
+     "Texas Instruments",
+     "TO-263 (KTT), 45 per tube"
+    ],
+    [
+     "LM2596SX-3.3/NOPB, -5.0/NOPB, -12/NOPB, -ADJ/NOPB",
+     "Texas Instruments",
+     "TO-263, 500 per reel"
+    ],
+    [
+     "LM2596T-3.3/NOPB, -5.0/NOPB, -12/NOPB, -ADJ/NOPB",
+     "Texas Instruments",
+     "TO-220 (NDH), 45 per tube"
+    ],
+    [
+     "LM2596T-xx/LF03, LM2596T-ADJ/LF02",
+     "Texas Instruments",
+     "TO-220 with a lead-bend option, 45 per tube"
+    ],
+    [
+     "LM2596TADJG / LM2596TVADJG",
+     "onsemi",
+     "Adjustable, TO-220 in two lead styles (T and TV), 50 per tube"
+    ],
+    [
+     "LM2596DSADJG / LM2596DSADJR4G",
+     "onsemi",
+     "Adjustable, D2PAK, 50 per tube or 800 per reel"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Choosing the external parts",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "These rules come from TI's application section unless noted."
+   ],
+   "bullets": [
+    "Catch diode: a Schottky diode works best, especially for outputs of 5 V and below. Rate it for at least 1.3 times the maximum load current, or for the full current limit if the supply must survive a continuous short, and for at least 1.25 times the maximum input voltage. TI's examples use the 5 A 1N5823 (20 V) and 1N5825 (40 V); onsemi's typical circuit shows a 1N5822. Slow rectifiers such as the 1N5400 series must not be used.",
+    "Input capacitor: low-ESR aluminium or tantalum, placed at the pins with short leads. Choose it by ripple-current rating: about 50 % of the DC load current for up to 40 °C ambient, 75 % for up to 70 °C, and a voltage rating at least 1.25 times the maximum input.",
+    "Output capacitor: low-ESR electrolytic (82 µF to 820 µF) or solid tantalum (10 µF to 470 µF), rated at least 1.5 times the output voltage, and no larger than 820 µF. Very low ESR can make the loop oscillate. TI does not recommend electrolytics below −25 °C, where their ESR is typically three times higher, rising to ten times at −40 °C.",
+    "Inductor: TI's selection charts assume continuous-mode operation. Do not exceed the inductor's current rating: a saturating inductor drives the switch into current limit and can overheat the inductor or the regulator. Where several switchers share a board, TI calls for a closed-core (toroid or E-core) inductor.",
+    "Layout: keep the input capacitor, diode, inductor and output capacitor connections short and wide, keep copper on the OUTPUT (switch) pin small, and on the adjustable version place R1 and R2 near the IC with the feedback wiring routed away from the inductor."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Heatsinking",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "TI says the TO-220 version needs a heatsink under most conditions; how large depends on the input and output voltages, the load and the ambient temperature. The TO-263 version uses the PCB as its heatsink: solder the tab to at least 0.4 in² of copper, ideally two square inches or more of 2 oz copper. Beyond about 6 in² the extra copper gains little, and at loads above 2 A TI suggests double-sided or multilayer boards or airflow.",
+    "For a first estimate, compare the allowed temperature rise with the package figures in the table above: TI gives 50 °C/W for a TO-220 with no heatsink and onsemi 65 °C/W, against a 125 °C maximum operating junction temperature."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What inductor does the LM2596 need for 5 V at 3 A?",
+   "sources": [
+    "ti"
+   ],
+   "a": "TI's quick-design table gives 22 µH for inputs up to 10 V, 33 µH up to 15 V and 47 µH up to 40 V. Use an inductor rated for the peak current so it does not saturate, and a closed-core type if other switchers share the board."
+  },
+  {
+   "q": "How do I set the output of the LM2596-ADJ?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "VOUT = 1.23 V × (1 + R2 / R1). With R1 = 1 kΩ, R2 = 3.09 kΩ gives about 5.03 V and R2 = 8.66 kΩ about 11.9 V. onsemi's typical circuit uses 1.0 kΩ and 3.1 kΩ for 5 V. Keep R1 between 240 Ω and 1.5 kΩ, as TI recommends."
+  },
+  {
+   "q": "Which diode should I use with the LM2596?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "A Schottky diode rated for at least 1.3 times the load current and 1.25 times the maximum input voltage. For a 3 A load that means about 4 A or more, such as the 5 A 1N5823 (20 V) or 1N5825 (40 V) used in TI's examples; onsemi's application circuit shows a 1N5822. Do not use a slow rectifier like the 1N5400."
+  },
+  {
+   "q": "What is the minimum input voltage?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Both makers list 4.5 V to 40 V as the operating supply range. TI specifies the fixed versions from 4.75 V (3.3 V output), 7 V (5 V output) and 15 V (12 V output) for the full 0.2 A to 3 A load. The switch alone drops about 1.16 V (TI) to 1.5 V (onsemi) at 3 A, before the inductor and wiring losses."
+  },
+  {
+   "q": "How do I switch the LM2596 off?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Pull the ON/OFF pin (pin 5) high: above 2.0 V for TI's part or 2.4 V for onsemi's across temperature. Supply current then falls to about 80 µA. Ground the pin or leave it open to keep the regulator running."
+  },
+  {
+   "q": "Are the TI and onsemi LM2596 interchangeable?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "The adjustable versions share the pinout, the 1.23 V reference and the 150 kHz frequency, so they usually drop into the same board. onsemi makes only the adjustable version, its switch saturation voltage is higher (1.5 V against 1.16 V typical at 3 A), and its maximum duty cycle is 95 % rather than 100 %, which matters when the input is close to the output."
+  }
+ ]
+}

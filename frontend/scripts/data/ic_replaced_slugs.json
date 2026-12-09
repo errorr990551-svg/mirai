@@ -12,6 +12,9 @@
  "integrated-circuit/uln2003d",
  "integrated-circuit/uln2003ld16t",
  "mosfet-transistor/l7824cv",
+ "transistor/lm2596r5",
+ "transistor/lm2596r5v2",
  "voltage-regulator/78xx",
+ "voltage-regulator/lm2596",
  "voltage-regulator/lm317"
 ]
