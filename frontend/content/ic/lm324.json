@@ -1,0 +1,593 @@
+{
+ "id": "lm324",
+ "status": "published",
+ "url": "/product/integrated-circuit/lm324",
+ "category": "integrated-circuit",
+ "subcategory": "Quad operational amplifier",
+ "name": "LM324 / LM2902",
+ "h1": "LM324 and LM2902 Quad Op-Amp: Versions, Specs and Order Codes",
+ "metaTitle": "LM324 / LM2902 Quad Op-Amp: Versions & Order Codes | Mirai",
+ "metaDescription": "LM324, LM324A, LM324B and LM2902 from TI, onsemi and ST compared from their datasheets: supply, offset, ESD, temperature grades, pinout and order codes.",
+ "keywords": [
+  "LM324",
+  "LM324 pinout",
+  "LM324 op amp",
+  "LM2902",
+  "LM324N",
+  "LM324DR",
+  "LM324A",
+  "LM324B",
+  "LM324 datasheet",
+  "LM324 price India"
+ ],
+ "summary": "The LM324 is a quad op amp for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V to 30 V or more depending on the maker and version. The LM2902, LM224 and LM124 share its 14-pin pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/integrated-circuit/lm2902dt"
+ ],
+ "partRegex": "^(LM[123]24|LM2902|NCV2902)(?![0-9]|LV)",
+ "related": [
+  "lm358",
+  "lm339",
+  "tl431"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "LMx24, LMx24x, LMx24xx, LM2902, LM2902x, LM2902xx, LM2902xxx Quadruple Operational Amplifiers",
+   "docNumber": "SLOS066AE",
+   "revision": "revised September 2025",
+   "url": "https://www.ti.com/lit/ds/symlink/lm324.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "Single Supply Quad Operational Amplifiers LM324, LM324A, LM324E, LM224, LM2902, LM2902E, LM2902V, NCV2902",
+   "docNumber": "LM324/D",
+   "revision": "Rev. 31, October 2021",
+   "url": "https://www.onsemi.com/pdf/datasheet/lm324-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "LM124, LM224x, LM324x Low-power quad operational amplifiers",
+   "docNumber": "DS0985",
+   "revision": "Rev 8, September 2019",
+   "url": "https://www.st.com/resource/en/datasheet/lm324.pdf"
+  },
+  {
+   "id": "st2902",
+   "maker": "STMicroelectronics",
+   "title": "LM2902 Low-power quad operational amplifiers",
+   "docNumber": "DS0506",
+   "revision": "Rev 10, January 2023",
+   "url": "https://www.st.com/resource/en/datasheet/lm2902.pdf"
+  },
+  {
+   "id": "onsemi358",
+   "maker": "onsemi",
+   "title": "Single Supply Dual Operational Amplifiers LM258, LM358, LM358A, LM358E, LM2904, LM2904A, LM2904E, LM2904V, NCV2904",
+   "docNumber": "LM358/D",
+   "revision": "Rev. 36, September 2024",
+   "url": "https://www.onsemi.com/pdf/datasheet/lm358-d.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Four independent, internally frequency-compensated op amps in one 14-pin package",
+   "sources": [
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply range (LM324)",
+   "value": "3 V to 30 V (TI, ST); 3 V to 32 V or ±16 V (onsemi); 3 V to 36 V for TI LM324B and LM324BA",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input offset voltage, max at 25 °C",
+   "value": "7 mV (LM324), 3 mV (LM324A) at all three makers; TI LM324B 3 mV, LM324BA 2 mV",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input bias current, max at 25 °C",
+   "value": "250 nA (TI, onsemi) or 100 nA (ST) for LM324; 100 nA for LM324A (TI, onsemi); 35 nA for TI LM324B",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Gain bandwidth",
+   "value": "1.2 MHz typical (TI, at ±15 V); 1.3 MHz typical (ST, at 30 V)",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Slew rate",
+   "value": "0.5 V/µs typical (TI); 0.4 V/µs typical (ST)",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply current, all four amplifiers",
+   "value": "0.7 mA typical, 1.2 mA max at 5 V; 3 mA max at 30 V (TI, onsemi, ST). TI LM324B: 240 µA typical per amplifier",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input common-mode range",
+   "value": "From ground to VCC − 1.5 V at 25 °C and VCC − 2 V over temperature (TI, ST); onsemi gives VCC − 1.7 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Operating temperature (LM324)",
+   "value": "0 to 70 °C at all three makers; −40 to 85 °C for TI LM324B and LM324BA",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "ESD rating (HBM)",
+   "value": "TI: 500 V (LM324, LM324A); onsemi: 200 V for LM324DG/DR2G, 2 kV for LM324E and its other parts; ST: 250 V (LM324), 800 V (LM324A), 700 V (LM324W)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "SOIC-14, PDIP-14, TSSOP-14, SOP-14 and SSOP-14 (TI), WQFN-16 (TI B versions), QFN16 3×3 (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the LM324 is",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "onsemi358"
+   ],
+   "paragraphs": [
+    "The LM324 holds four independent op amps designed to run from a single supply, with an input range that includes ground. onsemi notes that because the input range includes the negative supply, many circuits need no external biasing parts, that the output range also reaches the negative supply, and that each amplifier draws about one fifth of the quiescent current of an MC1741. ST adds that the supply current does not depend on the supply voltage. onsemi describes its dual LM358 as equivalent to one half of an LM324.",
+    "The LM224, LM124 and LM2902 share the pinout but carry different temperature and supply ratings. TI's LM324B and LM2902B are newer versions with a 36 V supply rating, 3 mV (B) or 2 mV (BA) maximum offset, lower bias current, an integrated RF and EMI filter and 240 µA typical current per amplifier; TI describes them as drop-in replacements for all versions of the LM224, LM324 and LM2902."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Versions compared (Texas Instruments family table)",
+   "sources": [
+    "ti"
+   ],
+   "intro": "Texas Instruments lists every version of the family side by side. Offset is the maximum at 25 °C; bias current is typical / maximum at 25 °C.",
+   "columns": [
+    "Device",
+    "Supply",
+    "Offset max",
+    "Bias current typ / max",
+    "ESD (HBM)",
+    "Temperature"
+   ],
+   "rows": [
+    [
+     "LM324B / LM324BA",
+     "3 V to 36 V",
+     "±3 mV / ±2 mV",
+     "10 / 35 nA",
+     "2000 V",
+     "−40 to 85 °C"
+    ],
+    [
+     "LM2902B / LM2902BA",
+     "3 V to 36 V",
+     "±3 mV / ±2 mV",
+     "10 / 35 nA",
+     "2000 V",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM324 / LM324A",
+     "3 V to 30 V",
+     "±7 mV / ±3 mV",
+     "20 / 250 nA; A: 15 / 100 nA",
+     "500 V",
+     "0 to 70 °C"
+    ],
+    [
+     "LM324K / LM324KA",
+     "3 V to 30 V",
+     "±7 mV / ±3 mV",
+     "20 / 250 nA; KA: 15 / 100 nA",
+     "2000 V",
+     "0 to 70 °C"
+    ],
+    [
+     "LM2902",
+     "3 V to 26 V",
+     "±7 mV",
+     "20 / 250 nA",
+     "500 V",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM2902K / LM2902KV / LM2902KAV",
+     "3 V to 26 V (K); 3 V to 30 V (KV, KAV)",
+     "±7 mV (K, KV) / ±2 mV (KAV)",
+     "20 / 250 nA",
+     "2000 V",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM224 / LM224A",
+     "3 V to 30 V",
+     "±5 mV / ±3 mV",
+     "20 / 150 nA; A: 15 / 80 nA",
+     "500 V",
+     "−25 to 85 °C"
+    ],
+    [
+     "LM224K / LM224KA",
+     "3 V to 30 V",
+     "±5 mV / ±3 mV",
+     "20 / 150 nA; KA: 15 / 80 nA",
+     "2000 V",
+     "−25 to 85 °C"
+    ],
+    [
+     "LM124 / LM124A",
+     "3 V to 30 V",
+     "±5 mV / ±2 mV",
+     "20 / 150 nA; A: 50 nA max",
+     "500 V",
+     "−55 to 125 °C"
+    ]
+   ],
+   "note": "The plain LM2902 is limited to 26 V at TI, lower than the LM324. The ESD table in the same TI revision lists ±1000 V HBM for the B and K versions, lower than the 2000 V in this comparison table and in the B-version feature list."
+  },
+  {
+   "type": "table",
+   "title": "Same part name, different maker: where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "st2902"
+   ],
+   "columns": [
+    "Parameter",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "LM324 supply range",
+     "3 V to 30 V (LM324B: 3 V to 36 V)",
+     "3 V to 32 V, or ±16 V",
+     "3 V to 30 V, or ±1.5 V to ±15 V"
+    ],
+    [
+     "LM324 offset, max at 25 °C",
+     "7 mV (LM324A: 3 mV)",
+     "7 mV (LM324A: 3 mV)",
+     "7 mV (LM324A: 3 mV)"
+    ],
+    [
+     "LM324 bias current, max at 25 °C",
+     "250 nA (LM324A: 100 nA)",
+     "250 nA (LM324A: 100 nA)",
+     "100 nA"
+    ],
+    [
+     "LM324 ESD (HBM)",
+     "500 V (LM324K, LM324B: 2000 V)",
+     "200 V for LM324DG/DR2G; 2000 V for LM324E and other parts",
+     "250 V (LM324A: 800 V; LM324W: 700 V)"
+    ],
+    [
+     "LM224 temperature",
+     "−25 to 85 °C",
+     "−25 to 85 °C",
+     "−40 to 105 °C"
+    ],
+    [
+     "LM2902 supply range",
+     "3 V to 26 V (LM2902KV, KAV: 30 V; LM2902B: 36 V)",
+     "3 V to 32 V",
+     "3 V to 30 V"
+    ],
+    [
+     "LM2902 temperature",
+     "−40 to 125 °C",
+     "−40 to 105 °C (LM2902V, NCV2902: −40 to 125 °C)",
+     "−40 to 125 °C"
+    ],
+    [
+     "Automotive versions",
+     "LM2902-Q1, LM2902B-Q1, LM2902BA-Q1",
+     "NCV2902 (AEC-Q100 qualified, PPAP capable)",
+     "LM2902YDT, LM2902YPT (AEC-Q100)"
+    ]
+   ],
+   "note": "The traps are the LM224 temperature range (ST's is wider), the LM2902 supply limit (26 V at TI for the plain part) and ESD robustness, which ranges from 200 V to 2 kV HBM depending on maker and version. ST's order-code table lists 5 mV maximum offset for LM324DT, while its electrical table gives 7 mV."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections (14-pin packages)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "Same in the SOIC-14, PDIP-14, TSSOP-14, SOP-14 and SSOP-14 packages of all three makers. The 16-pin WQFN and QFN versions use a different pin order.",
+   "columns": [
+    "Pin",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "Output 1"
+    ],
+    [
+     "2",
+     "Inverting input 1"
+    ],
+    [
+     "3",
+     "Non-inverting input 1"
+    ],
+    [
+     "4",
+     "VCC (positive supply)"
+    ],
+    [
+     "5",
+     "Non-inverting input 2"
+    ],
+    [
+     "6",
+     "Inverting input 2"
+    ],
+    [
+     "7",
+     "Output 2"
+    ],
+    [
+     "8",
+     "Output 3"
+    ],
+    [
+     "9",
+     "Inverting input 3"
+    ],
+    [
+     "10",
+     "Non-inverting input 3"
+    ],
+    [
+     "11",
+     "GND or negative supply"
+    ],
+    [
+     "12",
+     "Non-inverting input 4"
+    ],
+    [
+     "13",
+     "Inverting input 4"
+    ],
+    [
+     "14",
+     "Output 4"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "st2902"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "LM324N",
+     "Texas Instruments",
+     "LM324, PDIP-14 (N), 25 per tube, 0 to 70 °C"
+    ],
+    [
+     "LM324DR",
+     "Texas Instruments",
+     "LM324, SOIC-14 (D), 2500 per tape and reel"
+    ],
+    [
+     "LM324PWR",
+     "Texas Instruments",
+     "LM324, TSSOP-14 (PW), 2000 per tape and reel"
+    ],
+    [
+     "LM324ADR",
+     "Texas Instruments",
+     "LM324A, SOIC-14, 2500 per tape and reel"
+    ],
+    [
+     "LM324KDR / LM324KN",
+     "Texas Instruments",
+     "LM324K in SOIC-14 (2500 per reel) or PDIP-14 (25 per tube)"
+    ],
+    [
+     "LM324BIDR",
+     "Texas Instruments",
+     "LM324B, SOIC-14, 3000 per tape and reel, −40 to 85 °C"
+    ],
+    [
+     "LM2902DR",
+     "Texas Instruments",
+     "LM2902, SOIC-14, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM2902KAVQDR",
+     "Texas Instruments",
+     "LM2902KAV, SOIC-14, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM324DR2G",
+     "onsemi",
+     "LM324, SOIC-14, 2500 per tape and reel, Pb-free"
+    ],
+    [
+     "LM324EDR2G",
+     "onsemi",
+     "LM324E (2000 V HBM ESD), SOIC-14, 2500 per tape and reel"
+    ],
+    [
+     "LM324DTBR2G",
+     "onsemi",
+     "LM324, TSSOP-14, 2500 per tape and reel"
+    ],
+    [
+     "LM2902VDR2G / NCV2902DR2G",
+     "onsemi",
+     "LM2902V or automotive NCV2902, SOIC-14, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM324DT / LM324PT / LM324QT",
+     "STMicroelectronics",
+     "LM324 in SO14, TSSOP14 or QFN16 3×3"
+    ],
+    [
+     "LM324ADT / LM324WDT",
+     "STMicroelectronics",
+     "LM324A (800 V HBM) or LM324W (700 V HBM), SO14"
+    ],
+    [
+     "LM2902DT / LM2902PT",
+     "STMicroelectronics",
+     "LM2902, SO14 or TSSOP14, −40 to 125 °C"
+    ],
+    [
+     "LM2902YDT",
+     "STMicroelectronics",
+     "LM2902, SO14, automotive grade (AEC-Q100)"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "These points come from the feature, rating and application sections of the TI, onsemi and ST datasheets."
+   ],
+   "bullets": [
+    "The input common-mode range runs from ground to VCC − 1.5 V (VCC − 2 V over temperature). At least one input must stay inside it for the output to have the correct phase; if both inputs leave the range, the output phase is undefined (TI).",
+    "Inputs may go above VCC up to the maximum supply voltage without damage (TI). onsemi states that either or both inputs can go to +32 V without damage, whatever the supply voltage.",
+    "If an input goes below −0.3 V, limit the input current to 1 mA; the output phase is then undefined (TI). ST explains that the input transistor then acts as a diode clamp and the outputs can be pulled to VCC or ground while the input is negative; this is not destructive, and normal operation returns above −0.3 V.",
+    "One output may be shorted to ground indefinitely at 25 °C or below with VCC at 15 V or less (TI). Shorts from an output to VCC can overheat the device; ST adds that the output current is limited to about 40 mA and that simultaneous shorts on all four amplifiers can be destructive.",
+    "The output swings close to ground: 5 mV typical, 20 mV maximum with a 10 kΩ load at 5 V. The high level stops short of VCC: at least 3.3 V (3.5 V typical) from 5 V with a 2 kΩ load (onsemi).",
+    "Absolute maximum supply is 32 V for the LM324, LM224 and LM124, 26 V for the plain LM2902 and 40 V for the B versions. Place 0.1 µF bypass capacitors close to the supply pins (TI)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between LM324 and LM2902?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st2902"
+   ],
+   "a": "They share the pinout but not the ratings. TI rates the LM324 for 0 to 70 °C and 3 V to 30 V, and the LM2902 for −40 to 125 °C and 3 V to 26 V (30 V for the LM2902KV and LM2902KAV). onsemi rates its LM2902 for −40 to 105 °C and the LM2902V and NCV2902 for −40 to 125 °C. ST rates its LM2902 for −40 to 125 °C and 3 V to 30 V."
+  },
+  {
+   "q": "What do LM324A, LM324K, LM324B and LM324E mean?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "The A version has a tighter offset limit: 3 mV maximum at 25 °C instead of 7 mV, at TI, onsemi and ST. TI's K versions keep the LM324 limits with higher ESD robustness, and its LM324B and LM324BA are the newer versions rated 3 V to 36 V and −40 to 85 °C, with 3 mV (B) or 2 mV (BA) maximum offset. onsemi's LM324E is its 2000 V HBM ESD version, and ST's LM324W is rated 700 V HBM."
+  },
+  {
+   "q": "Is the LM358 half of an LM324?",
+   "sources": [
+    "onsemi358",
+    "ti"
+   ],
+   "a": "The makers present them as the same op-amp design in different counts: onsemi describes its LM358 series as equivalent to one half of an LM324, and TI points LM324B users to the LM358B and LM2904B for dual versions. The packages and pinouts differ (8 pins against 14), so one cannot replace the other on the same footprint."
+  },
+  {
+   "q": "Can the LM324 run from a single 5 V supply?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes. All three makers design it for single-supply operation from 3 V. On 5 V, keep the inputs between 0 V and 3.5 V (VCC − 1.5 V at 25 °C; 3 V over the full temperature range). The output reaches about 5 mV of ground with a 10 kΩ load and at least 3.3 V with a 2 kΩ load (onsemi)."
+  },
+  {
+   "q": "Are LM324 parts from TI, onsemi and ST pin-compatible?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes, in the 14-pin packages: the outputs are on pins 1, 7, 8 and 14, VCC on pin 4 and ground on pin 11. The electrical limits differ, so compare bias current, ESD rating and temperature range before you substitute; the 16-pin QFN versions have a different pin order."
+  },
+  {
+   "q": "Which LM324-family parts are qualified for automotive use?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st2902"
+   ],
+   "a": "TI lists LM2902-Q1, LM2902B-Q1 and LM2902BA-Q1. onsemi's NCV2902 is AEC-Q100 qualified and PPAP capable. ST's LM2902YDT and LM2902YPT are automotive-grade parts qualified to AEC-Q100."
+  }
+ ]
+}

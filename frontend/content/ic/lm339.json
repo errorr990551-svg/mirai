@@ -1,0 +1,552 @@
+{
+ "id": "lm339",
+ "status": "published",
+ "url": "/product/integrated-circuit/lm339",
+ "category": "integrated-circuit",
+ "subcategory": "Quad voltage comparator",
+ "name": "LM339 / LM2901",
+ "h1": "LM339 and LM2901 Quad Comparator: Versions, Specs and Order Codes",
+ "metaTitle": "LM339 / LM2901 Quad Comparator: Specs & Order Codes | Mirai",
+ "metaDescription": "LM339, LM339A, LM339B and LM2901 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+ "keywords": [
+  "LM339",
+  "LM339 pinout",
+  "LM339 comparator",
+  "LM2901",
+  "LM339N",
+  "LM339DR",
+  "LM339A",
+  "LM339B",
+  "LM339 datasheet",
+  "LM339 price India"
+ ],
+ "summary": "The LM339 holds four voltage comparators with open-collector outputs that run from a single supply, with an input range that includes ground. The LM2901, LM239 and LM139 share its 14-pin pinout with different temperature ratings, and TI's LM339B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/integrated-circuit/lm339ld14t"
+ ],
+ "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302)(?![0-9]|LV)",
+ "related": [
+  "lm393",
+  "lm324",
+  "lm358"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "LM339B, LM2901B, LM339, LM239, LM139, LM2901 Quad Differential Comparators",
+   "docNumber": "SLCS006Z",
+   "revision": "revised May 2025",
+   "url": "https://www.ti.com/lit/ds/symlink/lm339.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "Single Supply Quad Comparators LM339, LM339E, LM239, LM2901, LM2901E, LM2901V, NCV2901, MC3302",
+   "docNumber": "LM339/D",
+   "revision": "Rev. 29, September 2025",
+   "url": "https://www.onsemi.com/pdf/datasheet/lm339-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "LM139, LM239, LM339 Low-power quad voltage comparators",
+   "docNumber": "DocID2159",
+   "revision": "Rev 4, August 2014",
+   "url": "https://www.st.com/resource/en/datasheet/lm339.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Four independent voltage comparators with open-collector outputs in one 14-pin package",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply range (LM339)",
+   "value": "2 V to 30 V recommended, 36 V absolute maximum (TI); 3 V to 36 V or ±1.5 V to ±18 V (onsemi); 2 V to 32 V recommended, 36 V absolute maximum (ST); 2 V to 36 V for TI LM339B",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input offset voltage, max at 25 °C",
+   "value": "5 mV (LM339) and 3 mV (LM339A) at TI; 5 mV at onsemi; 5 mV (LM339) and 2 mV (LM339A) at ST; TI LM339B 3.5 mV",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input bias current",
+   "value": "25 nA typical, 250 nA max at 25 °C (TI, onsemi, ST); ST LM339A 100 nA max; TI LM339B 3.5 nA typical, 25 nA max",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Response time",
+   "value": "1.3 µs typical for a 100 mV step with 5 mV overdrive; 300 ns with a TTL-level input (TI, onsemi, ST). TI LM339B: 1 µs and 300 ns",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Output",
+   "value": "Open collector: 6 mA minimum, 16 mA typical sink at 1.5 V; 400 mV maximum low level at 4 mA",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply current, all four comparators",
+   "value": "0.8 mA typical (TI, onsemi) or 1.1 mA (ST), 2 mA max at 5 V; 2.5 mA max at 30 V (onsemi, ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input common-mode range",
+   "value": "From ground to VCC − 1.5 V at 25 °C, VCC − 2 V over temperature",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Operating temperature (LM339)",
+   "value": "0 to 70 °C at all three makers; −40 to 85 °C for TI LM339B",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "ESD rating (HBM)",
+   "value": "TI: 2 kV; onsemi: 250 V for LM339DG/DR2G, 1.5 kV for LM339E and its other parts; ST: 500 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "SOIC-14, PDIP-14, TSSOP-14, SOP-14, SSOP-14 (TI), WQFN-16 (TI LM339B), QFN16 3×3 (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the LM339 is",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "The LM339 holds four independent voltage comparators designed to run from a single supply over a wide voltage range, with an input range that includes ground. Each output is an open-collector transistor, so it needs a pull-up resistor; TI points out that this lets the output switch to a logic level independent of VCC and lets several outputs be tied together for an AND function. Supply current does not depend on the supply voltage. onsemi lists level detection, low-level sensing and memory applications in consumer, automotive and industrial equipment.",
+    "The LM239, LM139 and LM2901 share the datasheet and pinout but carry different temperature ratings. TI's LM339B and LM2901B are newer versions with a 38 V absolute maximum rating, lower offset and bias current, 200 µA typical current per comparator, 1 µs response time and 2 kV ESD protection; TI describes them as drop-in replacements for the LM239, LM339 and LM2901, including the A and V grades."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Versions compared (Texas Instruments family table)",
+   "sources": [
+    "ti"
+   ],
+   "intro": "Texas Instruments compares its versions side by side. Offset is the maximum over the full temperature range; bias current is typical / maximum.",
+   "columns": [
+    "Device",
+    "Supply",
+    "Offset max (over temperature)",
+    "Bias current typ / max",
+    "Response time typ",
+    "Temperature"
+   ],
+   "rows": [
+    [
+     "LM339B",
+     "2 V to 36 V",
+     "±5.5 mV",
+     "3.5 / 25 nA",
+     "1 µs",
+     "−40 to 85 °C"
+    ],
+    [
+     "LM2901B",
+     "2 V to 36 V",
+     "±5.5 mV",
+     "3.5 / 25 nA",
+     "1 µs",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM339 / LM339A",
+     "2 V to 30 V",
+     "±9 mV / ±4 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "0 to 70 °C"
+    ],
+    [
+     "LM2901 / LM2901A",
+     "2 V to 30 V",
+     "±15 mV / ±4 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM2901V / LM2901AV",
+     "2 V to 32 V",
+     "±15 mV / ±4 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM239 / LM239A",
+     "2 V to 30 V",
+     "±9 mV / ±4 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "−25 to 85 °C"
+    ],
+    [
+     "LM139 / LM139A",
+     "2 V to 30 V",
+     "±9 mV / ±4 mV",
+     "25 / 100 nA",
+     "1.3 µs",
+     "−55 to 125 °C"
+    ]
+   ],
+   "note": "TI rates all of these at 2000 V HBM ESD. Total supply current is 0.8 mA to 1 mA for the B versions and 1 mA to 2.5 mA for the others, between 5 V and the maximum supply."
+  },
+  {
+   "type": "table",
+   "title": "Same part name, different maker: where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Parameter",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "LM339 supply range",
+     "2 V to 30 V (LM339B: 2 V to 36 V)",
+     "3 V to 36 V, or ±1.5 V to ±18 V",
+     "2 V to 32 V, or ±1 V to ±16 V"
+    ],
+    [
+     "LM339 offset, max at 25 °C",
+     "5 mV (LM339A: 3 mV)",
+     "5 mV",
+     "5 mV (LM339A: 2 mV)"
+    ],
+    [
+     "LM339 output low level at 4 mA",
+     "150 mV typical, 400 mV max",
+     "130 mV typical, 400 mV max",
+     "250 mV typical, 400 mV max"
+    ],
+    [
+     "LM339 ESD (HBM)",
+     "2000 V",
+     "250 V for LM339DG/DR2G; 1500 V for LM339E and other parts",
+     "500 V"
+    ],
+    [
+     "LM239 temperature",
+     "−25 to 85 °C",
+     "−25 to 85 °C",
+     "−40 to 105 °C"
+    ],
+    [
+     "LM2901 temperature",
+     "−40 to 125 °C",
+     "−40 to 105 °C (LM2901V, NCV2901: −40 to 125 °C)",
+     "Not in this datasheet"
+    ],
+    [
+     "Automotive versions",
+     "LM239A-Q1, LM2901-Q1, LM2901AV-Q1, LM2901V-Q1, LM2901B-Q1",
+     "NCV2901 (AEC-Q100 qualified, PPAP capable)",
+     "Not listed"
+    ],
+    [
+     "Other versions",
+     "LM139-SP (space), LM239A-EP",
+     "MC3302: −40 to 85 °C, 30 V maximum, 20 mV maximum offset",
+     "LM139A and LM239A with 2 mV maximum offset"
+    ]
+   ],
+   "note": "The traps are the LM239 temperature range (ST's is wider) and ESD robustness, which ranges from 250 V to 2 kV HBM depending on maker and order code."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections (14-pin packages)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "Same in the SOIC-14, PDIP-14, TSSOP-14, SOP-14 and SSOP-14 packages of all three makers. TI notes that some makers swap the names of comparators 1 and 2; the pins are electrically identical.",
+   "columns": [
+    "Pin",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "Output of comparator 2"
+    ],
+    [
+     "2",
+     "Output of comparator 1"
+    ],
+    [
+     "3",
+     "VCC (positive supply)"
+    ],
+    [
+     "4",
+     "Inverting input, comparator 1"
+    ],
+    [
+     "5",
+     "Non-inverting input, comparator 1"
+    ],
+    [
+     "6",
+     "Inverting input, comparator 2"
+    ],
+    [
+     "7",
+     "Non-inverting input, comparator 2"
+    ],
+    [
+     "8",
+     "Inverting input, comparator 3"
+    ],
+    [
+     "9",
+     "Non-inverting input, comparator 3"
+    ],
+    [
+     "10",
+     "Inverting input, comparator 4"
+    ],
+    [
+     "11",
+     "Non-inverting input, comparator 4"
+    ],
+    [
+     "12",
+     "GND or negative supply"
+    ],
+    [
+     "13",
+     "Output of comparator 4"
+    ],
+    [
+     "14",
+     "Output of comparator 3"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "LM339N",
+     "Texas Instruments",
+     "LM339, PDIP-14 (N), 25 per tube, 0 to 70 °C"
+    ],
+    [
+     "LM339DR",
+     "Texas Instruments",
+     "LM339, SOIC-14 (D), 2500 per tape and reel"
+    ],
+    [
+     "LM339PWR",
+     "Texas Instruments",
+     "LM339, TSSOP-14 (PW), 2000 per tape and reel"
+    ],
+    [
+     "LM339ADR",
+     "Texas Instruments",
+     "LM339A, SOIC-14, 2500 per tape and reel"
+    ],
+    [
+     "LM339BIDR",
+     "Texas Instruments",
+     "LM339B, SOIC-14, 3000 per tape and reel, −40 to 85 °C"
+    ],
+    [
+     "LM2901DR",
+     "Texas Instruments",
+     "LM2901, SOIC-14, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM2901AVQDR",
+     "Texas Instruments",
+     "LM2901AV, SOIC-14, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM339DR2G",
+     "onsemi",
+     "LM339, SOIC-14, 2500 per tape and reel, Pb-free"
+    ],
+    [
+     "LM339EDR2G",
+     "onsemi",
+     "LM339E (1500 V HBM ESD), SOIC-14, 2500 per tape and reel"
+    ],
+    [
+     "LM339DTBR2G",
+     "onsemi",
+     "LM339, TSSOP-14, 2500 per tape and reel"
+    ],
+    [
+     "LM2901VDR2G / NCV2901DR2G",
+     "onsemi",
+     "LM2901V or automotive NCV2901, SOIC-14, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "MC3302DR2G",
+     "onsemi",
+     "MC3302, SOIC-14, 2500 per tape and reel, −40 to 85 °C"
+    ],
+    [
+     "LM339DT / LM339PT / LM339QT",
+     "STMicroelectronics",
+     "LM339 in SO14, TSSOP14 or QFN16 3×3, tape and reel"
+    ],
+    [
+     "LM339ADT / LM339APT",
+     "STMicroelectronics",
+     "LM339A (2 mV maximum offset), SO14 or TSSOP14"
+    ],
+    [
+     "LM239DT",
+     "STMicroelectronics",
+     "LM239, SO14, −40 to 105 °C"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "These points come from the rating, characteristics and application sections of the TI, onsemi and ST datasheets."
+   ],
+   "bullets": [
+    "Each output needs a pull-up resistor. The output rise time is roughly the pull-up resistance times the load capacitance, and the low-level output voltage rises with the current the output sinks (TI).",
+    "Only one input needs to stay inside the common-mode range: the other may go above VCC, and the comparator still gives the correct output state. Either or both inputs can go to 30 V without damage (TI); onsemi's maximum input rating is 36 V.",
+    "Do not let either input go more than 0.3 V below ground. TI warns that the input current then flows through a parasitic diode, can raise the supply current and can make the output incorrect; normal operation resumes when the input returns.",
+    "Short circuits from an output to ground are allowed, but shorts to VCC can overheat and destroy the device. The output current can reach about 20 mA whatever the supply voltage (onsemi, ST).",
+    "Response time depends on the input overdrive: 1.3 µs typical with 5 mV overdrive, 300 ns for a TTL-level step (TI, onsemi, ST).",
+    "For comparators used without hysteresis, keep the supply clean with a bypass capacitor, and keep output traces away from inverting-input traces to avoid oscillation; if there is no negative supply, do not put a capacitor between the GND pin and system ground (TI)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between LM339 and LM2901?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "They share the pinout and most limits but not the temperature rating. TI rates the LM339 for 0 to 70 °C and the LM2901 for −40 to 125 °C, with a higher offset limit over temperature (±15 mV against ±9 mV). onsemi rates its LM2901 for −40 to 105 °C and the LM2901V and NCV2901 for −40 to 125 °C."
+  },
+  {
+   "q": "Does the LM339 need a pull-up resistor?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes. Each output is an open-collector transistor that can only pull low, so connect a pull-up resistor to the logic supply you want; the makers' test circuits use 5.1 kΩ to 5 V. The pull-up can go to a supply other than VCC, which lets the LM339 drive TTL, CMOS or MOS logic, and several outputs can share one pull-up as a wired-AND."
+  },
+  {
+   "q": "What do LM339A and LM339B mean?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "The A version has a tighter offset limit: 3 mV maximum at 25 °C at TI and 2 mV at ST, against 5 mV for the plain LM339. TI's LM339B is a newer version rated 2 V to 36 V and −40 to 85 °C, with 3.5 mV maximum offset, 25 nA maximum bias current, 1 µs response time and 2 kV ESD protection."
+  },
+  {
+   "q": "Can the LM339 run from a single 5 V supply?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes. It works from 2 V (3 V at onsemi). On 5 V the input range is 0 V to 3.5 V at 25 °C (VCC − 1.5 V) and 0 V to 3 V over temperature, and the four comparators draw about 0.8 mA to 1.1 mA in total, 2 mA maximum."
+  },
+  {
+   "q": "Are LM339 parts from TI, onsemi and ST pin-compatible?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes, in the 14-pin packages: VCC is on pin 3, ground on pin 12, and the outputs on pins 1, 2, 13 and 14. Some datasheets swap the names of comparators 1 and 2, but the pins are the same. Check ESD rating and temperature range before you substitute."
+  },
+  {
+   "q": "Is the LM339 the same as two LM393s?",
+   "sources": [
+    "ti"
+   ],
+   "a": "It is the same comparator design in a quad package: TI points LM339B users to the LM393B and LM2903B for dual versions and to the TL331B for a single one. The LM393 comes in 8-pin packages with a different pinout, so the parts are not interchangeable on a board."
+  }
+ ]
+}

@@ -20,6 +20,44 @@ export const icFamilies = [
   "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])"
  },
  {
+  "id": "lm324",
+  "url": "/product/integrated-circuit/lm324",
+  "name": "LM324 / LM2902",
+  "h1": "LM324 and LM2902 Quad Op-Amp: Versions, Specs and Order Codes",
+  "summary": "The LM324 is a quad op amp for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V to 30 V or more depending on the maker and version. The LM2902, LM224 and LM124 share its 14-pin pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Quad operational amplifier",
+  "makers": [
+   "Texas Instruments",
+   "onsemi",
+   "STMicroelectronics"
+  ],
+  "metaTitle": "LM324 / LM2902 Quad Op-Amp: Versions & Order Codes | Mirai",
+  "metaDescription": "LM324, LM324A, LM324B and LM2902 from TI, onsemi and ST compared from their datasheets: supply, offset, ESD, temperature grades, pinout and order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(LM[123]24|LM2902|NCV2902)(?![0-9]|LV)"
+ },
+ {
+  "id": "lm339",
+  "url": "/product/integrated-circuit/lm339",
+  "name": "LM339 / LM2901",
+  "h1": "LM339 and LM2901 Quad Comparator: Versions, Specs and Order Codes",
+  "summary": "The LM339 holds four voltage comparators with open-collector outputs that run from a single supply, with an input range that includes ground. The LM2901, LM239 and LM139 share its 14-pin pinout with different temperature ratings, and TI's LM339B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Quad voltage comparator",
+  "makers": [
+   "Texas Instruments",
+   "onsemi",
+   "STMicroelectronics"
+  ],
+  "metaTitle": "LM339 / LM2901 Quad Comparator: Specs & Order Codes | Mirai",
+  "metaDescription": "LM339, LM339A, LM339B and LM2901 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302)(?![0-9]|LV)"
+ },
+ {
   "id": "lm358",
   "url": "/product/integrated-circuit/lm358",
   "name": "LM358 / LM2904",
@@ -37,6 +75,25 @@ export const icFamilies = [
   "metaDescription": "LM358, LM358A, LM358B and LM2904 from TI, onsemi and ST compared using their datasheets: supply range, offset, temperature grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(LM[123]58|LM2904|NCV2904)(?![0-9]|LV)"
+ },
+ {
+  "id": "lm393",
+  "url": "/product/integrated-circuit/lm393",
+  "name": "LM393 / LM2903",
+  "h1": "LM393 and LM2903 Dual Comparator: Versions, Specs and Order Codes",
+  "summary": "The LM393 holds two voltage comparators with open-collector outputs in an 8-pin package. It runs from a single supply of 2 V to 36 V or so, with an input range that includes ground. The LM2903, LM293 and LM193 share its pinout with different temperature ratings, and TI's LM393B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Dual voltage comparator",
+  "makers": [
+   "Texas Instruments",
+   "onsemi",
+   "STMicroelectronics"
+  ],
+  "metaTitle": "LM393 / LM2903 Dual Comparator: Specs & Order Codes | Mirai",
+  "metaDescription": "LM393, LM393A, LM393B and LM2903 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)"
  },
  {
   "id": "ne555",
@@ -97,6 +154,8 @@ export const icFamilies = [
 
 export const icRedirects = {
  "/product/mosfet-transistor/l7824cv": "/product/voltage-regulator/78xx",
+ "/product/integrated-circuit/lm2902dt": "/product/integrated-circuit/lm324",
+ "/product/integrated-circuit/lm339ld14t": "/product/integrated-circuit/lm339",
  "/product/integrated-circuit/lm358ld08t": "/product/integrated-circuit/lm358",
  "/product/integrated-circuit/uln2003ld16t": "/product/integrated-circuit/uln2003",
  "/product/integrated-circuit/uln2003d": "/product/integrated-circuit/uln2003"

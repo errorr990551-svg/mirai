@@ -1,0 +1,524 @@
+{
+ "id": "lm393",
+ "status": "published",
+ "url": "/product/integrated-circuit/lm393",
+ "category": "integrated-circuit",
+ "subcategory": "Dual voltage comparator",
+ "name": "LM393 / LM2903",
+ "h1": "LM393 and LM2903 Dual Comparator: Versions, Specs and Order Codes",
+ "metaTitle": "LM393 / LM2903 Dual Comparator: Specs & Order Codes | Mirai",
+ "metaDescription": "LM393, LM393A, LM393B and LM2903 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+ "keywords": [
+  "LM393",
+  "LM393 pinout",
+  "LM393 comparator",
+  "LM2903",
+  "LM393P",
+  "LM393DR",
+  "LM393N",
+  "LM393B",
+  "LM393 datasheet",
+  "LM393 price India"
+ ],
+ "summary": "The LM393 holds two voltage comparators with open-collector outputs in an 8-pin package. It runs from a single supply of 2 V to 36 V or so, with an input range that includes ground. The LM2903, LM293 and LM193 share its pinout with different temperature ratings, and TI's LM393B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)",
+ "related": [
+  "lm339",
+  "lm358",
+  "ne555"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "LM393B, LM2903B, LM193, LM293, LM393 and LM2903 Dual Comparators",
+   "docNumber": "SLCS005AH",
+   "revision": "revised April 2025",
+   "url": "https://www.ti.com/lit/ds/symlink/lm393.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "Low Offset Voltage Dual Comparators LM393, LM393E, LM293, LM2903, LM2903E, LM2903V, NCV2903",
+   "docNumber": "LM393/D",
+   "revision": "Rev. 35, November 2026",
+   "url": "https://www.onsemi.com/pdf/datasheet/lm393-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "LM193, LM293, LM393, LM393W Low-power dual voltage comparators",
+   "docNumber": "DS0443",
+   "revision": "Rev 17, September 2022",
+   "url": "https://www.st.com/resource/en/datasheet/lm393.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Two independent voltage comparators with open-collector outputs in one 8-pin package",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply range (LM393)",
+   "value": "2 V to 30 V recommended, 36 V absolute maximum (TI); 2 V to 36 V or ±1 V to ±18 V (onsemi, ST); 2 V to 36 V for TI LM393B",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input offset voltage, max at 25 °C",
+   "value": "5 mV (LM393) and 2 mV (LM393A) at TI and ST; 5 mV at onsemi",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input bias current, max at 25 °C",
+   "value": "250 nA (TI, onsemi, ST); 100 nA for ST LM393A; 25 nA for TI LM393B",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Response time",
+   "value": "1.3 µs typical for a 100 mV step with 5 mV overdrive; 300 ns with a TTL-level input (TI, onsemi, ST). TI LM393B: 1 µs",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Output",
+   "value": "Open collector: 6 mA minimum sink at 1.5 V; 400 mV maximum low level at 4 mA",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply current, both comparators",
+   "value": "0.4 mA to 0.45 mA typical, 1 mA max at 5 V; 2.5 mA max at 30 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input common-mode range",
+   "value": "From ground to VCC − 1.5 V at 25 °C, VCC − 2 V over temperature",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Operating temperature (LM393)",
+   "value": "0 to 70 °C at all three makers; −40 to 85 °C for TI LM393B",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "ESD rating (HBM)",
+   "value": "TI: 2 kV; onsemi: 2 kV; ST: class H1B (500 V to 1 kV) for LM393, 2 kV for LM393W",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "SOIC-8, PDIP-8, VSSOP-8 / Micro8 / MiniSO8, TSSOP-8, SO-8 (TI PS), SOT-23-8 and WSON-8 2×2 (TI LM393B), DFN8 2×2 (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the LM393 is",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "The LM393 holds two independent voltage comparators designed to run from a single supply over a wide voltage range, with an input range that reaches ground. Each output is an open-collector transistor that needs a pull-up resistor, which lets the output drive TTL, MOS or CMOS logic from a different supply. The supply current does not depend on the supply voltage. onsemi describes the series as precision comparators for consumer, automotive and industrial electronics, with offset specifications as low as 2 mV.",
+    "The LM293, LM193 and LM2903 share the datasheet and pinout but carry different temperature ratings. TI's LM393B and LM2903B are newer versions with a 38 V absolute maximum rating, lower offset and bias current, 200 µA typical current per comparator, 1 µs response time, 2 kV ESD protection and a 2 mm × 2 mm WSON package option; TI describes them as drop-in replacements for the LM293, LM393 and LM2903, including the A and V grades."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Versions compared (Texas Instruments family table)",
+   "sources": [
+    "ti"
+   ],
+   "intro": "Texas Instruments compares its versions side by side. Offset is the maximum over the full temperature range; bias current is typical / maximum.",
+   "columns": [
+    "Device",
+    "Supply",
+    "Offset max (over temperature)",
+    "Bias current typ / max",
+    "Response time typ",
+    "Temperature"
+   ],
+   "rows": [
+    [
+     "LM393B",
+     "2 V to 36 V",
+     "±4 mV",
+     "3.5 / 25 nA",
+     "1 µs",
+     "−40 to 85 °C"
+    ],
+    [
+     "LM2903B",
+     "2 V to 36 V",
+     "±4 mV",
+     "3.5 / 25 nA",
+     "1 µs",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM393 / LM393A",
+     "2 V to 30 V",
+     "±9 mV / ±4 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "0 to 70 °C"
+    ],
+    [
+     "LM2903",
+     "2 V to 30 V",
+     "±15 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM2903V / LM2903AV",
+     "2 V to 32 V",
+     "±15 mV / ±4 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM293 / LM293A",
+     "2 V to 30 V",
+     "±9 mV / ±4 mV",
+     "25 / 250 nA",
+     "1.3 µs",
+     "−25 to 85 °C"
+    ],
+    [
+     "LM193",
+     "2 V to 30 V",
+     "±9 mV",
+     "25 / 100 nA",
+     "1.3 µs",
+     "−55 to 125 °C"
+    ]
+   ],
+   "note": "TI rates all of these at 2000 V HBM ESD. Total supply current is 0.6 mA to 0.8 mA for the B versions and 1 mA to 2.5 mA for the others, between 5 V and the maximum supply."
+  },
+  {
+   "type": "table",
+   "title": "Same part name, different maker: where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Parameter",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "LM393 supply range",
+     "2 V to 30 V (LM393B: 2 V to 36 V)",
+     "2 V to 36 V, or ±1 V to ±18 V",
+     "2 V to 36 V, or ±1 V to ±18 V"
+    ],
+    [
+     "LM393 offset, max at 25 °C",
+     "5 mV (LM393A: 2 mV)",
+     "5 mV",
+     "5 mV (LM393A: 2 mV)"
+    ],
+    [
+     "LM393 output low level at 4 mA",
+     "130 mV typical, 400 mV max",
+     "150 mV typical, 400 mV max",
+     "80 mV typical, 400 mV max"
+    ],
+    [
+     "LM393 ESD (HBM)",
+     "2000 V",
+     "2000 V",
+     "500 V to 1000 V (class H1B); LM393W: 2000 V"
+    ],
+    [
+     "LM293 temperature",
+     "−25 to 85 °C",
+     "−25 to 85 °C",
+     "−40 to 105 °C"
+    ],
+    [
+     "LM2903 temperature",
+     "−40 to 125 °C",
+     "−40 to 105 °C (LM2903V, NCV2903: −40 to 125 °C)",
+     "Not in this datasheet"
+    ],
+    [
+     "LM2903 response time",
+     "1.3 µs",
+     "1.5 µs",
+     "Not in this datasheet"
+    ],
+    [
+     "Automotive versions",
+     "LM2903-Q1, LM2903B-Q1",
+     "NCV2903 (AEC-Q100 qualified, PPAP capable)",
+     "Not listed for LM393 (ST removed its LM293 and LM393 automotive codes in 2010)"
+    ]
+   ],
+   "note": "The traps are the LM293 temperature range (ST's is wider) and ESD robustness, which ranges from class H1B (500 V to 1 kV) to 2 kV HBM depending on maker and version."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections (8-pin packages)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "Same in the SOIC-8, PDIP-8, VSSOP-8, TSSOP-8 and 2×2 mm DFN/WSON packages of all three makers. On TI's 2×2 mm WSON version, connect the exposed thermal pad directly to the GND pin.",
+   "columns": [
+    "Pin",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "Output A (OUT1)"
+    ],
+    [
+     "2",
+     "Inverting input A (IN1−)"
+    ],
+    [
+     "3",
+     "Non-inverting input A (IN1+)"
+    ],
+    [
+     "4",
+     "GND or negative supply"
+    ],
+    [
+     "5",
+     "Non-inverting input B (IN2+)"
+    ],
+    [
+     "6",
+     "Inverting input B (IN2−)"
+    ],
+    [
+     "7",
+     "Output B (OUT2)"
+    ],
+    [
+     "8",
+     "VCC (positive supply)"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "LM393P",
+     "Texas Instruments",
+     "LM393, PDIP-8 (P), 50 per tube, 0 to 70 °C"
+    ],
+    [
+     "LM393DR",
+     "Texas Instruments",
+     "LM393, SOIC-8 (D), 2500 per tape and reel"
+    ],
+    [
+     "LM393DGKR",
+     "Texas Instruments",
+     "LM393, VSSOP-8 (DGK), 2500 per tape and reel"
+    ],
+    [
+     "LM393ADR",
+     "Texas Instruments",
+     "LM393A, SOIC-8, 2500 per tape and reel"
+    ],
+    [
+     "LM393BIDR",
+     "Texas Instruments",
+     "LM393B, SOIC-8, 2500 per tape and reel, −40 to 85 °C"
+    ],
+    [
+     "LM393BIDSGR",
+     "Texas Instruments",
+     "LM393B, WSON-8 2×2 mm (DSG), 3000 per tape and reel"
+    ],
+    [
+     "LM2903DR / LM2903VQDR",
+     "Texas Instruments",
+     "LM2903 or LM2903V, SOIC-8, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM393DR2G",
+     "onsemi",
+     "LM393, SOIC-8, 2500 per tape and reel, Pb-free"
+    ],
+    [
+     "LM393NG",
+     "onsemi",
+     "LM393, PDIP-8, 50 per rail"
+    ],
+    [
+     "LM393DMR2G",
+     "onsemi",
+     "LM393, Micro8, 4000 per tape and reel"
+    ],
+    [
+     "LM2903VDR2G / NCV2903DR2G",
+     "onsemi",
+     "LM2903V or automotive NCV2903, SOIC-8, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM393D / LM393DT",
+     "STMicroelectronics",
+     "LM393, SO8, in tubes (D) or tape and reel (DT)"
+    ],
+    [
+     "LM393PT / LM393ST / LM393QT",
+     "STMicroelectronics",
+     "LM393 in TSSOP8, MiniSO8 or DFN8 2×2, tape and reel"
+    ],
+    [
+     "LM393WDT",
+     "STMicroelectronics",
+     "LM393W (2 kV HBM ESD), SO8, tape and reel"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "These points come from the rating, characteristics and application sections of the TI, onsemi and ST datasheets."
+   ],
+   "bullets": [
+    "Each output needs a pull-up resistor; the makers' timing figures use 5.1 kΩ to 5 V. Several outputs can share one pull-up as a wired-AND (TI).",
+    "Only one input needs to stay inside the common-mode range: if the other goes above VCC, the comparator still gives the correct output state (onsemi). Neither input may go more than 0.3 V below ground.",
+    "Bias current flows out of the inputs because of the PNP input stage, and it stays essentially constant whatever the output state, so it does not load the reference differently when the output switches (onsemi, ST).",
+    "Output shorts to ground are allowed, but shorts to VCC can overheat and destroy the device. The output current can reach about 20 mA whatever the supply voltage (onsemi, ST).",
+    "Response time is 1.3 µs typical for a 100 mV step with 5 mV overdrive; larger overdrive gives faster response (onsemi), and a TTL-level step gives about 300 ns.",
+    "The low-level output voltage rises with the sink current: 400 mV maximum at 4 mA at 25 °C and 700 mV over temperature (TI, onsemi, ST)."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between LM393 and LM2903?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "They share the pinout and most limits but not the temperature rating. TI rates the LM393 for 0 to 70 °C and the LM2903 for −40 to 125 °C, with a higher offset limit over temperature (±15 mV against ±9 mV). onsemi rates its LM2903 for −40 to 105 °C and the LM2903V and NCV2903 for −40 to 125 °C, and gives the LM2903 a 1.5 µs typical response time against 1.3 µs for the LM393."
+  },
+  {
+   "q": "Does the LM393 need a pull-up resistor?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes. Each output is an open-collector transistor that can only pull low, so it needs a pull-up resistor to the logic supply; the makers' test circuits use 5.1 kΩ to 5 V. Because the pull-up does not have to go to VCC, the LM393 can drive TTL, MOS or CMOS logic at a different voltage."
+  },
+  {
+   "q": "What do LM393A and LM393B mean?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "The A version has a tighter offset limit: 2 mV maximum at 25 °C instead of 5 mV, at TI and ST. TI's LM393B is a newer version rated 2 V to 36 V and −40 to 85 °C, with 25 nA maximum bias current, 1 µs response time, 2 kV ESD protection and SOT-23-8 and 2 mm × 2 mm WSON packages."
+  },
+  {
+   "q": "Can the LM393 run from a single 5 V or 3.3 V supply?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes. The minimum supply is 2 V at all three makers. On 5 V the input range is 0 V to 3.5 V at 25 °C (VCC − 1.5 V), and both comparators together draw about 0.45 mA typical and 1 mA maximum. TI specifies the LM393B's input range as ground to VCC − 1.5 V for any supply from 3 V to 36 V, so on 3.3 V keep its inputs between 0 V and 1.8 V at 25 °C."
+  },
+  {
+   "q": "Are LM393 parts from TI, onsemi and ST pin-compatible?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes, in the 8-pin packages: output A on pin 1, inputs A on pins 2 and 3, ground on pin 4, inputs B on pins 5 and 6, output B on pin 7 and VCC on pin 8. This is the same pin order as the LM358 dual op amp, but the LM393's outputs are open collector, so they need pull-up resistors where an op amp's outputs would not."
+  },
+  {
+   "q": "Which LM393-family parts are qualified for automotive use?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "TI lists LM2903-Q1 and LM2903B-Q1. onsemi's NCV2903 is AEC-Q100 qualified and PPAP capable. ST's LM393 datasheet lists no automotive order codes; its revision history records that the LM293 and LM393 automotive codes were deleted in 2010."
+  }
+ ]
+}

@@ -1,6 +1,16 @@
 [
- "mosfet-transistor/l7824cv",
+ "integrated-circuit/lm2902dt",
+ "integrated-circuit/lm324",
+ "integrated-circuit/lm339",
+ "integrated-circuit/lm339ld14t",
+ "integrated-circuit/lm358",
  "integrated-circuit/lm358ld08t",
+ "integrated-circuit/lm393",
+ "integrated-circuit/ne555",
+ "integrated-circuit/tl431",
+ "integrated-circuit/uln2003",
+ "integrated-circuit/uln2003d",
  "integrated-circuit/uln2003ld16t",
- "integrated-circuit/uln2003d"
+ "mosfet-transistor/l7824cv",
+ "voltage-regulator/78xx"
 ]
