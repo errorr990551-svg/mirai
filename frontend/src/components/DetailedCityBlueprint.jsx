@@ -5,7 +5,7 @@ import {
   ChevronDown, ChevronUp, Cpu, Factory, Building2, Zap, Send, Clock, PackageCheck,
   Phone, Mail, FileText, Layers, Wrench, ShieldAlert
 } from 'lucide-react';
-import { categories } from '../data/products';
+import { categories } from '../data/productCategories';
 import MosfetCalculator from './MosfetCalculator';
 import { useContact } from '../context/ContactContext';
 

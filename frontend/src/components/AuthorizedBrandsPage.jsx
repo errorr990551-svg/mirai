@@ -6,67 +6,46 @@ import {
 } from 'lucide-react';
 import { updatePageSEO, injectFAQSchema } from '../utils/seo';
 
+// Owner-confirmed authorized lines (docs/ic-import/PLAN.md rule 2). Only these four may be called
+// "authorized" anywhere on the site.
 const AUTHORIZED_BRANDS = [
   {
-    name: 'STMicroelectronics',
-    category: 'Power MOSFETs, IGBTs, Microcontrollers & Diodes',
-    description: 'STMicroelectronics is a global leader in power semiconductors and automotive-grade ICs. We stock genuine ST MOSFETs (STP/STW series), STM32/STM8 microcontrollers, and Schottky diodes with full factory batch codes.',
-    targetCategoryLink: '/products/integrated-circuit'
-  },
-  {
-    name: 'Infineon Technologies',
-    category: 'Discrete IGBTs, Power MOSFETs & Automotive ICs',
-    description: 'Infineon powers renewable energy, solar inverters, and EV traction drives worldwide. Mirai Technology distributes authentic Infineon IGBT modules, CoolMOS power MOSFETs, and driver ICs for Indian OEMs.',
-    targetCategoryLink: '/igbt-distributor'
-  },
-  {
-    name: 'ON Semiconductor (onsemi)',
-    category: 'Power MOSFETs, Optocouplers & Logic ICs',
-    description: 'ON Semi offers industry-standard power management devices, MOC series gate-driver optocouplers, and power switching MOSFETs. Guaranteed authentic stock with CoC and GST invoicing.',
-    targetCategoryLink: '/mosfet-distributor'
-  },
-  {
-    name: 'NXP Semiconductors',
-    category: 'Microcontrollers, Digital Signal Processors & Logic',
-    description: 'NXP manufactures high-reliability microcontrollers and connectivity ICs for industrial automation, automotive electronics, and smart metering solutions.',
-    targetCategoryLink: '/microcontroller-distributor'
-  },
-  {
-    name: 'Vishay Intertechnology',
-    category: 'Power Diodes, MOSFETs, Optocouplers & Passive Components',
-    description: 'Vishay provides discrete semiconductors, TVS protection diodes, infrared optocouplers, and high-reliability passive components for industrial and defense electronics.',
-    targetCategoryLink: '/diode-rectifier-distributor'
-  },
-  {
-    name: 'Rohm Semiconductor',
-    category: 'SiC Power Devices, Transistors & Regulators',
-    description: 'Rohm specializes in silicon carbide (SiC) MOSFETs, power transistors, and low-dropout (LDO) voltage regulator ICs for automotive and industrial power supplies.',
-    targetCategoryLink: '/voltage-regulator-distributor'
-  },
-  {
-    name: 'International Rectifier (IR)',
-    category: 'Power MOSFETs & Gate Driver ICs',
-    description: 'International Rectifier (now part of Infineon) engineered legendary power MOSFET series (IRF3205, IRFP460, IRFZ44N) widely used in solar inverters, SMPS, and motor control.',
-    targetCategoryLink: '/mosfet-distributor'
-  },
-  {
-    name: 'UTC (Unisonic Technologies)',
-    category: 'Linear Voltage Regulators, BJTs & Analog ICs',
-    description: 'UTC manufactures cost-effective, high-reliability operational amplifiers, voltage regulators (78xx/79xx series), and power transistors for volume manufacturing.',
-    targetCategoryLink: '/products/integrated-circuit'
-  },
-  {
     name: 'Texas Instruments (TI)',
-    category: 'Analog ICs, Op-Amps, Comparators & Power Management',
-    description: 'Texas Instruments produces industry-standard analog microchips including LM358 op-amps, LM339 comparators, NE555 timers, and precision power management ICs.',
-    targetCategoryLink: '/products/integrated-circuit'
+    category: 'Analog ICs, Op-Amps, Timers, References & Power Management',
+    description: 'Texas Instruments makes many of the most widely used analog ICs, including LM358 op-amps, NE555 and LM555 timers, TL431 shunt references and ULN2003 Darlington arrays. Our IC guides compare the TI datasheet versions of these parts and list their order codes.',
+    targetCategoryLink: '/product/integrated-circuit/lm358',
+    linkLabel: 'LM358 and LM2904 guide'
   },
   {
-    name: 'Microchip Technology',
+    name: 'STMicroelectronics',
+    category: 'Power MOSFETs, Microcontrollers, Regulators & Analog ICs',
+    description: 'STMicroelectronics supplies power MOSFETs, STM32 and STM8 microcontrollers, L78 series voltage regulators and analog ICs such as the LM358 and TL431, used across industrial, automotive and consumer designs.',
+    targetCategoryLink: '/product/voltage-regulator/78xx',
+    linkLabel: '78xx regulator guide'
+  },
+  {
+    name: 'Microchip Technology (incl. Atmel)',
     category: 'PIC & AVR Microcontrollers, EEPROMs & Interface ICs',
-    description: 'Microchip leads 8-bit, 16-bit, and 32-bit embedded microcontroller markets with PIC and AVR families. Genuine stock for OEM development and production.',
-    targetCategoryLink: '/microcontroller-distributor'
+    description: 'Microchip makes the PIC and AVR microcontroller families (AVR came with its acquisition of Atmel), along with serial EEPROMs and interface ICs for embedded designs from development to production.',
+    targetCategoryLink: '/microcontroller-distributor',
+    linkLabel: 'Microcontroller sourcing'
+  },
+  {
+    name: 'onsemi (incl. Fairchild)',
+    category: 'Power MOSFETs, Regulators, Optocouplers & Analog ICs',
+    description: 'onsemi, which includes the former Fairchild Semiconductor, supplies power MOSFETs, MC7800 series regulators, TL431 references, optocouplers and logic ICs for power and industrial electronics.',
+    targetCategoryLink: '/product/integrated-circuit/tl431',
+    linkLabel: 'TL431 guide'
   }
+];
+
+// Brands we also supply but are NOT authorized for: never label these "authorized".
+const OTHER_BRANDS = [
+  { name: 'Infineon Technologies (incl. International Rectifier)', category: 'IGBTs, Power MOSFETs & Gate Drivers', targetCategoryLink: '/mosfet-distributor' },
+  { name: 'NXP Semiconductors', category: 'Microcontrollers & Logic', targetCategoryLink: '/microcontroller-distributor' },
+  { name: 'Vishay Intertechnology', category: 'Diodes, Optocouplers & Passives', targetCategoryLink: '/diode-rectifier-distributor' },
+  { name: 'Rohm Semiconductor', category: 'Transistors, SiC Devices & Regulators', targetCategoryLink: '/voltage-regulator-distributor' },
+  { name: 'UTC (Unisonic Technologies)', category: 'Regulators, Op-Amps & Transistors', targetCategoryLink: '/products/integrated-circuit' }
 ];
 
 const BRAND_FAQS = [
@@ -133,13 +112,13 @@ const AuthorizedBrandsPage = () => {
 
   useEffect(() => {
     updatePageSEO(
-      'Authorized Distributor Brands | STMicroelectronics, Infineon, TI & More — Mirai Technologies',
-      'Mirai Technologies is an authorized distributor for STMicroelectronics, Infineon, NXP, ON Semiconductor, Vishay, Rohm, IR, UTC, Texas Instruments & Microchip in India.',
+      'Authorized Brands: TI, ST, Microchip & onsemi | Mirai',
+      'Mirai Technologies is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi in India, with CoC and GST invoice.',
       'https://miraitechnologies.net/authorized-distributor-brands',
       'index, follow',
       'Authorized Distributor Brands | Mirai Technologies',
-      'Mirai Technologies is an authorized distributor for STMicroelectronics, Infineon, NXP, ON Semiconductor, Vishay, Rohm, IR, UTC, TI & Microchip.',
-      'authorized semiconductor distributor India, STMicroelectronics distributor India, Infineon distributor India, Texas Instruments IC distributor',
+      'Mirai Technologies is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi in India.',
+      'authorized semiconductor distributor India, Texas Instruments distributor India, STMicroelectronics distributor India, Microchip distributor India, onsemi distributor India',
       'Mirai Technologies Engineering Desk',
       'Mirai Technologies'
     );
@@ -171,15 +150,15 @@ const AuthorizedBrandsPage = () => {
             </h1>
             
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-normal">
-              Mirai Technologies supplies 100% authentic active and passive electronic components from top global semiconductor manufacturers. All shipments carry factory date codes, Certificate of Conformance (CoC), and direct GST invoicing.
+              Mirai Technologies is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi. Parts from these lines ship with factory date codes, a Certificate of Conformance (CoC) and a direct GST invoice.
             </p>
 
             <div className="flex flex-wrap items-center gap-6 pt-4 text-xs sm:text-sm text-slate-400 font-medium">
               <span className="flex items-center gap-1.5 text-emerald-400">
-                <CheckCircle2 className="w-4 h-4" /> 10 Global Franchise Lines
+                <CheckCircle2 className="w-4 h-4" /> 4 Authorized Manufacturer Lines
               </span>
               <span className="flex items-center gap-1.5 text-blue-400">
-                <ShieldCheck className="w-4 h-4" /> Zero Counterfeit Risk
+                <ShieldCheck className="w-4 h-4" /> Factory-Traceable Supply
               </span>
               <span className="flex items-center gap-1.5 text-amber-400">
                 <Building2 className="w-4 h-4" /> Mumbai &amp; Hong Kong Logistics Bases
@@ -203,7 +182,7 @@ const AuthorizedBrandsPage = () => {
                   <ShieldCheck className="w-5 h-5 text-mirai-primary" /> What 'Authorized Distribution' Guarantees You
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                  When you purchase brand components through Mirai Technologies, every part is sourced strictly through franchised factory channels. You receive full manufacturer warranty protection, official CoC documentation, original reel/tube packaging, and immunity from open-market counterfeit parts.
+                  When you buy Texas Instruments, STMicroelectronics, Microchip or onsemi parts through our authorized lines, they come from the manufacturer's own distribution channel. You receive manufacturer warranty coverage, CoC documentation and original reel or tube packaging, without open-market counterfeit risk.
                 </p>
               </div>
 
@@ -224,11 +203,29 @@ const AuthorizedBrandsPage = () => {
                         <Check className="w-4 h-4 text-emerald-600" /> Authorized Sourcing &amp; GST Billing
                       </span>
                       <Link to={brand.targetCategoryLink} className="text-xs font-bold text-mirai-primary hover:underline flex items-center gap-1">
-                        Explore Category Stock <ArrowRight className="w-3.5 h-3.5" />
+                        {brand.linkLabel} <ArrowRight className="w-3.5 h-3.5" />
                       </Link>
                     </div>
                   </div>
                 ))}
+              </div>
+
+              {/* Other brands: supplied, but not authorized lines */}
+              <div className="bg-white p-6 rounded-2xl border border-slate-200 space-y-4">
+                <h2 className="text-lg font-bold text-slate-900">Other brands we supply</h2>
+                <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
+                  We also supply parts from the makers below. They are not among our authorized lines, so ask us about the source and documents for the specific parts you need when you request a quote.
+                </p>
+                <ul className="divide-y divide-slate-100">
+                  {OTHER_BRANDS.map((brand) => (
+                    <li key={brand.name} className="py-3 flex flex-wrap items-center justify-between gap-2">
+                      <span className="text-sm font-semibold text-slate-900">{brand.name}</span>
+                      <Link to={brand.targetCategoryLink} className="text-xs font-bold text-mirai-primary hover:underline flex items-center gap-1">
+                        {brand.category} <ArrowRight className="w-3.5 h-3.5" />
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </div>
 
               {/* FAQ Accordion */}

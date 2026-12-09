@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Cpu, Zap, Radio, Layers, Activity, Thermometer, ArrowRight, Settings, MessageSquare, Box, SlidersHorizontal, Disc, Plug, ToggleLeft, Repeat, Cable, Grid, Power } from 'lucide-react';
-import { categories, products, getProductsByCategory } from '../data/products';
+import { categories, categoryCounts } from '../data/productCategories';
 
 const categoryIcons = {
   'integrated-circuit':    Cpu,
@@ -44,18 +44,10 @@ const ProductsDropdown = ({ closeMenu }) => {
 
   const activeCat = categories.find(c => c.id === activeCategory) || categories[0];
   const Icon = categoryIcons[activeCat?.id] || Cpu;
-  const count = getProductsByCategory(activeCat?.id).length;
+  const count = categoryCounts[activeCat?.id] || 0;
 
-  const getPartLink = (partName) => {
-    const matched = products.find(p => 
-      p.name.toLowerCase().includes(partName.toLowerCase()) || 
-      p.partNumber.toLowerCase().includes(partName.toLowerCase())
-    );
-    if (matched) {
-      return `/product/${matched.fullSlug}`;
-    }
-    return `/products?q=${encodeURIComponent(partName)}`;
-  };
+  // Featured parts link to the catalogue search (no full product list in the navbar bundle)
+  const getPartLink = (partName) => `/products?q=${encodeURIComponent(partName)}`;
 
   return (
     <motion.div
@@ -79,7 +71,7 @@ const ProductsDropdown = ({ closeMenu }) => {
           {categories.map(cat => {
             const CatIcon = categoryIcons[cat.id] || Cpu;
             const isActive = cat.id === activeCategory;
-            const catCount = getProductsByCategory(cat.id).length;
+            const catCount = categoryCounts[cat.id] || 0;
             return (
               <Link
                 key={cat.id}

@@ -1,0 +1,713 @@
+{
+ "id": "ne555",
+ "status": "published",
+ "url": "/product/integrated-circuit/ne555",
+ "category": "integrated-circuit",
+ "subcategory": "555 timer",
+ "name": "NE555 / LM555 (555 timer)",
+ "h1": "NE555 and LM555 Timer: Grades, Pinout, Timing Formulas and Order Codes",
+ "metaTitle": "NE555 Timer IC: Pinout, Formulas & Order Codes | Mirai",
+ "metaDescription": "NE555, SA555, SE555 and LM555 compared from TI and onsemi datasheets: 4.5 to 16 V supply, 200 mA output, grades, pinout, timing formulas, order codes.",
+ "keywords": [
+  "NE555",
+  "555 timer IC",
+  "NE555 pinout",
+  "NE555P",
+  "NE555DR",
+  "LM555",
+  "SA555",
+  "SE555",
+  "555 timer formula",
+  "NE555 price India"
+ ],
+ "summary": "The 555 timer produces a single timed pulse (monostable) or a continuous square wave (astable) from one or two resistors and a capacitor, and its output sinks or sources up to 200 mA. This guide uses the Texas Instruments NE555/SA555/NA555/SE555 and LM555 datasheets and the onsemi LM555 datasheet to explain the temperature grades, pinout, timing formulas, electrical limits and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(NE|SA|SE|NA|LM)555(?![0-9])",
+ "related": [
+  "uln2003",
+  "lm358",
+  "tl431"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "NA555, NE555, SA555, SE555 Precision Timers",
+   "docNumber": "SLFS022K",
+   "revision": "revised March 2026",
+   "url": "https://www.ti.com/lit/ds/symlink/ne555.pdf"
+  },
+  {
+   "id": "tilm",
+   "maker": "Texas Instruments",
+   "title": "LM555 Timer",
+   "docNumber": "SNAS548D",
+   "revision": "revised January 2015",
+   "url": "https://www.ti.com/lit/ds/symlink/lm555.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "LM555 Single Timer (Fairchild)",
+   "docNumber": "LM555",
+   "revision": "Rev. 1.1.0, January 2013",
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/lm555-d.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Precision timer for single pulses (monostable) or continuous oscillation (astable)",
+   "sources": [
+    "ti",
+    "tilm"
+   ]
+  },
+  {
+   "label": "Supply voltage",
+   "value": "4.5 to 16 V; TI's SE555 runs up to 18 V",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Output current",
+   "value": "Up to 200 mA, sinking or sourcing",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Trip points",
+   "value": "Trigger at about 1/3 VCC, threshold at about 2/3 VCC; both move with the CONT pin",
+   "sources": [
+    "ti"
+   ]
+  },
+  {
+   "label": "Monostable pulse width",
+   "value": "tw ≈ 1.1 × RA × C",
+   "sources": [
+    "ti"
+   ]
+  },
+  {
+   "label": "Astable frequency",
+   "value": "f ≈ 1.44 / ((RA + 2RB) × C), up to 100 kHz",
+   "sources": [
+    "ti"
+   ]
+  },
+  {
+   "label": "Timing range",
+   "value": "About 10 µs to hours",
+   "sources": [
+    "ti"
+   ]
+  },
+  {
+   "label": "Supply current (output low, no load)",
+   "value": "3 mA typical at 5 V; 10 mA typical at 15 V",
+   "sources": [
+    "ti",
+    "tilm"
+   ]
+  },
+  {
+   "label": "Operating temperature",
+   "value": "NE555 and LM555: 0 to 70 °C; SA555: −40 to 85 °C; NA555: −40 to 105 °C; SE555: −55 to 125 °C",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Timing drift (monostable)",
+   "value": "50 ppm/°C typical; SE555 30 ppm/°C typical",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "PDIP-8, SOIC-8, SO-8, TSSOP-8, VSSOP-8 (LM555); ceramic CDIP-8 and LCCC-20 for the SE555",
+   "sources": [
+    "ti",
+    "tilm"
+   ]
+  },
+  {
+   "label": "ESD rating (HBM)",
+   "value": "±500 V",
+   "sources": [
+    "ti",
+    "tilm"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How a 555 timer works",
+   "sources": [
+    "ti"
+   ],
+   "paragraphs": [
+    "A 555 compares two inputs with internal reference levels: the trigger level is about one-third of the supply voltage and the threshold level about two-thirds. When TRIG falls below the trigger level, the internal flip-flop sets and the output goes high. When TRIG is above the trigger level and THRES rises above the threshold level, the flip-flop resets and the output goes low. Whenever the output is low, DISCH gives a low-impedance path to ground, which is what empties the timing capacitor.",
+    "RESET overrides every other input: holding it low forces the output low, and it is also used to start a new timing cycle. The CONT pin brings out the two-thirds reference, so a voltage applied there moves both trip points. That is how the 555 is used for pulse-width and pulse-position modulation.",
+    "Both trip points and the capacitor's charging rate are proportional to VCC, so the timing interval does not depend on the supply voltage as long as the supply stays constant during the interval. TI describes these timers for intervals from about 10 µs to hours, or frequencies from below 1 mHz to 100 kHz."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Which 555 grade fits your design",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ],
+   "intro": "For the NE, SA, NA and SE parts the prefix sets the temperature range. All of these parts share the same 8-pin pinout and timing formulas.",
+   "columns": [
+    "Part",
+    "Maker",
+    "Supply range",
+    "Operating temperature",
+    "Packages"
+   ],
+   "rows": [
+    [
+     "NE555",
+     "Texas Instruments",
+     "4.5 to 16 V",
+     "0 to 70 °C",
+     "PDIP-8, SOIC-8, SO-8, TSSOP-8"
+    ],
+    [
+     "SA555",
+     "Texas Instruments",
+     "4.5 to 16 V",
+     "−40 to 85 °C",
+     "PDIP-8, SOIC-8"
+    ],
+    [
+     "NA555",
+     "Texas Instruments",
+     "4.5 to 16 V",
+     "−40 to 105 °C",
+     "PDIP-8, SOIC-8"
+    ],
+    [
+     "SE555",
+     "Texas Instruments",
+     "4.5 to 18 V",
+     "−55 to 125 °C",
+     "PDIP-8, SOIC-8, CDIP-8, LCCC-20"
+    ],
+    [
+     "LM555",
+     "Texas Instruments",
+     "4.5 to 16 V",
+     "0 to 70 °C",
+     "PDIP-8, SOIC-8, VSSOP-8"
+    ],
+    [
+     "LM555",
+     "onsemi",
+     "4.5 to 16 V",
+     "0 to 70 °C",
+     "DIP-8, SOIC-8"
+    ]
+   ],
+   "note": "TI's NE555 datasheet gives 18 V as the absolute maximum supply. TI's LM555 datasheet lists 18 V as the maximum operating supply but gives its electrical characteristics for 4.5 to 16 V, and onsemi's LM555 datasheet gives 16 V as the absolute maximum. TI's SE555 also has tighter limits on several parameters, for example a CONT voltage of 9.6 to 10.4 V at 15 V instead of 9 to 11 V. TI's LM555 datasheet describes the LM555 as a pin-to-pin direct replacement for the SE555 and NE555."
+  },
+  {
+   "type": "table",
+   "title": "NE555 and LM555 pinout",
+   "sources": [
+    "ti",
+    "tilm"
+   ],
+   "intro": "Pin numbers for the 8-pin PDIP, SOIC, SO, TSSOP, VSSOP and CDIP packages.",
+   "columns": [
+    "Pin",
+    "Name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "GND",
+     "Ground"
+    ],
+    [
+     "2",
+     "TRIG",
+     "Starts the timing: below half the CONT voltage (about 1/3 VCC) it sets the output high and turns the discharge transistor off"
+    ],
+    [
+     "3",
+     "OUT",
+     "Timer output; sinks or sources up to 200 mA"
+    ],
+    [
+     "4",
+     "RESET",
+     "Active low: forces the output and DISCH low. Tie to VCC when not used"
+    ],
+    [
+     "5",
+     "CONT",
+     "Control voltage: brings out the 2/3 VCC reference for a bypass capacitor or a modulating voltage"
+    ],
+    [
+     "6",
+     "THRES",
+     "Ends the timing: above the CONT voltage it sets the output low and DISCH low"
+    ],
+    [
+     "7",
+     "DISCH",
+     "Open-collector output that discharges the timing capacitor while the output is low"
+    ],
+    [
+     "8",
+     "VCC",
+     "Supply, 4.5 to 16 V (SE555: up to 18 V)"
+    ]
+   ],
+   "note": "The SE555's 20-pin LCCC (FK) package uses different numbers: GND 2, TRIG 5, OUT 7, RESET 10, CONT 12, THRES 15, DISCH 17, VCC 20; the other pins are not connected."
+  },
+  {
+   "type": "text",
+   "title": "Timing formulas",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "These are the approximations in TI's NE555 datasheet, with resistance in ohms, capacitance in farads and time in seconds. RA connects from VCC to DISCH, RB from DISCH to the timing capacitor, and C from THRES and TRIG to ground in the astable circuit."
+   ],
+   "bullets": [
+    "Monostable (one-shot) pulse: tw ≈ 1.1 × RA × C. For example, 100 kΩ and 10 µF give about 1.1 s.",
+    "Astable high time: tH ≈ 0.693 × (RA + RB) × C.",
+    "Astable low time: tL ≈ 0.693 × RB × C.",
+    "Period T ≈ 0.693 × (RA + 2RB) × C, so the frequency is f ≈ 1.44 / ((RA + 2RB) × C).",
+    "Share of each cycle with the output high: (RA + RB) / (RA + 2RB). RA only adds to the charge time, so in this circuit the high time is always longer than the low time.",
+    "Worked example with the values TI uses for its astable waveforms (RA = 5 kΩ, RB = 3 kΩ, C = 0.15 µF): tH ≈ 0.83 ms, tL ≈ 0.31 ms, f ≈ 870 Hz, output high for about 73% of each cycle.",
+    "TI recommends staying at or below 100 kHz in astable mode to limit distortion, and suggests its TLC555 CMOS timer for higher frequencies.",
+    "The THRES input current limits the total timing resistance RA + RB. TI's NE555 datasheet gives about 3.4 MΩ at 5 V and 10 MΩ at 15 V. The TI and onsemi LM555 datasheets give 20 MΩ at 15 V, and onsemi gives 6.7 MΩ at 5 V. A design that must work with any of these parts should stay within the lower figures."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Electrical limits compared",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ],
+   "intro": "Values at 25 °C from each datasheet's electrical characteristics table. Where only a typical value is shown, the maker gives no limit.",
+   "columns": [
+    "Parameter",
+    "TI NE555, SA555, NA555",
+    "TI SE555",
+    "TI LM555",
+    "onsemi LM555"
+   ],
+   "rows": [
+    [
+     "Supply current, output low, no load, 5 V",
+     "3 mA typ, 6 mA max",
+     "3 mA typ, 5 mA max",
+     "3 mA typ, 6 mA max",
+     "3 mA typ, 6 mA max"
+    ],
+    [
+     "Supply current, output low, no load, 15 V",
+     "10 mA typ, 15 mA max",
+     "10 mA typ, 12 mA max",
+     "10 mA typ, 15 mA max",
+     "7.5 mA typ, 15 mA max"
+    ],
+    [
+     "Trigger level at 5 V",
+     "1.1 to 2.2 V (1.67 V typ)",
+     "1.45 to 1.9 V (1.67 V typ)",
+     "1.67 V typ",
+     "1.10 to 2.20 V (1.67 V typ)"
+    ],
+    [
+     "TRIG input current",
+     "0.5 µA typ, 2 µA max",
+     "0.5 µA typ, 0.9 µA max",
+     "0.5 µA typ, 0.9 µA max",
+     "0.01 µA typ, 2.00 µA max"
+    ],
+    [
+     "THRES input current",
+     "30 nA typ, 250 nA max",
+     "30 nA typ, 250 nA max",
+     "0.1 µA typ, 0.25 µA max",
+     "0.10 µA typ, 0.25 µA max"
+    ],
+    [
+     "RESET threshold",
+     "0.3 to 1 V (0.7 V typ)",
+     "0.3 to 1 V (0.7 V typ)",
+     "0.4 to 1 V (0.5 V typ)",
+     "0.4 to 1.0 V (0.7 V typ)"
+    ],
+    [
+     "Output low, 15 V, 50 mA sink",
+     "0.4 V typ, 0.75 V max",
+     "0.4 V typ, 0.5 V max",
+     "0.4 V typ, 0.75 V max",
+     "0.30 V typ, 0.75 V max"
+    ],
+    [
+     "Output high, 15 V, 100 mA source",
+     "12.75 V min, 13.3 V typ",
+     "13 V min, 13.3 V typ",
+     "12.75 V min, 13.3 V typ",
+     "12.75 V min, 13.30 V typ"
+    ],
+    [
+     "Monostable timing drift",
+     "50 ppm/°C typ",
+     "30 ppm/°C typ, 100 ppm/°C max",
+     "50 ppm/°C typ",
+     "50 ppm/°C typ"
+    ],
+    [
+     "Output rise and fall time",
+     "100 ns typ, 300 ns max",
+     "100 ns typ, 200 ns max",
+     "100 ns typ",
+     "100 ns typ"
+    ]
+   ],
+   "note": "TI's NE555 datasheet states the timing drift figures over each grade's full temperature range, with the rise and fall times measured into 15 pF."
+  },
+  {
+   "type": "table",
+   "title": "Thermal resistance by package",
+   "sources": [
+    "ti",
+    "tilm"
+   ],
+   "intro": "Junction-to-ambient thermal resistance (RθJA) from each TI datasheet. Multiply the power the chip dissipates by RθJA to estimate how far it heats above the surrounding air.",
+   "columns": [
+    "Package",
+    "TI NE555 family",
+    "TI LM555"
+   ],
+   "rows": [
+    [
+     "PDIP-8",
+     "98.5 °C/W (NA555, NE555)",
+     "106 °C/W"
+    ],
+    [
+     "SOIC-8",
+     "125.4 °C/W",
+     "170 °C/W"
+    ],
+    [
+     "SO-8 (PS)",
+     "124.5 °C/W (NE555)",
+     "Not offered"
+    ],
+    [
+     "TSSOP-8",
+     "164.2 °C/W (NE555)",
+     "Not offered"
+    ],
+    [
+     "VSSOP-8",
+     "Not offered",
+     "204 °C/W"
+    ],
+    [
+     "CDIP-8 (JG)",
+     "125.0 °C/W (SE555)",
+     "Not offered"
+    ],
+    [
+     "LCCC-20 (FK)",
+     "92.2 °C/W (SE555)",
+     "Not offered"
+    ]
+   ],
+   "note": "Example: at 15 V the typical supply current with the output low and no load, 10 mA, is 150 mW, which in SOIC-8 is roughly 19 °C above ambient before any output load current is added."
+  },
+  {
+   "type": "table",
+   "title": "Order codes and part markings",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ],
+   "intro": "Active codes from TI's package option addenda and onsemi's LM555 ordering table. The marking is the text printed on the chip.",
+   "columns": [
+    "Order code",
+    "Maker",
+    "Package",
+    "Packing",
+    "Temperature",
+    "Marking"
+   ],
+   "rows": [
+    [
+     "NE555P",
+     "Texas Instruments",
+     "PDIP-8",
+     "Tube of 50",
+     "0 to 70 °C",
+     "NE555P"
+    ],
+    [
+     "NE555DR",
+     "Texas Instruments",
+     "SOIC-8",
+     "Reel of 2500",
+     "0 to 70 °C",
+     "NE555"
+    ],
+    [
+     "NE555PSR",
+     "Texas Instruments",
+     "SO-8 (PS)",
+     "Reel of 2000",
+     "0 to 70 °C",
+     "N555"
+    ],
+    [
+     "NE555PWR",
+     "Texas Instruments",
+     "TSSOP-8",
+     "Reel of 2000",
+     "0 to 70 °C",
+     "N555"
+    ],
+    [
+     "SA555P",
+     "Texas Instruments",
+     "PDIP-8",
+     "Tube of 50",
+     "−40 to 85 °C",
+     "SA555P"
+    ],
+    [
+     "SA555DR",
+     "Texas Instruments",
+     "SOIC-8",
+     "Reel of 2500",
+     "−40 to 85 °C",
+     "SA555"
+    ],
+    [
+     "NA555P",
+     "Texas Instruments",
+     "PDIP-8",
+     "Tube of 50",
+     "−40 to 105 °C",
+     "NA555P"
+    ],
+    [
+     "NA555DR",
+     "Texas Instruments",
+     "SOIC-8",
+     "Reel of 2500",
+     "−40 to 105 °C",
+     "NA555"
+    ],
+    [
+     "SE555P",
+     "Texas Instruments",
+     "PDIP-8",
+     "Tube of 50",
+     "−55 to 125 °C",
+     "SE555P"
+    ],
+    [
+     "SE555DR",
+     "Texas Instruments",
+     "SOIC-8",
+     "Reel of 2500",
+     "−55 to 125 °C",
+     "SE555"
+    ],
+    [
+     "SE555JG",
+     "Texas Instruments",
+     "CDIP-8 (ceramic)",
+     "Tube of 50",
+     "−55 to 125 °C",
+     "SE555JG"
+    ],
+    [
+     "SE555FKB",
+     "Texas Instruments",
+     "LCCC-20 (ceramic)",
+     "Tube of 55",
+     "−55 to 125 °C",
+     "SE555FKB"
+    ],
+    [
+     "LM555CN/NOPB",
+     "Texas Instruments",
+     "PDIP-8",
+     "Tube of 40",
+     "0 to 70 °C",
+     "LM 555CN"
+    ],
+    [
+     "LM555CM/NOPB",
+     "Texas Instruments",
+     "SOIC-8",
+     "Tube of 95",
+     "0 to 70 °C",
+     "LM 555CM"
+    ],
+    [
+     "LM555CMX/NOPB",
+     "Texas Instruments",
+     "SOIC-8",
+     "Reel of 2500",
+     "0 to 70 °C",
+     "LM 555CM"
+    ],
+    [
+     "LM555CMM/NOPB",
+     "Texas Instruments",
+     "VSSOP-8",
+     "Reel of 1000",
+     "0 to 70 °C",
+     "Z55"
+    ],
+    [
+     "LM555CMMX/NOPB",
+     "Texas Instruments",
+     "VSSOP-8",
+     "Reel of 3500",
+     "0 to 70 °C",
+     "Z55"
+    ],
+    [
+     "LM555CN",
+     "onsemi",
+     "DIP-8",
+     "Rail",
+     "0 to 70 °C",
+     "LM555CN"
+    ],
+    [
+     "LM555CM",
+     "onsemi",
+     "SOIC-8",
+     "Rail",
+     "0 to 70 °C",
+     "LM555CM"
+    ],
+    [
+     "LM555CMX",
+     "onsemi",
+     "SOIC-8",
+     "Tape and reel",
+     "0 to 70 °C",
+     "LM555CM"
+    ]
+   ],
+   "note": "TI lists NE555D, NE555PW, SA555D and NA555D as obsolete. Its addenda also show variants with extra suffixes, such as NE555PE4, NE555DR1G4 and SE555DRG4, in the same packages, plus SE555JGB and JM38510/10901BPA in the ceramic JG package."
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "tilm"
+   ],
+   "paragraphs": [
+    "These points come from the pin descriptions, application sections and power-supply recommendations in the TI datasheets."
+   ],
+   "bullets": [
+    "Bypass VCC to GND. TI says a 0.1 µF ceramic capacitor is sufficient.",
+    "If you do not use RESET, connect it to VCC. TI's LM555 datasheet notes that this avoids false triggering; if you do use RESET, TI suggests a pull-up resistor to VCC.",
+    "CONT can be left open. TI shows a 0.01 µF capacitor from CONT to ground in its astable circuit and notes that decoupling CONT can improve operation, to be evaluated for each application.",
+    "In monostable mode the timing interval ends only if TRIG has been back high for at least 10 µs before the end of the interval. With TRIG grounded, comparator storage time can reach 10 µs, which sets the minimum pulse width at about 10 µs.",
+    "A running monostable timer cannot be retriggered, which TI uses to build a frequency divider; its example divides by three.",
+    "Driving CONT with a voltage changes the pulse width or position, but not linearly, because the capacitor charges along an exponential curve.",
+    "As a missing-pulse detector, choose RA × C longer than the longest normal input high time. An input stuck low cannot be detected, because the timing capacitor stays discharged.",
+    "The output sink and discharge currents available are larger at higher VCC and smaller at lower VCC."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between NE555, SA555, NA555 and SE555?",
+   "sources": [
+    "ti"
+   ],
+   "a": "They are temperature grades of the same timer in TI's datasheet: NE555 0 to 70 °C, SA555 −40 to 85 °C, NA555 −40 to 105 °C and SE555 −55 to 125 °C. The SE555 also accepts supplies up to 18 V (the others 16 V) and has tighter limits on several parameters, such as a 9.6 to 10.4 V CONT voltage at 15 V instead of 9 to 11 V."
+  },
+  {
+   "q": "Is the LM555 the same as the NE555?",
+   "sources": [
+    "tilm",
+    "ti",
+    "onsemi"
+   ],
+   "a": "TI's LM555 datasheet describes it as a pin-to-pin direct replacement for the SE555 and NE555, rated for 0 to 70 °C. The limits are close but not identical. For example, the TI and onsemi LM555 datasheets allow up to 20 MΩ of total timing resistance at 15 V, while TI's NE555 datasheet gives about 10 MΩ. Check the comparison table above for the limits your design depends on."
+  },
+  {
+   "q": "What is the NE555 pinout?",
+   "sources": [
+    "ti",
+    "tilm"
+   ],
+   "a": "In the 8-pin packages: 1 GND, 2 TRIG, 3 OUT, 4 RESET, 5 CONT, 6 THRES, 7 DISCH, 8 VCC. The LM555 uses the same pin numbers."
+  },
+  {
+   "q": "How do I calculate the frequency of a 555 astable circuit?",
+   "sources": [
+    "ti"
+   ],
+   "a": "Use f ≈ 1.44 / ((RA + 2RB) × C). The output is high for about 0.693 × (RA + RB) × C and low for about 0.693 × RB × C. For a single pulse in monostable mode, the width is about 1.1 × RA × C."
+  },
+  {
+   "q": "Can the NE555 run from 3.3 V?",
+   "sources": [
+    "ti",
+    "tilm",
+    "onsemi"
+   ],
+   "a": "Not within its specification. TI gives a 4.5 V minimum supply for the NE555, SA555, NA555 and SE555, and the TI and onsemi LM555 datasheets also start at 4.5 V. A 3.3 V design needs a timer whose datasheet covers that supply voltage."
+  },
+  {
+   "q": "What should I do with RESET and CONT if I don't use them?",
+   "sources": [
+    "ti",
+    "tilm"
+   ],
+   "a": "Connect RESET to VCC; TI's LM555 datasheet notes that this avoids false triggering. CONT can be left open, but TI shows a 0.01 µF capacitor from CONT to ground and says decoupling it can improve operation."
+  },
+  {
+   "q": "How much current can the 555 output drive?",
+   "sources": [
+    "ti"
+   ],
+   "a": "Up to 200 mA, sinking or sourcing. The output moves away from the supply rails as the current rises. At 15 V and 100 mA, TI specifies at least 12.75 V for a high output and at most 2.5 V for a low output (NE555, SA555, NA555)."
+  }
+ ]
+}

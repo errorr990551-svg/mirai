@@ -1,0 +1,535 @@
+{
+ "id": "lm358",
+ "status": "published",
+ "url": "/product/integrated-circuit/lm358",
+ "category": "integrated-circuit",
+ "subcategory": "Dual operational amplifier",
+ "name": "LM358 / LM2904",
+ "h1": "LM358 and LM2904 Dual Op-Amp: Versions, Specs and Order Codes",
+ "metaTitle": "LM358 / LM2904 Dual Op-Amp: Versions & Order Codes | Mirai",
+ "metaDescription": "LM358, LM358A, LM358B and LM2904 from TI, onsemi and ST compared using their datasheets: supply range, offset, temperature grades, pinout and order codes.",
+ "keywords": [
+  "LM358",
+  "LM358 pinout",
+  "LM358 op amp",
+  "LM2904",
+  "LM358A",
+  "LM358B",
+  "LM358DR",
+  "LM258",
+  "LM358 datasheet",
+  "LM358 price India"
+ ],
+ "summary": "The LM358 is a dual op amp built for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V up to 30 V or more depending on the version. The LM2904, LM258 and LM158 share its pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/integrated-circuit/lm358ld08t"
+ ],
+ "partRegex": "^(LM[123]58|LM2904|NCV2904)(?![0-9]|LV)",
+ "related": [
+  "tl431",
+  "ne555",
+  "78xx"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "LM158, LM258, LM358, LM2904 (A, B, BA, V) Industry-Standard Dual Operational Amplifiers",
+   "docNumber": "SLOS068AB",
+   "revision": "revised October 2024",
+   "url": "https://www.ti.com/lit/ds/symlink/lm358.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "Single Supply Dual Operational Amplifiers LM258, LM358, LM358A, LM358E, LM2904, LM2904A, LM2904E, LM2904V, NCV2904",
+   "docNumber": "LM358/D",
+   "revision": "Rev. 36, September 2024",
+   "url": "https://www.onsemi.com/pdf/datasheet/lm358-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "LM158, LM258, LM358, LM158A, LM258A, LM358A Low-power dual operational amplifiers",
+   "docNumber": "DocID2163",
+   "revision": "Rev 15, November 2017",
+   "url": "https://www.st.com/resource/en/datasheet/lm358.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Two independent, internally frequency-compensated op amps in one 8-pin package",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply range (LM358)",
+   "value": "3 V to 30 V (TI, ST); up to 32 V (onsemi); 3 V to 36 V for TI LM358B and LM358BA",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input offset voltage, max at 25 °C",
+   "value": "7 mV (LM358), 3 mV (LM358A) at all three makers; TI LM358B 3 mV, LM358BA 2 mV",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input bias current, max at 25 °C",
+   "value": "250 nA (TI, onsemi) or 150 nA (ST) for LM358; 100 nA (TI, onsemi) or 50 nA (ST) for LM358A; 35 nA for TI LM358B",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Gain bandwidth",
+   "value": "0.7 MHz (TI LM358), 1.1 MHz unity-gain bandwidth (ST), 1.2 MHz (TI LM358B)",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Slew rate",
+   "value": "0.3 V/µs (TI LM358), 0.5 V/µs (TI LM358B), 0.6 V/µs typical (ST)",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply current",
+   "value": "0.7 mA typical, 1.2 mA max for both amplifiers at 5 V (onsemi, ST); TI quotes 0.35 mA per channel (LM358B: 0.3 mA)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Input common-mode range",
+   "value": "From ground (V−) to V+ − 1.5 V at 25 °C; V+ − 2 V over temperature",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Operating temperature (LM358)",
+   "value": "0 to 70 °C at all three makers; −40 to 85 °C for TI LM358B and LM358BA",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "ESD rating (HBM)",
+   "value": "TI: 500 V (LM358, LM358A), 2 kV (LM358B); ST: 300 V; onsemi: 250 V for LM358DG/DR2G, 2 kV for LM358E and its other parts",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "SOIC-8, PDIP-8, TSSOP-8, VSSOP-8 / MiniSO8 / Micro8, SOT-23-8 (TI B versions), DFN8 2×2 (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the LM358 is",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "The LM358 holds two independent op amps designed to run from a single supply, with an input range that includes ground. TI and ST describe it for transducer amplifiers, DC gain blocks and the usual op-amp circuits in single-supply systems, for example powered straight from a 5 V logic supply. onsemi describes the LM358 series as equivalent to one half of an LM324.",
+    "The LM2904, LM258 and LM158 share the datasheet and pinout but carry different temperature and supply ratings. TI's LM358B and LM2904B are newer versions with a 36 V supply rating, lower offset and bias current, 1.2 MHz bandwidth, 2 kV ESD protection and an internal RF and EMI filter."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Versions compared (Texas Instruments family table)",
+   "sources": [
+    "ti"
+   ],
+   "intro": "TI's datasheet covers the whole family in one table. Offset and bias current are maximums at 25 °C; where two values are given, the second is the A or BA version.",
+   "columns": [
+    "Device",
+    "Supply",
+    "Offset max",
+    "Bias current typ / max",
+    "Gain bandwidth",
+    "Supply current per channel",
+    "ESD (HBM)",
+    "Temperature"
+   ],
+   "rows": [
+    [
+     "LM358B / LM358BA",
+     "3 V to 36 V",
+     "±3 mV / ±2 mV",
+     "10 nA / 35 nA",
+     "1.2 MHz",
+     "0.3 mA",
+     "2000 V",
+     "−40 to 85 °C"
+    ],
+    [
+     "LM2904B / LM2904BA",
+     "3 V to 36 V",
+     "±3 mV / ±2 mV",
+     "10 nA / 35 nA",
+     "1.2 MHz",
+     "0.3 mA",
+     "2000 V",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM358 / LM358A",
+     "3 V to 30 V",
+     "±7 mV / ±3 mV",
+     "20 / 250 nA; A: 15 / 100 nA",
+     "0.7 MHz",
+     "0.35 mA",
+     "500 V",
+     "0 to 70 °C"
+    ],
+    [
+     "LM2904",
+     "3 V to 26 V",
+     "±7 mV",
+     "20 / 250 nA",
+     "0.7 MHz",
+     "0.35 mA",
+     "500 V",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM2904V / LM2904AV",
+     "3 V to 30 V",
+     "±7 mV / ±2 mV",
+     "20 / 250 nA",
+     "0.7 MHz",
+     "0.35 mA",
+     "500 V",
+     "−40 to 125 °C"
+    ],
+    [
+     "LM258 / LM258A",
+     "3 V to 30 V",
+     "±5 mV / ±3 mV",
+     "20 / 150 nA; A: 15 / 80 nA",
+     "0.7 MHz",
+     "0.35 mA",
+     "500 V",
+     "−25 to 85 °C"
+    ],
+    [
+     "LM158 / LM158A",
+     "3 V to 30 V",
+     "±5 mV / ±2 mV",
+     "20 / 150 nA; A: 15 / 50 nA",
+     "0.7 MHz",
+     "0.35 mA",
+     "500 V",
+     "−55 to 125 °C"
+    ]
+   ],
+   "note": "The plain LM2904 is limited to 26 V at TI, lower than the LM358. TI's recommended operating conditions list the LM258 from −20 °C, while its family table and absolute maximum ratings say −25 °C."
+  },
+  {
+   "type": "table",
+   "title": "Same part name, different maker: where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "Pinouts match, but the limits behind the same part number are not identical. Check these rows before you swap one maker's part for another's.",
+   "columns": [
+    "Parameter",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "LM358 supply range",
+     "3 V to 30 V (LM358B: 3 V to 36 V)",
+     "3 V to 32 V",
+     "3 V to 30 V"
+    ],
+    [
+     "LM358 offset, max at 25 °C",
+     "7 mV (LM358A: 3 mV)",
+     "7 mV (LM358A: 3 mV)",
+     "7 mV (LM358A: 3 mV)"
+    ],
+    [
+     "LM358 bias current, max at 25 °C",
+     "250 nA (LM358A: 100 nA)",
+     "250 nA (LM358A: 100 nA)",
+     "150 nA (LM358A: 50 nA)"
+    ],
+    [
+     "LM358 ESD (HBM)",
+     "500 V (LM358B: 2000 V)",
+     "250 V for LM358DG/DR2G; 2000 V for LM358E and other parts",
+     "300 V"
+    ],
+    [
+     "LM258 temperature",
+     "−25 to 85 °C",
+     "−25 to 85 °C",
+     "−40 to 105 °C"
+    ],
+    [
+     "LM2904 temperature",
+     "−40 to 125 °C",
+     "−40 to 105 °C (LM2904V, NCV2904: −40 to 125 °C)",
+     "Separate LM2904 datasheet"
+    ],
+    [
+     "Automotive versions",
+     "LM2904-Q1, LM2904B-Q1, LM2904BA-Q1",
+     "NCV2904, qualified for automotive use",
+     "LM358YDT and LM258AYDT (AEC-Q100); ST also points to LM2904 and LM2904W"
+    ]
+   ],
+   "note": "The biggest practical traps are the LM258 temperature range (ST's is far wider) and ESD robustness, which ranges from 250 V to 2 kV HBM depending on maker and version."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections (8-pin packages)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "The same pin order applies to SOIC, PDIP, TSSOP, VSSOP / MiniSO8 / Micro8, SOT-23-8 and DFN8 in the TI, onsemi and ST datasheets.",
+   "columns": [
+    "Pin",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "Output A (OUT1)"
+    ],
+    [
+     "2",
+     "Inverting input A (IN1−)"
+    ],
+    [
+     "3",
+     "Non-inverting input A (IN1+)"
+    ],
+    [
+     "4",
+     "V− or ground"
+    ],
+    [
+     "5",
+     "Non-inverting input B (IN2+)"
+    ],
+    [
+     "6",
+     "Inverting input B (IN2−)"
+    ],
+    [
+     "7",
+     "Output B (OUT2)"
+    ],
+    [
+     "8",
+     "V+"
+    ]
+   ],
+   "note": "ST: the exposed pad of the DFN8 2×2 package can be left floating or connected to ground."
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "Examples taken from each maker's ordering table.",
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "LM358DR",
+     "Texas Instruments",
+     "LM358, SOIC-8 (D), 2500 per tape and reel, 0 to 70 °C"
+    ],
+    [
+     "LM358P",
+     "Texas Instruments",
+     "LM358, PDIP-8 (P), 50 per tube"
+    ],
+    [
+     "LM358PWR",
+     "Texas Instruments",
+     "LM358, TSSOP-8 (PW), 2000 per tape and reel"
+    ],
+    [
+     "LM358BIDR",
+     "Texas Instruments",
+     "LM358B, SOIC-8, 2500 per tape and reel, −40 to 85 °C"
+    ],
+    [
+     "LM358BAIDDFR",
+     "Texas Instruments",
+     "LM358BA, SOT-23-8 thin (DDF), 3000 per tape and reel"
+    ],
+    [
+     "LM2904QDR",
+     "Texas Instruments",
+     "LM2904, SOIC-8, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM358DR2G",
+     "onsemi",
+     "LM358, SOIC-8, 2500 per tape and reel, Pb-free"
+    ],
+    [
+     "LM358NG",
+     "onsemi",
+     "LM358, PDIP-8, 50 per rail"
+    ],
+    [
+     "LM358DMR2G",
+     "onsemi",
+     "LM358, Micro8, 4000 per tape and reel"
+    ],
+    [
+     "LM358EDR2G",
+     "onsemi",
+     "LM358E (2000 V HBM ESD), SOIC-8, 2500 per tape and reel"
+    ],
+    [
+     "LM2904VDR2G",
+     "onsemi",
+     "LM2904V, SOIC-8, 2500 per tape and reel, −40 to 125 °C"
+    ],
+    [
+     "LM358DT",
+     "STMicroelectronics",
+     "LM358, SO8, tape and reel"
+    ],
+    [
+     "LM358PT / LM358ST / LM358QT",
+     "STMicroelectronics",
+     "LM358 in TSSOP8, MiniSO8 or DFN8 2×2, tape and reel"
+    ],
+    [
+     "LM358YDT",
+     "STMicroelectronics",
+     "LM358, SO8, automotive grade (AEC-Q100)"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "These points come from the feature and application sections of the TI, ST and onsemi datasheets."
+   ],
+   "bullets": [
+    "The input common-mode range runs from ground to V+ − 1.5 V (V+ − 2 V over temperature). At least one input must stay inside it for the output to have the correct phase; if both inputs leave the range, the output phase is undefined (TI).",
+    "If an input goes more than 0.3 V below V−, limit the input current to 1 mA; the output phase is then undefined (TI). ST adds that this is not destructive and normal output returns once the inputs are back above −0.3 V.",
+    "Inputs may exceed V+ up to the maximum supply voltage without damage (TI).",
+    "On split supplies, the total supply must stay within the rated range and V+ must be at least 1.5 V above the input common-mode voltage (TI).",
+    "One output may be shorted to ground indefinitely at 25 °C with a supply of 15 V or less (TI). ST warns that shorts from the output to V+ can overheat the device above 15 V and that the output current is limited to about 40 mA.",
+    "The output swings close to ground with light loads: onsemi specifies 5 mV typical and 20 mV maximum with a 10 kΩ load at 5 V. The high level stops short of V+: at least 3.3 V (3.5 V typical) from a 5 V supply with a 2 kΩ load."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between LM358 and LM2904?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "They share the datasheet and pinout but not the ratings. At TI the LM358 is specified for 0 to 70 °C and 3 V to 30 V, while the LM2904 is specified for −40 to 125 °C and 3 V to 26 V; the LM2904V raises the supply limit to 30 V. At onsemi the LM2904 is rated −40 to 105 °C and the LM2904V −40 to 125 °C."
+  },
+  {
+   "q": "What do LM358A, LM358B and LM358BA mean?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "The A version has a tighter offset limit: 3 mV maximum at 25 °C instead of 7 mV, at TI, onsemi and ST. LM358B and LM358BA are TI's newer versions with a 36 V supply rating, 3 mV (B) or 2 mV (BA) maximum offset, 1.2 MHz bandwidth, 2 kV ESD protection and a −40 to 85 °C rating."
+  },
+  {
+   "q": "Is the LM358 a rail-to-rail op amp?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "Not fully. Its inputs and output reach ground but not V+. The input range stops at V+ − 1.5 V (V+ − 2 V over temperature), and ST gives the output swing as 0 V to V+ − 1.5 V."
+  },
+  {
+   "q": "Can the LM358 run from a single 5 V supply?",
+   "sources": [
+    "ti",
+    "st",
+    "onsemi"
+   ],
+   "a": "Yes. All three makers design it for single-supply use, and TI and ST mention running it directly from the 5 V logic supply. Keep input signals below V+ − 1.5 V, which is 3.5 V at 25 °C and 3 V over the full temperature range, and expect the output high level to reach at least 3.3 V with a 2 kΩ load (onsemi)."
+  },
+  {
+   "q": "Are LM358 parts from different makers pin-compatible?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Yes, in the 8-pin packages in the TI, onsemi and ST datasheets: output A on pin 1, inputs A on pins 2 and 3, ground on pin 4, inputs B on pins 5 and 6, output B on pin 7 and V+ on pin 8. The electrical limits differ, so compare offset, bias current, ESD and temperature range before you substitute."
+  },
+  {
+   "q": "Which LM358-family parts are qualified for automotive use?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "TI lists LM2904-Q1, LM2904B-Q1 and LM2904BA-Q1. onsemi's NCV2904 is qualified for automotive use. ST's LM358YDT and LM258AYDT are qualified to AEC-Q100, and ST points to its LM2904 and LM2904W for automotive grade."
+  }
+ ]
+}

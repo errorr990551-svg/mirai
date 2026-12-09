@@ -7,7 +7,7 @@ import {
   HeartHandshake, ChevronDown, ChevronUp,
   Zap, Package, Hash, Layers, Activity
 } from 'lucide-react';
-import { products, getProductBySlug, getProductsByCategory, getCategoryById } from '../data/products';
+import { getCategoryById } from '../data/productCategories';
 import { updateMeta, injectProductSchema } from '../utils/seo';
 
 // ── FAQ Accordion Item ────────────────────────────────────────────────────────
@@ -129,19 +129,50 @@ function ImagePanel({ product }) {
   );
 }
 
+// ── Data loading ──────────────────────────────────────────────────────────────
+// Product data is split per URL category (scripts/build_products.mjs) so a product page
+// downloads only its own category instead of the whole catalogue.
+const categoryLoaders = import.meta.glob('../data/products-by-category/*.json');
+
+async function loadProductData(cleanSlug) {
+  const urlCat = cleanSlug.split('/')[0];
+  const productId = cleanSlug.split('/').pop();
+  const loader = categoryLoaders[`../data/products-by-category/${urlCat}.json`];
+  if (loader) {
+    const list = (await loader()).default;
+    const product = list.find(p => p.fullSlug === cleanSlug) || list.find(p => p.id === productId || p.partNumber === productId);
+    if (product) return { product, categoryProducts: list.filter(p => p.category === product.category) };
+  }
+  // Unusual URL (no category prefix, or a product filed elsewhere): fall back to the full catalogue
+  const all = await import('../data/products');
+  const product = all.getProductBySlug(cleanSlug) || all.getProductBySlug(productId);
+  return { product: product || null, categoryProducts: product ? all.getProductsByCategory(product.category) : [] };
+}
+
 // ── Main Component ────────────────────────────────────────────────────────────
 const ProductDetailPage = () => {
   const params = useParams();
-  const navigate = useNavigate();
-  const [activeTab, setActiveTab] = useState('description');
-
   // The wildcard route gives us params['*'] = 'integrated-circuit/lm358ld08t'
   const rawSlug = params['*'] || '';
   const cleanSlug = rawSlug.replace(/\/+$/, '');
-  const productId = cleanSlug.split('/').pop();
+  const [data, setData] = useState({ slug: null, product: null, categoryProducts: [] });
 
-  // Try slug first, fallback to id
-  const product = getProductBySlug(cleanSlug) || getProductBySlug(productId);
+  useEffect(() => {
+    let alive = true;
+    loadProductData(cleanSlug)
+      .then(d => { if (alive) setData({ slug: cleanSlug, ...d }); })
+      .catch(() => { if (alive) setData({ slug: cleanSlug, product: null, categoryProducts: [] }); });
+    return () => { alive = false; };
+  }, [cleanSlug]);
+
+  if (data.slug !== cleanSlug) return <div className="min-h-screen bg-slate-50" />;
+  return <ProductDetailView key={cleanSlug} cleanSlug={cleanSlug} product={data.product} categoryProducts={data.categoryProducts} />;
+};
+
+const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
+  const navigate = useNavigate();
+  const [activeTab, setActiveTab] = useState('description');
+  const productId = cleanSlug.split('/').pop();
 
   // Auto-scroll to top on load
   useEffect(() => {
@@ -152,7 +183,7 @@ const ProductDetailPage = () => {
   useEffect(() => {
     if (product) {
       updateMeta(
-        product.metaTitle || `${product.partNumber} – Buy Online India | Mirai Technologies`,
+        product.metaTitle || `${product.partNumber} Supplier in India | Mirai Technologies`,
         product.metaDescription || `Buy ${product.partNumber} from Mirai Technologies Mumbai. Authorized distributor. Fast pan-India delivery.`,
         product.lsiKeywords,
         'Mirai Technologies',
@@ -182,25 +213,12 @@ const ProductDetailPage = () => {
   }
 
   // Related products
-  const relatedProducts = getProductsByCategory(product.category)
+  const relatedProducts = categoryProducts
     .filter(p => p.id !== product.id)
     .sort((a, b) => (({ High: 0, Medium: 1, Low: 2 })[a.priority] ?? 1) - (({ High: 0, Medium: 1, Low: 2 })[b.priority] ?? 1))
     .slice(0, 4);
 
   const categoryData = getCategoryById(product.category);
-
-  const getAlternativeLink = (altName) => {
-    const trimmed = altName.trim();
-    const matchedProduct = products.find(p => 
-      p.partNumber.toLowerCase() === trimmed.toLowerCase() ||
-      p.partNumber.toLowerCase().includes(trimmed.toLowerCase()) ||
-      trimmed.toLowerCase().includes(p.partNumber.toLowerCase())
-    );
-    if (matchedProduct) {
-      return `/product/${matchedProduct.fullSlug}`;
-    }
-    return `/products?q=${encodeURIComponent(trimmed)}`;
-  };
 
   const triggerRFQ = () => {
     window.dispatchEvent(new CustomEvent('open-rfq', { detail: { product: product.name } }));
@@ -428,20 +446,12 @@ const ProductDetailPage = () => {
                         Alternative / Compatible Parts
                       </span>
                       <div className="flex flex-wrap gap-2">
-                        {product.alternatives
-                          .split(',')
-                          .map(alt => {
-                            const trimmed = alt.trim();
-                            const matchedProduct = products.find(p => 
-                              p.partNumber.toLowerCase() === trimmed.toLowerCase() ||
-                              p.partNumber.toLowerCase().includes(trimmed.toLowerCase()) ||
-                              trimmed.toLowerCase().includes(p.partNumber.toLowerCase())
-                            );
-                            if (!matchedProduct) return null;
+                        {(product.altMatches || [])
+                          .map(([trimmed, fullSlug]) => {
                             return (
                               <Link
                                 key={trimmed}
-                                to={`/product/${matchedProduct.fullSlug}`}
+                                to={`/product/${fullSlug}`}
                                 className="bg-white border border-slate-200 hover:border-mirai-primary hover:text-mirai-primary text-slate-700 text-[11px] font-bold px-2.5 py-1.5 rounded-lg font-mono transition-all duration-200 cursor-pointer shadow-sm hover:shadow"
                               >
                                 {trimmed}

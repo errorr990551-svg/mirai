@@ -9,7 +9,8 @@
 
 import fs from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
+import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import XLSX from 'xlsx';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -36,7 +37,8 @@ function parseAEOFAQ(faqStr) {
 
 function cleanUrlSlug(rawSlug, defaultPrefix, sku) {
   if (rawSlug) {
-    let slug = String(rawSlug).trim().replace(/^\/product\//, '').replace(/^\//, '');
+    // A bare '%' is not a valid URL character (Apache answers 400), so "5%" in a slug becomes "5".
+    let slug = String(rawSlug).trim().replace(/^\/product\//, '').replace(/^\//, '').replace(/%/g, '').replace(/-{2,}/g, '-');
     if (slug) return slug;
   }
   const cleanSku = String(sku).toLowerCase().replace(/[^a-z0-9]/g, '-');
@@ -70,22 +72,19 @@ function truncateToWordBoundary(text, maxLen) {
 }
 
 function cleanMetaTitle(title, partNumber) {
-  if (!title) return `${partNumber} — Buy Online India | Mirai Technologies`;
+  if (!title) return `${partNumber} Supplier in India | Mirai Technologies`;
   if (title.includes('Rds') || title.includes('Rds(on') || title.includes('Rds(o') || title.includes('Rds(')) {
     const rdsIndex = title.search(/,\s*Rds/i);
     if (rdsIndex !== -1) {
       const prefix = title.substring(0, rdsIndex).trim();
-      title = `${prefix} | Buy Online India`;
+      title = `${prefix} | Mirai Technologies`;
     }
   }
-  if (title.length > 60) {
-    title = truncateToWordBoundary(title, 60);
-  }
-  return title;
+  return fitTitle(title.replace(/\s*\|\s*Buy Online India\b/i, ' | Mirai Technologies'));
 }
 
 function cleanMetaDescription(desc, partNumber, specs) {
-  if (!desc) return `Buy ${partNumber} online from Mirai Technologies Mumbai. Genuine components, low MOQs, and fast delivery in India. GST invoice available.`;
+  if (!desc) return `Get a quote for ${partNumber} from Mirai Technologies, Mumbai. Genuine components, low MOQ and fast delivery across India. GST invoice available.`;
   
   let rdsSpec = '';
   for (const key of Object.keys(specs)) {
@@ -104,7 +103,7 @@ function cleanMetaDescription(desc, partNumber, specs) {
   desc = desc.replace(/\s+/g, ' ').trim();
   
   if (desc.length > 160) {
-    desc = truncateToWordBoundary(desc, 157) + '...';
+    desc = fitDescription(desc);
   } else if (desc.length < 140) {
     const suffix = ' Pan-India delivery.';
     if (desc.length + suffix.length <= 160) {
@@ -330,7 +329,7 @@ if (fs.existsSync(batch2Path)) {
       partNumber: r.SKU,
       fullSlug: fullSlug,
       name: r['Product Name'],
-      h1: `${r['Product Name']} – Buy Online India`,
+      h1: `${r['Product Name']}`,
       category: 'smd-ceramic-capacitor',
       categoryLabel: r['Sub-Category'] || 'SMD Ceramic Capacitor',
       categoryGroup: 'Passive Components',
@@ -384,7 +383,7 @@ if (fs.existsSync(batch2Path)) {
       partNumber: r.SKU,
       fullSlug: fullSlug,
       name: r['Product Name'],
-      h1: `${r['Product Name']} – Buy Online India`,
+      h1: `${r['Product Name']}`,
       category: 'through-hole-resistor',
       categoryLabel: r['Sub-Category'] || 'Through-Hole Resistor',
       categoryGroup: 'Passive Components',
@@ -449,7 +448,7 @@ if (fs.existsSync(batch1Path)) {
       partNumber: r.SKU,
       fullSlug: fullSlug,
       name: r['Product Name'],
-      h1: `${r['Product Name']} – Buy Online India`,
+      h1: `${r['Product Name']}`,
       category: 'smd-resistor',
       categoryLabel: r['Sub-Category'] || 'SMD Resistor',
       categoryGroup: 'Passive Components',
@@ -517,7 +516,7 @@ function mapGenericProduct(r, defaultPrefix, categoryId, categoryGroup, defaultM
     partNumber: r.SKU,
     fullSlug: fullSlug,
     name: r['Product Name'],
-    h1: `${r['Product Name']} – Buy Online India`,
+    h1: `${r['Product Name']}`,
     category: categoryId,
     categoryLabel: r['Sub-Category'] || r.Category || categoryId,
     categoryGroup: categoryGroup,
@@ -619,7 +618,7 @@ if (fs.existsSync(batch5Path)) {
 
 // ── 6. Merge All Products ────────────────────────────────────────────────────
 
-const products = [
+const allProducts = [
   ...masterProducts,
   ...smdCapacitors,
   ...thtResistors,
@@ -628,6 +627,47 @@ const products = [
   ...batch4Products,
   ...batch5Products,
 ];
+
+// Product pages folded into a published IC family page (301-redirected by build_ic.mjs) are dropped here,
+// so they are no longer prerendered, listed or put in the sitemap.
+const icReplacedPath = path.join(ROOT, 'scripts', 'data', 'ic_replaced_slugs.json');
+const icReplaced = new Set(fs.existsSync(icReplacedPath) ? JSON.parse(fs.readFileSync(icReplacedPath, 'utf8')) : []);
+const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
+if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts.length - products.length} product pages`);
+
+// Variants that share a meta title (straight vs right-angle header, PCB vs socket relay,
+// lit vs unlit switch) get the part of their name that tells them apart, so no two pages
+// carry the same title. The variant text comes from the trailing "( … )" of the product name.
+{
+  const variantParts = (name) => {
+    const m = String(name || '').match(/\(([^()]*(?:\([^()]*\)[^()]*)*)\)\s*$/);
+    return m ? m[1].replace(/\s*\(([^()]*)\)/g, ', $1').split(/,\s*/).map(s => s.trim()).filter(Boolean) : [];
+  };
+  const byTitle = new Map();
+  for (const p of products) {
+    if (!p.metaTitle) continue;
+    if (!byTitle.has(p.metaTitle)) byTitle.set(p.metaTitle, []);
+    byTitle.get(p.metaTitle).push(p);
+  }
+  let fixed = 0;
+  for (const [title, group] of byTitle) {
+    if (group.length < 2) continue;
+    const parts = group.map(p => variantParts(p.name));
+    const common = parts.reduce((acc, ps) => acc.filter(x => ps.includes(x)));
+    group.forEach((p, i) => {
+      const extra = parts[i].filter(x => !common.includes(x)).join(', ');
+      if (!extra) return;
+      const [head, ...tail] = title.split(' | ');
+      p.metaTitle = fitTitle([`${head}, ${extra}`, ...tail].join(' | '));
+      fixed++;
+    });
+  }
+  const left = new Map();
+  for (const p of products) if (p.metaTitle) left.set(p.metaTitle, (left.get(p.metaTitle) || 0) + 1);
+  const dupes = [...left].filter(([, n]) => n > 1);
+  console.log(`    Meta titles: ${fixed} variant titles made unique, ${dupes.length} duplicate titles left`);
+  dupes.slice(0, 5).forEach(([t, n]) => console.log(`      ${n}x ${t}`));
+}
 
 // ── 7. Build Categories Array ────────────────────────────────────────────────
 
@@ -745,7 +785,7 @@ const passiveCategories = [
     slug: 'smd-ceramic-capacitor',
     metaTitle: 'SMD Ceramic Capacitors Distributor India | MLCC 0402-1812 — Mirai Technologies',
     metaDescription: 'Buy SMD ceramic capacitors (MLCC) in 0402, 0603, 0805, 1206, 1210, 1812 packages. C0G/NP0 & X7R dielectrics, 16V-50V ratings. Low MOQ, GST invoice, pan-India delivery.',
-    h1: 'SMD Ceramic Capacitors (MLCC) – Buy Online India',
+    h1: 'SMD Ceramic Capacitors (MLCC) – Supplier in India',
     h2Tags: 'SMD Ceramic Capacitor Specifications, Package Sizes, C0G vs X7R Dielectric, Buy in India',
     primaryKeyword: 'SMD ceramic capacitor distributor India',
     lsiKeywords: '0402 MLCC capacitor, C0G NP0 capacitor buy, X7R SMD capacitor price Mumbai, surface mount ceramic capacitor reel',
@@ -814,7 +854,7 @@ const passiveCategories = [
     metaTitle: 'Capacitors Distributor India | SMD Ceramic MLCC — Mirai Technologies',
     metaDescription: 'Buy ceramic MLCC and SMD capacitors online in India. C0G, NP0, X7R dielectrics from 0402 to 1812 sizes. Low MOQ, GST invoice, same-day dispatch.',
     h1: 'Capacitors Catalog – SMD Ceramic & MLCC',
-    h2Tags: 'Capacitor Types, MLCC Packages, Dielectric Ratings, Buy Online',
+    h2Tags: 'Capacitor Types, MLCC Packages, Dielectric Ratings, Request a Quote',
     primaryKeyword: 'capacitor distributor India',
     lsiKeywords: 'buy MLCC capacitor India, SMD ceramic capacitor reel, C0G capacitor stock, X7R 50V capacitor',
     description: 'Complete catalog of SMD ceramic capacitors (MLCC) with C0G/NP0 and X7R dielectrics across 0402 to 1812 packages, rated 16V to 50V.',
@@ -847,7 +887,7 @@ const passiveCategories = [
     slug: 'smd-power-inductor',
     metaTitle: 'SMD Power Inductors Distributor India | 0402-1812 — Mirai Technologies',
     metaDescription: 'Buy SMD power inductors in 0402, 0603, 0805, 1206, 1210, 1812 packages. High current ratings, shielded & unshielded. Low MOQ, GST invoice, fast pan-India delivery.',
-    h1: 'SMD Power Inductors – Buy Online India',
+    h1: 'SMD Power Inductors – Supplier in India',
     h2Tags: 'SMD Inductor Specifications, Package Sizes, Inductance & Current Ratings, Buy in India',
     primaryKeyword: 'SMD power inductor distributor India',
     lsiKeywords: '0402 chip inductor, SMD power choke price Mumbai, 10uH SMD inductor reel, power inductor stockist',
@@ -1134,7 +1174,7 @@ const passiveCategories = [
     id: 'relay',
     name: 'Relays (Electromechanical & Reed)',
     slug: 'relay',
-    metaTitle: 'Relays Distributor India | 3V-24V Coil SPDT/DPDT Electromechanical & Reed — Mirai',
+    metaTitle: 'Relays Distributor India | SPDT/DPDT Relays, 3V-24V Coil — Mirai',
     metaDescription: 'Buy 3V, 5V, 12V, 24V coil relays (5A/10A contact rating, SPDT/DPDT) & SIP/DIP reed relays for industrial control & automation. GST invoice.',
     h1: 'Relays – Electromechanical & Reed Relays',
     h2Tags: 'Relay Specifications, Coil Voltage Ratings, Contact Form (SPDT/DPDT), Contact Amperage',
@@ -1172,6 +1212,22 @@ const categories = [...baseCategories, ...passiveCategories];
 const MOSFET_CAT = categories.find(c => c.slug === 'mosfet-transistor');
 if (MOSFET_CAT) {
   MOSFET_CAT.id = 'mosfet-transistor';
+}
+
+// ── 7b. Pre-compute links for "Alternative / Compatible Parts" ───────────────
+// Same loose matching the product page used at runtime, done once here so product pages
+// do not need the full product list in the browser.
+for (const p of products) {
+  if (!p.alternatives || typeof p.alternatives !== 'string') continue;
+  const matches = [];
+  for (const alt of p.alternatives.split(',')) {
+    const trimmed = alt.trim();
+    if (!trimmed) continue;
+    const t = trimmed.toLowerCase();
+    const m = products.find(q => q.partNumber.toLowerCase() === t || q.partNumber.toLowerCase().includes(t) || t.includes(q.partNumber.toLowerCase()));
+    if (m) matches.push([trimmed, m.fullSlug]);
+  }
+  p.altMatches = matches;
 }
 
 // ── 8. Write Output file (src/data/products.js) ─────────────────────────────
@@ -1235,6 +1291,40 @@ export const getCategoryById = (id) =>
 fs.writeFileSync(path.join(ROOT, 'src', 'data', 'products.js'), output, 'utf8');
 
 console.log(`✅  Generated src/data/products.js`);
+
+// ── 9. Small category summary for shared UI (navbar dropdown, city pages) ───────
+// Keeps the multi-megabyte product list out of the main JS bundle: only pages that need
+// full product data import src/data/products.js.
+{
+  const gen = await import(pathToFileURL(path.join(ROOT, 'src', 'data', 'products.js')).href + '?t=' + Date.now());
+  const categoryCounts = Object.fromEntries(gen.categories.map(c => [c.id, gen.getProductsByCategory(c.id).length]));
+  const summary = `// AUTO-GENERATED by scripts/build_products.mjs – category summary for shared UI.
+// Do not import src/data/products.js from components that render on every page.
+
+export const categories = ${JSON.stringify(gen.categories, null, 2)};
+
+export const categoryCounts = ${JSON.stringify(categoryCounts, null, 2)};
+
+export const totalProducts = ${gen.products.length};
+
+export const getCategoryById = (id) => categories.find(c => c.id === id || c.slug === id);
+`;
+  fs.writeFileSync(path.join(ROOT, 'src', 'data', 'productCategories.js'), summary, 'utf8');
+
+  // One JSON file per product category, loaded on demand by the product detail page
+  const byCatDir = path.join(ROOT, 'src', 'data', 'products-by-category');
+  fs.rmSync(byCatDir, { recursive: true, force: true });
+  fs.mkdirSync(byCatDir, { recursive: true });
+  const groups = new Map();
+  for (const p of gen.products) {
+    const cat = (p.fullSlug || '').split('/')[0] || p.category;
+    if (!groups.has(cat)) groups.set(cat, []);
+    groups.get(cat).push(p);
+  }
+  for (const [cat, list] of groups) fs.writeFileSync(path.join(byCatDir, `${cat}.json`), JSON.stringify(list), 'utf8');
+  console.log(`✅  Generated src/data/products-by-category/ (${groups.size} files)`);
+  console.log('✅  Generated src/data/productCategories.js');
+}
 console.log(`    Total Products: ${products.length} (Master: ${masterProducts.length}, Batch 5: ${batch5Products.length}, Capacitors: ${smdCapacitors.length}, THT Resistors: ${thtResistors.length}, SMD Resistors: ${smdResistors.length})`);
 console.log(`    Total Categories: ${categories.length}`);
 console.log(`    Category Slugs: ${categories.map(c => c.slug).join(', ')}`);

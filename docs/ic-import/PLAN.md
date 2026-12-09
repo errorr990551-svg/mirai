@@ -49,17 +49,17 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
 
 ## Steps (progress log at the bottom — tick as you go)
 
-1. [ ] Crawl all ZS-IC IC leaf categories (part number, maker, category) → validate counts.
-2. [ ] Baseline audit of the current build (titles, descriptions, canonicals, H1s, broken links,
+1. [x] Crawl all ZS-IC IC leaf categories (part number, maker, category) → validate counts.
+2. [x] Baseline audit of the current build (titles, descriptions, canonicals, H1s, broken links,
        duplicates, thin pages, JSON-LD validity, sitemap) → `docs/ic-import/audit-baseline.md`.
-3. [ ] IC family page system: content schema, React page, prerender, routes, sitemap, redirects,
+3. [x] IC family page system: content schema, React page, prerender, routes, sitemap, redirects,
        hubs (category + maker links).
-4. [ ] Pilot family content: 78xx, LM358, PC817, ULN2003, TL431 (datasheets, fact-check).
-5. [ ] Part finder: data pipeline from the crawl, shards, page, RFQ prefill, noindex for data.
-6. [ ] Structured-data fixes (fake rating, zero prices) + Authorized Brands page limited to the
+4. [x] Pilot family content: 78xx, LM358, NE555 (in place of PC817), ULN2003, TL431 (datasheets, fact-check).
+5. [x] Part finder: data pipeline from the crawl, shards, page, RFQ prefill, noindex for data.
+6. [x] Structured-data fixes (fake rating, zero prices) + Authorized Brands page limited to the
        four makers.
-7. [ ] Performance: data split, lazy routes, caching headers; Lighthouse before/after.
-8. [ ] QA loop: build, audit script, Playwright render checks, Lighthouse, proofreading. Repeat
+7. [x] Performance: data split, lazy routes, caching headers; Lighthouse before/after.
+8. [x] QA loop: build, audit script, Playwright render checks, Lighthouse, proofreading. Repeat
        until clean.
 9. [ ] Deploy 1 (merge to main), watch the Actions run, verify live URLs.
 10. [ ] Family batches 1–13 (25 each): research → write → fact-check → QA → deploy per batch.
@@ -72,3 +72,39 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
 
 - 2026-12-09: network access to maker sites approved; scheduled resume task created
   (every 3 h). Full ZS-IC crawl started (step 1).
+- 2026-12-09: crawl finished: 767,882 IC products (101 categories; all 86 categories with a
+  published total match it exactly, the 15 without one were paged to the end). After cleaning and
+  de-duplication (same part number + maker): 754,984 part numbers from 352 makers in
+  `frontend/content/ic/_parts.tsv.gz` (part number, maker, category only). Raw responses stay in
+  the scratchpad, never in git.
+- 2026-12-09: pilot pages done and fact-checked: 78xx, LM358, TL431, ULN2003, NE555. PC817 was
+  replaced by NE555 because the PC817 makers' datasheet hosts were not reachable from the build
+  environment; PC817 stays in the batch list.
+- 2026-12-09: part finder live at /ic-part-search (prefix shards in /parts-data/, noindex header,
+  quote links prefill the contact form). Per-part pages were not created (rule: one page per
+  base device).
+- 2026-12-09: structured data: removed the hard-coded 4.5★/11-review rating and ₹0 offers
+  (product pages and 350 city ItemList entries); one JSON-LD block per type after hydration.
+  Authorized Brands page limited to TI, ST, Microchip (incl. Atmel) and onsemi (incl. Fairchild);
+  Infineon/IR, NXP, Vishay, Rohm and UTC listed as "other brands we supply".
+- 2026-12-09: baseline audit findings (kept here instead of a separate file): 612 resistor URLs
+  contained a raw "%" (Apache answers 400); 8 old URLs from Search Console fell back to the home
+  page HTML with status 200; 13 legacy redirects took two hops; unknown URLs returned 200;
+  17 titles were cut mid-phrase; 53 descriptions cut mid-word; 59 pairs of products shared a
+  title; the schema logo URL did not exist; the favicon was the Vite default; 19 of 20 blog posts
+  are template text (thin).
+- 2026-12-09: fixes: "%" removed from resistor slugs (old form 301s); one generated block of
+  server 301s from `src/data/legacyRedirects.json` (single hop, also used by the app);
+  ErrorDocument 404 with a noindex app shell; unknown city pages 301 to /market-area;
+  shared title/description fitting (`src/utils/metaFit.js`) for build and app; variant titles
+  made unique; city descriptions rewritten as full sentences; brand logo, link-preview card,
+  favicon and touch icon made from the existing navbar mark; "Buy Online" wording removed (the
+  site takes quote requests). All 1,000 Search Console URLs now answer 200 directly or after one
+  301, except /privacy-policy.php (no such page: 404).
+- 2026-12-09: performance: main JS 14.5 MB → 0.66 MB (lazy routes, per-category product data,
+  city data on demand), self-hosted fonts (no Google Fonts request), 1-year cache for hashed
+  assets, HTML revalidated on every visit. Lighthouse mobile (simulated), live → new build:
+  home 31 → 67 (FCP 15.8 → 2.7 s, LCP 17.8 → 5.5 s), resistor product page 48 → 66,
+  NE555 guide 91, SEO 92 → 100. Remaining LCP cost is client-side rendering behind the loader;
+  the next step would be server-side rendering or a static hero.
+

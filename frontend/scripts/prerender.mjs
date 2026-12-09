@@ -5,6 +5,9 @@ import { categories, products, getProductsByCategory } from '../src/data/product
 import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
 import { categoryDistributorData } from '../src/data/categoryDistributorData.js';
+import { icFamilies } from '../src/data/icFamilies.js';
+import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from './prerender_ic.mjs';
+import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -25,6 +28,20 @@ const baseTemplate = rawTemplate
   .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>\s*/gi, '')
   .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>\s*/gi, '');
 const cityPages = JSON.parse(fs.readFileSync(CITY_PAGES_PATH, 'utf8'));
+
+// 404 page: the bare app shell marked noindex. .htaccess serves it (ErrorDocument 404) for any
+// URL without a page, so crawlers get a real 404 status and visitors get the app's own
+// "Page not found" screen with the site navigation.
+fs.writeFileSync(path.join(DIST, '404.html'), baseTemplate
+  .replace(/<title>[\s\S]*?<\/title>/i, '<title>Page Not Found | Mirai Technologies</title>')
+  .replace(/<meta\s+name="(robots|keywords)"\s+content="[^"]*"\s*\/?>\s*/gi, '')
+  .replace(/<meta\s+(property|name)="(og:[a-z_]+|twitter:[a-z_]+)"\s+content="[^"]*"\s*\/?>\s*/gi, '')
+  .replace(/<\/head>/i, '  <meta name="robots" content="noindex, follow" />\n</head>'), 'utf8');
+
+// Everything Vite writes to /assets has a content hash in its file name, so browsers may keep
+// it for a year; a new build produces new names instead of changing these files.
+fs.writeFileSync(path.join(DIST, 'assets', '.htaccess'),
+  '<IfModule mod_headers.c>\n  Header set Cache-Control "public, max-age=31536000, immutable"\n</IfModule>\n', 'utf8');
 
 // Helper to convert basic Markdown to simple HTML
 function mdToHtml(md) {
@@ -254,15 +271,6 @@ const ABOUT_FAQ_SCHEMA = {
   ]
 };
 
-function truncateToWordBoundary(text, maxLen) {
-  if (text.length <= maxLen) return text;
-  const truncated = text.slice(0, maxLen);
-  const lastSpace = truncated.lastIndexOf(' ');
-  if (lastSpace > 0) {
-    return truncated.slice(0, lastSpace).trim();
-  }
-  return truncated.trim();
-}
 
 // Dynamic BreadcrumbList generator
 function getBreadcrumbSchema(route, name) {
@@ -336,18 +344,12 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
 
   let html = baseTemplate;
 
-  // Replace Title (strict max 60 chars)
-  let pageTitle = (seoDetails.title || 'Mirai Technologies').trim();
-  if (pageTitle.length > 60) {
-    pageTitle = truncateToWordBoundary(pageTitle, 60);
-  }
+  // Title: max 60 chars, whole phrases only (shared rule with the app, src/utils/metaFit.js)
+  const pageTitle = fitTitle(seoDetails.title || 'Mirai Technologies');
   html = html.replace(/<title>.*?<\/title>/i, `<title>${pageTitle}</title>`);
 
-  // Replace Meta Description (strict max 160 chars)
-  let pageDesc = (seoDetails.description || '').trim();
-  if (pageDesc.length > 160) {
-    pageDesc = truncateToWordBoundary(pageDesc, 157) + '...';
-  }
+  // Meta description: max 160 chars, ending on a full sentence where possible
+  const pageDesc = fitDescription(seoDetails.description || '');
   const descTag = `<meta name="description" content="${pageDesc.replace(/"/g, '&quot;')}" />`;
   if (html.match(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i)) {
     html = html.replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i, descTag);
@@ -355,8 +357,13 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
     html = html.replace(/<\/head>/i, `  ${descTag}\n</head>`);
   }
 
-  // Remove keywords tag if it exists in template
+  // Meta keywords: short list when given (Google ignores them; kept short to avoid stuffing)
   html = html.replace(/<meta\s+name="keywords"\s+content="[^"]*"\s*\/?>/i, '');
+  const kwList = (Array.isArray(seoDetails.keywords) ? seoDetails.keywords : String(seoDetails.keywords || '').split(','))
+    .map(k => String(k).trim()).filter(Boolean).slice(0, 10);
+  if (kwList.length) {
+    html = html.replace(/<\/head>/i, `  <meta name="keywords" content="${kwList.join(', ').replace(/"/g, '&quot;')}" />\n</head>`);
+  }
 
   // Replace Canonical Link (standardizing non-www and non-trailing slash)
   const canonicalUrl = (seoDetails.canonical || `https://miraitechnologies.net/${cleanRoute}`).replace(/\/+$/, '');
@@ -366,6 +373,23 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
   } else {
     html = html.replace(/<\/head>/i, `  ${canonicalTag}\n</head>`);
   }
+
+  // Open Graph / Twitter tags so link previews (WhatsApp, LinkedIn, X) show the right page
+  const ogUrl = cleanRoute === '' ? 'https://miraitechnologies.net/' : canonicalUrl;
+  // Pages without their own image share the 1200x630 brand card (public/images/mirai-technologies-og.png)
+  const ogImage = seoDetails.image || 'https://miraitechnologies.net/images/mirai-technologies-og.png';
+  const ogTags = [
+    `<meta property="og:type" content="${seoDetails.ogType || 'website'}" />`,
+    `<meta property="og:site_name" content="Mirai Technologies" />`,
+    `<meta property="og:title" content="${pageTitle.replace(/"/g, '&quot;')}" />`,
+    `<meta property="og:description" content="${pageDesc.replace(/"/g, '&quot;')}" />`,
+    `<meta property="og:url" content="${ogUrl}" />`,
+    `<meta property="og:image" content="${ogImage}" />`,
+    `<meta property="og:locale" content="en_IN" />`,
+    `<meta name="twitter:card" content="${seoDetails.image ? 'summary' : 'summary_large_image'}" />`,
+  ];
+  html = html.replace(/<meta\s+(property|name)="(og:[a-z_]+|twitter:[a-z_]+)"\s+content="[^"]*"\s*\/?>\s*/gi, '');
+  html = html.replace(/<\/head>/i, `  ${ogTags.join('\n  ')}\n</head>`);
 
   // Build final schemas array
   const finalSchemas = [...schemas];
@@ -1042,30 +1066,26 @@ console.log('✅ Prerendered: /certificate');
 // 4b. Authorized Distributor Brands Page
 const brandsBody = `
   <h1>Our Authorized Distributor Brands</h1>
-  <p>Mirai Technologies is an authorized stockist and B2B distributor supplying 100% genuine components from top global semiconductor manufacturers.</p>
-  <h2>Franchised Manufacturer Lines</h2>
+  <p>Mirai Technologies is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi. Parts from these lines ship with factory date codes, a Certificate of Conformance (CoC) and a direct GST invoice.</p>
+  <h2>Authorized manufacturer lines</h2>
   <ul>
-    <li><strong>STMicroelectronics:</strong> Power MOSFETs, IGBTs, STM32 Microcontrollers & Diodes</li>
-    <li><strong>Infineon Technologies:</strong> Discrete IGBTs, SiC MOSFETs, Automotive ICs & Gate Drivers</li>
-    <li><strong>ON Semiconductor (onsemi):</strong> Power MOSFETs, MOC Optocouplers, Logic ICs</li>
-    <li><strong>NXP Semiconductors:</strong> Industrial Microcontrollers, Automotive Processors & Logic</li>
-    <li><strong>Vishay Intertechnology:</strong> Diodes, Rectifiers, TVS Protection, Optocouplers</li>
-    <li><strong>Rohm Semiconductor:</strong> SiC MOSFETs, Power Transistors, LDO Regulators</li>
-    <li><strong>International Rectifier (IR):</strong> Legend IRF Power MOSFETs & Gate Driver ICs</li>
-    <li><strong>UTC (Unisonic Technologies):</strong> Op-Amps, Linear Voltage Regulators, BJTs</li>
-    <li><strong>Texas Instruments (TI):</strong> LM358 Op-Amps, LM339 Comparators, NE555 Timers</li>
-    <li><strong>Microchip Technology:</strong> PIC & AVR Microcontrollers, EEPROMs</li>
+    <li><strong>Texas Instruments (TI):</strong> analog ICs, op-amps, timers, references and power management. See our <a href="/product/integrated-circuit/lm358">LM358</a>, <a href="/product/integrated-circuit/ne555">NE555</a>, <a href="/product/integrated-circuit/tl431">TL431</a> and <a href="/product/integrated-circuit/uln2003">ULN2003</a> guides.</li>
+    <li><strong>STMicroelectronics:</strong> power MOSFETs, STM32 and STM8 microcontrollers, <a href="/product/voltage-regulator/78xx">L78 series regulators</a> and analog ICs.</li>
+    <li><strong>Microchip Technology (incl. Atmel):</strong> PIC and AVR microcontrollers, serial EEPROMs and interface ICs.</li>
+    <li><strong>onsemi (incl. Fairchild):</strong> power MOSFETs, MC7800 series regulators, TL431 references, optocouplers and logic ICs.</li>
   </ul>
+  <h2>Other brands we supply</h2>
+  <p>We also supply parts from Infineon Technologies (including International Rectifier), NXP Semiconductors, Vishay Intertechnology, Rohm Semiconductor and UTC (Unisonic Technologies). They are not among our authorized lines, so ask us about the source and documents for the specific parts you need when you request a quote.</p>
 `;
 prerenderPage('/authorized-distributor-brands', {
-  title: 'Authorized Distributor Brands | Mirai Technologies',
-  description: 'Authorized distributor for STMicroelectronics, Infineon, NXP, ON Semi, Vishay, Rohm, IR, TI & Microchip. Genuine stock, CoC, GST invoice & pan-India dispatch.'
+  title: 'Authorized Brands: TI, ST, Microchip & onsemi | Mirai',
+  description: 'Mirai Technologies is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi in India, with CoC and GST invoice.'
 }, brandsBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /authorized-distributor-brands');
 
 // 4c. Category Distributor Pillar Pages
 const distributorPages = [
-  { slug: 'mosfet-distributor', title: 'Power MOSFET Distributor India | Mirai Tech', desc: 'Authorized Power MOSFET distributor for OEMs & EMS across India. Genuine stock from Infineon, ON Semi, ST & Vishay. Low MOQ, GST invoice & fast quotation.' },
+  { slug: 'mosfet-distributor', title: 'Power MOSFET Distributor India | Mirai Tech', desc: 'Power MOSFET distributor for OEMs & EMS across India: ST and onsemi authorized lines, plus Infineon and Vishay parts. Low MOQ, GST invoice, fast quote.' },
   { slug: 'transistor-distributor', title: 'BJT & Power Transistor Distributor | Mirai Tech', desc: 'Bulk transistor distributor for OEM and EMS buyers in India. Genuine BJT & power transistors, GST invoice, low MOQ and same-day technical quotation.' },
   { slug: 'microcontroller-distributor', title: 'Microcontroller Distributor India | Mirai Tech', desc: 'Authorized microcontroller distributor for OEM & EMS design teams. Genuine MCUs, low MOQ, same-day quotation, GST invoicing and pan-India delivery.' },
   { slug: 'voltage-regulator-distributor', title: 'Voltage Regulator IC Distributor | Mirai Tech', desc: 'Authorized voltage regulator distributor for OEMs. Genuine linear & switching regulator ICs, low MOQ, GST invoice and fast pan-India delivery.' },
@@ -1232,12 +1252,14 @@ console.log(`✅ Prerendered: ${applicationsData.length} application guide pages
 // 5. Products Catalog Page
 const productsBody = `
   <h1>Electronic Components Catalog</h1>
-  <p>Browse our catalog of 83+ genuine electronic components. Click on a category or an individual part to view key specifications, datasheets, pricing, and availability.</p>
+  <p>Browse ${products.length.toLocaleString('en-IN')} electronic components by category, read the chip family guides, or search IC part numbers. Click a category or part to see key specifications, datasheets and how to request a quote.</p>
   
   <h2>Product Categories</h2>
   <ul>
     ${categories.map(c => `<li><a href="/products/${c.slug}"><strong>${c.name}</strong></a> - ${c.description}</li>`).join('\n')}
   </ul>
+  ${familyLinks(null)}
+  <p><a href="/ic-part-search">Search all IC part numbers</a></p>
   
   <h2>All Components</h2>
   <ul>
@@ -1281,6 +1303,7 @@ categories.forEach(category => {
         `).join('\n')}
       </tbody>
     </table>
+    ${familyLinks(category.slug)}
   `;
 
   const itemListSchema = {
@@ -1314,14 +1337,11 @@ categories.forEach(category => {
     ]
   };
 
-  let catTitle = category.metaTitle || `${category.name} Distributor India | Mirai Tech`;
-  if (catTitle.length > 60) {
-    catTitle = truncateToWordBoundary(catTitle, 60);
-  }
+  const catTitle = fitTitle(category.metaTitle || `${category.name} Distributor India | Mirai Tech`);
   
   let catDesc = category.metaDescription || `Buy genuine ${category.name} online from Mirai Technologies India. Factory original parts, low MOQ, GST billing and pan-India shipping.`;
   if (catDesc.length > 160) {
-    catDesc = truncateToWordBoundary(catDesc, 157) + '...';
+    catDesc = fitDescription(catDesc);
   } else if (catDesc.length < 140) {
     const suffix = ' Pan-India delivery.';
     if (catDesc.length + suffix.length <= 160) {
@@ -1386,25 +1406,23 @@ products.forEach(product => {
       "@type": "Brand",
       "name": product.brand
     },
-    "offers": {
-      "@type": "Offer",
-      "url": `https://miraitechnologies.net/product/${product.fullSlug}`,
-      "priceCurrency": "INR",
-      "price": product.price || 0,
-      "priceValidUntil": "2027-03-31",
-      "itemCondition": "https://schema.org/NewCondition",
-      "availability": product.stockStatus === 'In Stock' ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-      "seller": {
-        "@type": "Organization",
-        "name": "Mirai Technologies",
-        "url": "https://miraitechnologies.net"
+    // Prices are quoted on request, so an Offer is only emitted when a real price exists.
+    // No aggregateRating: the site has no customer reviews to report.
+    ...(Number(product.price) > 0 ? {
+      "offers": {
+        "@type": "Offer",
+        "url": `https://miraitechnologies.net/product/${product.fullSlug}`,
+        "priceCurrency": "INR",
+        "price": Number(product.price),
+        "itemCondition": "https://schema.org/NewCondition",
+        "availability": product.stockStatus === 'In Stock' ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+        "seller": {
+          "@type": "Organization",
+          "name": "Mirai Technologies",
+          "url": "https://miraitechnologies.net"
+        }
       }
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.5",
-      "reviewCount": "11"
-    }
+    } : {})
   };
 
   const faqSchema = (product.faqs || []).length > 0 ? {
@@ -1454,6 +1472,20 @@ products.forEach(product => {
   }, prodBody, schemas);
 });
 console.log(`✅ Prerendered: ${products.length} product detail pages`);
+
+// 7b. IC family pages (content/ic/*.json, published only) and the IC part search page
+icFamilies.forEach(meta => {
+  const { body, schemas, seo } = renderIcFamily(meta);
+  prerenderPage(meta.url, { ...seo, ogType: 'article' }, body, schemas);
+});
+console.log(`✅ Prerendered: ${icFamilies.length} IC family pages`);
+{
+  const statsPath = path.join(ROOT, 'scripts', 'data', 'ic_parts_stats.json');
+  const stats = fs.existsSync(statsPath) ? JSON.parse(fs.readFileSync(statsPath, 'utf8')) : null;
+  const { body, schemas, seo } = renderPartSearch(stats);
+  prerenderPage('/ic-part-search', seo, body, schemas);
+  console.log('✅ Prerendered: /ic-part-search');
+}
 
 // 8. Blog Index Page
 const blogIndexBody = `

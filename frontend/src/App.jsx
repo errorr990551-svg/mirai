@@ -1,7 +1,7 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import { updateMeta, injectOrganizationSchema } from './utils/seo';
+import { updateMeta, injectOrganizationSchema, updatePageSEO } from './utils/seo';
 import HeroSection from './components/HeroSection';
 import AboutSection from './components/AboutSection';
 import FeaturesSection from './components/FeaturesSection';
@@ -18,13 +18,26 @@ import PopupForm from './components/PopupForm';
 import ContactUnlockModal from './components/ContactUnlockModal';
 import { ContactProvider } from './context/ContactContext';
 import ScrollToTop from './components/ScrollToTop';
-import ProductsPage from './components/ProductsPage';
-import ProductDetailPage from './components/ProductDetailPage';
-import BlogPage from './components/BlogPage';
-import BlogPostPage from './components/BlogPostPage';
-import MarketArea from './components/MarketArea';
-import CitySEOPage from './components/CitySEOPage';
-import cityPages from './data/cityPages.json';
+// Heavy routes load on demand so the product list (≈13 MB) and city data (≈3 MB) stay out of the main bundle.
+// If a chunk fails to load (e.g. a tab opened before a deploy asks for an old file), reload the
+// page once to pick up the current build instead of leaving a blank screen.
+const lazyPage = (load) => lazy(() => load()
+  .then((mod) => { sessionStorage.removeItem('chunk-reload'); return mod; })
+  .catch((err) => {
+    if (!sessionStorage.getItem('chunk-reload')) {
+      sessionStorage.setItem('chunk-reload', '1');
+      window.location.reload();
+      return new Promise(() => {});
+    }
+    throw err;
+  }));
+const ProductsPage = lazyPage(() => import('./components/ProductsPage'));
+const ProductDetailPage = lazyPage(() => import('./components/ProductDetailPage'));
+const BlogPage = lazyPage(() => import('./components/BlogPage'));
+const BlogPostPage = lazyPage(() => import('./components/BlogPostPage'));
+const MarketArea = lazyPage(() => import('./components/MarketArea'));
+const CityRoute = lazyPage(() => import('./components/CityRoute'));
+import { citySlugs } from './data/citySlugs';
 
 
 
@@ -33,6 +46,35 @@ import ApplicationPage from './components/ApplicationPage';
 import CategoryDistributorPage from './components/CategoryDistributorPage';
 import AuthorizedBrandsPage from './components/AuthorizedBrandsPage';
 import RedirectHandler from './components/RedirectHandler';
+import IcFamilyPage from './components/IcFamilyPage';
+import { icFamilies } from './data/icFamilies';
+const IcPartSearch = lazyPage(() => import('./components/IcPartSearch'));
+
+// Shown for any URL without a page. The server answers such URLs with 404.html (a real 404
+// status); this keeps the same title and noindex when the app is already running.
+function NotFound() {
+  useEffect(() => {
+    updatePageSEO('Page Not Found | Mirai Technologies', 'The page you are looking for does not exist or has moved.', null, 'noindex, follow');
+  }, []);
+  return (
+    <div className="pt-36 pb-24 text-center min-h-[60vh] flex flex-col items-center justify-center px-4">
+      <span className="text-mirai-primary font-bold text-sm uppercase tracking-widest mb-3">Error 404</span>
+      <h1 className="text-4xl sm:text-5xl font-black text-slate-900 mb-4">Page Not Found</h1>
+      <p className="text-slate-600 max-w-md mx-auto mb-8 text-base">
+        The page you are looking for does not exist or has been moved. Check the URL or return to our catalog.
+      </p>
+      <div className="flex gap-4">
+        <Link to="/" className="bg-mirai-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-blue-600 transition-colors">
+          Back to Home
+        </Link>
+        <Link to="/products" className="border border-slate-300 text-slate-700 font-semibold px-6 py-3 rounded-xl hover:bg-slate-50 transition-colors">
+          Browse Products
+        </Link>
+      </div>
+    </div>
+  );
+}
+
 
 import HomeProductSections from './components/HomeProductSections';
 import HomeQualityAndDelivery from './components/HomeQualityAndDelivery';
@@ -93,6 +135,7 @@ function App() {
           <ContactUnlockModal />
           <Navbar />
           
+          <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about" element={<AboutUs />} />
@@ -113,6 +156,10 @@ function App() {
             <Route path="/products" element={<ProductsPage />} />
             <Route path="/products/:categorySlug" element={<ProductsPage />} />
             {/* Product detail – wildcard supports multi-segment slugs like /product/integrated-circuit/lm358ld08t */}
+            {icFamilies.map((f) => (
+              <Route key={f.id} path={f.url} element={<IcFamilyPage id={f.id} />} />
+            ))}
+            <Route path="/ic-part-search" element={<IcPartSearch />} />
             <Route path="/product/*" element={<ProductDetailPage />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/rfq" element={<Contact />} />
@@ -125,27 +172,12 @@ function App() {
             <Route path="/market-area" element={<MarketArea />} />
             <Route path="/sitemap" element={<SitemapRedirect />} />
             <Route path="/sitemap.xml" element={<SitemapRedirect />} />
-            {cityPages.map((page) => (
-              <Route key={page.slug} path={page.slug} element={<CitySEOPage page={page} />} />
+            {citySlugs.map((slug) => (
+              <Route key={slug} path={slug} element={<CityRoute slug={slug} />} />
             ))}
-            <Route path="*" element={
-              <div className="pt-36 pb-24 text-center min-h-[60vh] flex flex-col items-center justify-center px-4">
-                <span className="text-mirai-primary font-bold text-sm uppercase tracking-widest mb-3">Error 404</span>
-                <h1 className="text-4xl sm:text-5xl font-black text-slate-900 mb-4">Page Not Found</h1>
-                <p className="text-slate-600 max-w-md mx-auto mb-8 text-base">
-                  The page you are looking for does not exist or has been moved. Check the URL or return to our catalog.
-                </p>
-                <div className="flex gap-4">
-                  <Link to="/" className="bg-mirai-primary text-white font-bold px-6 py-3 rounded-xl hover:bg-blue-600 transition-colors">
-                    Back to Home
-                  </Link>
-                  <Link to="/products" className="border border-slate-300 text-slate-700 font-semibold px-6 py-3 rounded-xl hover:bg-slate-50 transition-colors">
-                    Browse Products
-                  </Link>
-                </div>
-              </div>
-            } />
+            <Route path="*" element={<NotFound />} />
           </Routes>
+          </Suspense>
           
           <Footer />
         </div>

@@ -10,7 +10,7 @@ import {
 } from 'lucide-react';
 import { updatePageSEO, updateSchemaScripts } from '../utils/seo';
 import cityPages from '../data/cityPages.json';
-import { categories } from '../data/products';
+import { categories } from '../data/productCategories';
 
 import DetailedCityBlueprint from './DetailedCityBlueprint';
 

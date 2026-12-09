@@ -1,0 +1,421 @@
+{
+ "id": "uln2003",
+ "status": "published",
+ "url": "/product/integrated-circuit/uln2003",
+ "category": "integrated-circuit",
+ "subcategory": "Seven-channel Darlington driver",
+ "name": "ULN2003",
+ "h1": "ULN2003 Darlington Transistor Array: Pinout, Versions and Order Codes",
+ "metaTitle": "ULN2003 Darlington Driver: Pinout & Order Codes | Mirai",
+ "metaDescription": "ULN2003A from TI and ST compared using their datasheets: seven 500 mA, 50 V Darlington outputs, input versions, temperature grades, pinout and order codes.",
+ "keywords": [
+  "ULN2003",
+  "ULN2003A",
+  "ULN2003 pinout",
+  "ULN2003 driver",
+  "ULN2003AN",
+  "ULN2003ADR",
+  "ULN2004",
+  "Darlington array",
+  "relay driver IC",
+  "ULN2003 price India"
+ ],
+ "summary": "The ULN2003 packs seven NPN Darlington switches with common emitters and built-in flyback diodes, so a logic output can drive relays, solenoids, lamps, LEDs and small motors. Each channel sinks up to 500 mA and withstands 50 V. This guide compares the Texas Instruments and STMicroelectronics versions using their datasheets: input options, temperature grades, pinout, power limits and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/integrated-circuit/uln2003ld16t",
+  "/product/integrated-circuit/uln2003d"
+ ],
+ "partRegex": "^UL[NQ]200[1-4](?![0-9]|LV|V12)",
+ "related": [
+  "lm358",
+  "ne555",
+  "78xx"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "ULN200x, ULQ200x High-Voltage, High-Current Darlington Transistor Arrays",
+   "docNumber": "SLRS027T",
+   "revision": "revised March 2025",
+   "url": "https://www.ti.com/lit/ds/symlink/uln2003a.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "ULN2001, ULN2002, ULN2003, ULN2004 Seven Darlington arrays",
+   "docNumber": "DocID5279",
+   "revision": "Rev 14, November 2021",
+   "url": "https://www.st.com/resource/en/datasheet/uln2001.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Seven NPN Darlington pairs with open collectors, common emitter and common-cathode clamp diodes",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Output voltage",
+   "value": "50 V maximum (collector-emitter and clamp diode reverse voltage)",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Collector current",
+   "value": "500 mA per channel; ST quotes 600 mA peak",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Input network (ULN2003)",
+   "value": "2.7 kΩ series base resistor for 5 V TTL and CMOS; TI also lists 3.3 V logic",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Input current",
+   "value": "0.93 mA typical, 1.35 mA max at 3.85 V input",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Saturation voltage",
+   "value": "1.6 V max at 350 mA; 1.1 V max at 100 mA",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Clamp diode forward voltage",
+   "value": "1.7 V typical, 2 V max at 350 mA",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Maximum input voltage",
+   "value": "30 V",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Operating temperature",
+   "value": "TI ULN2003A: −40 to 70 °C; TI ULN2003AI: −40 to 105 °C; TI ULQ2003A and ST ULN2003: −40 to 85 °C",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "ESD rating (HBM)",
+   "value": "2 kV",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "16-pin DIP, SOIC / SO-16, SOP-16 (TI), TSSOP-16 and a 16-pin SOT-23-THIN (TI)",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the ULN2003 works",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "paragraphs": [
+    "Each of the seven channels is an NPN Darlington pair. Its collector is the output, all emitters share one ground pin, and a diode from each output to the common COM pin catches the voltage spike when an inductive load such as a relay coil switches off. A high input turns the channel on and pulls the output low, so the load connects between its supply and the output pin.",
+    "In the ULN2003, a 2.7 kΩ resistor in series with each base lets the inputs connect directly to TTL or 5 V CMOS logic; TI adds 3.3 V logic. Outputs can be paralleled for loads that need more than one channel's current, and ST places the inputs opposite the outputs to simplify board layout."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "ULN2001, ULN2002, ULN2003 and ULN2004: which input version",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "intro": "The four versions share the outputs and pinout. They differ in the input network, which sets the logic they suit.",
+   "columns": [
+    "Version",
+    "Intended input",
+    "Input network"
+   ],
+   "rows": [
+    [
+     "ULN2001 (ST)",
+     "General purpose: DTL, TTL, PMOS, CMOS",
+     "No series resistor; the input drives the Darlington base directly (ST schematic)"
+    ],
+    [
+     "ULN2002",
+     "14 V to 25 V PMOS",
+     "Zener diode and 10.5 kΩ resistor in series with each input"
+    ],
+    [
+     "ULN2003",
+     "5 V TTL and CMOS (TI also lists 3.3 V)",
+     "2.7 kΩ series base resistor"
+    ],
+    [
+     "ULN2004",
+     "6 V to 15 V CMOS and PMOS",
+     "10.5 kΩ series base resistor"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Texas Instruments and ST limits compared",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "intro": "Both makers use the same pinout and most of the same limits, but temperature grades, diode current and packages differ.",
+   "columns": [
+    "Parameter",
+    "Texas Instruments",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "Collector current",
+     "500 mA (peak collector current rating)",
+     "500 mA continuous, 600 mA peak"
+    ],
+    [
+     "Clamp diode current",
+     "500 mA output clamp current",
+     "350 mA continuous"
+    ],
+    [
+     "Total emitter (ground pin) current",
+     "2.5 A",
+     "Not specified"
+    ],
+    [
+     "Operating temperature",
+     "ULN2003A: −40 to 70 °C; ULN2003AI: −40 to 105 °C; ULQ2003A: −40 to 85 °C",
+     "−40 to 85 °C"
+    ],
+    [
+     "Saturation voltage at 350 mA",
+     "1.2 V typical, 1.6 V max",
+     "1.3 V typical, 1.6 V max"
+    ],
+    [
+     "Input voltage for 300 mA output (VCE = 2 V)",
+     "3 V max",
+     "3 V max"
+    ],
+    [
+     "Switching delay (turn-on and turn-off)",
+     "0.25 µs typical, 1 µs max",
+     "0.25 µs typical, 1 µs max"
+    ],
+    [
+     "Thermal resistance RθJA",
+     "PDIP 66.7, SOIC 88.6, SOP 95.0, TSSOP 114.1, SOT-23-THIN 123.1 °C/W",
+     "DIP-16 70, SO-16 64.7, TSSOP16 93.3 °C/W"
+    ],
+    [
+     "Automotive version",
+     "ULQ2003A-Q1",
+     "Not in this datasheet"
+    ]
+   ],
+   "note": "The plain TI ULN2003A is rated only to 70 °C ambient. For hotter enclosures choose TI's ULN2003AI (105 °C), or check that the 85 °C rating of TI's ULQ2003A or ST's ULN2003 is enough."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections (16-pin packages)",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "columns": [
+    "Pin",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1 to 7",
+     "Inputs 1 to 7 (Darlington bases, through the input network)"
+    ],
+    [
+     "8",
+     "Common emitter (E), normally ground"
+    ],
+    [
+     "9",
+     "COM: common cathode of the clamp diodes; connect to the load supply when driving inductive loads"
+    ],
+    [
+     "10 to 16",
+     "Outputs 7 to 1 (open collectors); output 1 is on pin 16, opposite input 1"
+    ]
+   ],
+   "note": "TI and ST use the same pin order, so the parts are pin-compatible within the same package type."
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "intro": "Examples from each maker's ordering information.",
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "ULN2003AN",
+     "Texas Instruments",
+     "PDIP-16, 25 per tube, −40 to 70 °C"
+    ],
+    [
+     "ULN2003ADR",
+     "Texas Instruments",
+     "SOIC-16, 2500 per tape and reel, −40 to 70 °C"
+    ],
+    [
+     "ULN2003ANSR",
+     "Texas Instruments",
+     "SOP-16 (NS), 2000 per tape and reel"
+    ],
+    [
+     "ULN2003APWR",
+     "Texas Instruments",
+     "TSSOP-16, 2000 per tape and reel"
+    ],
+    [
+     "ULN2003ADYYR",
+     "Texas Instruments",
+     "16-pin SOT-23-THIN, 3000 per tape and reel"
+    ],
+    [
+     "ULN2003AIDR",
+     "Texas Instruments",
+     "ULN2003AI, SOIC-16, 2500 per tape and reel, −40 to 105 °C"
+    ],
+    [
+     "ULN2003AIPWR",
+     "Texas Instruments",
+     "ULN2003AI, TSSOP-16, 2000 per tape and reel, −40 to 105 °C"
+    ],
+    [
+     "ULN2003A",
+     "STMicroelectronics",
+     "DIP-16"
+    ],
+    [
+     "ULN2003D1013TR",
+     "STMicroelectronics",
+     "SO-16, tape and reel"
+    ],
+    [
+     "ULN2003TTR",
+     "STMicroelectronics",
+     "TSSOP16, tape and reel"
+    ]
+   ],
+   "note": "The same text, ULN2003A, is a TI device name and ST's DIP-16 order code. Always state the maker and package when you order."
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "paragraphs": [
+    "These points come from the TI and ST datasheets; TI notes that its application information is not part of the component specification."
+   ],
+   "bullets": [
+    "Coil current is ICOIL = (VSUP − VCE(SAT)) / RCOIL, where VCE(SAT) is the output low voltage at that current (TI).",
+    "On-chip power is the sum of VCE(SAT) × load current for every channel that is on at the same time. Keep it below (TJ(max) − TA) / RθJA; TI recommends keeping the junction below 125 °C.",
+    "Connect COM to the load supply when switching relays, solenoids or motors so the clamp diodes can absorb the turn-off spike.",
+    "The collector-to-emitter diode inside each channel is a parasitic structure and must not carry current. If outputs can swing below ground, add an external Schottky diode (TI).",
+    "Outputs can be paralleled for loads above one channel's rating, but the total current through the common emitter pin is limited (2.5 A absolute maximum at TI).",
+    "Input voltage for a given output current matters at low logic levels: the ULN2003 needs up to 2.4 V input for 200 mA and up to 3 V for 300 mA, measured at VCE = 2 V."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between ULN2003 and ULN2004?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "Only the input resistor. The ULN2003 has 2.7 kΩ in series with each base for 5 V TTL and CMOS logic. The ULN2004 has 10.5 kΩ for 6 V to 15 V CMOS or PMOS, so it draws less input current. The outputs, pinout and 50 V, 500 mA ratings are the same."
+  },
+  {
+   "q": "Can a ULN2003 be driven from 3.3 V logic?",
+   "sources": [
+    "ti"
+   ],
+   "a": "TI states that the ULN2003A's series base resistor allows operation directly with TTL or CMOS at 5 V or 3.3 V. Check the load current: the datasheet allows up to 2.4 V input for 200 mA and up to 3 V for 300 mA (VCE = 2 V), so a 3.3 V output with a weak high level may not fully drive heavy loads."
+  },
+  {
+   "q": "How much current can a ULN2003 sink?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "Up to 500 mA per channel (ST quotes 600 mA peak). The real limit is usually heat and the shared ground pin: total power is the sum of VCE(SAT) × current for all active channels, and TI limits the total emitter current to 2.5 A."
+  },
+  {
+   "q": "What is the COM pin (pin 9) on the ULN2003?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "It is the common cathode of the seven clamp diodes. Connect it to the supply of the relays, solenoids or motor you are driving so the diodes can catch the voltage spike at turn-off. TI describes it as required for inductive loads."
+  },
+  {
+   "q": "Which ULN2003 should I use above 70 °C?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "TI's plain ULN2003A is rated −40 to 70 °C. TI's ULN2003AI is rated to 105 °C, and both TI's ULQ2003A and ST's ULN2003 are rated −40 to 85 °C."
+  },
+  {
+   "q": "Is there an automotive ULN2003?",
+   "sources": [
+    "ti"
+   ],
+   "a": "TI lists ULQ2003A-Q1 and ULQ2004A-Q1 as automotive versions of its ULQ2003A and ULQ2004A."
+  }
+ ]
+}

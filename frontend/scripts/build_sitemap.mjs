@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { categories, products, getProductsByCategory } from '../src/data/products.js';
 import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
+import { icFamilies } from '../src/data/icFamilies.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -18,7 +19,7 @@ xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
 
 // Helper to add URL to xml
 const seenUrls = new Set();
-function addUrl(loc, priority = '0.5', changefreq = 'weekly') {
+function addUrl(loc, priority = '0.5', changefreq = 'weekly', lastmod = null) {
   let cleanLoc = loc.trim();
   if (!cleanLoc.startsWith('/')) {
     cleanLoc = '/' + cleanLoc;
@@ -34,7 +35,8 @@ function addUrl(loc, priority = '0.5', changefreq = 'weekly') {
 
   xml += `  <url>\n`;
   xml += `    <loc>${fullUrl}</loc>\n`;
-  xml += `    <lastmod>${TODAY}</lastmod>\n`;
+  // Only real modification dates; a build date on every URL is ignored by Google
+  if (lastmod) xml += `    <lastmod>${lastmod}</lastmod>\n`;
   xml += `    <changefreq>${changefreq}</changefreq>\n`;
   xml += `    <priority>${priority}</priority>\n`;
   xml += `  </url>\n`;
@@ -74,9 +76,15 @@ products.forEach(product => {
   addUrl(`/product/${product.fullSlug}`, '0.6', 'weekly');
 });
 
+// Add IC family guides and the IC part search page
+icFamilies.forEach(f => {
+  addUrl(f.url, '0.8', 'monthly', f.lastReviewed);
+});
+addUrl('/ic-part-search', '0.7', 'monthly');
+
 // Add blog posts
 blogPosts.forEach(post => {
-  addUrl(`/blog/${post.slug}`, '0.6', 'weekly');
+  addUrl(`/blog/${post.slug}`, '0.6', 'weekly', post.updatedDate || post.publishDate || null);
 });
 
 // Add market area

@@ -1,18 +1,10 @@
-function truncateToWordBoundary(text, maxLen) {
-  if (!text || text.length <= maxLen) return text || '';
-  const truncated = text.slice(0, maxLen);
-  const lastSpace = truncated.lastIndexOf(' ');
-  if (lastSpace > 0) return truncated.slice(0, lastSpace).trim();
-  return truncated.trim();
-}
+import { fitTitle, fitDescription } from './metaFit';
 
 export function updatePageSEO(title, description, canonical, robots, ogTitle, ogDescription, keywords, author, publisher) {
-  let finalTitle = title || 'Mirai Technologies';
-  if (finalTitle.length > 60) finalTitle = truncateToWordBoundary(finalTitle, 60);
+  const finalTitle = fitTitle(title || 'Mirai Technologies');
   document.title = finalTitle;
 
-  let finalDesc = description || '';
-  if (finalDesc.length > 160) finalDesc = truncateToWordBoundary(finalDesc, 157) + '...';
+  const finalDesc = fitDescription(description || '');
 
   let metaDesc = document.querySelector('meta[name="description"]');
   if (!metaDesc) {
@@ -64,9 +56,18 @@ export function updatePageSEO(title, description, canonical, robots, ogTitle, og
   }
   metaOgDesc.content = ogDescription || description || '';
 
-  // Remove keywords tag if it exists
+  // Meta keywords: set when given (short list), otherwise remove
   let metaKeywords = document.querySelector('meta[name="keywords"]');
-  if (metaKeywords) {
+  const kw = (Array.isArray(keywords) ? keywords : String(keywords || '').split(','))
+    .map(k => String(k).trim()).filter(Boolean).slice(0, 10).join(', ');
+  if (kw) {
+    if (!metaKeywords) {
+      metaKeywords = document.createElement('meta');
+      metaKeywords.name = 'keywords';
+      document.head.appendChild(metaKeywords);
+    }
+    metaKeywords.content = kw;
+  } else if (metaKeywords) {
     metaKeywords.remove();
   }
 
@@ -104,10 +105,31 @@ export function updateMeta(title, description, keywords, author, publisher) {
 }
 
 
+// Types declared by a JSON-LD block (top-level @type plus any @graph node types)
+const schemaTypes = (obj) => {
+  const out = new Set();
+  const add = (t) => (Array.isArray(t) ? t : [t]).forEach(x => x && out.add(x));
+  if (obj && Array.isArray(obj['@graph'])) obj['@graph'].forEach(n => add(n && n['@type']));
+  if (obj) add(obj['@type']);
+  return out;
+};
+
 export function updateSchemaScripts(schemas) {
   // Clear any existing dynamic schema script tags
   const existing = document.querySelectorAll('script[data-dynamic-schema]');
   existing.forEach(el => el.remove());
+
+  // Prerendered pages already carry JSON-LD in the HTML. Drop those blocks when this page injects
+  // the same types, so the rendered page has one block per type (duplicate FAQPage/Product
+  // blocks are reported as errors by Google's rich results checks).
+  const incoming = new Set();
+  schemas.forEach(s => schemaTypes(s).forEach(t => incoming.add(t)));
+  document.querySelectorAll('script[type="application/ld+json"]:not([data-dynamic-schema])').forEach(el => {
+    try {
+      const types = schemaTypes(JSON.parse(el.textContent));
+      if ([...types].some(t => incoming.has(t))) el.remove();
+    } catch { /* leave blocks we cannot parse untouched */ }
+  });
 
   // Inject new schema script tags
   schemas.forEach(schema => {
@@ -200,20 +222,22 @@ export function injectProductSchema(product, categorySlug) {
       "@type": "Brand",
       "name": product.brand || "Mirai Stock"
     },
-    "offers": {
-      "@type": "Offer",
-      "url": `https://miraitechnologies.net/product/${product.fullSlug || product.slug}`,
-      "priceCurrency": "INR",
-      "price": product.price || 0,
-      "priceValidUntil": "2027-12-31",
-      "itemCondition": "https://schema.org/NewCondition",
-      "availability": product.stockStatus === 'Out of Stock' ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
-      "seller": {
-        "@type": "Organization",
-        "name": "Mirai Technologies",
-        "url": "https://miraitechnologies.net"
+    // Prices are quoted on request: only emit an Offer when a real price exists (same rule as prerender.mjs)
+    ...(Number(product.price) > 0 ? {
+      "offers": {
+        "@type": "Offer",
+        "url": `https://miraitechnologies.net/product/${product.fullSlug || product.slug}`,
+        "priceCurrency": "INR",
+        "price": Number(product.price),
+        "itemCondition": "https://schema.org/NewCondition",
+        "availability": product.stockStatus === 'Out of Stock' ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
+        "seller": {
+          "@type": "Organization",
+          "name": "Mirai Technologies",
+          "url": "https://miraitechnologies.net"
+        }
       }
-    }
+    } : {})
   };
 
   const schemas = [productSchema];

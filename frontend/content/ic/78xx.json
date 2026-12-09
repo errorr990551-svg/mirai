@@ -1,0 +1,601 @@
+{
+ "id": "78xx",
+ "status": "published",
+ "url": "/product/voltage-regulator/78xx",
+ "category": "voltage-regulator",
+ "subcategory": "Fixed positive linear regulator",
+ "name": "78xx (7805 to 7824)",
+ "h1": "78xx Fixed Voltage Regulators (7805, 7812, 7815, 7824): Grades, Pinout and Order Codes",
+ "metaTitle": "7805, 7812 & 78xx Regulators: Pinout, Order Codes | Mirai",
+ "metaDescription": "7805, 7809, 7812, 7815 and 7824 regulators from ST, onsemi and TI compared from their datasheets: input limits, 2% and 4% grades, pinout and order codes.",
+ "keywords": [
+  "7805",
+  "7805 voltage regulator",
+  "LM7805",
+  "L7805CV",
+  "7812 regulator",
+  "7824",
+  "MC7805",
+  "78xx regulator",
+  "7805 pinout",
+  "voltage regulator IC India"
+ ],
+ "summary": "The 78xx series are three-terminal linear regulators with a fixed positive output: the last two digits give the voltage, so a 7805 delivers 5 V and a 7812 delivers 12 V. They supply over 1 A with a heat sink and protect themselves with current limiting and thermal shutdown. This guide compares STMicroelectronics, onsemi and Texas Instruments versions using their datasheets: voltage options, input limits, accuracy grades, pinout and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/mosfet-transistor/l7824cv"
+ ],
+ "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])",
+ "related": [
+  "tl431",
+  "lm358",
+  "uln2003"
+ ],
+ "sources": [
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "L78 Positive voltage regulator ICs",
+   "docNumber": "DS0422",
+   "revision": "Rev 38, February 2025",
+   "url": "https://www.st.com/resource/en/datasheet/l78.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "Voltage Regulators – Positive 1.0 A MC7800, MC7800A, MC7800AE, NCV7800",
+   "docNumber": "MC7800/D",
+   "revision": "Rev. 29, November 2021",
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/mc7800-d.pdf"
+  },
+  {
+   "id": "ti78",
+   "maker": "Texas Instruments",
+   "title": "µA78xx Fixed Positive Voltage Regulators",
+   "docNumber": "SLVS056P",
+   "revision": "revised January 2015",
+   "url": "https://www.ti.com/lit/ds/symlink/ua78.pdf"
+  },
+  {
+   "id": "ti340",
+   "maker": "Texas Instruments",
+   "title": "LM340, LM340A and LM7805 Family Wide VIN 1.5-A Fixed Voltage Regulators",
+   "docNumber": "SNOSBT0L",
+   "revision": "revised September 2016",
+   "url": "https://www.ti.com/lit/ds/symlink/lm340.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Three-terminal fixed positive linear regulator (input, ground, output)",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ]
+  },
+  {
+   "label": "Output voltages",
+   "value": "ST and onsemi: 5, 6, 8, 9, 12, 15, 18 and 24 V (ST also 8.5 V); TI µA78: 5, 8, 10, 12, 15 and 24 V; TI LM340 / LM78: 5, 12 and 15 V",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ]
+  },
+  {
+   "label": "Output current",
+   "value": "Over 1 A with adequate heat sinking; ST and TI quote up to 1.5 A",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ]
+  },
+  {
+   "label": "Output tolerance at 25 °C",
+   "value": "±4% for standard parts (4.8 V to 5.2 V for a 7805); ±2% for A versions (ST L78xxA, onsemi MC78xxA, TI LM340A); onsemi also lists a 1.5% grade",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ]
+  },
+  {
+   "label": "Dropout voltage",
+   "value": "2 V typical at 1 A, 25 °C",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ]
+  },
+  {
+   "label": "Maximum input voltage",
+   "value": "35 V for 5 V to 18 V types, 40 V for 24 V types",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78"
+   ]
+  },
+  {
+   "label": "Quiescent current (5 V types)",
+   "value": "3.2 mA (onsemi) to 4.3 mA (ST) typical; 6 mA to 8 mA maximum depending on version",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78"
+   ]
+  },
+  {
+   "label": "Protection",
+   "value": "Internal current limiting, thermal overload shutdown and safe-operating-area protection",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ]
+  },
+  {
+   "label": "Junction temperature range",
+   "value": "0 to 125 °C for C and AC grades; −40 to 125 °C for ST AB and onsemi B / AB grades",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78"
+   ]
+  },
+  {
+   "label": "Minimum load current",
+   "value": "5 mA for regulation (ST)",
+   "sources": [
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "TO-220, TO-220FP (ST), D²PAK / TO-263, DPAK, SOT-223 (TI LM340)",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How a 78xx regulator works",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "paragraphs": [
+    "A 78xx is a three-terminal linear regulator with a fixed output. onsemi notes that the last two digits of the type number give the nominal voltage, so a 7805 gives 5 V and a 7812 gives 12 V. Internal current limiting, thermal shutdown and safe-area protection make it, in ST's and TI's words, essentially indestructible.",
+    "The input must stay about 2 V above the output, even at the lowest point of the input ripple (onsemi). The regulator turns the extra voltage into heat: the power it dissipates is roughly (VIN − VOUT) × IOUT, so a 7805 fed from 12 V at 1 A dissipates about 7 W. That is why the makers quote over 1 A only with adequate heat sinking.",
+    "Although they are designed as fixed regulators, all three makers note that these parts can be used with external components to obtain adjustable voltages and currents."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Output voltages by maker",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "intro": "Which fixed voltages each datasheet covers. A dash means the voltage is not in that datasheet.",
+   "columns": [
+    "Output",
+    "STMicroelectronics (L78)",
+    "onsemi (MC78)",
+    "TI (µA78)",
+    "TI (LM78 / LM340)"
+   ],
+   "rows": [
+    [
+     "5 V",
+     "L7805",
+     "MC7805",
+     "µA7805",
+     "LM7805, LM340 (5 V)"
+    ],
+    [
+     "6 V",
+     "L7806",
+     "MC7806",
+     "—",
+     "—"
+    ],
+    [
+     "8 V",
+     "L7808",
+     "MC7808",
+     "µA7808",
+     "—"
+    ],
+    [
+     "8.5 V",
+     "L7885",
+     "—",
+     "—",
+     "—"
+    ],
+    [
+     "9 V",
+     "L7809",
+     "MC7809",
+     "—",
+     "—"
+    ],
+    [
+     "10 V",
+     "—",
+     "—",
+     "µA7810",
+     "—"
+    ],
+    [
+     "12 V",
+     "L7812",
+     "MC7812",
+     "µA7812",
+     "LM7812, LM340 (12 V)"
+    ],
+    [
+     "15 V",
+     "L7815",
+     "MC7815",
+     "µA7815",
+     "LM7815, LM340 (15 V)"
+    ],
+    [
+     "18 V",
+     "L7818",
+     "MC7818",
+     "—",
+     "—"
+    ],
+    [
+     "24 V",
+     "L7824",
+     "MC7824",
+     "µA7824",
+     "—"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Input voltage range for each output",
+   "sources": [
+    "ti78",
+    "st",
+    "onsemi"
+   ],
+   "intro": "Recommended input ranges from TI's µA78 datasheet, with the absolute maximum input that ST, onsemi and TI all specify.",
+   "columns": [
+    "Device",
+    "Recommended input",
+    "Absolute maximum input"
+   ],
+   "rows": [
+    [
+     "µA7805",
+     "7 V to 25 V",
+     "35 V"
+    ],
+    [
+     "µA7808",
+     "10.5 V to 25 V",
+     "35 V"
+    ],
+    [
+     "µA7810",
+     "12.5 V to 28 V",
+     "35 V"
+    ],
+    [
+     "µA7812",
+     "14.5 V to 30 V",
+     "35 V"
+    ],
+    [
+     "µA7815",
+     "17.5 V to 30 V",
+     "35 V"
+    ],
+    [
+     "µA7824",
+     "27 V to 38 V",
+     "40 V"
+    ]
+   ],
+   "note": "ST guarantees the L7805C output (4.75 V to 5.25 V) for inputs from 7 V to 18 V at 5 mA to 1 A; the 2% L7805A needs 7.5 V to 18 V for its 4.8 V to 5.2 V window."
+  },
+  {
+   "type": "table",
+   "title": "Accuracy and temperature grades",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "intro": "The letters after the voltage digits set the tolerance and the junction temperature range.",
+   "columns": [
+    "Grade",
+    "STMicroelectronics",
+    "onsemi",
+    "Texas Instruments"
+   ],
+   "rows": [
+    [
+     "Standard, ±4% at 25 °C",
+     "L78xxC, TJ 0 to 125 °C",
+     "MC78xxC, TJ 0 to 125 °C; MC78xxB, TJ −40 to 125 °C",
+     "µA78xxC, TJ 0 to 125 °C; LM78xx and LM340, 0 to 125 °C"
+    ],
+    [
+     "A version, ±2% at 25 °C",
+     "L78xxAC, TJ 0 to 125 °C; L78xxAB, TJ −40 to 125 °C",
+     "MC78xxAC, TJ 0 to 125 °C; MC78xxAB, TJ −40 to 125 °C",
+     "LM340A, 0 to 125 °C"
+    ],
+    [
+     "Automotive",
+     "—",
+     "NCV78xx: AEC-Q100 qualified and PPAP capable, TJ −40 to 125 °C",
+     "—"
+    ]
+   ],
+   "note": "For a 5 V part, ±4% is 4.8 V to 5.2 V and ±2% is 4.9 V to 5.1 V at 25 °C. Over the full line, load and temperature range the windows widen to 4.75 V to 5.25 V and 4.8 V to 5.2 V."
+  },
+  {
+   "type": "table",
+   "title": "Pin connections",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "intro": "All four datasheets use the same lead order.",
+   "columns": [
+    "Package",
+    "Pin 1",
+    "Pin 2",
+    "Pin 3",
+    "Tab"
+   ],
+   "rows": [
+    [
+     "TO-220",
+     "Input",
+     "Ground",
+     "Output",
+     "Ground"
+    ],
+    [
+     "D²PAK / TO-263 and DPAK",
+     "Input",
+     "Ground (tab)",
+     "Output",
+     "Ground"
+    ],
+    [
+     "SOT-223 (TI LM7805)",
+     "Input",
+     "Ground",
+     "Output",
+     "Ground"
+    ]
+   ],
+   "note": "onsemi states that the heat-sink surface is connected to pin 2 (ground), and the ST and TI package drawings show ground on the tab. A TO-220 78xx can therefore be bolted to a grounded heat sink without an insulator."
+  },
+  {
+   "type": "table",
+   "title": "Reading the order codes",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "intro": "Examples from each maker's ordering table.",
+   "columns": [
+    "Order code",
+    "Maker",
+    "What it is"
+   ],
+   "rows": [
+    [
+     "L7805CV",
+     "STMicroelectronics",
+     "5 V, ±4% (C), TO-220 single gauge"
+    ],
+    [
+     "L7805CV-DG",
+     "STMicroelectronics",
+     "5 V, ±4%, TO-220 dual gauge"
+    ],
+    [
+     "L7805ABV",
+     "STMicroelectronics",
+     "5 V, ±2%, TJ −40 to 125 °C, TO-220"
+    ],
+    [
+     "L7805CD2T-TR",
+     "STMicroelectronics",
+     "5 V, ±4%, D²PAK, tape and reel"
+    ],
+    [
+     "L7805CDT-TR",
+     "STMicroelectronics",
+     "5 V, ±4%, DPAK, tape and reel"
+    ],
+    [
+     "L7805CP",
+     "STMicroelectronics",
+     "5 V, ±4%, TO-220FP"
+    ],
+    [
+     "MC7805CTG",
+     "onsemi",
+     "5 V, ±4%, TJ 0 to 125 °C, TO-220, 50 per rail"
+    ],
+    [
+     "MC7805BTG",
+     "onsemi",
+     "5 V, ±4%, TJ −40 to 125 °C, TO-220"
+    ],
+    [
+     "MC7805ACTG",
+     "onsemi",
+     "5 V, ±2%, TJ 0 to 125 °C, TO-220"
+    ],
+    [
+     "MC7805CD2TR4G",
+     "onsemi",
+     "5 V, D²PAK, 800 per tape and reel"
+    ],
+    [
+     "MC7805CDTRKG",
+     "onsemi",
+     "5 V, DPAK, 2500 per tape and reel"
+    ],
+    [
+     "NCV7815BTG",
+     "onsemi",
+     "15 V automotive version (AEC-Q100), TO-220"
+    ],
+    [
+     "UA7805CKCS",
+     "Texas Instruments",
+     "µA7805C, TO-220, 50 per tube"
+    ],
+    [
+     "UA7805CKTTR",
+     "Texas Instruments",
+     "µA7805C, DDPAK / TO-263, 500 per reel"
+    ],
+    [
+     "LM7805CT/NOPB",
+     "Texas Instruments",
+     "LM7805, TO-220, 45 per tube"
+    ],
+    [
+     "LM340T-5.0/NOPB",
+     "Texas Instruments",
+     "LM340 5 V, TO-220, 45 per tube"
+    ],
+    [
+     "LM340AT-5.0/NOPB",
+     "Texas Instruments",
+     "LM340A 5 V (±2%), TO-220"
+    ],
+    [
+     "LM7805MP/NOPB",
+     "Texas Instruments",
+     "LM7805, SOT-223, 1000 per reel"
+    ]
+   ],
+   "note": "TI's orderable addendum lists the same top marking, LM340T5, for LM7805CT/NOPB and LM340T-5.0/NOPB."
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "paragraphs": [
+    "These points come from the ST, onsemi and TI datasheets."
+   ],
+   "bullets": [
+    "Fit an input capacitor when the regulator is far from the power-supply filter capacitor; the makers' test circuits use 0.33 µF.",
+    "An output capacitor is not needed for stability (TI), but it improves transient response. onsemi adds that output capacitors below 0.1 µF could cause instability, and TI characterises its parts with 0.1 µF on the output.",
+    "Keep the input about 2 V above the output at the lowest point of the input ripple; typical dropout is 2 V at 1 A.",
+    "ST specifies a minimum load of 5 mA for regulation.",
+    "For 5 V parts, typical short-circuit current is 0.75 A and peak output current is 2.2 A (ST L7805C, TI µA7805C).",
+    "Without a heat sink, junction-to-ambient thermal resistance in TO-220 is 50 °C/W (ST) or 65 °C/W (onsemi). A 7805 dropping 7 V at 1 A (7 W) therefore needs a heat sink; the thermal protection will otherwise shut it down."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What do the numbers in 7805 and 7812 mean?",
+   "sources": [
+    "onsemi",
+    "st"
+   ],
+   "a": "The last two digits give the nominal output voltage: 05 is 5 V, 12 is 12 V and 24 is 24 V. ST's 8.5 V version is the exception, numbered L7885."
+  },
+  {
+   "q": "What is the minimum input voltage for a 7805?",
+   "sources": [
+    "ti78",
+    "st"
+   ],
+   "a": "TI recommends 7 V to 25 V for the µA7805, and ST guarantees the L7805C output for inputs from 7 V to 18 V (7.5 V for the 2% L7805A). Typical dropout is 2 V at 1 A, so plan for at least 7 V at the lowest point of any ripple."
+  },
+  {
+   "q": "What is the difference between L7805CV and L7805ABV?",
+   "sources": [
+    "st"
+   ],
+   "a": "L7805CV is the standard grade: 4.8 V to 5.2 V at 25 °C and a 0 to 125 °C junction range. L7805ABV is the A version: 4.9 V to 5.1 V at 25 °C, guaranteed from −40 to 125 °C. Both are in TO-220."
+  },
+  {
+   "q": "Are 7805 regulators from different makers interchangeable?",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "a": "The lead order matches (input, ground, output, with ground on the tab) and the core ratings are similar, but tolerance grades, temperature ranges, quiescent current and packages differ. Compare the grade letters in the order code using the tables on this page."
+  },
+  {
+   "q": "Does a 7805 need capacitors?",
+   "sources": [
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "a": "An input capacitor (0.33 µF in the makers' circuits) is needed when the regulator is far from the supply's filter capacitor. TI states that no output capacitor is needed for stability, but one improves transient response, and onsemi warns that values below 0.1 µF could cause instability."
+  },
+  {
+   "q": "How much current can a 7805 deliver?",
+   "sources": [
+    "st",
+    "onsemi",
+    "ti78",
+    "ti340"
+   ],
+   "a": "Over 1 A with adequate heat sinking; ST and TI quote up to 1.5 A. In practice heat sets the limit: the regulator dissipates (VIN − VOUT) × IOUT, and its thermal overload protection shuts it down if the junction gets too hot."
+  },
+  {
+   "q": "Is there an automotive 78xx?",
+   "sources": [
+    "onsemi"
+   ],
+   "a": "Yes. onsemi's NCV78xx parts are AEC-Q100 qualified and PPAP capable, rated for a −40 to 125 °C junction range."
+  }
+ ]
+}

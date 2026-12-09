@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "node scripts/build_products.mjs && node scripts/build_city_pages.js && node scripts/build_blog.mjs && node scripts/build_sitemap.mjs && vite build && node scripts/prerender.mjs",
+    "build": "node scripts/build_redirects.mjs && node scripts/build_ic.mjs && node scripts/build_parts.mjs && node scripts/build_products.mjs && node scripts/build_city_pages.js && node scripts/build_blog.mjs && node scripts/build_sitemap.mjs && vite build && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview"
   },

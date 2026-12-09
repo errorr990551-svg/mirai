@@ -1,0 +1,606 @@
+{
+ "id": "tl431",
+ "status": "published",
+ "url": "/product/integrated-circuit/tl431",
+ "category": "integrated-circuit",
+ "subcategory": "Adjustable shunt voltage reference",
+ "name": "TL431 / TL432",
+ "h1": "TL431 and TL432 Shunt Regulator: Grades, Pinouts and Order Codes",
+ "metaTitle": "TL431 Shunt Regulator: Grades, Pinouts, Order Codes | Mirai",
+ "metaDescription": "TL431 and TL432 from TI, onsemi and ST compared using their datasheets: 0.5%, 1% and 2% grades, temperature suffixes, pinouts and order codes.",
+ "keywords": [
+  "TL431",
+  "TL431 pinout",
+  "TL431A",
+  "TL431B",
+  "TL432",
+  "TL431 shunt regulator",
+  "TL431 datasheet",
+  "NCV431",
+  "TL431 price India",
+  "programmable voltage reference"
+ ],
+ "summary": "The TL431 is a three-terminal adjustable shunt regulator. Two resistors set its cathode voltage anywhere from its internal reference (2.495 V typical) up to 36 V, and it sinks 1 mA to 100 mA. This guide compares the Texas Instruments, onsemi and STMicroelectronics versions using their datasheets: accuracy grades, temperature ranges, pinouts, thermal data and how to read an order code.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "partRegex": "^(TL43[12]|NCV431|SCV431)(?![0-9])",
+ "related": [
+  "78xx",
+  "pc817",
+  "lm358"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "TL431, TL432 Precision Programmable Reference",
+   "docNumber": "SLVS543S",
+   "revision": "revised May 2024",
+   "url": "https://www.ti.com/lit/ds/symlink/tl431.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "Programmable Precision References TL431A, B Series, NCV431A, B Series, SCV431A",
+   "docNumber": "TL431/D",
+   "revision": "Rev. 45, November 2025",
+   "url": "https://www.onsemi.com/pdf/datasheet/tl431-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "TL431, TL432 Automotive adjustable voltage reference",
+   "docNumber": "DocID4467",
+   "revision": "Rev 17, September 2022",
+   "url": "https://www.st.com/resource/en/datasheet/tl431.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Three-terminal adjustable shunt regulator (programmable voltage reference)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Reference voltage",
+   "value": "2.495 V typical (VKA = Vref, IKA = 10 mA, 25 °C)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Programmable cathode voltage",
+   "value": "Vref to 36 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Cathode current (recommended)",
+   "value": "1 mA to 100 mA",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Initial accuracy at 25 °C",
+   "value": "2% (no letter), 1% (A grade), 0.5% (B grade); onsemi B grade ±0.4%",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Dynamic impedance",
+   "value": "0.2 Ω typical (TI), 0.22 Ω typical (onsemi, ST); 0.5 Ω max",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Reference input current",
+   "value": "2 µA typical (TI), 1.8 µA typical (onsemi, ST), 4 µA max at 25 °C; onsemi B grade 1.1 µA typical, 2 µA max",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Minimum cathode current for regulation",
+   "value": "1 mA max for the standard grade (0.4 mA to 0.5 mA typical)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Absolute maximum cathode voltage",
+   "value": "37 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Operating temperature",
+   "value": "C: 0 to 70 °C; I: −40 to 85 °C (ST: −40 to 105 °C); −40 to 125 °C for TI Q, onsemi NCV431/SCV431/TL431BV and ST TL431B/TL431IY parts",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "TO-92, SOT-23-3, SOT-23-5, SOIC-8, PDIP-8, SOT-89, SC-70-6 and others; the range differs by maker",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the TL431 works",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "Inside the TL431 are a voltage reference, an amplifier and an output transistor connected between cathode and anode. When the REF pin is fed from the cathode, directly or through a resistor divider, the device regulates like a Zener diode whose voltage you choose. TI describes it as a replacement for Zener diodes in on-board regulation, adjustable power supplies and switching power supplies; onsemi lists digital voltmeters, power supplies and op-amp circuits.",
+    "The cathode voltage is set by a divider from cathode to anode with its midpoint on REF: VKA = (1 + R1/R2) × Vref − Iref × R1, where R1 is the upper resistor. The Iref × R1 term matters when R1 is large, because Iref can reach 4 µA at 25 °C.",
+    "The TL431 only regulates when enough current flows into the cathode. TI asks for more than 1 mA, the maximum Imin limit, and the same applies when the part is used open-loop as a comparator or error amplifier. Because it is a shunt regulator, onsemi notes that it can serve as either a positive or a negative reference."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Accuracy grades compared across makers",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "All three makers sell three accuracy grades, but the limits are not identical. The table lists the reference voltage limits at 25 °C (VKA = Vref, IKA = 10 mA) and the tolerance each datasheet states.",
+   "columns": [
+    "Grade",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "Standard (no letter)",
+     "2.440 V to 2.550 V (2%)",
+     "2.440 V to 2.550 V (2.2%)",
+     "2.440 V to 2.550 V (2%)"
+    ],
+    [
+     "A",
+     "2.470 V to 2.520 V (1%)",
+     "2.470 V to 2.520 V (1.0%)",
+     "2.470 V to 2.520 V (1%)"
+    ],
+    [
+     "B",
+     "2.483 V to 2.507 V (0.5%)",
+     "2.485 V to 2.505 V (0.4%)",
+     "2.483 V to 2.507 V (0.5%); SOT23-3 only, −40 to 125 °C"
+    ]
+   ],
+   "note": "The standard grade has the same limits at all three makers; onsemi states it as 2.2% where TI and ST say 2%. The B grade is the real difference: onsemi's B limits are ±10 mV around 2.495 V, while TI's and ST's are ±12 mV."
+  },
+  {
+   "type": "table",
+   "title": "Temperature ranges by suffix",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Suffix or series",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "C",
+     "0 to 70 °C",
+     "0 to 70 °C",
+     "0 to 70 °C"
+    ],
+    [
+     "I",
+     "−40 to 85 °C",
+     "−40 to 85 °C",
+     "−40 to 105 °C"
+    ],
+    [
+     "Extended and automotive",
+     "Q: −40 to 125 °C. TI lists TL431-Q1 and TL432-Q1 as its automotive versions.",
+     "NCV431AI, NCV431B, TL431BV and SCV431AI: −40 to 125 °C. NCV and SCV parts are AEC-Q100 qualified and PPAP capable.",
+     "TL431B: −40 to 125 °C. TL431IY and TL431AIY: −40 to 125 °C, qualified to AEC-Q100."
+    ]
+   ],
+   "note": "ST rates its I-suffix parts to 105 °C, not 85 °C. If a design relies on that rating, a TI or onsemi I-grade part is not a drop-in replacement."
+  },
+  {
+   "type": "table",
+   "title": "How to read a Texas Instruments order code",
+   "sources": [
+    "ti"
+   ],
+   "intro": "TI builds the order code from device, grade, temperature range, package and packing. Example: TL431AIDBZR is a TL431, A grade (1%), I range (−40 to 85 °C), DBZ package (SOT-23-3), on tape and reel (R).",
+   "columns": [
+    "Part of the code",
+    "Options in the TI datasheet"
+   ],
+   "rows": [
+    [
+     "Device",
+     "TL431, or TL432 (same electrical specification; cathode and REF pins switched in the DBZ, DBV and PK packages)"
+    ],
+    [
+     "Accuracy grade",
+     "B = 0.5%, A = 1%, no letter = 2%"
+    ],
+    [
+     "Temperature range",
+     "C = 0 to 70 °C, I = −40 to 85 °C, Q = −40 to 125 °C"
+    ],
+    [
+     "Package",
+     "DBZ = SOT-23-3, DBV = SOT-23-5, LP = TO-92, PK = SOT-89, D = SOIC-8, P = PDIP-8, PS = SOP-8, PW = TSSOP-8, DCK = SC-70-6 (A and B grades)"
+    ],
+    [
+     "TO-92 packing",
+     "LP = bulk, straight leads; LPR = reel, formed leads; LPM = ammo pack, formed leads"
+    ],
+    [
+     "Quantity",
+     "R = tape and reel, T = small tape and reel"
+    ],
+    [
+     "Eco plan",
+     "G3, G4, E3, E4 are legacy designators once used to differentiate Pb-free and Green parts"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "How to read an onsemi order code",
+   "sources": [
+    "onsemi"
+   ],
+   "intro": "onsemi codes follow grade, temperature, package and packing, and current codes end in G (Pb-free). Example: TL431BCDR2G is a B grade (0.4%), 0 to 70 °C part in SOIC-8, 2500 per tape and reel.",
+   "columns": [
+    "Code",
+    "Meaning in the onsemi datasheet"
+   ],
+   "rows": [
+    [
+     "A / B / no letter",
+     "1.0%, 0.4% or 2.2% tolerance"
+    ],
+    [
+     "C / I / BV",
+     "0 to 70 °C, −40 to 85 °C, or −40 to 125 °C (TL431BV)"
+    ],
+    [
+     "D, DR2",
+     "SOIC-8: 98 per rail (D) or 2500 per tape and reel (DR2)"
+    ],
+    [
+     "P",
+     "PDIP-8, 50 per rail"
+    ],
+    [
+     "LP",
+     "TO-92, straight leads, 2000 per bag"
+    ],
+    [
+     "LPRA, LPRE",
+     "TO-92, bent leads, 2000 per tape and reel"
+    ],
+    [
+     "LPRP, LPRM",
+     "TO-92, bent leads, 2000 per ammo pack (listed as tape and ammo box or fan-fold)"
+    ],
+    [
+     "DMR2",
+     "Micro8, 4000 per tape and reel (current parts are NCV431 and SCV431)"
+    ],
+    [
+     "NCV / SCV prefix",
+     "Automotive and other uses that need unique site and change control; AEC-Q100 qualified, −40 to 125 °C"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Pin numbers by package",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "SOT-23 and SOT-89 pinouts change between TL431 and TL432, and the TO-92 pin numbering differs between makers. Pin numbers come from each datasheet's top-view drawing or pin table.",
+   "columns": [
+    "Package (maker code)",
+    "Device",
+    "Cathode",
+    "REF",
+    "Anode",
+    "Notes"
+   ],
+   "rows": [
+    [
+     "SOT-23-3 (TI DBZ, ST L3)",
+     "TL431",
+     "1",
+     "2",
+     "3",
+     "Same at TI and ST"
+    ],
+    [
+     "SOT-23-3 (TI DBZ, ST L3)",
+     "TL432",
+     "2",
+     "1",
+     "3",
+     "Cathode and REF swapped versus TL431"
+    ],
+    [
+     "SOT-23-5 (TI DBV, ST L5)",
+     "TL431",
+     "3",
+     "4",
+     "5",
+     "TI: pin 2 is tied to the substrate; connect it to anode or leave it open. ST: pins 1 and 2 not connected."
+    ],
+    [
+     "SOT-23-5 (TI DBV)",
+     "TL432",
+     "4",
+     "5",
+     "2",
+     "TI only"
+    ],
+    [
+     "SOT-89 (TI PK)",
+     "TL431",
+     "3",
+     "1",
+     "2",
+     "Tab side labelled anode"
+    ],
+    [
+     "SOT-89 (TI PK)",
+     "TL432",
+     "1",
+     "3",
+     "2",
+     "Cathode and REF swapped versus TL431"
+    ],
+    [
+     "SOIC-8 (TI D, onsemi D, ST D)",
+     "TL431",
+     "1",
+     "8",
+     "2, 3, 6, 7",
+     "onsemi: pins 2, 3, 6 and 7 are common to the die-attach flag to improve power dissipation"
+    ],
+    [
+     "PDIP-8, SOP-8, TSSOP-8 (TI P, PS, PW); PDIP-8, Micro8 (onsemi)",
+     "TL431",
+     "1",
+     "8",
+     "6",
+     "Other pins not connected"
+    ],
+    [
+     "SC-70-6 / SOT323-6 (TI DCK, ST C)",
+     "TL431",
+     "1",
+     "3",
+     "6",
+     "TI: pin 2 must be connected to anode or left open. ST: pin 2 not connected."
+    ],
+    [
+     "TO-92 (TI LP)",
+     "TL431",
+     "1",
+     "3",
+     "2",
+     "TI pin table"
+    ],
+    [
+     "TO-92 (onsemi LP)",
+     "TL431",
+     "3",
+     "1",
+     "2",
+     "onsemi numbers the reference as pin 1"
+    ]
+   ],
+   "note": "In TO-92 the anode is the middle lead in all three datasheets, but TI numbers the cathode as pin 1 and onsemi numbers the reference as pin 1. ST's TO-92 drawing is not numbered. A schematic symbol or footprint built from one datasheet's numbering can end up with cathode and REF reversed for another maker's part, so check the lead order against the package drawing of the part you buy."
+  },
+  {
+   "type": "table",
+   "title": "Thermal resistance by package",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "Junction-to-ambient thermal resistance (RθJA) as published in each datasheet. A dash means the package is not covered in that maker's TL431 datasheet.",
+   "columns": [
+    "Package",
+    "Texas Instruments",
+    "onsemi",
+    "STMicroelectronics"
+   ],
+   "rows": [
+    [
+     "TO-92",
+     "140 °C/W",
+     "178 °C/W",
+     "200 °C/W"
+    ],
+    [
+     "SOIC-8 / SO-8",
+     "97 °C/W",
+     "178 °C/W",
+     "85 °C/W (batwing)"
+    ],
+    [
+     "PDIP-8",
+     "85 °C/W",
+     "114 °C/W",
+     "—"
+    ],
+    [
+     "SOP-8 (TI PS)",
+     "95 °C/W",
+     "—",
+     "—"
+    ],
+    [
+     "TSSOP-8",
+     "149 °C/W",
+     "—",
+     "—"
+    ],
+    [
+     "Micro8",
+     "—",
+     "240 °C/W",
+     "—"
+    ],
+    [
+     "SOT-23-3",
+     "206 °C/W",
+     "—",
+     "248 °C/W"
+    ],
+    [
+     "SOT-23-5",
+     "206 °C/W",
+     "—",
+     "157 °C/W"
+    ],
+    [
+     "SC-70-6 / SOT323-6",
+     "259 °C/W",
+     "—",
+     "221 °C/W"
+    ],
+    [
+     "SOT-89",
+     "52 °C/W",
+     "—",
+     "—"
+    ]
+   ],
+   "note": "All three datasheets set the junction limit at 150 °C. Power in the TL431 is roughly cathode voltage × cathode current; multiply it by RθJA and add the ambient temperature to estimate the junction temperature. For example, 1 W in TI's TO-92 package (140 °C/W) adds about 140 °C, so high voltage and high current together quickly exceed the limit."
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti"
+   ],
+   "paragraphs": [
+    "These points come from the application sections of the TI datasheet. TI notes that application information is not part of its component specification, so validate them in your own design."
+   ],
+   "bullets": [
+    "Supply more than 1 mA into the cathode in every mode, including comparator and error-amplifier use, so the internal amplifier has enough gain.",
+    "The TL431 is stable with no capacitor between cathode and anode. If you add one, check its value against the stability-boundary charts in the datasheet; TI application note SLVA482 explains how to read them.",
+    "Total accuracy is more than the grade. Once the output is set above Vref, resistor tolerance, drift over temperature (VI(dev)), line regulation (ΔVref/ΔVKA) and dynamic impedance all add error. TI application note SLVA445 covers setting the shunt voltage.",
+    "Used as a comparator (no feedback), the output low level is about 2 V. That suits 5 V logic but not 3.3 V or 1.8 V logic without a divider on the output.",
+    "The resistor feeding REF in comparator use must be small enough that Iref, up to 4 µA, does not shift the threshold noticeably.",
+    "At power-up the cathode rises quickly to about 2 V, then more slowly to the programmed voltage because of the internal compensation."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between TL431 and TL432?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "Nothing electrical. TI states that the TL432 has exactly the same functions and electrical specifications as the TL431 but a different pinout in the DBV (SOT-23-5), DBZ (SOT-23-3) and PK (SOT-89) packages. In SOT-23-3, the TL431 has cathode on pin 1 and REF on pin 2, while the TL432 has REF on pin 1 and cathode on pin 2. ST also sells the TL432 in SOT23-3."
+  },
+  {
+   "q": "What do the A and B letters in TL431A and TL431B mean?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "They are the initial accuracy grades of the reference at 25 °C: no letter is 2%, A is 1%, and B is 0.5% at TI and ST or 0.4% at onsemi. The grade letter comes before the temperature letter, so TL431AC is a 1% part rated 0 to 70 °C."
+  },
+  {
+   "q": "Is onsemi's TL431B more accurate than TI's TL431B?",
+   "sources": [
+    "onsemi",
+    "ti",
+    "st"
+   ],
+   "a": "At 25 °C, slightly: onsemi specifies 2.485 V to 2.505 V for its B grade, while TI and ST specify 2.483 V to 2.507 V. Over temperature, compare the full-range limits and drift figures in each datasheet, because they are specified differently."
+  },
+  {
+   "q": "What is the minimum current a TL431 needs?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Plan for at least 1 mA into the cathode. That is the highest minimum-current limit (Imin) for the standard grade in the TI, onsemi and ST datasheets; typical values are 0.4 mA to 0.5 mA."
+  },
+  {
+   "q": "How do I set the output voltage of a TL431?",
+   "sources": [
+    "ti"
+   ],
+   "a": "Connect a resistor divider from cathode to anode with its midpoint on REF. The output is VKA = (1 + R1/R2) × Vref − Iref × R1, where R1 runs from cathode to REF and R2 from REF to anode. With R1 = R2, the output is about twice Vref, or roughly 5 V. Keep at least 1 mA flowing into the cathode."
+  },
+  {
+   "q": "Can a TL431 be used as a comparator?",
+   "sources": [
+    "ti"
+   ],
+   "a": "Yes. Without feedback from cathode to REF it works as a comparator with a built-in threshold at Vref. Its output is open-collector: it pulls down to about 2 V when on and rises to the supply through the pull-up resistor when off, so a divider may be needed for 3.3 V or 1.8 V logic."
+  },
+  {
+   "q": "Are there automotive-qualified TL431 parts?",
+   "sources": [
+    "onsemi",
+    "st",
+    "ti"
+   ],
+   "a": "Yes. onsemi's NCV431 and SCV431 parts are AEC-Q100 qualified and PPAP capable, ST's TL431IY and TL431AIY are qualified to AEC-Q100 for −40 to 125 °C, and TI lists TL431-Q1 and TL432-Q1 as its automotive versions."
+  }
+ ]
+}

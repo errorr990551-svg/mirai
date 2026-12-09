@@ -18,13 +18,19 @@ const Contact = () => {
       'Mirai Technologies'
     );
   }, []);
-  const [formData, setFormData] = useState({
-    name: '',
-    phone: '',
-    email: '',
-    location: '',
-    company: '',
-    message: ''
+  const [formData, setFormData] = useState(() => {
+    // Prefill from part search / family pages: /contact?part=LM358DR&mfr=Texas%20Instruments
+    const q = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
+    const part = (q?.get('part') || '').slice(0, 80);
+    const mfr = (q?.get('mfr') || '').slice(0, 80);
+    return {
+      name: '',
+      phone: '',
+      email: '',
+      location: '',
+      company: '',
+      message: part ? `Please quote: ${part}${mfr ? ` (${mfr})` : ''}\nQuantity: ` : ''
+    };
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState(null); // 'success' | 'error' | null
