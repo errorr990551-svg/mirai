@@ -1,0 +1,552 @@
+{
+ "id": "cd4011",
+ "status": "published",
+ "url": "/product/integrated-circuit/cd4011b",
+ "category": "integrated-circuit",
+ "subcategory": "Logic: CMOS quad 2-input NAND gate (4000 series)",
+ "name": "CD4011B / CD4011UB / MC14011B quad 2-input NAND gate",
+ "h1": "CD4011 Quad NAND Gate (CD4011B, CD4011UB, MC14011B): Pinout, Specs and Order Codes",
+ "metaTitle": "CD4011 Quad NAND Gate: Pinout, Specs & B vs UB | Mirai",
+ "metaDescription": "CD4011 quad 2-input CMOS NAND gate from TI and onsemi datasheets: pinout, 3 V to 18 V supply, output current, B vs UB, why a 74HC00 is not a drop-in swap.",
+ "keywords": [
+  "CD4011",
+  "CD4011BE",
+  "CD4011 pinout",
+  "CD4011B datasheet",
+  "MC14011B",
+  "CD4011UB",
+  "4011 NAND gate",
+  "quad NAND gate IC",
+  "HEF4011",
+  "CD4011 price India"
+ ],
+ "summary": "The CD4011 is a quad 2-input NAND gate in 4000-series CMOS: four independent gates in a 14-pin package that run from 3 V to 18 V and draw almost no current when idle. This guide compares TI's CD4011B and CD4011UB with onsemi's MC14011B from their datasheets: pinout, input thresholds, output current, speed and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/integrated-circuit/cd4011be"
+ ],
+ "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4011(?![0-9])",
+ "related": [
+  "cd4017",
+  "74hc595",
+  "uln2003",
+  "ne555"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "CD4011B, CD4012B, CD4023B Types: CMOS NAND Gates",
+   "docNumber": "SCHS021D",
+   "revision": "revised September 2003",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4011b.pdf"
+  },
+  {
+   "id": "tiub",
+   "maker": "Texas Instruments",
+   "title": "CD4011UB Types: CMOS Quad 2-Input NAND Gate",
+   "docNumber": "SCHS022D",
+   "revision": "revised September 2003",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4011ub.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "B-Suffix Series CMOS Gates: MC14001B, MC14011B, MC14023B, MC14025B, MC14071B, MC14073B, MC14081B, MC14082B",
+   "docNumber": "MC14001B/D",
+   "revision": "Rev. 13, November 2025",
+   "url": "https://www.onsemi.com/pdf/datasheet/mc14001b-d.pdf"
+  },
+  {
+   "id": "tihc00",
+   "maker": "Texas Instruments",
+   "title": "SNx4HC00 Quadruple 2-Input NAND Gates",
+   "docNumber": "SCLS181H",
+   "revision": "revised August 2021",
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc00.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Four independent 2-input NAND gates, 4000-series CMOS, 14 pins",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Supply voltage",
+   "value": "3 V to 18 V recommended; absolute maximum 20 V (TI) or 18 V (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Quiescent current",
+   "value": "0.25 µA maximum per package at 5 V and 25 °C; 7.5 µA maximum at 125 °C",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Input thresholds (B version)",
+   "value": "Low below 1.5 V and high above 3.5 V at a 5 V supply; 3 V and 7 V at 10 V; 4 V and 11 V at 15 V",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Output current at 5 V",
+   "value": "At least 0.51 mA sink or source with the output within 0.4 V of the rail (25 °C); 1.6 mA (TI) or 2.4 mA (onsemi) source with the output at 2.5 V",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Propagation delay (B version)",
+   "value": "125 ns typical, 250 ns maximum at 5 V; 60 ns typical at 10 V (TI), 50 ns (onsemi); 50 pF load",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Unbuffered version",
+   "value": "CD4011UB: 60 ns typical at 5 V and 30 ns at 10 V, but input thresholds of 1 V and 4 V at a 5 V supply",
+   "sources": [
+    "tiub"
+   ]
+  },
+  {
+   "label": "Operating temperature",
+   "value": "−55 to 125 °C",
+   "sources": [
+    "ti",
+    "tiub",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Pinout",
+   "value": "Gate inputs 1-2, 5-6, 8-9 and 12-13 drive outputs 3, 4, 10 and 11; VSS (ground) pin 7, VDD pin 14",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "PDIP-14, ceramic DIP, SOIC-14, SOP-14 and TSSOP-14 (TI); SOIC-14, TSSOP-14 and SOEIAJ-14 (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the CD4011 is",
+   "sources": [
+    "ti",
+    "tiub",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "The CD4011 holds four separate 2-input NAND gates: each output goes low only when both of its inputs are high. It belongs to the 4000-series CMOS family, so it runs from 3 V to 18 V and, when it is not switching, draws a fraction of a microamp. onsemi sells its MC14011B as a pin-for-pin replacement for the corresponding CD4000-series B-suffix device.",
+    "The B in CD4011B stands for the buffered version. TI describes its inputs and outputs as buffered, and its schematic builds each gate from input inverters, a NOR stage and an output inverter. In return TI guarantees a noise margin of 1 V at 5 V, 2 V at 10 V and 2.5 V at 15 V over the full temperature range. The CD4011UB is the unbuffered, single-stage version: TI rates it twice as fast (30 ns typical at 10 V instead of 60 ns), but its input thresholds sit closer to the supply rails.",
+    "A NAND gate with one input held high works as an inverter on its other input, and two cross-coupled NAND gates form a set-reset latch, so a single CD4011 can supply gates, inverters and latches for small control circuits."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Pin connections",
+   "sources": [
+    "ti",
+    "tiub",
+    "onsemi"
+   ],
+   "intro": "TI and onsemi use the same pin-out; only the pin names differ. The CD4011UB has the same pin-out as the CD4011B.",
+   "columns": [
+    "Pin",
+    "Function",
+    "TI name",
+    "onsemi name"
+   ],
+   "rows": [
+    [
+     "1, 2",
+     "Inputs of gate A",
+     "A, B",
+     "IN 1A, IN 2A"
+    ],
+    [
+     "3",
+     "Output of gate A",
+     "J",
+     "OUTA"
+    ],
+    [
+     "5, 6",
+     "Inputs of gate B",
+     "C, D",
+     "IN 1B, IN 2B"
+    ],
+    [
+     "4",
+     "Output of gate B",
+     "K",
+     "OUTB"
+    ],
+    [
+     "8, 9",
+     "Inputs of gate C",
+     "E, F",
+     "IN 1C, IN 2C"
+    ],
+    [
+     "10",
+     "Output of gate C",
+     "L",
+     "OUTC"
+    ],
+    [
+     "12, 13",
+     "Inputs of gate D",
+     "G, H",
+     "IN 1D, IN 2D"
+    ],
+    [
+     "11",
+     "Output of gate D",
+     "M",
+     "OUTD"
+    ],
+    [
+     "7",
+     "Ground (negative supply)",
+     "VSS",
+     "VSS"
+    ],
+    [
+     "14",
+     "Positive supply",
+     "VDD",
+     "VDD"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CD4011 vs 74HC00: same function, different pins",
+   "sources": [
+    "ti",
+    "tihc00"
+   ],
+   "intro": "Both are quad 2-input NAND gates in 14 pins with the supply on pins 7 and 14, so they are often treated as interchangeable. They are not pin compatible: two of the four gates sit on different pins.",
+   "columns": [
+    "Gate",
+    "CD4011B: inputs → output",
+    "SN74HC00: inputs → output",
+    "Same pins?"
+   ],
+   "rows": [
+    [
+     "1",
+     "1, 2 → 3",
+     "1, 2 → 3",
+     "Yes"
+    ],
+    [
+     "2",
+     "5, 6 → 4",
+     "4, 5 → 6",
+     "No"
+    ],
+    [
+     "3",
+     "8, 9 → 10",
+     "9, 10 → 8",
+     "No"
+    ],
+    [
+     "4",
+     "12, 13 → 11",
+     "12, 13 → 11",
+     "Yes"
+    ],
+    [
+     "Supply",
+     "7 (VSS), 14 (VDD)",
+     "7 (GND), 14 (VCC)",
+     "Yes"
+    ]
+   ],
+   "note": "The supply ranges differ too: the 4011 runs from 3 V to 18 V, while TI rates the SN74HC00 for 2 V to 6 V. A 74HC00 cannot replace a 4011 in a circuit powered from 9 V or 12 V, and even at 5 V the board needs rewiring for gates 2 and 3."
+  },
+  {
+   "type": "table",
+   "title": "CD4011B vs CD4011UB vs MC14011B",
+   "sources": [
+    "ti",
+    "tiub",
+    "onsemi"
+   ],
+   "columns": [
+    "Parameter",
+    "TI CD4011B",
+    "TI CD4011UB",
+    "onsemi MC14011B"
+   ],
+   "rows": [
+    [
+     "Supply, recommended",
+     "3 V to 18 V",
+     "3 V to 18 V",
+     "3.0 V to 18 V"
+    ],
+    [
+     "Supply, absolute maximum",
+     "20 V",
+     "20 V",
+     "18 V"
+    ],
+    [
+     "Input low / high at 5 V supply",
+     "1.5 V / 3.5 V",
+     "1 V / 4 V",
+     "1.5 V / 3.5 V"
+    ],
+    [
+     "Input low / high at 10 V supply",
+     "3 V / 7 V",
+     "2 V / 8 V",
+     "3.0 V / 7.0 V"
+    ],
+    [
+     "Propagation delay at 5 V, typical / maximum",
+     "125 / 250 ns",
+     "60 / 120 ns",
+     "125 / 250 ns"
+    ],
+    [
+     "Propagation delay at 10 V, typical / maximum",
+     "60 / 120 ns",
+     "30 / 60 ns",
+     "50 / 100 ns"
+    ],
+    [
+     "Propagation delay at 15 V, typical / maximum",
+     "45 / 90 ns",
+     "25 / 50 ns",
+     "40 / 80 ns"
+    ],
+    [
+     "Output transition time at 5 V, typical / maximum",
+     "100 / 200 ns",
+     "100 / 200 ns",
+     "100 / 200 ns"
+    ],
+    [
+     "Input capacitance, typical / maximum",
+     "5 / 7.5 pF",
+     "10 / 15 pF",
+     "5.0 / 7.5 pF"
+    ],
+    [
+     "Quiescent current per package at 5 V, maximum",
+     "0.25 µA at 25 °C; 7.5 µA at 85 and 125 °C",
+     "0.25 µA at 25 °C; 7.5 µA at 85 and 125 °C",
+     "0.25 µA at 25 °C; 7.5 µA at 125 °C"
+    ],
+    [
+     "Automotive version",
+     "Not listed",
+     "Not listed",
+     "NLV prefix: AEC-Q100 qualified, PPAP capable"
+    ]
+   ],
+   "note": "Timing is at 25 °C with a 50 pF load. onsemi notes that its typical values are not for design use. onsemi also lists triple diode protection on the MC14011B's inputs, where most of its other B-series gates have two diodes."
+  },
+  {
+   "type": "text",
+   "title": "Output current: what a CD4011 can drive",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "4000-series outputs are weak. At a 5 V supply the CD4011B guarantees only 0.51 mA of sink or source current while keeping the output within 0.4 V of the supply rail (25 °C; 0.36 mA at 125 °C). If the output may sag to 2.5 V, TI guarantees 1.6 mA of source current and onsemi 2.4 mA. Drive rises with supply voltage: at 15 V both guarantee 3.4 mA with the output 1.5 V from the rail.",
+    "An LED wired straight to an output therefore gets only a few milliamps and drags the output well away from the rail, so the next gate may no longer see a clean logic level. For LEDs, relays or buzzers, let the gate drive a transistor or a driver array such as the ULN2003 (see our ULN2003 guide). onsemi rates each output for two low-power TTL loads or one low-power Schottky TTL load over the full temperature range.",
+    "Absolute limits: ±10 mA into or out of any input (TI) or any input or output pin (onsemi), 500 mW per package, and 100 mW per output transistor (TI)."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "CMOS inputs draw almost no current, which is why the 4011 is so frugal, but it also means a floating input picks up noise and can leave the gate half on."
+   ],
+   "bullets": [
+    "Never leave inputs floating: tie unused inputs to VDD or VSS (onsemi). onsemi's test circuit ties unused NAND inputs to VDD, which leaves the gate working as an inverter on its other input. Unused outputs must be left open.",
+    "Keep inputs and outputs between VSS and VDD for proper operation (onsemi); the absolute maximum is 0.5 V beyond either rail (TI, onsemi).",
+    "Supply current rises with switching frequency. onsemi gives a typical total of 0.3 µA per kHz for each gate at 5 V (0.6 µA/kHz at 10 V and 0.9 µA/kHz at 15 V) with a 50 pF load, plus the quiescent current; one gate switching at 100 kHz on 5 V draws about 30 µA (our arithmetic).",
+    "Delay grows with load capacitance: onsemi's typical figure for the MC14011B at 5 V is 0.90 ns per pF plus 80 ns.",
+    "Higher supply voltage means more speed and drive: the maximum delay of the CD4011B falls from 250 ns at 5 V to 90 ns at 15 V (TI)."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ti",
+    "tiub",
+    "onsemi"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "Version",
+    "Package and packing"
+   ],
+   "rows": [
+    [
+     "CD4011BE",
+     "Texas Instruments",
+     "B (buffered)",
+     "PDIP-14, 25 per tube"
+    ],
+    [
+     "CD4011BM / CD4011BM96",
+     "Texas Instruments",
+     "B",
+     "SOIC-14, 50 per tube / 2500 per reel"
+    ],
+    [
+     "CD4011BNSR",
+     "Texas Instruments",
+     "B",
+     "SOP-14, 2000 per reel"
+    ],
+    [
+     "CD4011BPWR",
+     "Texas Instruments",
+     "B",
+     "TSSOP-14, 2000 per reel"
+    ],
+    [
+     "CD4011BF / CD4011BF3A",
+     "Texas Instruments",
+     "B",
+     "Ceramic DIP-14, 25 per tube"
+    ],
+    [
+     "CD4011UBE",
+     "Texas Instruments",
+     "UB (unbuffered)",
+     "PDIP-14, 25 per tube"
+    ],
+    [
+     "CD4011UBM96 / CD4011UBNSR / CD4011UBPWR",
+     "Texas Instruments",
+     "UB",
+     "SOIC-14 (2500 per reel), SOP-14 or TSSOP-14 (2000 per reel)"
+    ],
+    [
+     "MC14011BDG / MC14011BDR2G",
+     "onsemi",
+     "B",
+     "SOIC-14, 55 per rail / 2500 per reel"
+    ],
+    [
+     "MC14011BDTR2G",
+     "onsemi",
+     "B",
+     "TSSOP-14, 2500 per reel"
+    ],
+    [
+     "MC14011BFG / MC14011BFELG",
+     "onsemi",
+     "B",
+     "SOEIAJ-14, 50 per rail / 2000 per reel"
+    ],
+    [
+     "NLV14011BDG / NLV14011BDR2G / NLV14011BDTR2G",
+     "onsemi",
+     "B, automotive (AEC-Q100)",
+     "SOIC-14 or TSSOP-14"
+    ]
+   ],
+   "note": "All of these are rated −55 to 125 °C. TI lists CD4011BMT, CD4011BPW, CD4011UBM and CD4011UBMT as obsolete, and this onsemi datasheet lists no DIP version. Other makers' 4011s, such as Nexperia's HEF4011B, ST's HCF4011B or Rohm's BU4011B, have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the CD4011 pinout?",
+   "sources": [
+    "ti",
+    "tiub",
+    "onsemi"
+   ],
+   "a": "Pin 14 is VDD and pin 7 is VSS (ground). The four gates are: inputs 1 and 2 to output 3, inputs 5 and 6 to output 4, inputs 8 and 9 to output 10, and inputs 12 and 13 to output 11. TI's CD4011B and CD4011UB and onsemi's MC14011B all use this pin-out."
+  },
+  {
+   "q": "Can I replace a CD4011 with a 74HC00?",
+   "sources": [
+    "ti",
+    "tihc00"
+   ],
+   "a": "Not directly. Both are quad 2-input NAND gates with the supply on pins 7 and 14, but gates 2 and 3 use different pins: on the CD4011 they are 5, 6 → 4 and 8, 9 → 10, on the 74HC00 4, 5 → 6 and 9, 10 → 8. The SN74HC00 is also rated only for 2 V to 6 V, against 3 V to 18 V for the CD4011."
+  },
+  {
+   "q": "What is the difference between CD4011B and CD4011UB?",
+   "sources": [
+    "ti",
+    "tiub"
+   ],
+   "a": "The CD4011B has buffered inputs and outputs, with guaranteed noise margins (1 V at 5 V) and input thresholds of 1.5 V and 3.5 V at a 5 V supply. The CD4011UB is unbuffered: about twice as fast (60 ns typical at 5 V against 125 ns), but its thresholds are 1 V and 4 V, so it needs cleaner logic levels. Pin-out and supply range are the same."
+  },
+  {
+   "q": "What supply voltage does the CD4011 need?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "3 V to 18 V, recommended by both TI and onsemi. The absolute maximum is 20 V for TI's CD4011B and 18 V for onsemi's MC14011B. The input thresholds scale with the supply: at 5 V a high is anything above 3.5 V, at 15 V it must be above 11 V."
+  },
+  {
+   "q": "Can a CD4011 drive an LED directly?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Only weakly. At a 5 V supply the guaranteed output current is 0.51 mA with the output within 0.4 V of the rail, and 1.6 mA to 2.4 mA if the output may drop to 2.5 V. An LED will light dimly and pull the output away from a valid logic level. Use a transistor or a ULN2003 driver for anything more than a few milliamps."
+  },
+  {
+   "q": "What should I do with the unused inputs of a CD4011?",
+   "sources": [
+    "onsemi",
+    "ti"
+   ],
+   "a": "Tie them to VDD or VSS; never leave them open. For a gate you use with only one input, connect the spare input to VDD (or to the used input) so the gate acts as an inverter. Leave unused outputs open (onsemi)."
+  },
+  {
+   "q": "Is the MC14011B the same as the CD4011B?",
+   "sources": [
+    "onsemi",
+    "ti"
+   ],
+   "a": "onsemi describes its B-series gates as pin-for-pin replacements for the corresponding CD4000-series B devices, and the input thresholds, the output currents with the output near the rails and the 5 V timing match. Differences: onsemi's absolute maximum supply is 18 V rather than 20 V, its typical delay at 10 V is 50 ns rather than 60 ns, and it offers NLV automotive versions."
+  }
+ ]
+}

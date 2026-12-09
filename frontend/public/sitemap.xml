@@ -586,11 +586,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/integrated-circuit/cd4011be</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/cd4060bl</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -20073,6 +20068,12 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/voltage-regulator/78xx</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/cd4011b</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -39,6 +39,24 @@ export const icFamilies = [
   "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])"
  },
  {
+  "id": "cd4011",
+  "url": "/product/integrated-circuit/cd4011b",
+  "name": "CD4011B / CD4011UB / MC14011B quad 2-input NAND gate",
+  "h1": "CD4011 Quad NAND Gate (CD4011B, CD4011UB, MC14011B): Pinout, Specs and Order Codes",
+  "summary": "The CD4011 is a quad 2-input NAND gate in 4000-series CMOS: four independent gates in a 14-pin package that run from 3 V to 18 V and draw almost no current when idle. This guide compares TI's CD4011B and CD4011UB with onsemi's MC14011B from their datasheets: pinout, input thresholds, output current, speed and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Logic: CMOS quad 2-input NAND gate (4000 series)",
+  "makers": [
+   "Texas Instruments",
+   "onsemi"
+  ],
+  "metaTitle": "CD4011 Quad NAND Gate: Pinout, Specs & B vs UB | Mirai",
+  "metaDescription": "CD4011 quad 2-input CMOS NAND gate from TI and onsemi datasheets: pinout, 3 V to 18 V supply, output current, B vs UB, why a 74HC00 is not a drop-in swap.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4011(?![0-9])"
+ },
+ {
   "id": "lm1117",
   "url": "/product/voltage-regulator/lm1117",
   "name": "LM1117 / NCP1117 / LD1117 (1117 LDO)",
@@ -229,6 +247,7 @@ export const icFamilies = [
 
 export const icRedirects = {
  "/product/mosfet-transistor/l7824cv": "/product/voltage-regulator/78xx",
+ "/product/integrated-circuit/cd4011be": "/product/integrated-circuit/cd4011b",
  "/product/transistor/lm2596r5": "/product/voltage-regulator/lm2596",
  "/product/transistor/lm2596r5v2": "/product/voltage-regulator/lm2596",
  "/product/integrated-circuit/lm2902dt": "/product/integrated-circuit/lm324",
