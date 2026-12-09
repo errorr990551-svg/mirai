@@ -61,7 +61,8 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
 7. [x] Performance: data split, lazy routes, caching headers; Lighthouse before/after.
 8. [x] QA loop: build, audit script, Playwright render checks, Lighthouse, proofreading. Repeat
        until clean.
-9. [ ] Deploy 1 (merge to main), watch the Actions run, verify live URLs.
+9. [ ] Deploy 1 (merge to main), watch the Actions run, verify live URLs. Merged; upload blocked
+       by the FTP login (see log).
 10. [ ] Family batches 1–13 (25 each): research → write → fact-check → QA → deploy per batch.
 11. [ ] Thin-content pass on existing pages (analysis first; enrich, consolidate or noindex with
         documented criteria; fix impossible parts such as 0402 180 µH inductors).
@@ -107,4 +108,9 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
   home 31 → 67 (FCP 15.8 → 2.7 s, LCP 17.8 → 5.5 s), resistor product page 48 → 66,
   NE555 guide 91, SEO 92 → 100. Remaining LCP cost is client-side rendering behind the loader;
   the next step would be server-side rendering or a static hero.
-
+- 2026-12-09: deploy 1: main fast-forwarded to d2de35e. The "Deploy to Hostinger" run built and
+  packaged the site (62 MB zip), but the FTP upload failed twice with "530 Login incorrect": the
+  FTP_* secrets in GitHub no longer match the Hostinger FTP account (last good deploy 2026-11-03).
+  Nothing was uploaded; production is unchanged. Owner action: update FTP_PASSWORD (and
+  FTP_USERNAME / FTP_SERVER if they changed) under GitHub Settings → Secrets and variables →
+  Actions, then re-run the workflow. Not retried further, to avoid a login lockout.
