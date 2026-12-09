@@ -262,6 +262,24 @@ export const icFamilies = [
   "partRegex": "^(TL43[12]|NCV431|SCV431)(?![0-9])"
  },
  {
+  "id": "tl494",
+  "url": "/product/integrated-circuit/tl494",
+  "name": "TL494 / KA7500C PWM controller",
+  "h1": "TL494 PWM Controller (TI, onsemi, KA7500C): Pinout, Frequency, Dead Time and Order Codes",
+  "summary": "The TL494 is a fixed-frequency PWM controller for switching power supplies: an oscillator, two error amplifiers, dead-time control, a 5 V reference and two uncommitted output transistors in one 16-pin package. This guide compares TI's and onsemi's TL494 and Fairchild's KA7500C from their datasheets: pinout, setting the frequency, dead time and soft start, push-pull and single-ended outputs, where the datasheets differ, and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Power management: fixed-frequency PWM controller for switching power supplies",
+  "makers": [
+   "Texas Instruments",
+   "onsemi"
+  ],
+  "metaTitle": "TL494 PWM Controller: Pinout, Frequency & Dead Time | Mirai",
+  "metaDescription": "TL494 PWM controller from TI and onsemi datasheets: pinout, RT/CT frequency, dead time and soft start, push-pull vs single-ended, KA7500C, order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])"
+ },
+ {
   "id": "uln2003",
   "url": "/product/integrated-circuit/uln2003",
   "name": "ULN2003",

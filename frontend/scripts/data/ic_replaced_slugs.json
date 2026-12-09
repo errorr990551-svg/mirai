@@ -13,6 +13,7 @@
  "integrated-circuit/lm393",
  "integrated-circuit/ne555",
  "integrated-circuit/tl431",
+ "integrated-circuit/tl494",
  "integrated-circuit/uln2003",
  "integrated-circuit/uln2003d",
  "integrated-circuit/uln2003ld16t",

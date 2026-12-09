@@ -1,0 +1,544 @@
+{
+ "id": "tl494",
+ "status": "published",
+ "url": "/product/integrated-circuit/tl494",
+ "category": "integrated-circuit",
+ "subcategory": "Power management: fixed-frequency PWM controller for switching power supplies",
+ "name": "TL494 / KA7500C PWM controller",
+ "h1": "TL494 PWM Controller (TI, onsemi, KA7500C): Pinout, Frequency, Dead Time and Order Codes",
+ "metaTitle": "TL494 PWM Controller: Pinout, Frequency & Dead Time | Mirai",
+ "metaDescription": "TL494 PWM controller from TI and onsemi datasheets: pinout, RT/CT frequency, dead time and soft start, push-pull vs single-ended, KA7500C, order codes.",
+ "keywords": [
+  "TL494",
+  "TL494CN",
+  "TL494 pinout",
+  "TL494 datasheet",
+  "TL494 PWM controller",
+  "TL494 frequency calculation",
+  "TL494 dead time",
+  "TL494 push-pull",
+  "KA7500C",
+  "NCV494",
+  "TL494 price India"
+ ],
+ "summary": "The TL494 is a fixed-frequency PWM controller for switching power supplies: an oscillator, two error amplifiers, dead-time control, a 5 V reference and two uncommitted output transistors in one 16-pin package. This guide compares TI's and onsemi's TL494 and Fairchild's KA7500C from their datasheets: pinout, setting the frequency, dead time and soft start, push-pull and single-ended outputs, where the datasheets differ, and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])",
+ "related": [
+  "tl431",
+  "lm2596",
+  "lm358",
+  "ne555"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "TL494 Pulse-Width-Modulation Control Circuits",
+   "docNumber": "SLVS074J",
+   "revision": "revised September 2026",
+   "url": "https://www.ti.com/lit/ds/symlink/tl494.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "TL494, NCV494 Switch Mode Pulse Width Modulation Control Circuit",
+   "docNumber": "TL494/D",
+   "revision": "Rev. 8, May 2023",
+   "url": "https://www.onsemi.com/pdf/datasheet/tl494-d.pdf"
+  },
+  {
+   "id": "ka",
+   "maker": "onsemi",
+   "title": "KA7500C SMPS Controller (Fairchild Semiconductor datasheet)",
+   "docNumber": "KA7500C Rev. 1.0.2",
+   "revision": "April 2009",
+   "url": "https://www.onsemi.com/pdf/datasheet/ka7500c-d.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Fixed-frequency PWM controller: oscillator, two error amplifiers, dead-time comparator, pulse-steering flip-flop, 5 V reference and two uncommitted output transistors, 16 pins",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Supply voltage",
+   "value": "7 V to 40 V recommended; absolute maximum 41 V (TI) or 42 V (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Oscillator",
+   "value": "Set by RT (pin 6) and CT (pin 5): f = 1/(RT × CT) (TI) or about 1.1/(RT × CT) (onsemi); recommended 1 kHz to 300 kHz (TI) or 200 kHz (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Outputs",
+   "value": "Two uncommitted transistors, 200 mA each recommended; push-pull or single-ended operation set by OUTPUT CTRL (pin 13)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Reference",
+   "value": "5 V ±5 % on REF (pin 14), up to 10 mA for external circuits",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Dead time",
+   "value": "DTC (pin 4) adds dead time from 0 V to 3.3 V; grounded, the maximum duty cycle per output in push-pull is typically 45 % (TI) or 48 % (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Error amplifiers",
+   "value": "Two, common-mode range −0.3 V to VCC − 2 V; outputs ORed at FEEDBACK (pin 3), so the amplifier asking for the shorter pulse wins",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Temperature grades",
+   "value": "TL494C 0 to 70 °C, TL494I −40 to 85 °C; onsemi TL494B and NCV494B −40 to 125 °C",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Standby supply current",
+   "value": "10 mA maximum at 15 V; typical 1.62 mA (TI) or 5.5 mA (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "PDIP-16, SOIC-16, SOP-16 and TSSOP-16 (TI); SOIC-16 (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the TL494 works",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "The TL494 puts the control section of a fixed-frequency switching power supply on one chip: a sawtooth oscillator, two error amplifiers, a dead-time comparator, a PWM comparator, a pulse-steering flip-flop, a 5 V reference and two output transistors with both terminals brought out to pins.",
+    "The oscillator charges the timing capacitor on CT (pin 5) up to 3 V and then discharges it (TI). The outputs may conduct only while this ramp is above both the dead-time control voltage (DTC, pin 4) and the error-amplifier output (FEEDBACK, pin 3), so raising either voltage shortens the pulse. As FEEDBACK goes from 0.5 V to 3.5 V, the pulse width falls from its maximum to zero (TI, onsemi).",
+    "In push-pull mode the flip-flop sends alternate pulses to the two outputs, and TI notes that the design prevents either output from being pulsed twice in a row.",
+    "The two error amplifiers have active-high outputs ORed together at FEEDBACK, so whichever amplifier demands the shorter pulse takes control. A common arrangement, used in TI's design example, is one amplifier for output-voltage regulation and the other for current limiting."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "TL494 pinout",
+   "sources": [
+    "ti",
+    "onsemi",
+    "ka"
+   ],
+   "intro": "TI and onsemi use the same 16-pin layout, and Fairchild's KA7500C application circuit uses the same pin numbers.",
+   "columns": [
+    "Pin",
+    "Name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "1IN+",
+     "Error amplifier 1, noninverting input"
+    ],
+    [
+     "2",
+     "1IN−",
+     "Error amplifier 1, inverting input"
+    ],
+    [
+     "3",
+     "FEEDBACK",
+     "Error-amplifier outputs and PWM comparator input (onsemi: compensation/PWM comparator input)"
+    ],
+    [
+     "4",
+     "DTC",
+     "Dead-time control input: 0 V for minimum dead time, up to 3.3 V for outputs off; never leave open"
+    ],
+    [
+     "5",
+     "CT",
+     "Timing capacitor"
+    ],
+    [
+     "6",
+     "RT",
+     "Timing resistor"
+    ],
+    [
+     "7",
+     "GND",
+     "Ground"
+    ],
+    [
+     "8",
+     "C1",
+     "Output 1: drain (TI) or collector (onsemi)"
+    ],
+    [
+     "9",
+     "E1",
+     "Output 1: source (TI) or emitter (onsemi)"
+    ],
+    [
+     "10",
+     "E2",
+     "Output 2: source (TI) or emitter (onsemi)"
+    ],
+    [
+     "11",
+     "C2",
+     "Output 2: drain (TI) or collector (onsemi)"
+    ],
+    [
+     "12",
+     "VCC",
+     "Supply, 7 V to 40 V"
+    ],
+    [
+     "13",
+     "OUTPUT CTRL",
+     "Ground for single-ended (parallel) outputs; connect to REF for push-pull"
+    ],
+    [
+     "14",
+     "REF",
+     "5 V reference output, up to 10 mA"
+    ],
+    [
+     "15",
+     "2IN−",
+     "Error amplifier 2, inverting input"
+    ],
+    [
+     "16",
+     "2IN+",
+     "Error amplifier 2, noninverting input"
+    ]
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Setting the oscillator frequency",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "RT (pin 6) sets the constant current that charges the capacitor on CT (pin 5). TI gives the oscillator frequency as f = 1/(RT × CT); onsemi gives f ≈ 1.1/(RT × CT). In push-pull mode each output switches at half the oscillator frequency; in single-ended mode the output frequency equals the oscillator frequency.",
+    "TI's recommended ranges are RT 1.8 kΩ to 500 kΩ and CT 0.47 nF to 10 µF, for an oscillator frequency of 1 kHz to 300 kHz; onsemi recommends 1 kHz to 200 kHz, with the same RT range.",
+    "Both formulas are approximate. With RT = 12 kΩ and CT = 10 nF, TI's formula gives 8.3 kHz but its table shows 10 kHz typical; with RT = 30 kΩ and CT = 1 nF, onsemi's formula gives 36.7 kHz against a typical 40 kHz (our arithmetic). Plan to trim RT, and use stable timing parts: TI allows up to 50 Hz per kHz (5 %) of drift over temperature, not counting RT and CT.",
+    "To synchronize several controllers, onsemi's slaving circuit connects each slave's RT pin to its own REF and its CT pin to the master's CT, so all of them run from the master's ramp. TI likewise notes that the oscillator can be bypassed by tying RT to REF and feeding a sawtooth into CT."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Dead time and soft start",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "The dead-time comparator has a built-in offset, 110 mV according to TI and 120 mV according to onsemi, so even with DTC grounded the outputs are off for a small part of every cycle: about 3 to 5 % in TI's description and about 4 % in onsemi's. In push-pull mode, each output's maximum duty cycle with DTC grounded is typically 45 % (TI) or 48 % (onsemi).",
+    "A voltage on DTC adds dead time: from 0 V to 3.3 V it rises linearly to 100 %, which turns the outputs off (TI). onsemi's divider example, with R1 from REF to DTC and R2 from DTC to ground (RT = 30 kΩ, CT = 1 nF), gives a maximum on-time per output of about 45 − 80/(1 + R1/R2) percent. Do not leave DTC open: TI calls an open input an undefined condition.",
+    "The same pin gives soft start. TI connects a capacitor from REF to DTC and a resistor from DTC to ground: at power-up DTC sits at 5 V and the outputs are off, then the pulses widen as the capacitor charges until the control loop takes over. TI suggests 25 to 100 clock cycles of soft start; for 50 cycles at 20 kHz with a 1 kΩ resistor it calculates 2.5 µF. In TI's example a second resistor from REF to DTC, ten times the first, leaves DTC at 0.5 V once started."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Push-pull or single-ended outputs",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "OUTPUT CTRL (pin 13) chooses the mode, and TI intends it to be fixed by the circuit rather than switched in operation. Connected to REF, it selects push-pull: the outputs conduct alternately, each at half the oscillator frequency. Grounded, it disables the flip-flop, both outputs switch together at the oscillator frequency, and they can be paralleled for more current. onsemi adds that a single output can be used on its own when an on-time below 50 % is wanted.",
+    "onsemi's output connection diagram shows the paralleled single-ended output from 1 mA to 500 mA, with OUTPUT CTRL between 0 V and 0.4 V, and each push-pull output from 1 mA to 250 mA, with OUTPUT CTRL between 2.4 V and REF. The recommended operating limit in both makers' datasheets is 200 mA per transistor.",
+    "Because both terminals of each output transistor are free, it can switch to ground with the load on C (common-emitter, or common-source in TI's latest datasheet), or work as a follower with C to the supply and the load on E. The saturation voltage at 200 mA is at most 1.3 V when switching to ground and 2.5 V as a follower (both makers)."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Where the datasheets differ: TI, onsemi and KA7500C",
+   "sources": [
+    "ti",
+    "onsemi",
+    "ka"
+   ],
+   "intro": "All three have the same pin functions, but their datasheets differ in ways that matter for a design. TI's revision J (September 2026) redescribes the output transistors as MOSFETs instead of bipolar transistors and updates many typical values, for example standby current from 6 mA to 1.62 mA.",
+   "columns": [
+    "Parameter",
+    "TI TL494",
+    "onsemi TL494",
+    "KA7500C (Fairchild, now onsemi)"
+   ],
+   "rows": [
+    [
+     "Output transistors",
+     "MOSFET (bipolar before revision J)",
+     "Bipolar",
+     "Bipolar"
+    ],
+    [
+     "Output current, absolute maximum",
+     "250 mA",
+     "500 mA",
+     "250 mA"
+    ],
+    [
+     "Saturation voltage at 200 mA to ground, typical / maximum",
+     "0.5 / 1.3 V",
+     "1.1 / 1.3 V",
+     "1.0 / 1.3 V"
+    ],
+    [
+     "Supply, absolute maximum",
+     "41 V",
+     "42 V",
+     "42 V"
+    ],
+    [
+     "5 V reference tolerance",
+     "±5 %",
+     "±5 %",
+     "±1 % at 25 °C"
+    ],
+    [
+     "Recommended oscillator range",
+     "1 kHz to 300 kHz",
+     "1 kHz to 200 kHz",
+     "1 kHz to 200 kHz"
+    ],
+    [
+     "Typical frequency at the test values",
+     "10 kHz (12 kΩ, 10 nF)",
+     "40 kHz (30 kΩ, 1 nF)",
+     "10 kHz (12 kΩ, 10 nF); 40 kHz (30 kΩ, 1 nF)"
+    ],
+    [
+     "Start-up below 7 V",
+     "REF stays at 0 V until the internal references are valid",
+     "Undervoltage lockout, turn-on 5.5 V to 7.0 V (6.43 V typical)",
+     "Not stated in the datasheet"
+    ],
+    [
+     "Standby supply current at 15 V, typical / maximum",
+     "1.62 / 10 mA",
+     "5.5 / 10 mA",
+     "6 / 10 mA"
+    ],
+    [
+     "Error-amplifier unity-gain bandwidth, typical",
+     "800 kHz",
+     "350 kHz",
+     "650 kHz"
+    ],
+    [
+     "Operating temperature",
+     "0 to 70 °C (C); −40 to 85 °C (I)",
+     "0 to 70 °C (C); −40 to 85 °C (I); −40 to 125 °C (B and NCV494B)",
+     "−25 to 85 °C"
+    ],
+    [
+     "Packages (16 pins)",
+     "PDIP, SOIC, SOP, TSSOP",
+     "SOIC",
+     "DIP, SOP"
+    ]
+   ],
+   "note": "Design to the worse figure if parts from different makers may be fitted. The KA7500C datasheet guarantees its ±1 % reference for parts whose package marking code is over 027."
+  },
+  {
+   "type": "text",
+   "title": "TI's design example: 32 V to 5 V at 10 A",
+   "sources": [
+    "ti"
+   ],
+   "paragraphs": [
+    "TI's datasheet works through a 5 V, 10 A step-down supply (application information that TI notes is not part of its specification). The 32 V input comes from a 24 V transformer, a bridge rectifier and filter capacitors. The oscillator runs at 20 kHz with CT = 1 nF and RT = 50 kΩ, and the TL494 drives an external PNP and NPN hybrid Darlington as the power switch.",
+    "Error amplifier 1 compares the output, divided to 2.5 V by two 5.1 kΩ resistors, with REF divided to 2.5 V the same way; a 51 kΩ feedback resistor with 510 Ω sets its gain to 101. Error amplifier 2 limits current: a 0.1 Ω resistor in series with the load develops 1 V at 10 A, against about 1 V set by a divider from REF.",
+    "For the inductor, TI uses a duty cycle of 5 V ÷ 32 V = 0.156, an on-time of 7.8 µs at 20 kHz and 1.5 A of ripple current, giving about 140 µH. Soft start uses 2.5 µF on DTC for about 50 clock cycles."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Supply and inputs above 40 V",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "VCC must stay within 40 V in operation. For higher inputs, onsemi shows a series resistor feeding VCC with a shunt regulator built from a 39 V Zener diode (1N975A) and a transistor, to keep VCC within its rating.",
+    "TI recommends a well-regulated supply and, if the supply is more than a few inches from the chip, bulk capacitance in addition to ceramic bypass capacitors at VCC; a 47 µF tantalum capacitor is a typical choice. Keep the feedback trace away from the inductor and switching traces, and place compensation parts close to the IC (TI layout guidelines)."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "ka"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "Package, packing and temperature"
+   ],
+   "rows": [
+    [
+     "TL494CN",
+     "Texas Instruments",
+     "PDIP-16, 25 per tube, 0 to 70 °C"
+    ],
+    [
+     "TL494CDR",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "TL494CNSR",
+     "Texas Instruments",
+     "SOP-16, 2000 per reel, 0 to 70 °C"
+    ],
+    [
+     "TL494CPWR",
+     "Texas Instruments",
+     "TSSOP-16, 2000 per reel, 0 to 70 °C"
+    ],
+    [
+     "TL494IDR",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel, −40 to 85 °C"
+    ],
+    [
+     "TL494IN",
+     "Texas Instruments",
+     "PDIP-16, 25 per tube, −40 to 85 °C (not recommended for new designs)"
+    ],
+    [
+     "TL494CDR2G",
+     "onsemi",
+     "SOIC-16, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "TL494BDR2G",
+     "onsemi",
+     "SOIC-16, 2500 per reel, −40 to 125 °C"
+    ],
+    [
+     "NCV494BDR2G",
+     "onsemi",
+     "Automotive version, SOIC-16, 2500 per reel, −40 to 125 °C"
+    ],
+    [
+     "KA7500C / KA7500CD / KA7500CDTF",
+     "onsemi (Fairchild)",
+     "DIP-16 in tubes / SOP-16 in tubes / SOP-16 on tape and reel, −25 to 85 °C"
+    ]
+   ],
+   "note": "TI lists TL494CD, TL494CDRG4, TL494CPW, TL494ID and TL494IDRG4 as obsolete. The KA7500B and other makers' TL494-type parts have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the TL494 pinout?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Pins 1 and 2 are error amplifier 1 (+ and −) and pins 16 and 15 error amplifier 2 (+ and −). Pin 3 is FEEDBACK, 4 dead-time control, 5 CT, 6 RT and 7 ground. Output 1 is on pins 8 (C1) and 9 (E1), output 2 on pins 11 (C2) and 10 (E2). Pin 12 is VCC, 13 output control and 14 the 5 V reference."
+  },
+  {
+   "q": "How do I calculate the TL494 frequency?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "TI gives f = 1/(RT × CT) and onsemi f ≈ 1.1/(RT × CT). With RT = 50 kΩ and CT = 1 nF, TI's formula gives 20 kHz, the value in its design example. In push-pull mode each output switches at half that frequency. Both formulas are approximate, so allow for trimming RT."
+  },
+  {
+   "q": "What is the difference between push-pull and single-ended mode?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Pin 13 (output control) sets it. Tied to REF (pin 14), the two outputs conduct alternately, each at half the oscillator frequency and at most about 45 to 48 % duty cycle. Grounded, both outputs switch together at the oscillator frequency and can be paralleled for more current."
+  },
+  {
+   "q": "What does the TL494 dead-time control pin do?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "A voltage on pin 4 limits the maximum duty cycle: 0 V gives the minimum dead time and 3.3 V turns the outputs off. It is used for soft start and for duty-cycle limits. Never leave it open: TI calls an open DTC input an undefined condition."
+  },
+  {
+   "q": "What supply voltage does the TL494 need?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "7 V to 40 V; the absolute maximum is 41 V (TI) or 42 V (onsemi). Below 7 V, start-up is governed by an undervoltage lockout with a turn-on threshold of 5.5 to 7.0 V (onsemi), or by the reference staying at 0 V until the internal references are valid (TI)."
+  },
+  {
+   "q": "Are TI and onsemi TL494s interchangeable?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "They share the pin-out and functions, but TI's current datasheet describes MOSFET output transistors with a 250 mA absolute maximum, while onsemi's are bipolar with 500 mA, and the frequency formulas, oscillator range and standby current differ. Check the output stage, the frequency and the temperature grade before swapping."
+  },
+  {
+   "q": "Is the KA7500C the same as the TL494?",
+   "sources": [
+    "ka",
+    "ti"
+   ],
+   "a": "Fairchild's KA7500C, now an onsemi part, has the same functions and pin numbers in its application circuit, with a tighter 5 V reference (±1 % at 25 °C) and a −25 to 85 °C rating. Its own limits include a 42 V supply maximum and a 250 mA output current maximum."
+  },
+  {
+   "q": "What do the C, I and B suffixes mean?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "They are temperature grades: C is 0 to 70 °C and I is −40 to 85 °C (TI and onsemi), and onsemi's TL494B and NCV494B are rated −40 to 125 °C."
+  }
+ ]
+}
