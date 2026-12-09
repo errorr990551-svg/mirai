@@ -225,6 +225,24 @@ export const icFamilies = [
   "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)"
  },
  {
+  "id": "max232",
+  "url": "/product/integrated-circuit/max232",
+  "name": "MAX232 / MAX232E / MAX202 / ST232 RS-232 transceivers",
+  "h1": "MAX232 RS-232 Driver and Receiver (TI MAX232, MAX232E, MAX202 and ST ST232): Pinout, Capacitors and Order Codes",
+  "summary": "The MAX232 is a dual RS-232 driver and receiver that runs from a single 5 V supply: an internal charge pump with four external capacitors makes the positive and negative voltages the RS-232 outputs need. This guide compares TI's MAX232, MAX232E and MAX202 with ST's ST232B and ST232C from their datasheets: pinout, which capacitor values each needs, output levels, data rates, ESD protection, wiring to a microcontroller UART and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Interface: dual RS-232 driver and receiver with charge pump, single 5 V supply",
+  "makers": [
+   "Texas Instruments",
+   "STMicroelectronics"
+  ],
+  "metaTitle": "MAX232 Pinout, Capacitor Values, MAX202 & ST232 | Mirai",
+  "metaDescription": "MAX232 RS-232 driver/receiver from TI and ST datasheets: pinout, 1 µF vs 0.1 µF capacitors, MAX232E and MAX202 ESD versions, ST232, UART wiring, order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^(MAX232|MAX202|ST232|ICL232|SP232|HIN232|ADM232)(?![0-9])"
+ },
+ {
   "id": "ne555",
   "url": "/product/integrated-circuit/ne555",
   "name": "NE555 / LM555 (555 timer)",

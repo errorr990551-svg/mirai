@@ -1,0 +1,549 @@
+{
+ "id": "max232",
+ "status": "published",
+ "url": "/product/integrated-circuit/max232",
+ "category": "integrated-circuit",
+ "subcategory": "Interface: dual RS-232 driver and receiver with charge pump, single 5 V supply",
+ "name": "MAX232 / MAX232E / MAX202 / ST232 RS-232 transceivers",
+ "h1": "MAX232 RS-232 Driver and Receiver (TI MAX232, MAX232E, MAX202 and ST ST232): Pinout, Capacitors and Order Codes",
+ "metaTitle": "MAX232 Pinout, Capacitor Values, MAX202 & ST232 | Mirai",
+ "metaDescription": "MAX232 RS-232 driver/receiver from TI and ST datasheets: pinout, 1 µF vs 0.1 µF capacitors, MAX232E and MAX202 ESD versions, ST232, UART wiring, order codes.",
+ "keywords": [
+  "MAX232",
+  "MAX232 pinout",
+  "MAX232 datasheet",
+  "MAX232 capacitor value",
+  "MAX232 circuit",
+  "MAX232N",
+  "MAX232E",
+  "MAX202",
+  "ST232",
+  "RS232 to TTL IC",
+  "MAX232 price India"
+ ],
+ "summary": "The MAX232 is a dual RS-232 driver and receiver that runs from a single 5 V supply: an internal charge pump with four external capacitors makes the positive and negative voltages the RS-232 outputs need. This guide compares TI's MAX232, MAX232E and MAX202 with ST's ST232B and ST232C from their datasheets: pinout, which capacitor values each needs, output levels, data rates, ESD protection, wiring to a microcontroller UART and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(MAX232|MAX202|ST232|ICL232|SP232|HIN232|ADM232)(?![0-9])",
+ "related": [
+  "78xx",
+  "lm1117",
+  "74hc595",
+  "cd4051"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "MAX232 Dual EIA-232 Drivers and Receivers",
+   "docNumber": "SLLS047N",
+   "revision": "February 1989, revised February 2024",
+   "url": "https://www.ti.com/lit/ds/symlink/max232.pdf"
+  },
+  {
+   "id": "tie",
+   "maker": "Texas Instruments",
+   "title": "MAX232E Dual RS-232 Driver and Receiver With IEC61000-4-2 Protection",
+   "docNumber": "SLLS723D",
+   "revision": "April 2006, revised February 2024",
+   "url": "https://www.ti.com/lit/ds/symlink/max232e.pdf"
+  },
+  {
+   "id": "ti202",
+   "maker": "Texas Instruments",
+   "title": "MAX202 5-V Dual RS-232 Line Driver and Receiver With ±15-kV ESD Protection",
+   "docNumber": "SLLS576G",
+   "revision": "July 2003, revised February 2024",
+   "url": "https://www.ti.com/lit/ds/symlink/max202.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "ST232B, ST232C 5 V powered multi-channel RS-232 drivers and receivers",
+   "revision": "Rev 14, February 2008",
+   "url": "https://www.st.com/resource/en/datasheet/st232b.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Two RS-232 line drivers, two line receivers and a charge-pump voltage generator in a 16-pin package, powered from a single 5 V supply",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply",
+   "value": "4.5 V to 5.5 V; no-load supply current 8 mA typical (TI) or 5 mA typical (ST232)",
+   "sources": [
+    "ti",
+    "ti202",
+    "st"
+   ]
+  },
+  {
+   "label": "Charge-pump capacitors",
+   "value": "Four: 1 µF for the MAX232 and MAX232E; 0.1 µF for the MAX202 and ST232, which also work with 1 µF",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ]
+  },
+  {
+   "label": "Driver output",
+   "value": "At least ±5 V into 3 kΩ; typical ±7 V (MAX232, MAX232E), ±9 V (MAX202) or ±7.8 V (ST232)",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ]
+  },
+  {
+   "label": "Receiver input",
+   "value": "Accepts ±30 V; thresholds between 0.8 V and 2.4 V with 0.5 V typical hysteresis; 5 kΩ typical input resistance",
+   "sources": [
+    "ti",
+    "st"
+   ]
+  },
+  {
+   "label": "Data rate",
+   "value": "Up to 120 kbit/s (MAX232, MAX202) or 250 kbit/s (MAX232E); ST232 120 kbit/s minimum, 220 kbit/s typical",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ]
+  },
+  {
+   "label": "ESD protection",
+   "value": "MAX232: 2000 V human-body model on all pins; MAX232E and MAX202: ±15 kV on the RS-232 pins; MAX232E also ±8 kV IEC 61000-4-2 contact",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202"
+   ]
+  },
+  {
+   "label": "Temperature grades",
+   "value": "0 to 70 °C: MAX232, MAX232EC, MAX202C, ST232C; −40 to 85 °C: MAX232I, MAX232EI, MAX202I, ST232B",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "16-pin PDIP, SOIC, wide SOIC, SOP or TSSOP, depending on the device",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the MAX232 works",
+   "sources": [
+    "ti",
+    "ti202",
+    "st"
+   ],
+   "paragraphs": [
+    "A microcontroller UART works at logic levels, while the MAX232's RS-232 outputs swing positive and negative. The chip makes the extra supplies itself: a charge pump with four external capacitors raises and inverts the 5 V supply. ST describes V+ (pin 2) as the doubled voltage and V− (pin 6) as the inverted voltage, and its block diagram labels the two stages a +5 V to +10 V doubler and a +10 V to −10 V inverter; TI's typical circuit marks about +8.5 V and −8.5 V on these pins. C1 and C2 work the charge pump; C3 and C4 hold the two generated voltages. TI marks V+ and V− as outputs for the storage capacitors only, and ST says no external supply may be applied to them.",
+    "Each driver converts a logic input (T1IN, T2IN) to an RS-232 output (T1OUT, T2OUT), and each receiver converts an RS-232 input (R1IN, R2IN) to a logic output (R1OUT, R2OUT). Both directions invert: a logic high on TIN gives a negative voltage on TOUT, and a positive voltage on RIN gives a logic low on ROUT (TI function tables).",
+    "TI adds three details that matter in practice. The driver inputs have internal pull-up resistors, so an unconnected input reads high (ST's diagram shows 400 kΩ to +5 V). An open receiver input gives a high output. And an unpowered MAX232 can be connected safely to an active RS-232 device."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "MAX232 pinout",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ],
+   "intro": "All four devices use the same 16-pin layout. TI's MAX232 and ST's ST232 use T and R names for the drivers and receivers; TI's MAX202 and MAX232E datasheets use DIN/DOUT and RIN/ROUT for the same pins.",
+   "columns": [
+    "Pin",
+    "MAX232 / ST232 name",
+    "MAX202 / MAX232E name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "C1+",
+     "C1+",
+     "Charge-pump capacitor C1, positive lead"
+    ],
+    [
+     "2",
+     "VS+ (TI), V+ (ST)",
+     "V+",
+     "Positive charge-pump output, for storage capacitor C3 only"
+    ],
+    [
+     "3",
+     "C1−",
+     "C1−",
+     "Charge-pump capacitor C1, negative lead"
+    ],
+    [
+     "4",
+     "C2+",
+     "C2+",
+     "Charge-pump capacitor C2, positive lead"
+    ],
+    [
+     "5",
+     "C2−",
+     "C2−",
+     "Charge-pump capacitor C2, negative lead"
+    ],
+    [
+     "6",
+     "VS− (TI), V− (ST)",
+     "V−",
+     "Negative charge-pump output, for storage capacitor C4 only"
+    ],
+    [
+     "7",
+     "T2OUT",
+     "DOUT2",
+     "Driver 2 output, to the RS-232 line"
+    ],
+    [
+     "8",
+     "R2IN",
+     "RIN2",
+     "Receiver 2 input, from the RS-232 line"
+    ],
+    [
+     "9",
+     "R2OUT",
+     "ROUT2",
+     "Receiver 2 logic output, to the UART"
+    ],
+    [
+     "10",
+     "T2IN",
+     "DIN2",
+     "Driver 2 logic input, from the UART"
+    ],
+    [
+     "11",
+     "T1IN",
+     "DIN1",
+     "Driver 1 logic input, from the UART"
+    ],
+    [
+     "12",
+     "R1OUT",
+     "ROUT1",
+     "Receiver 1 logic output, to the UART"
+    ],
+    [
+     "13",
+     "R1IN",
+     "RIN1",
+     "Receiver 1 input, from the RS-232 line"
+    ],
+    [
+     "14",
+     "T1OUT",
+     "DOUT1",
+     "Driver 1 output, to the RS-232 line"
+    ],
+    [
+     "15",
+     "GND",
+     "GND",
+     "Ground"
+    ],
+    [
+     "16",
+     "VCC",
+     "VCC",
+     "5 V supply"
+    ]
+   ]
+  },
+  {
+   "type": "table",
+   "title": "MAX232 vs MAX232E vs MAX202 vs ST232",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ],
+   "intro": "The four are pin-compatible, and ST describes the ST232 as compatible with the MAX232 and MAX202. They differ in capacitor values, ESD protection and speed.",
+   "columns": [
+    "Parameter",
+    "TI MAX232",
+    "TI MAX232E",
+    "TI MAX202",
+    "ST ST232B/C"
+   ],
+   "rows": [
+    [
+     "Charge-pump capacitors C1 to C4",
+     "1 µF",
+     "1 µF",
+     "0.1 µF; up to 10 µF without harm",
+     "0.1 µF; 1 µF also allowed"
+    ],
+    [
+     "Driver output into 3 kΩ, minimum / typical",
+     "±5 / ±7 V",
+     "±5 / ±7 V",
+     "±5 / ±9 V",
+     "±5 / ±7.8 V"
+    ],
+    [
+     "Data rate",
+     "120 kbit/s",
+     "250 kbit/s",
+     "120 kbit/s",
+     "120 kbit/s minimum, 220 typical"
+    ],
+    [
+     "ESD on RS-232 pins (7, 8, 13, 14)",
+     "2000 V HBM (all pins)",
+     "±15 kV HBM; IEC 61000-4-2 ±8 kV contact, ±15 kV air gap",
+     "±15 kV HBM",
+     "Not stated"
+    ],
+    [
+     "Supply current, no load, typical / maximum",
+     "8 / 10 mA",
+     "8 / 10 mA",
+     "8 / 15 mA",
+     "5 / 10 mA"
+    ],
+    [
+     "Receiver propagation delay, typical",
+     "500 ns",
+     "500 ns",
+     "0.5 µs",
+     "0.3 µs"
+    ],
+    [
+     "0 to 70 °C grade",
+     "MAX232",
+     "MAX232EC",
+     "MAX202C (TI lists these as obsolete)",
+     "ST232C"
+    ],
+    [
+     "−40 to 85 °C grade",
+     "MAX232I",
+     "MAX232EI",
+     "MAX202I",
+     "ST232B"
+    ],
+    [
+     "16-pin packages",
+     "PDIP, SOIC, wide SOIC, SOP",
+     "PDIP, SOIC, wide SOIC, TSSOP",
+     "SOIC, wide SOIC, TSSOP",
+     "DIP, SO, SO large, TSSOP"
+    ]
+   ],
+   "note": "Electrical figures are at VCC = 5 V with each datasheet's own test capacitors and loads (1 µF for the MAX232 and MAX232E, 0.1 µF for the MAX202 and ST232). The MAX232's 2000 V rating applies to every pin; the ±15 kV ratings apply to the RS-232 pins only. TI's MAX232 datasheet names the MAX202 as the upgrade with better ESD protection and 0.1 µF capacitors."
+  },
+  {
+   "type": "text",
+   "title": "Choosing the charge-pump capacitors",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ],
+   "paragraphs": [
+    "The MAX232 and MAX232E are specified with four 1 µF capacitors, and TI's design procedure says to use 1 µF tantalum or ceramic parts. Non-polarized ceramic capacitors are acceptable; polarized tantalum or electrolytic capacitors must face the way TI's typical circuit shows. C3 can return to VCC or to ground. TI's circuit also has a 1 µF bypass capacitor on VCC.",
+    "The MAX202 needs only 0.1 µF, and TI says capacitors up to 10 µF can be used without harm. Its datasheet suggests ceramic dielectrics, warns that capacitance must not fall too far at the operating temperature (if in doubt, double the nominal value) and notes that ESR, which usually rises in the cold, increases the ripple on V+ and V−. Larger capacitors lower the output impedance at V+ and V−. TI's MAX202 circuit uses a 6.3 V rating for C1 and 16 V for C2 to C4. Bypass VCC with at least 0.1 µF, or, where the charge-pump noise matters, with a capacitor at least as large as C1 to C4.",
+    "ST's ST232 application circuit uses 0.1 µF for all five capacitors, including the supply bypass, and notes that 1 µF capacitors can be used too.",
+    "This decides substitutions. A MAX202 or ST232 works on a board built for the MAX232's 1 µF capacitors. A MAX232 fitted to a board designed for 0.1 µF is outside its datasheet's conditions, so change the capacitors to 1 µF. In layout, keep the capacitor traces short, especially at C1 and C2, which have the fastest edges; for the best ESD performance, TI recommends a low-impedance ground connection with wide copper and several vias at the ground pin (MAX232E, MAX202)."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Connecting the MAX232 to a microcontroller UART",
+   "sources": [
+    "ti",
+    "ti202"
+   ],
+   "paragraphs": [
+    "Pins 9 to 12 connect to the UART or other logic, and pins 7, 8, 13 and 14 to the connector or cable. For one channel, connect the UART's transmit output to T1IN (pin 11) and T1OUT (pin 14) to the line, and the line to R1IN (pin 13) with R1OUT (pin 12) going to the UART's receive input. The second driver and receiver (pins 7 to 10) can carry handshake signals or a second port.",
+    "The supply must be 4.5 V to 5.5 V, and TI says to power VCC from the same source as the logic connected to the inputs. The driver inputs need at least 2 V for a high and at most 0.8 V for a low. The receiver outputs give at least 3.5 V high at 1 mA and at most 0.4 V low at 3.2 mA, so with a 3.3 V microcontroller, check that its receive pin tolerates a 5 V-supplied output, or add level shifting.",
+    "The driver outputs survive a short to ground indefinitely, with about ±10 mA of short-circuit current, but TI says not to short more than one output at a time. The receiver inputs withstand ±30 V."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ti",
+    "tie",
+    "ti202",
+    "st"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "Package, packing and temperature"
+   ],
+   "rows": [
+    [
+     "MAX232N",
+     "Texas Instruments",
+     "PDIP-16, 25 per tube, 0 to 70 °C"
+    ],
+    [
+     "MAX232DR",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "MAX232NSR",
+     "Texas Instruments",
+     "SOP-16, 2000 per reel, 0 to 70 °C"
+    ],
+    [
+     "MAX232IDR",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel, −40 to 85 °C"
+    ],
+    [
+     "MAX232IDWR",
+     "Texas Instruments",
+     "Wide SOIC-16, 2000 per reel, −40 to 85 °C"
+    ],
+    [
+     "MAX232ECDR",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel, 0 to 70 °C"
+    ],
+    [
+     "MAX232EIN",
+     "Texas Instruments",
+     "PDIP-16, 25 per tube, −40 to 85 °C"
+    ],
+    [
+     "MAX232EIDR / MAX232EIDWR / MAX232EIPWR",
+     "Texas Instruments",
+     "SOIC-16 (2500 per reel), wide SOIC-16 or TSSOP-16 (2000 per reel), −40 to 85 °C"
+    ],
+    [
+     "MAX202IDR / MAX202IDWR / MAX202IPWR",
+     "Texas Instruments",
+     "SOIC-16 (2500 per reel), wide SOIC-16 or TSSOP-16 (2000 per reel), −40 to 85 °C"
+    ],
+    [
+     "ST232CN",
+     "STMicroelectronics",
+     "DIP-16, 25 per tube, 0 to 70 °C"
+    ],
+    [
+     "ST232CDR / ST232BDR",
+     "STMicroelectronics",
+     "SO-16, 2500 per reel; C 0 to 70 °C, B −40 to 85 °C"
+    ],
+    [
+     "ST232CWR / ST232BWR",
+     "STMicroelectronics",
+     "SO-16 large, 1000 per reel; C 0 to 70 °C, B −40 to 85 °C"
+    ],
+    [
+     "ST232CTR / ST232BTR",
+     "STMicroelectronics",
+     "TSSOP-16, 2500 per reel; C 0 to 70 °C, B −40 to 85 °C"
+    ]
+   ],
+   "note": "TI lists the MAX232D, MAX232DW, MAX232DWR, MAX232ID, MAX232IN, the MAX202C parts and several MAX232E parts as obsolete. Maxim (Analog Devices) MAX232, MAX232A and MAX202E, Renesas (Intersil, Harris) ICL232 and HIN232, MaxLinear SP232, Analog Devices ADM232, and ST's ST232A and ST232E have their own datasheets, which are not covered here; check their capacitor values before substituting."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What capacitor value does the MAX232 need?",
+   "sources": [
+    "ti",
+    "ti202",
+    "st"
+   ],
+   "a": "TI's MAX232 needs four 1 µF capacitors (C1 to C4), plus a bypass capacitor on VCC. The MAX202 and ST232 are specified with 0.1 µF, and both also work with 1 µF."
+  },
+  {
+   "q": "Can I use a MAX202 or ST232 instead of a MAX232?",
+   "sources": [
+    "ti",
+    "ti202",
+    "st"
+   ],
+   "a": "Yes, on a board designed for the MAX232: the pinout is the same, ST describes the ST232 as compatible with the MAX232 and MAX202, and both run with 1 µF capacitors (TI allows up to 10 µF on the MAX202). The reverse needs care: a MAX232 on a board built for 0.1 µF capacitors should have them changed to 1 µF."
+  },
+  {
+   "q": "What is the MAX232 pinout?",
+   "sources": [
+    "ti"
+   ],
+   "a": "Pins 1 to 6 are the charge-pump connections: C1+, VS+, C1−, C2+, C2− and VS−. Driver 1 is T1IN (11) to T1OUT (14), driver 2 is T2IN (10) to T2OUT (7). Receiver 1 is R1IN (13) to R1OUT (12), receiver 2 is R2IN (8) to R2OUT (9). Pin 15 is ground and pin 16 is VCC."
+  },
+  {
+   "q": "What is the difference between the MAX232 and MAX232E?",
+   "sources": [
+    "ti",
+    "tie"
+   ],
+   "a": "The MAX232E adds ±15 kV human-body-model and IEC 61000-4-2 protection (±8 kV contact, ±15 kV air gap) on the RS-232 pins and runs up to 250 kbit/s instead of 120 kbit/s. It uses the same pinout and the same 1 µF capacitors."
+  },
+  {
+   "q": "Why does the MAX232 output only about ±7 V?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "Its drivers are powered from the on-chip charge pump, which works from the 5 V supply. TI specifies at least ±5 V and typically ±7 V into a 3 kΩ load, and ST notes that the ST232 suits applications where ±12 V is not available."
+  },
+  {
+   "q": "Can the MAX232 work with a 3.3 V microcontroller?",
+   "sources": [
+    "ti"
+   ],
+   "a": "The MAX232 itself needs a 4.5 V to 5.5 V supply, and TI says to power it from the same source as the logic connected to it. Its driver inputs accept 2 V as a high, but its receiver outputs swing to 5 V-supply levels, so check the microcontroller's input rating or add level shifting."
+  },
+  {
+   "q": "How fast can the MAX232 communicate?",
+   "sources": [
+    "ti",
+    "tie",
+    "st"
+   ],
+   "a": "TI's maximum recommended bit rate is 120 kbit/s for the MAX232 and 250 kbit/s for the MAX232E. ST specifies the ST232 at 120 kbit/s minimum and 220 kbit/s typical."
+  },
+  {
+   "q": "What do the I, EC, EI, B and C suffixes mean?",
+   "sources": [
+    "ti",
+    "tie",
+    "st"
+   ],
+   "a": "They are temperature grades. The plain MAX232, MAX232EC and ST232C are rated 0 to 70 °C; the MAX232I, MAX232EI and ST232B are rated −40 to 85 °C. The letters after them, such as N, DR or NSR, give the package and packing."
+  }
+ ]
+}
