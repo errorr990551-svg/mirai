@@ -1,0 +1,569 @@
+{
+ "id": "74hc595",
+ "status": "published",
+ "url": "/product/integrated-circuit/74hc595",
+ "category": "integrated-circuit",
+ "subcategory": "Logic: 8-bit shift register with output latch",
+ "name": "74HC595 / 74HCT595 8-bit shift register",
+ "h1": "74HC595 Shift Register: Pinout, Specs, HC vs HCT and Order Codes",
+ "metaTitle": "74HC595 Shift Register: Pinout, Specs & HC vs HCT | Mirai",
+ "metaDescription": "74HC595 shift register from TI, onsemi and ST compared from their datasheets: pinout, cascading, LED current limits, 3.3 V use, HC vs HCT and order codes.",
+ "keywords": [
+  "74HC595",
+  "74HC595 pinout",
+  "74HC595 shift register",
+  "SN74HC595N",
+  "74HCT595",
+  "MC74HC595A",
+  "M74HC595",
+  "74HC595 datasheet",
+  "shift register IC",
+  "74HC595 price India"
+ ],
+ "summary": "The 74HC595 is an 8-bit serial-in, parallel-out shift register with a separate storage register and 3-state outputs: a few microcontroller pins drive eight outputs, and chips can be chained for more. This guide compares the TI, onsemi and ST datasheets: pin names, timing, output current limits, 3.3 V operation, HC versus HCT, and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [],
+ "partRegex": "^(SN|SNJ|CD|MC|NLV|XNLV|SC|MM|M|TC|PT|NTE)?(54|74)HCT?595(?![0-9])",
+ "related": [
+  "uln2003",
+  "cd4051",
+  "cd4017"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "SNx4HC595 8-Bit Shift Registers With 3-State Output Registers",
+   "docNumber": "SCLS041J",
+   "revision": "revised October 2021",
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc595.pdf"
+  },
+  {
+   "id": "tihct",
+   "maker": "Texas Instruments",
+   "title": "SN74HCT595 8-Bit Shift Registers with 3-State Output Registers",
+   "docNumber": "SCLS880A",
+   "revision": "revised December 2021",
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hct595.pdf"
+  },
+  {
+   "id": "ticd",
+   "maker": "Texas Instruments",
+   "title": "CD74HC595 8-Bit Shift Registers With 3-State Output Registers",
+   "docNumber": "SCHS353A",
+   "revision": "revised February 2022",
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hc595.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "MC74HC595A, MC74HCT595A: 8-Bit Serial-Input/Serial or Parallel-Output Shift Register with Latched 3-State Outputs",
+   "docNumber": "MC74HC595A/D",
+   "revision": "Rev. 27, February 2025",
+   "url": "https://www.onsemi.com/pdf/datasheet/mc74hc595a-d.pdf"
+  },
+  {
+   "id": "st",
+   "maker": "STMicroelectronics",
+   "title": "M74HC595: 8-bit shift register with output latches (3-state)",
+   "docNumber": "DocID1989",
+   "revision": "Rev 6, January 2014",
+   "url": "https://www.st.com/resource/en/datasheet/m74hc595.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "8-bit serial-in, parallel-out shift register feeding an 8-bit D-type storage register with 3-state outputs",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Supply voltage",
+   "value": "2 V to 6 V (HC versions); 4.5 V to 5.5 V (HCT versions)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "tihct"
+   ]
+  },
+  {
+   "label": "Input thresholds",
+   "value": "HC at 4.5 V supply: high above 3.15 V, low below 1.35 V. HCT: high above 2 V, low below 0.8 V",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "tihct"
+   ]
+  },
+  {
+   "label": "Output drive",
+   "value": "Logic levels specified at ±6 mA with a 4.5 V supply (±7.8 mA at 6 V); absolute maximum 35 mA per output and 70 mA through VCC or GND (75 mA for onsemi)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Clock frequency",
+   "value": "Guaranteed 25 MHz at 4.5 V over −40 to 85 °C (TI SN74HC595); 30 MHz at 25 °C and 24 MHz up to 85 °C (onsemi, ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Quiescent current",
+   "value": "At 6 V, maximum 8 µA at 25 °C and 80 µA over −40 to 85 °C (TI SN74HC595); 4 µA at 25 °C (onsemi, ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Operating temperature",
+   "value": "−40 to 85 °C (TI SN74HC595); −55 to 125 °C (TI CD74HC595, onsemi MC74HC595A, ST M74HC595); −40 to 125 °C (TI SN74HCT595, ST automotive grade)",
+   "sources": [
+    "ti",
+    "ticd",
+    "onsemi",
+    "st",
+    "tihct"
+   ]
+  },
+  {
+   "label": "Pinout",
+   "value": "VCC 16, GND 8, serial in 14, shift clock 11, storage clock 12, output enable 13, clear 10, serial out 9, outputs QA 15 and QB to QH 1 to 7",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "16-pin PDIP, SOIC, wide SOIC, SSOP, SO and TSSOP (TI); SOIC-16, TSSOP-16 and QFN16 (onsemi); SO16 and TSSOP16 (ST)",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ]
+  },
+  {
+   "label": "Automotive versions",
+   "value": "onsemi -Q suffix (AEC-Q100 qualified, PPAP capable); ST Y versions (automotive grade)",
+   "sources": [
+    "onsemi",
+    "st"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the 74HC595 works",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "tihct"
+   ],
+   "paragraphs": [
+    "The 595 contains two 8-bit registers. Data enters one bit at a time on the serial input (SER) and moves one stage along the shift register on each rising edge of the shift clock (SRCLK). A rising edge on the storage clock (RCLK) then copies all eight bits at once into the storage register, which drives the outputs QA to QH. The outputs therefore keep their previous state while new data is being shifted in.",
+    "A high on output enable (OE) puts QA to QH into the high-impedance state; TI notes for the SN74HCT595 that the internal registers and the serial output are not affected by OE. A low on the clear input (SRCLR) clears the shift register directly, without a clock: TI calls it a direct overriding clear, onsemi an asynchronous reset. It clears only the shift register, so an RCLK edge is still needed to pass the cleared data to the outputs.",
+    "QH' (pin 9) is the last stage of the shift register, brought out for cascading: connect it to SER of the next 595 and the two behave as one 16-bit register. onsemi notes that the device interfaces directly with the SPI port of CMOS microcontrollers: SER takes the data line and SRCLK the clock, and a rising edge on RCLK after the last bit, commonly from the chip-select line returning high, updates the outputs. If SRCLK and RCLK are tied together, the shift register is always one clock pulse ahead of the storage register (TI, ST)."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Pin names: TI vs onsemi vs ST",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "The three makers use the same pin numbers in their 16-pin packages but different pin names, which is a common source of confusion when following a tutorial written for another maker's part.",
+   "columns": [
+    "Pin",
+    "TI SN74HC595",
+    "onsemi MC74HC595A",
+    "ST M74HC595",
+    "Function"
+   ],
+   "rows": [
+    [
+     "15, 1 to 7",
+     "QA, QB to QH",
+     "QA, QB to QH",
+     "QA, QB to QH",
+     "Parallel 3-state outputs"
+    ],
+    [
+     "8",
+     "GND",
+     "GND",
+     "GND",
+     "Ground"
+    ],
+    [
+     "9",
+     "QH'",
+     "SQH",
+     "QH'",
+     "Serial output, for cascading"
+    ],
+    [
+     "10",
+     "SRCLR",
+     "RESET",
+     "SCLR",
+     "Shift-register clear, active low"
+    ],
+    [
+     "11",
+     "SRCLK",
+     "SHIFT CLOCK",
+     "SCK",
+     "Shift-register clock, rising edge"
+    ],
+    [
+     "12",
+     "RCLK",
+     "LATCH CLOCK",
+     "RCK",
+     "Storage-register (latch) clock, rising edge"
+    ],
+    [
+     "13",
+     "OE",
+     "OUTPUT ENABLE",
+     "G",
+     "Output enable, active low"
+    ],
+    [
+     "14",
+     "SER",
+     "A",
+     "SI",
+     "Serial data input"
+    ],
+    [
+     "16",
+     "VCC",
+     "VCC",
+     "VCC",
+     "Supply"
+    ]
+   ],
+   "note": "onsemi's QFN16 keeps the same pin numbers. TI's 20-pin LCCC (FK) version of the SN54HC595 is numbered differently; check its pin table before use."
+  },
+  {
+   "type": "table",
+   "title": "Where the datasheets differ",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "tihct",
+    "ticd"
+   ],
+   "columns": [
+    "Parameter",
+    "TI SN74HC595",
+    "onsemi MC74HC595A",
+    "ST M74HC595",
+    "TI SN74HCT595"
+   ],
+   "rows": [
+    [
+     "Supply voltage",
+     "2 V to 6 V",
+     "2.0 V to 6.0 V",
+     "2 V to 6 V",
+     "4.5 V to 5.5 V"
+    ],
+    [
+     "Operating temperature",
+     "−40 to 85 °C",
+     "−55 to 125 °C",
+     "−55 to 125 °C; Y versions −40 to 125 °C",
+     "−40 to 125 °C"
+    ],
+    [
+     "Input high / low at 4.5 V",
+     "3.15 V / 1.35 V",
+     "3.15 V / 1.35 V",
+     "3.15 V / 1.35 V",
+     "2 V / 0.8 V"
+    ],
+    [
+     "Guaranteed clock at 4.5 V",
+     "31 MHz at 25 °C; 25 MHz at −40 to 85 °C",
+     "30 MHz at 25 °C; 24 MHz to 85 °C; 20 MHz to 125 °C",
+     "30 MHz at 25 °C (50 MHz typical); 24 MHz to 85 °C; 20 MHz to 125 °C",
+     "31 MHz at 25 °C; 25 MHz at −40 to 125 °C"
+    ],
+    [
+     "Output high at 6 mA, 4.5 V supply (minimum)",
+     "3.84 V at −40 to 85 °C",
+     "3.84 V to 85 °C; 3.7 V to 125 °C",
+     "4.13 V at −40 to 85 °C; 4.10 V to 125 °C",
+     "3.84 V at −40 to 125 °C"
+    ],
+    [
+     "Quiescent current, maximum",
+     "8 µA at 25 °C; 80 µA at −40 to 85 °C (6 V)",
+     "4 µA at 25 °C; 40 µA to 85 °C; 160 µA to 125 °C (6 V)",
+     "4 µA at 25 °C; 40 µA at −40 to 85 °C; 80 µA to 125 °C (6 V)",
+     "8 µA at 25 °C; 80 µA at −40 to 125 °C (5.5 V)"
+    ],
+    [
+     "Current through VCC or GND, absolute maximum",
+     "±70 mA",
+     "±75 mA",
+     "±70 mA",
+     "±70 mA"
+    ],
+    [
+     "ESD, human-body / charged-device model",
+     "2000 V / 1000 V",
+     "more than 3000 V / more than 1000 V",
+     "2 kV / 1 kV",
+     "4000 V / 1500 V"
+    ],
+    [
+     "Packages",
+     "PDIP, SOIC, wide SOIC, SSOP, SO, TSSOP",
+     "SOIC-16, TSSOP-16, QFN16",
+     "SO16, TSSOP16",
+     "TSSOP-16"
+    ]
+   ],
+   "note": "Every version is rated ±35 mA per output (absolute maximum). TI's CD74HC595 has the same supply range and input levels as the SN74HC595 but is rated −55 to 125 °C. onsemi lists improved propagation delays, 50 % lower quiescent power and better input noise and latch-up immunity as improvements of its MC74HC595A over the earlier HC595."
+  },
+  {
+   "type": "text",
+   "title": "Using a 74HC595 with a 3.3 V microcontroller",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st",
+    "tihct"
+   ],
+   "paragraphs": [
+    "The simplest option is to power the 595 from the same 3.3 V supply: the HC versions run from 2 V to 6 V and their input thresholds scale with the supply. Output drive scales down too. onsemi specifies its outputs at a 3.0 V supply for only 2.4 mA (output high at least 2.48 V at 25 °C), against 6 mA at 4.5 V.",
+    "If the outputs must swing to 5 V, check the input threshold. On a 4.5 V supply an HC595 needs at least 3.15 V to be sure of reading a high (TI, onsemi, ST), and at 6 V it needs 4.2 V. The datasheets give no figure in between, so a 3.3 V logic high is not guaranteed to be read correctly by an HC595 on a 5 V supply.",
+    "The HCT version solves this: its inputs read anything above 2 V as high and below 0.8 V as low across its 4.5 V to 5.5 V supply range (TI SN74HCT595, onsemi MC74HCT595A), so a 3.3 V controller can drive it directly while the outputs switch at 5 V. The cost is a little extra supply current while an input sits between the rails: TI specifies up to 157.5 µA per input held at VCC − 2.1 V (−40 to 125 °C).",
+    "Going the other way, do not feed 5 V logic into a 595 that runs from 3.3 V. The TI, onsemi and ST datasheets all limit inputs to 0 V to VCC in their recommended operating conditions and specify an input clamp current for inputs above VCC; onsemi and ST put the absolute maximum at VCC + 0.5 V. TI's SN74HC595 application section says the inputs tolerate up to 5.5 V at any valid supply, but the same datasheet's recommended operating conditions limit inputs to VCC, and we follow those."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Driving LEDs: the current budget",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "Each output is rated at 35 mA, but that is an absolute maximum, and the whole chip is limited to 70 mA through its VCC or GND pin (75 mA for onsemi). TI's application guidance repeats both limits: no more than 35 mA per output and 70 mA in total. With all eight outputs on, 70 mA works out to under 9 mA each (our arithmetic). The datasheets guarantee output voltages only up to 6 mA per output with a 4.5 V supply, or 7.8 mA at 6 V, so about 6 mA per LED is a sensible design ceiling: 48 mA with all eight lit.",
+    "TI's typical application drives eight LEDs from the outputs to ground at 5 V, each through a 560 Ω resistor, with a 0.1 µF decoupling capacitor at VCC. For an LED with a 2.0 V forward drop (an assumed value; take yours from the LED's datasheet), each LED gets about (5 − 2.0) ÷ 560 ≈ 5.4 mA, or about 43 mA with all eight on (our arithmetic). The real current is somewhat lower, because the output drops some voltage while sourcing current: on a 4.5 V supply TI guarantees the output high only down to 3.84 V at 6 mA."
+   ],
+   "bullets": [
+    "Relays, lamps, motors and long LED strings need more than a 595 output can give: let the 595 drive a transistor array such as the ULN2003 (see our ULN2003 guide) instead of the load.",
+    "Do not connect two outputs, or an output and another driver, to the same line: TI warns that the balanced CMOS outputs can drive currents above the maximum ratings during bus contention.",
+    "Fast output edges into light loads can ring; TI advises considering routing and load conditions."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Design notes from the datasheets",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "paragraphs": [
+    "These points come straight from the datasheets' recommended operating conditions and timing tables. Figures are for the TI SN74HC595 at a 4.5 V supply over −40 to 85 °C unless stated."
+   ],
+   "bullets": [
+    "Tie unused inputs to VCC or GND; never leave them floating. onsemi adds that unused outputs must be left open.",
+    "Keep input edges fast: rise and fall times of 500 ns or less at 4.5 V (1000 ns at 2 V, 400 ns at 6 V). TI warns that inputs lingering in the threshold region can cause double clocking.",
+    "SER must be stable 25 ns before the SRCLK rising edge; the hold time after it is 0 ns.",
+    "Leave at least 19 ns between the last SRCLK rising edge and the RCLK rising edge, so that the storage register receives stable data.",
+    "Clock pulses (SRCLK or RCLK, high or low) must last at least 20 ns, as must a low pulse on SRCLR.",
+    "Each input adds up to 10 pF of capacitance (TI, onsemi), so long chains of 595s sharing one clock line load that line more and more."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ti",
+    "tihct",
+    "ticd",
+    "onsemi",
+    "st"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "Package and packing",
+    "Temperature"
+   ],
+   "rows": [
+    [
+     "SN74HC595N",
+     "Texas Instruments",
+     "PDIP-16 (DIP), 25 per tube",
+     "−40 to 85 °C"
+    ],
+    [
+     "SN74HC595DR",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel",
+     "−40 to 85 °C"
+    ],
+    [
+     "SN74HC595DWR",
+     "Texas Instruments",
+     "Wide SOIC-16, 2000 per reel",
+     "−40 to 85 °C"
+    ],
+    [
+     "SN74HC595PWR",
+     "Texas Instruments",
+     "TSSOP-16, 2000 per reel",
+     "−40 to 85 °C"
+    ],
+    [
+     "SN74HC595DBR / SN74HC595NSR",
+     "Texas Instruments",
+     "SSOP-16 / SO-16, 2000 per reel",
+     "−40 to 85 °C"
+    ],
+    [
+     "CD74HC595E / CD74HC595M96",
+     "Texas Instruments",
+     "PDIP-16, 25 per tube / SOIC-16, 2500 per reel",
+     "−55 to 125 °C"
+    ],
+    [
+     "SN74HCT595PWR",
+     "Texas Instruments",
+     "HCT version, TSSOP-16, 2000 per reel",
+     "−40 to 125 °C"
+    ],
+    [
+     "MC74HC595ADG / MC74HC595ADR2G",
+     "onsemi",
+     "SOIC-16, 48 per rail / 2500 per reel",
+     "−55 to 125 °C"
+    ],
+    [
+     "MC74HC595ADTG / MC74HC595ADTR2G",
+     "onsemi",
+     "TSSOP-16, 96 per rail / 2500 per reel",
+     "−55 to 125 °C"
+    ],
+    [
+     "MC74HC595ADR2G-Q / MC74HC595AMN1TWG-Q",
+     "onsemi",
+     "AEC-Q100 versions: SOIC-16, 2500 per reel / QFN16, 3000 per reel",
+     "−55 to 125 °C"
+    ],
+    [
+     "MC74HCT595ADR2G / MC74HCT595ADTR2G",
+     "onsemi",
+     "HCT version, SOIC-16 / TSSOP-16, 2500 per reel",
+     "−55 to 125 °C"
+    ],
+    [
+     "M74HC595RM13TR / M74HC595TTR",
+     "STMicroelectronics",
+     "SO16 / TSSOP16, tape and reel",
+     "−55 to 125 °C"
+    ],
+    [
+     "M74HC595YRM13TR / M74HC595YTTR",
+     "STMicroelectronics",
+     "Automotive grade, SO16 / TSSOP16, tape and reel",
+     "−40 to 125 °C"
+    ]
+   ],
+   "note": "TI also lists −55 to 125 °C SN54HC595 versions (SN54HC595J and SNJ54HC595J in CDIP, SNJ54HC595FK in LCCC). TI shows SN74HC595DW, SN74HC595PW and SN74HC595DT as obsolete; the reel codes above are active in TI's orderable addendum. Other makers' parts, such as onsemi's MM74HC595 (formerly Fairchild), Nexperia's 74HC595 or Toshiba's TC74HC595, have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the 74HC595 pinout?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Pin 16 is VCC and pin 8 is GND. Pin 14 is the serial data input (SER), pin 11 the shift clock (SRCLK), pin 12 the storage or latch clock (RCLK), pin 13 output enable (OE, active low) and pin 10 the shift-register clear (SRCLR, active low). The outputs are QA on pin 15 and QB to QH on pins 1 to 7, and pin 9 (QH') is the serial output for cascading. onsemi and ST use other names for the same pins; see the table above."
+  },
+  {
+   "q": "What is the difference between the 74HC595 and the 74HCT595?",
+   "sources": [
+    "ti",
+    "tihct",
+    "onsemi"
+   ],
+   "a": "Logic and pin-out are the same; the inputs differ. The HCT version reads anything above 2 V as high and below 0.8 V as low, which suits TTL and 3.3 V logic, but it runs only from 4.5 V to 5.5 V. The HC version runs from 2 V to 6 V, with thresholds that scale with the supply: at 4.5 V it needs 3.15 V for a high and below 1.35 V for a low."
+  },
+  {
+   "q": "Can I use a 74HC595 with a 3.3 V microcontroller?",
+   "sources": [
+    "onsemi",
+    "ti",
+    "tihct"
+   ],
+   "a": "Yes, if the 595 runs from 3.3 V as well; its outputs then switch at 3.3 V and deliver less current (onsemi specifies 2.4 mA per output at a 3.0 V supply). If you need 5 V outputs, use a 74HCT595 on 5 V: a 3.3 V high is not guaranteed to meet an HC595's input threshold on a 5 V supply."
+  },
+  {
+   "q": "How much current can a 74HC595 output supply?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "Output voltages are guaranteed at up to 6 mA per output with a 4.5 V supply (7.8 mA at 6 V). The absolute maximum is 35 mA per output and 70 mA for the whole chip (75 mA for onsemi's MC74HC595A), so eight LEDs at 6 mA each (48 mA) is a safe plan. For relays or motors, use a driver such as the ULN2003."
+  },
+  {
+   "q": "Why don't my 74HC595 outputs change?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "Shifted data reaches the outputs only on a rising edge of RCLK (pin 12), and the outputs are active only while OE (pin 13) is low. Also check that SRCLR (pin 10) is held high: while it is low, the shift register stays cleared."
+  },
+  {
+   "q": "How many 74HC595 chips can be cascaded?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "The datasheets set no limit. Each chip adds eight outputs and needs eight more clock pulses per update, and all chips share the SRCLK and RCLK lines. Every input adds up to 10 pF to those lines, so with long chains keep the clock lines short and their edges fast, within the 500 ns rise and fall limit at 4.5 V."
+  },
+  {
+   "q": "Is the SN74HC595N the same as the 74HC595?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "a": "SN74HC595N is TI's order code for its 74HC595 in a 16-pin DIP (PDIP) package, 25 per tube, rated −40 to 85 °C. onsemi's MC74HC595A and ST's M74HC595 have the same function and pin numbers; their ratings differ in the details shown in the comparison table."
+  }
+ ]
+}
