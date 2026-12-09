@@ -3605,82 +3605,6 @@ export const products = [
     "altMatches": []
   },
   {
-    "id": "cd4051be",
-    "partNumber": "CD4051BE",
-    "fullSlug": "mosfet-transistor/cd4051be",
-    "name": "CD4051BE 8-Channel Analog Multiplexer",
-    "h1": "CD4051BE 8-Channel Analog Multiplexer – Buy Online India",
-    "category": "mosfet-transistor",
-    "categoryLabel": "MOSFET Transistor",
-    "categoryGroup": "Semiconductors",
-    "brand": "Texas Instruments",
-    "package": "DIP-16",
-    "pins": "16",
-    "supplyVoltage": "3V–15V",
-    "currentOutput": "—",
-    "applications": "Data acquisition, audio switching, sensor selection, ADC input multiplexing",
-    "alternatives": "CD4052BE, CD4053BE, ADG408",
-    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4051b.pdf",
-    "priority": "Medium",
-    "shortDescription": "CD4051BE is a CMOS 8-channel analog multiplexer/demultiplexer in DIP-16. 3-bit binary address selects 1 of 8 channels. 3V–15V operation. For data acquisition, audio mixing, and ADC input multiplexing.",
-    "longDescription": "CD4051BE is a CMOS 8-channel analog multiplexer/demultiplexer in DIP-16. 3-bit binary address selects 1 of 8 channels. 3V–15V operation. For data acquisition, audio mixing, and ADC input multiplexing.",
-    "keySpecsRaw": "• Package: DIP-16\n• Channels: 8 analog\n• Supply: 3V–15V\n• Address: 3-bit binary\n• On resistance: ~80Ω @ 10V\n• Temp: -55°C to +125°C",
-    "specs": {
-      "Package": "DIP-16",
-      "Channels": "8 analog",
-      "Supply": "3V–15V",
-      "Address": "3-bit binary",
-      "On resistance": "~80Ω @ 10V",
-      "Temp": "-55°C to +125°C"
-    },
-    "metaTitle": "CD4051BE – 8-ch analog MUX/DEMUX, 3-ch | Buy India",
-    "metaDescription": "Buy CD4051BE from Mirai Technologies Mumbai. 8-ch analog MUX/DEMUX, 3-ch binary . ₹6/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
-    "primaryKeyword": "CD4051BE buy India",
-    "lsiKeywords": "CD4051BE price India, CD4051BE datasheet, CD4051BE distributor Mumbai, buy cd4051be online",
-    "h2Tags": "CD4051BE Specifications & Datasheet, CD4051BE Applications, Buy CD4051BE in India, Alternatives to CD4051BE, Why Mirai Technologies",
-    "price": null,
-    "priceDisplay": null,
-    "moq": "10",
-    "stockStatus": "In Stock",
-    "whatsappUrl": "",
-    "whatsappMsg": "",
-    "bulkNote": "",
-    "gstRate": "18% GST applicable",
-    "faqs": [
-      {
-        "q": "What is CD4051BE used for?",
-        "a": "The CD4051BE is used for Data acquisition, audio switching, sensor selection, ADC input multiplexing. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
-      },
-      {
-        "q": "What is the supply voltage of CD4051BE?",
-        "a": "The CD4051BE has 3V–15V supply voltage. See the official CD4051BE datasheet for complete electrical specifications."
-      },
-      {
-        "q": "Can I buy CD4051BE in bulk from Mirai Technologies?",
-        "a": "Yes, Mirai Technologies offers bulk/OEM pricing on CD4051BE. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
-      }
-    ],
-    "heroImage": {
-      "filename": "cd4051be-mirai-technologies.webp",
-      "alt": "cd4051be-mirai-technologies.webp",
-      "title": "Buy CD4051BE Online India"
-    },
-    "pinoutImage": {
-      "filename": "cd4051be-pinout-diagram.webp",
-      "alt": "cd4051be-pinout-diagram.webp",
-      "title": "CD4051BE Pinout Diagram"
-    },
-    "appCircuitImage": {
-      "filename": "cd4051be-application-circuit.webp",
-      "alt": "cd4051be-application-circuit.webp",
-      "title": "CD4051BE Application Circuit"
-    },
-    "alternativesLinks": [],
-    "relatedLinks": [],
-    "fbtLinks": [],
-    "altMatches": []
-  },
-  {
     "id": "bt139",
     "partNumber": "BT139",
     "fullSlug": "mosfet-transistor/bt139",
@@ -6096,12 +6020,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "altMatches": [
-      [
-        "CD4051BE",
-        "mosfet-transistor/cd4051be"
-      ]
-    ]
+    "altMatches": []
   },
   {
     "id": "mb6s",

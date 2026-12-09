@@ -1,0 +1,724 @@
+{
+ "id": "cd4051",
+ "status": "published",
+ "url": "/product/integrated-circuit/cd4051b",
+ "category": "integrated-circuit",
+ "subcategory": "Analog switch: 8-channel analog multiplexer/demultiplexer (4000 and 74HC series)",
+ "name": "CD4051B / MC14051B / 74HC4051 8-channel analog multiplexer",
+ "h1": "CD4051 8-Channel Analog Multiplexer (CD4051B, MC14051B, 74HC4051): Pinout, ON Resistance and Order Codes",
+ "metaTitle": "CD4051 Multiplexer: Pinout, Truth Table & 74HC4051 | Mirai",
+ "metaDescription": "CD4051 8-channel analog multiplexer from TI and onsemi datasheets: pinout, truth table, ON resistance, negative signals via VEE, 3.3 V logic, order codes.",
+ "keywords": [
+  "CD4051",
+  "CD4051BE",
+  "CD4051 pinout",
+  "CD4051 multiplexer",
+  "CD4051 datasheet",
+  "MC14051B",
+  "74HC4051",
+  "CD74HC4051",
+  "CD4051 vs 74HC4051",
+  "HEF4051",
+  "analog multiplexer IC",
+  "CD4051 price India"
+ ],
+ "summary": "The CD4051 is an 8-channel analog multiplexer/demultiplexer: a 3-bit address connects one common pin to any one of eight channels, and signals can pass in either direction. This guide compares TI's CD4051B, onsemi's MC14051B and TI's high-speed CD74HC4051 from their datasheets: pinout and truth table, supplies and negative signals, ON resistance at each supply, current limits, 3.3 V logic and order codes.",
+ "published": "2026-12-09",
+ "lastReviewed": "2026-12-09",
+ "replaces": [
+  "/product/mosfet-transistor/cd4051be"
+ ],
+ "partRegex": "^((CD|HEF|HCF|MC1|NLV1|TC|BU|NTE)4051|(SN|SNJ|CD|MC|M|MM|TC|HD)?(54|74)HCT?4051|NLVHC4051)(?![0-9])",
+ "related": [
+  "74hc595",
+  "cd4017",
+  "lm358",
+  "uln2003"
+ ],
+ "sources": [
+  {
+   "id": "ti",
+   "maker": "Texas Instruments",
+   "title": "CD405xB CMOS Single 8-Channel Analog Multiplexer or Demultiplexer With Logic-Level Conversion",
+   "docNumber": "SCHS047O",
+   "revision": "revised May 2026",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4051b.pdf"
+  },
+  {
+   "id": "onsemi",
+   "maker": "onsemi",
+   "title": "MC14051B, MC14052B, MC14053B Analog Multiplexers/Demultiplexers",
+   "docNumber": "MC14051B/D",
+   "revision": "Rev. 15, June 2024",
+   "url": "https://www.onsemi.com/pdf/datasheet/mc14051b-d.pdf"
+  },
+  {
+   "id": "tihc",
+   "maker": "Texas Instruments",
+   "title": "CDx4HC405x, CDx4HCT405x High-Speed CMOS Logic Analog Multiplexer and Demultiplexer",
+   "docNumber": "SCHS122O",
+   "revision": "revised January 2026",
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hc4051.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Single 8-channel analog multiplexer/demultiplexer (an SP8T switch) with binary address decoding and an inhibit input, 16 pins",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Supply voltage",
+   "value": "CD4051B: 3 V to 20 V single supply or ±3 V to ±10 V dual (TI); MC14051B: 3 V to 18 V (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Analog signal range",
+   "value": "Anywhere from VEE to VDD; take VEE (pin 7) below ground to pass negative or AC signals while the logic stays between VSS and VDD",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "ON resistance (CD4051B, 25 °C)",
+   "value": "Typical 470 Ω at 5 V, 180 Ω at 10 V and 125 Ω at 15 V; maximum 1050, 400 and 240 Ω",
+   "sources": [
+    "ti"
+   ]
+  },
+  {
+   "label": "Address and inhibit inputs",
+   "value": "A, B and C (pins 11, 10, 9) select the channel; a high on INH (pin 6) turns every channel off. Minimum logic high 3.5 V at VDD = 5 V",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Switching",
+   "value": "Break-before-make: the old channel opens before the new one closes",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Current through a channel",
+   "value": "No drive of its own: current only passes through. Absolute maximum ±25 mA (onsemi); keep the drop across a closed switch below 600 mV",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Supply current at 25 °C",
+   "value": "Maximum 60 µA at 5 V (TI CD4051B) or 5 µA (onsemi MC14051B)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Operating temperature",
+   "value": "−55 to 125 °C",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "PDIP-16, ceramic DIP-16, SOIC-16, SOP-16 and TSSOP-16 (TI); SOIC-16 and TSSOP-16 (onsemi)",
+   "sources": [
+    "ti",
+    "onsemi"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the CD4051 works",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "paragraphs": [
+    "The CD4051 connects one common pin, COM OUT/IN (pin 3), to one of eight channel pins, CH0 to CH7. Three address inputs, A, B and C, pick the channel in binary, with A as the least significant bit, and a high on INH (inhibit, pin 6) turns every channel off. onsemi describes the MC14051B as a solid-state single-pole, eight-throw (SP8T) switch.",
+    "Each channel is a CMOS switch that conducts in both directions, so the chip works as a multiplexer (eight inputs to one output) or a demultiplexer (one input to eight outputs). It is not a buffer: whatever drives one side drives the other through the switch's ON resistance, and TI notes that the device cannot sink or source current itself.",
+    "When the address changes, switching is break-before-make, which TI says eliminates channel overlap: two channels are never connected at the same time.",
+    "TI's application example uses the CD4051B to let a microcontroller poll a keypad: the microcontroller steps through the channels with the channel-select pins while reading a single input, so it needs very few pins. The CD74HC4051 datasheet shows the same circuit with eight keys on a 3.3 V supply."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CD4051 pinout",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "intro": "TI's CD4051B, onsemi's MC14051B and TI's CD74HC4051 use the same pin numbers, but the names differ. Watch the letter A: on the CD4051B and MC14051B it is an address input (pin 11), while the CD74HC4051 datasheet uses A0 to A7 for the channels and S0 to S2 for the address inputs.",
+   "columns": [
+    "Pin",
+    "CD4051B (TI)",
+    "MC14051B (onsemi)",
+    "CD74HC4051 (TI)",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "CH4",
+     "X4",
+     "A4",
+     "Channel 4 in/out"
+    ],
+    [
+     "2",
+     "CH6",
+     "X6",
+     "A6",
+     "Channel 6 in/out"
+    ],
+    [
+     "3",
+     "COM OUT/IN",
+     "X",
+     "A (common)",
+     "Common out/in"
+    ],
+    [
+     "4",
+     "CH7",
+     "X7",
+     "A7",
+     "Channel 7 in/out"
+    ],
+    [
+     "5",
+     "CH5",
+     "X5",
+     "A5",
+     "Channel 5 in/out"
+    ],
+    [
+     "6",
+     "INH",
+     "INH",
+     "E (active-low enable)",
+     "High turns all channels off"
+    ],
+    [
+     "7",
+     "VEE",
+     "VEE",
+     "VEE",
+     "Negative supply: the lowest voltage the switches pass"
+    ],
+    [
+     "8",
+     "VSS",
+     "VSS",
+     "GND",
+     "Ground"
+    ],
+    [
+     "9",
+     "C",
+     "C",
+     "S2",
+     "Address input, most significant bit"
+    ],
+    [
+     "10",
+     "B",
+     "B",
+     "S1",
+     "Address input"
+    ],
+    [
+     "11",
+     "A",
+     "A",
+     "S0",
+     "Address input, least significant bit"
+    ],
+    [
+     "12",
+     "CH3",
+     "X3",
+     "A3",
+     "Channel 3 in/out"
+    ],
+    [
+     "13",
+     "CH0",
+     "X0",
+     "A0",
+     "Channel 0 in/out"
+    ],
+    [
+     "14",
+     "CH1",
+     "X1",
+     "A1",
+     "Channel 1 in/out"
+    ],
+    [
+     "15",
+     "CH2",
+     "X2",
+     "A2",
+     "Channel 2 in/out"
+    ],
+    [
+     "16",
+     "VDD",
+     "VDD",
+     "VCC",
+     "Positive supply"
+    ]
+   ],
+   "note": "The channel pins are not in order around the package: CH0 is pin 13 and CH7 is pin 4."
+  },
+  {
+   "type": "table",
+   "title": "Truth table",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "intro": "The address and inhibit inputs are referenced to VSS: 0 means VSS and 1 means VDD (TI).",
+   "columns": [
+    "INH",
+    "C",
+    "B",
+    "A",
+    "Channel connected to COM"
+   ],
+   "rows": [
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "CH0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1",
+     "CH1"
+    ],
+    [
+     "0",
+     "0",
+     "1",
+     "0",
+     "CH2"
+    ],
+    [
+     "0",
+     "0",
+     "1",
+     "1",
+     "CH3"
+    ],
+    [
+     "0",
+     "1",
+     "0",
+     "0",
+     "CH4"
+    ],
+    [
+     "0",
+     "1",
+     "0",
+     "1",
+     "CH5"
+    ],
+    [
+     "0",
+     "1",
+     "1",
+     "0",
+     "CH6"
+    ],
+    [
+     "0",
+     "1",
+     "1",
+     "1",
+     "CH7"
+    ],
+    [
+     "1",
+     "X",
+     "X",
+     "X",
+     "None (all channels off)"
+    ]
+   ],
+   "note": "X = either level. TI's CD74HC4051 function table is the same with E, S2, S1 and S0 in place of INH, C, B and A."
+  },
+  {
+   "type": "text",
+   "title": "Supplies, VEE and negative signals",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "paragraphs": [
+    "The CD4051 has three supply pins: VDD (pin 16), VSS (pin 8) and VEE (pin 7). The address and inhibit inputs work between VSS and VDD, while the analog signal can swing anywhere from VEE to VDD (TI). onsemi states that VEE must be at or below VSS.",
+    "With a single supply, connect both VEE and VSS to ground, as in TI's first bias example (VDD = 15 V, VSS = VEE = 0 V). Pin 7 is a supply pin, not a spare: it sets the lowest voltage the switches can pass.",
+    "To pass negative or AC signals, take VEE below ground. TI's other bias examples are VDD = 7.5 V with VEE = −7.5 V, and VDD = 5 V with VEE = −10 V; in the second, ordinary 0 to 5 V logic controls signals from −10 V to +5 V, which is the logic-level conversion in TI's title. TI's application curve characterizes the CD4051B on a 5 V and −5 V supply.",
+    "Stay within the limits. VDD − VEE must be 3 V to 20 V for TI's CD4051B (±3 V to ±10 V on a split supply) and 3 V to 18 V for onsemi's MC14051B, and onsemi also requires VSS to be at least 3 V below VDD. TI says inputs must not go more than 0.5 V above VDD or below VEE, and outputs must not be pulled beyond them.",
+    "If the signals come from a different supply than VDD, TI advises that the VDD supply be able to deliver more than VDD/RL, where RL is the effective external load, to avoid permanent current flow or clamp action on VDD when power is applied or removed."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "ON resistance at each supply",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "intro": "ON resistance (RON) is the resistance in series with the signal through a closed channel. It falls as the supply rises, so the same chip behaves very differently at 5 V and at 15 V. The figures cover signals anywhere within the supply range.",
+   "columns": [
+    "Device (maker)",
+    "Supply (VDD − VEE)",
+    "Typical",
+    "Maximum at 25 °C"
+   ],
+   "rows": [
+    [
+     "CD4051B (TI)",
+     "5 V",
+     "470 Ω",
+     "1050 Ω"
+    ],
+    [
+     "CD4051B (TI)",
+     "10 V",
+     "180 Ω",
+     "400 Ω"
+    ],
+    [
+     "CD4051B (TI)",
+     "15 V",
+     "125 Ω",
+     "240 Ω"
+    ],
+    [
+     "MC14051B (onsemi)",
+     "5 V",
+     "250 Ω",
+     "1050 Ω"
+    ],
+    [
+     "MC14051B (onsemi)",
+     "10 V",
+     "120 Ω",
+     "500 Ω"
+    ],
+    [
+     "MC14051B (onsemi)",
+     "15 V",
+     "80 Ω",
+     "280 Ω"
+    ],
+    [
+     "CD74HC4051 (TI)",
+     "4.5 V",
+     "90 Ω",
+     "180 Ω"
+    ],
+    [
+     "CD74HC4051 (TI)",
+     "6 V",
+     "80 Ω",
+     "160 Ω"
+    ],
+    [
+     "CD74HC4051 (TI)",
+     "9 V (±4.5 V)",
+     "45 Ω",
+     "130 Ω"
+    ]
+   ],
+   "note": "Test conditions differ: TI tests the CD4051B with VEE = VSS = 0 V, onsemi keeps the voltage across the switch within 500 mV, and TI tests the CD74HC4051 at 1 mA. RON rises with temperature: the CD4051B maximum at 5 V reaches 1300 Ω at 125 °C (TI). onsemi notes that typical values are not for design use."
+  },
+  {
+   "type": "text",
+   "title": "What the ON resistance means in a circuit",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "paragraphs": [
+    "RON and the load form a voltage divider. With a CD4051B at 5 V and its 1050 Ω maximum, a 10 kΩ load sees about 9.5 % less than the source voltage (our arithmetic: 10 kΩ ÷ 11.05 kΩ). Into a high-impedance load, such as an op-amp input, the error is negligible. A higher supply, or a 74HC4051, makes the drop smaller.",
+    "Keep the current small as well. onsemi warns that with more than 600 mV across a closed switch (300 mV at high temperature) the device may draw excessive current from VDD, and TI gives the same 0.6 V limit for the CD74HC4051. With the 1050 Ω maximum at 5 V, 600 mV is reached at about 0.57 mA; at 15 V (240 Ω maximum) at about 2.5 mA (our arithmetic). The ±25 mA switch-through rating (onsemi; TI gives ±25 mA DC switch current for the CD74HC4051) is an absolute maximum, not a working current.",
+    "So the CD4051 is a signal switch, not a power switch. Use it to route sensor, audio or logic-level signals, and drive LEDs, relays or motors with a separate driver such as the ULN2003 (see our ULN2003 guide).",
+    "The channels are closely matched: TI gives typical differences between any two CD4051B channels of 15, 10 and 5 Ω at 5, 10 and 15 V, and onsemi a maximum of 70 Ω at 5 V for the MC14051B."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "CD4051B vs MC14051B vs 74HC4051",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "intro": "onsemi sells the MC14051B as a pin-for-pin replacement for the CD4051, and TI's CD74HC4051 uses the same pin numbers. The 74HC version switches faster and with less resistance, but only up to 10 V between VCC and VEE. Figures are at 25 °C.",
+   "columns": [
+    "Parameter",
+    "TI CD4051B",
+    "onsemi MC14051B",
+    "TI CD74HC4051 / CD74HCT4051"
+   ],
+   "rows": [
+    [
+     "Supply range",
+     "3 V to 20 V single; ±3 V to ±10 V dual",
+     "3 V to 18 V (VDD − VEE)",
+     "VCC 2 V to 6 V (HC) or 4.5 V to 5.5 V (HCT); VCC − VEE 2 V to 10 V"
+    ],
+    [
+     "Absolute maximum supply",
+     "20 V",
+     "18 V",
+     "7 V (VCC); 10.5 V (VCC − VEE)"
+    ],
+    [
+     "Typical ON resistance near 5 V",
+     "470 Ω at 5 V",
+     "250 Ω at 5 V",
+     "90 Ω at 4.5 V"
+    ],
+    [
+     "Control input high, minimum",
+     "3.5 V at VDD = 5 V",
+     "3.5 V at VDD = 5 V",
+     "3.15 V at VCC = 4.5 V (HC); 2 V (HCT)"
+    ],
+    [
+     "Control input low, maximum",
+     "0.8 V",
+     "1.5 V at VDD = 5 V",
+     "1.35 V at VCC = 4.5 V (HC); 0.8 V (HCT)"
+    ],
+    [
+     "Maximum switching delay from the address inputs",
+     "720 ns at 5 V",
+     "720 ns at 5 V",
+     "45 ns on, 50 ns off at 4.5 V (HC)"
+    ],
+    [
+     "Typical −3 dB bandwidth",
+     "20 MHz (VDD = 10 V, 1 kΩ load)",
+     "17 MHz (VDD − VEE = 10 V, 50 Ω load)",
+     "145 MHz on ±2.25 V; 180 MHz on ±4.5 V"
+    ],
+    [
+     "ESD rating, human-body model",
+     "±3000 V",
+     "Not stated in the datasheet",
+     "±500 V"
+    ],
+    [
+     "Packages (16 pins)",
+     "PDIP, ceramic DIP, SOIC, SOP, TSSOP",
+     "SOIC, TSSOP",
+     "PDIP, SOIC, SOP, TSSOP; ceramic DIP as the CD54HC4051"
+    ]
+   ],
+   "note": "Design to the worse figure if parts from different makers may be fitted. Other makers' 74HC4051 parts, such as Nexperia's or onsemi's, have their own datasheets, which are not covered here."
+  },
+  {
+   "type": "text",
+   "title": "Using a CD4051 with 3.3 V logic",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "paragraphs": [
+    "At VDD = 5 V, TI and onsemi both require at least 3.5 V for a logic high on A, B, C and INH, so a 3.3 V microcontroller output is not guaranteed to work. There are three ways round it.",
+    "Run the CD4051B from the same 3.3 V supply. The logic levels follow the supply (0 = VSS, 1 = VDD, per TI) and 3.3 V is inside TI's 3 V to 20 V range, but neither datasheet specifies ON resistance at 3.3 V, and RON rises as the supply falls, so expect more than the 5 V figures.",
+    "Use a 74HC4051 on 3.3 V. TI specifies HC types from 2 V to 6 V, and their ON resistance is far lower; signals are then limited to the 3.3 V supply unless VEE is taken negative.",
+    "Use a 74HCT4051 on 5 V. Its inputs accept 2 V as a high (TI), so 3.3 V logic drives it directly while signals can span 0 to 5 V. TI lists the PDIP version, CD74HCT4051E, as not recommended for new designs; the SOIC version, CD74HCT4051M96, is active."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "More than eight channels",
+   "sources": [
+    "ti"
+   ],
+   "paragraphs": [
+    "TI's datasheet shows a 24-to-1 multiplexer built from three CD4051Bs. All three share the A, B and C address lines and their common pins are joined; half of a CD4556 decoder, driven by two more address bits (D and E), drives the three INH inputs so that only one chip is enabled at a time.",
+    "The same idea scales to more chips. Because each inhibited CD4051B disconnects all of its channels, the joined common pins see only the selected channel."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "columns": [
+    "Order code",
+    "Maker",
+    "Package and packing"
+   ],
+   "rows": [
+    [
+     "CD4051BE",
+     "Texas Instruments",
+     "PDIP-16 (DIP), 25 per tube"
+    ],
+    [
+     "CD4051BM96",
+     "Texas Instruments",
+     "SOIC-16, 2500 per reel"
+    ],
+    [
+     "CD4051BNSR",
+     "Texas Instruments",
+     "SOP-16, 2000 per reel"
+    ],
+    [
+     "CD4051BPWR",
+     "Texas Instruments",
+     "TSSOP-16, 2000 per reel"
+    ],
+    [
+     "CD4051BF / CD4051BF3A",
+     "Texas Instruments",
+     "Ceramic DIP-16, 25 per tube"
+    ],
+    [
+     "MC14051BDG / MC14051BDR2G",
+     "onsemi",
+     "SOIC-16, 48 per rail / 2500 per reel"
+    ],
+    [
+     "MC14051BDTR2G",
+     "onsemi",
+     "TSSOP-16, 2500 per reel"
+    ],
+    [
+     "NLV14051BDG / NLV14051BDR2G / NLV14051BDTR2G",
+     "onsemi",
+     "Automotive (AEC-Q100 qualified, PPAP capable) versions of the three codes above"
+    ],
+    [
+     "CD74HC4051E",
+     "Texas Instruments",
+     "74HC version, PDIP-16, 25 per tube"
+    ],
+    [
+     "CD74HC4051M96",
+     "Texas Instruments",
+     "74HC version, SOIC-16, 2500 per reel"
+    ],
+    [
+     "CD74HC4051NSR / CD74HC4051PWR",
+     "Texas Instruments",
+     "74HC version, SOP-16 / TSSOP-16, 2000 per reel"
+    ],
+    [
+     "CD74HCT4051M96",
+     "Texas Instruments",
+     "74HCT version, SOIC-16, 2500 per reel"
+    ]
+   ],
+   "note": "All are rated −55 to 125 °C. TI lists CD4051BEE4, CD4051BM96G3, CD4051BM96G4, CD4051BMT, CD4051BPW and CD4051BPWRG4 as obsolete. Other makers' 4051s, such as Nexperia's HEF4051B or ST's HCF4051B, have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the CD4051 pinout?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "VDD is pin 16, VSS (ground) pin 8 and VEE pin 7. The common pin is 3, the inhibit input pin 6, and the address inputs are A pin 11, B pin 10 and C pin 9. The channels are CH0 pin 13, CH1 pin 14, CH2 pin 15, CH3 pin 12, CH4 pin 1, CH5 pin 5, CH6 pin 2 and CH7 pin 4."
+  },
+  {
+   "q": "What should I connect VEE (pin 7) to?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "For signals between 0 V and VDD, connect VEE to ground along with VSS. For negative or AC signals, connect it to a negative supply: the analog signal can then swing from VEE to VDD while the logic stays between VSS and VDD. VEE must be at or below VSS, and VDD − VEE must stay within 20 V for TI's CD4051B or 18 V for onsemi's MC14051B."
+  },
+  {
+   "q": "What is the ON resistance of the CD4051?",
+   "sources": [
+    "ti",
+    "tihc"
+   ],
+   "a": "TI's CD4051B is typically 470 Ω at 5 V, 180 Ω at 10 V and 125 Ω at 15 V, with maximums of 1050, 400 and 240 Ω at 25 °C. TI's CD74HC4051 is typically 90 Ω at 4.5 V, with a 180 Ω maximum."
+  },
+  {
+   "q": "CD4051 or 74HC4051: which should I use?",
+   "sources": [
+    "ti",
+    "tihc"
+   ],
+   "a": "They have the same pin numbers and truth table. Choose the 74HC4051 for lower ON resistance and faster switching on supplies up to 6 V, with at most 10 V between VCC and VEE. Choose the CD4051B when signals need more than that: it runs from 3 V to 20 V, or ±3 V to ±10 V."
+  },
+  {
+   "q": "Can I use a CD4051 with a 3.3 V microcontroller?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "a": "Not directly on a 5 V supply: at VDD = 5 V the address inputs need at least 3.5 V for a high. Run the CD4051B from 3.3 V (with higher ON resistance), use a 74HC4051 on 3.3 V, or use a 74HCT4051 on 5 V, whose inputs accept 2 V as a high."
+  },
+  {
+   "q": "Why does my CD4051 read the wrong channel?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "Check that INH (pin 6) is tied low rather than floating and that VEE (pin 7) is connected. A is the least significant address bit. After changing the address, wait before reading: TI gives a maximum address-to-output delay of 720 ns at 5 V. And remember that the channel pins are not in order: CH0 is pin 13 and CH7 is pin 4."
+  },
+  {
+   "q": "How much current can a CD4051 channel carry?",
+   "sources": [
+    "ti",
+    "onsemi",
+    "tihc"
+   ],
+   "a": "Very little in normal use. The absolute maximum is ±25 mA (onsemi), but onsemi and TI advise keeping the voltage across a closed switch under 0.6 V, which at 5 V and the 1050 Ω maximum ON resistance means about 0.57 mA. The chip has no drive of its own (TI), so use it for signals, not loads."
+  },
+  {
+   "q": "What is the difference between the CD4051, CD4052 and CD4053?",
+   "sources": [
+    "ti",
+    "onsemi"
+   ],
+   "a": "They share one datasheet but are different switches with different pin-outs. The CD4051B is a single 8-channel multiplexer, the CD4052B a differential 4-channel multiplexer and the CD4053B a triple 2-channel multiplexer. onsemi's equivalents are the MC14051B (SP8T), MC14052B (DP4T) and MC14053B (triple SPDT)."
+  }
+ ]
+}

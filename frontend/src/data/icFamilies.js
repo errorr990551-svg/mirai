@@ -75,6 +75,24 @@ export const icFamilies = [
   "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4017(?![0-9])"
  },
  {
+  "id": "cd4051",
+  "url": "/product/integrated-circuit/cd4051b",
+  "name": "CD4051B / MC14051B / 74HC4051 8-channel analog multiplexer",
+  "h1": "CD4051 8-Channel Analog Multiplexer (CD4051B, MC14051B, 74HC4051): Pinout, ON Resistance and Order Codes",
+  "summary": "The CD4051 is an 8-channel analog multiplexer/demultiplexer: a 3-bit address connects one common pin to any one of eight channels, and signals can pass in either direction. This guide compares TI's CD4051B, onsemi's MC14051B and TI's high-speed CD74HC4051 from their datasheets: pinout and truth table, supplies and negative signals, ON resistance at each supply, current limits, 3.3 V logic and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Analog switch: 8-channel analog multiplexer/demultiplexer (4000 and 74HC series)",
+  "makers": [
+   "Texas Instruments",
+   "onsemi"
+  ],
+  "metaTitle": "CD4051 Multiplexer: Pinout, Truth Table & 74HC4051 | Mirai",
+  "metaDescription": "CD4051 8-channel analog multiplexer from TI and onsemi datasheets: pinout, truth table, ON resistance, negative signals via VEE, 3.3 V logic, order codes.",
+  "lastReviewed": "2026-12-09",
+  "partRegex": "^((CD|HEF|HCF|MC1|NLV1|TC|BU|NTE)4051|(SN|SNJ|CD|MC|M|MM|TC|HD)?(54|74)HCT?4051|NLVHC4051)(?![0-9])"
+ },
+ {
   "id": "lm1117",
   "url": "/product/voltage-regulator/lm1117",
   "name": "LM1117 / NCP1117 / LD1117 (1117 LDO)",
@@ -266,6 +284,7 @@ export const icFamilies = [
 export const icRedirects = {
  "/product/mosfet-transistor/l7824cv": "/product/voltage-regulator/78xx",
  "/product/integrated-circuit/cd4011be": "/product/integrated-circuit/cd4011b",
+ "/product/mosfet-transistor/cd4051be": "/product/integrated-circuit/cd4051b",
  "/product/transistor/lm2596r5": "/product/voltage-regulator/lm2596",
  "/product/transistor/lm2596r5v2": "/product/voltage-regulator/lm2596",
  "/product/integrated-circuit/lm2902dt": "/product/integrated-circuit/lm324",

@@ -476,11 +476,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/mosfet-transistor/cd4051be</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://miraitechnologies.net/product/mosfet-transistor/bt139</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -20080,6 +20075,12 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/cd4017b</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/cd4051b</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

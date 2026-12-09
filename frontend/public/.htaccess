@@ -114,6 +114,7 @@ ErrorDocument 404 /404.html
   RewriteRule ^product/integrated-circuit/lm358ld08t/?$ /product/integrated-circuit/lm358 [R=301,L,NC]
   RewriteRule ^product/integrated-circuit/uln2003d/?$ /product/integrated-circuit/uln2003 [R=301,L,NC]
   RewriteRule ^product/integrated-circuit/uln2003ld16t/?$ /product/integrated-circuit/uln2003 [R=301,L,NC]
+  RewriteRule ^product/mosfet-transistor/cd4051be/?$ /product/integrated-circuit/cd4051b [R=301,L,NC]
   RewriteRule ^product/mosfet-transistor/l7824cv/?$ /product/voltage-regulator/78xx [R=301,L,NC]
   RewriteRule ^product/transistor/lm2596r5/?$ /product/voltage-regulator/lm2596 [R=301,L,NC]
   RewriteRule ^product/transistor/lm2596r5v2/?$ /product/voltage-regulator/lm2596 [R=301,L,NC]
