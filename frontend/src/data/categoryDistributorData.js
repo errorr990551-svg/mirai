@@ -215,7 +215,7 @@ export const categoryDistributorData = {
     ],
     featuredParts: [
       { partNumber: 'PC817', specs: 'Phototransistor Optocoupler DIP-4', brand: 'Sharp / Everlight', application: 'SMPS Voltage Isolation' },
-      { partNumber: 'MOC3021', specs: 'Random Phase TRIAC Driver DIP-6', brand: 'ON Semi / Vishay', application: 'AC Load & Gate Driver Isolation' }
+      { partNumber: 'MOC3021', specs: 'Random Phase TRIAC Driver DIP-6', brand: 'ON Semi / Vishay', application: 'Isolated Triac Triggering for AC Loads' }
     ],
     faqs: [
       {

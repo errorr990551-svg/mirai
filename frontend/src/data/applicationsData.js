@@ -36,7 +36,7 @@ export const applicationsData = [
     slug: 'welding-machine-components',
     title: 'Inverter Welding Machine IGBTs, MOSFETs & Repair Parts',
     metaTitle: 'Inverter Welding Machine IGBTs & MOSFETs India | Mirai Tech',
-    metaDescription: 'Technical guide on inverter welder topology, IGBT thermal stress, switching frequency & repair sourcing. In-stock FGL60N100, IRFP460 & MOC3021.',
+    metaDescription: 'Technical guide on inverter welder topology, IGBT thermal stress, switching frequency & repair sourcing. In-stock FGL60N100, IRFP460 & IR2110.',
     primaryKeyword: 'igbt for welding machine',
     secondaryKeywords: 'welding inverter igbt india, welding machine mosfet, arc welder repair parts, fgl60n100 welding igbt',
     author: 'Field Applications Specialist, Power Electronics',
@@ -52,13 +52,13 @@ export const applicationsData = [
       },
       {
         heading: 'Repair vs New-Build Sourcing Guidance',
-        content: 'When replacing blown IGBTs in welding machines, always replace all switching devices in the affected bridge leg simultaneously. Mixing different batch codes or brands causes current imbalance across parallel devices. Clean heat sinks thoroughly, apply fresh high-conductivity thermal paste, and inspect gate driver optocouplers (MOC3021) and gate resistors.'
+        content: 'When replacing blown IGBTs in welding machines, always replace all switching devices in the affected bridge leg simultaneously. Mixing different batch codes or brands causes current imbalance across parallel devices. Clean heat sinks thoroughly, apply fresh high-conductivity thermal paste, and inspect the gate-drive circuit (driver ICs or gate-drive optocouplers) and the gate resistors.'
       }
     ],
     bom: [
       { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A NPT TO-247', application: 'Main Inverter Switching Bridge', slug: 'igbts' },
       { partNumber: 'IRFP460', category: 'Power MOSFET', specs: '500V 20A N-Ch TO-247', application: 'Auxiliary Power Supply & High-Freq Inverter', slug: 'mosfet-transistor' },
-      { partNumber: 'MOC3021', category: 'Optocoupler', specs: 'TRIAC Driver Isolator DIP-6', application: 'Gate Drive Isolation & Arc Control', slug: 'optocouplers' },
+      { partNumber: 'IR2110', category: 'Gate Driver IC', specs: 'High/Low-Side Driver 500V DIP-14', application: 'Half-Bridge IGBT/MOSFET Gate Drive', slug: 'integrated-circuit', href: '/product/integrated-circuit/ir2110' },
       { partNumber: 'LM339', category: 'Comparator IC', specs: 'Quad Comparator DIP-14', application: 'Over-Current & Arc Protection Circuit', slug: 'integrated-circuit' }
     ]
   },
@@ -139,7 +139,7 @@ export const applicationsData = [
       },
       {
         heading: 'Gate Drive Isolation & dv/dt Protection',
-        content: 'High-side IGBTs in a three-phase bridge float at high DC bus potential. Optoisolated gate drivers (such as MOC3021 or dedicated gate driver ICs) provide high common-mode transient immunity (CMTI) to prevent false triggering caused by steep dv/dt switching transients.'
+        content: 'High-side IGBTs in a three-phase bridge float at the DC bus potential, so their gate drive has to float with them. Dedicated gate driver ICs or isolated gate-drive optocouplers do this job; a triac driver optocoupler such as the MOC3021 is made for firing triacs on AC lines, not for driving IGBT gates. Check the offset-voltage and dv/dt ratings of the driver against the bus: the IR2110 is rated for a 500 V offset (600 V for the IR2113) and 50 V/ns of offset slew.'
       },
       {
         heading: 'IGBT vs MOSFET Selection by Power Level',
@@ -150,8 +150,8 @@ export const applicationsData = [
       { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-247', application: 'Three-Phase Inverter Bridge Arm', slug: 'igbts' },
       { partNumber: 'IRFP4668', category: 'Power MOSFET', specs: '200V 130A TO-247', application: 'Low-Voltage BLDC Motor Drive Stage', slug: 'mosfet-transistor' },
       { partNumber: 'ULN2003', category: 'Driver IC', specs: '7-Ch Darlington Array DIP-16', application: 'Relay & Indicator Peripheral Driver', slug: 'integrated-circuit' },
-      { partNumber: 'TIP122', category: 'Transistor', specs: '100V 5A NPN Darlington TO-220', application: 'Braking Resistor Switch Driver', slug: 'transistors' },
-      { partNumber: 'MOC3021', category: 'Optocoupler', specs: 'TRIAC/Gate Isolator DIP-6', application: 'High-Side Gate Isolation', slug: 'optocouplers' }
+      { partNumber: 'TIP122', category: 'Transistor', specs: '100V 5A NPN Darlington TO-220', application: 'Braking Resistor Switch Driver', slug: 'transistor' },
+      { partNumber: 'IR2110', category: 'Gate Driver IC', specs: 'High/Low-Side Driver 500V DIP-14', application: 'Bridge Gate Drive (DC Bus up to 500V)', slug: 'integrated-circuit', href: '/product/integrated-circuit/ir2110' }
     ]
   },
   {
@@ -261,7 +261,7 @@ export const applicationsData = [
       },
       {
         heading: 'Core Components for PLCs, Drives & Sensors',
-        content: 'Industrial control boards feature microcontrollers (Microchip PIC/AVR), 7-channel Darlington array drivers (ULN2003) for driving relays and solenoids, optical isolators (PC817, MOC3021) for field input protection, and power MOSFETs for actuator control.'
+        content: 'Industrial control boards feature microcontrollers (Microchip PIC/AVR), 7-channel Darlington array drivers (ULN2003) for driving relays and solenoids, optical isolators (PC817 for field inputs, MOC3021 triac drivers for AC outputs), and power MOSFETs for actuator control.'
       },
       {
         heading: 'Authorized Sourcing & Rapid BOM Delivery',
@@ -271,7 +271,7 @@ export const applicationsData = [
     bom: [
       { partNumber: 'ULN2003', category: 'Driver IC', specs: '7-Ch Darlington Array DIP-16', application: 'PLC Relay & Solenoid Actuator Driver', slug: 'integrated-circuit' },
       { partNumber: 'PC817', category: 'Optocoupler', specs: 'Phototransistor DIP-4', application: 'Industrial Digital Input Signal Isolation', slug: 'optocouplers' },
-      { partNumber: 'TIP122', category: 'Transistor', specs: '100V 5A NPN Darlington TO-220', application: 'Heavy Duty DC Load Switch', slug: 'transistors' },
+      { partNumber: 'TIP122', category: 'Transistor', specs: '100V 5A NPN Darlington TO-220', application: 'Heavy Duty DC Load Switch', slug: 'transistor' },
       { partNumber: 'LM358', category: 'Op-Amp IC', specs: 'Dual Operational Amplifier DIP-8', application: 'Analog Sensor Signal Conditioning', slug: 'integrated-circuit' }
     ]
   }

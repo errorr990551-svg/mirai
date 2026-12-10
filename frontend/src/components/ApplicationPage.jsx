@@ -7,6 +7,9 @@ import {
 import { updatePageSEO, injectApplicationSchema } from '../utils/seo';
 import { applicationsData } from '../data/applicationsData';
 
+// BOM rows name a product category; IGBTs and optocouplers have distributor pages instead of /products/ pages.
+const BOM_LINKS = { igbts: '/igbt-distributor', optocouplers: '/optocoupler-distributor' };
+
 const ApplicationPage = () => {
   const { slug } = useParams();
   const cleanSlug = slug ? slug.replace(/\/+$/, '') : '';
@@ -176,7 +179,7 @@ const ApplicationPage = () => {
                       {application.bom.map((item, idx) => (
                         <tr key={idx} className="hover:bg-slate-50/80 transition-colors">
                           <td className="py-3.5 px-4 font-bold text-mirai-primary">
-                            <Link to={`/products/${item.slug}`} className="hover:underline flex items-center gap-1.5">
+                            <Link to={item.href || BOM_LINKS[item.slug] || `/products/${item.slug}`} className="hover:underline flex items-center gap-1.5">
                               {item.partNumber} <ArrowRight className="h-3 w-3" />
                             </Link>
                           </td>
