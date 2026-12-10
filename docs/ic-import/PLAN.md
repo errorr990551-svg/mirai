@@ -114,3 +114,29 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
   Nothing was uploaded; production is unchanged. Owner action: update FTP_PASSWORD (and
   FTP_USERNAME / FTP_SERVER if they changed) under GitHub Settings → Secrets and variables →
   Actions, then re-run the workflow. Not retried further, to avoid a login lockout.
+- 2026-12-09/10: family batch 1 (18 pages, each from the makers' datasheets and fact-checked
+  line by line): LM324, LM339, LM393, LM317, LM2596, 1117 LDOs (LM1117/NCP1117/LD1117),
+  74HC595, CD4011B, CD4017B, CD4051B, TL494, UC3842-5, MAX232/MAX202/ST232, PCF8574/PCF8574A,
+  IR2110/IR2113, MOC3020M-MOC3023M, 24C01-24C16 EEPROMs (AT24C/M24C/CAT24C) and
+  AT89S51/AT89S52. 23 family pages in all; 13 old product URLs folded into them with single-hop
+  301s (LM2596R-5 ×2, CD4011BE, CD4051BE, MOC3023M, AT24C16, AT89S52-24PU, and the pilot ones).
+  Families from makers not on the authorized list say so; other makers' parts "have their own
+  datasheets, which are not covered here". Own calculations are labelled "(our arithmetic)".
+- 2026-12-10: part finder: each family has an optional search term; the part count comes from
+  the ZS-IC list, and the search link is hidden when no part matches (MOC302x: optocouplers are
+  not in the IC list).
+- 2026-12-10: application pages: MOC3021 was shown as a mains opto-isolator for zero-cross
+  detection; corrected to its real role (random-phase triac driver). BOM category links fixed.
+- 2026-12-10: product pages: "Authorized distributor" wording (meta descriptions, FAQ answers,
+  badge) now appears only for TI, ST, Microchip/Atmel and onsemi/Fairchild parts; 46 other-brand
+  products say "supplying electronic components since 1999" instead. The Excel brief's titles
+  and descriptions were cut mid-word at 28/35 characters ("8KB Flas", "built-in crysta"):
+  52 titles and 40 descriptions finished from each product's own text; the "₹—/pc." placeholder
+  removed from 3 descriptions.
+- 2026-12-10: QA: 4,193 pages pass the meta audit (titles 25-65 chars, descriptions 70-165, no
+  duplicates, canonicals present); 303,141 internal links across 8,384 HTML files, none broken;
+  all 23 family pages and sample pages load in Chromium against Apache with the real .htaccess
+  with no console errors; new 301s verified.
+- Open: the Excel brief's product specs are not all right (HCF4097BE is listed as DIP-16; the
+  part is 24-pin. The OP07CP and EL817C figures need checking). Verification against
+  datasheets is the next pass (task 16 in the session).
