@@ -1364,7 +1364,8 @@ function specCheckNote(product) {
   if (!c) return '';
   const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const date = new Date(`${c.checked}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
-  return `<p>Specifications checked against the ${esc(c.maker)} datasheet <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a> (${esc(c.docNumber)}, ${esc(c.revision)}) on ${date}.</p>`;
+  const docs = c.sources.map((s) => `the ${esc(s.maker)} datasheet <a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title)}</a> (${[s.docNumber, s.revision].filter(Boolean).map(esc).join(', ')})`);
+  return `<p>Specifications checked against ${docs.join(' and ')} on ${date}.</p>`;
 }
 products.forEach(product => {
   const specList = Object.entries(product.specs || {})

@@ -226,6 +226,10 @@ const CATEGORY_SLUG_MAP = {
   'IC Chip':              'integrated-circuit',
   'Ic':                   'integrated-circuit',
   'Electronic Components':'integrated-circuit',
+  // Labels used by content/product-fixes.json to move brief rows out of the wrong category.
+  'Bridge Rectifier':     'rectifier-schottky-diode',
+  'Rectifier Diode':      'rectifier-schottky-diode',
+  'Voltage Regulator':    'voltage-regulator',
 };
 
 const REGULATOR_PARTS = new Set(['LM2596R5', 'LM2576ADJ', 'LM2596R5v2', 'L7824CV']);
@@ -287,7 +291,7 @@ const masterProducts = masterData.map(raw => {
     currentOutput:  raw['Current/Output'] || '',
     applications:   raw['Applications'] || '',
     alternatives:   raw['Alternatives'] || '',
-    datasheetUrl:   raw.__fix?.source?.url || raw['Datasheet URL'] || '',
+    datasheetUrl:   [].concat(raw.__fix?.source || [])[0]?.url || raw['Datasheet URL'] || '',
     priority:       raw['Priority'] || 'Medium',
     shortDescription: raw['Short Description (50-80 words)'] || '',
     longDescription: raw['Long Description (SEO/GEO)'] || raw['Short Description (50-80 words)'] || '',
@@ -329,7 +333,8 @@ const masterProducts = masterData.map(raw => {
     alternativesLinks,
     relatedLinks,
     fbtLinks,
-    specCheck: raw.__fix?.verified && raw.__fix.source ? { ...raw.__fix.source, checked: raw.__fix.checked } : null,
+    // "source" is one datasheet or a list (a part made by two of the listed makers).
+    specCheck: raw.__fix?.verified && raw.__fix.source ? { checked: raw.__fix.checked, sources: [].concat(raw.__fix.source) } : null,
     titleSet: Boolean(raw.__fix?.set?.['Meta Title (≤60 chars)']),
     descSet: Boolean(raw.__fix?.set?.['Meta Description (≤160 chars)']),
   };
@@ -1395,7 +1400,8 @@ for (const p of products) {
     const trimmed = alt.trim();
     if (!trimmed) continue;
     const t = trimmed.toLowerCase();
-    const m = products.find(q => q.partNumber.toLowerCase() === t || q.partNumber.toLowerCase().includes(t) || t.includes(q.partNumber.toLowerCase()));
+    // Never link a page to itself (e.g. "2SK1500" on the K1500 page, or a full order code).
+    const m = products.find(q => q !== p && (q.partNumber.toLowerCase() === t || q.partNumber.toLowerCase().includes(t) || t.includes(q.partNumber.toLowerCase())));
     if (m) matches.push([trimmed, m.fullSlug]);
   }
   p.altMatches = matches;

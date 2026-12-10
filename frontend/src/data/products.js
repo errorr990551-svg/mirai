@@ -572,15 +572,15 @@ export const products = [
     "alternatives": "STM8S003K3T6, STM8S005K6, PIC12F675",
     "datasheetUrl": "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf",
     "priority": "High",
-    "shortDescription": "STM8S003F3P6TR is an 8-bit STM8 MCU in TSSOP-20 SMD. 16MHz, 8KB Flash, 1KB RAM, 640B EEPROM. UART, SPI, I2C, ADC. For home appliances, BLDC motor control, smart meters, and IoT.",
-    "longDescription": "STM8S003F3P6TR is an 8-bit STM8 MCU in TSSOP-20 SMD. 16MHz, 8KB Flash, 1KB RAM, 640B EEPROM. UART, SPI, I2C, ADC. For home appliances, BLDC motor control, smart meters, and IoT.",
-    "keySpecsRaw": "• Package: TSSOP-20 SMD\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 640B\n• ADC: 10-bit\n• Interfaces: UART, SPI, I2C\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C",
+    "shortDescription": "STM8S003F3P6TR is an 8-bit STM8 MCU in TSSOP-20 SMD. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. UART, SPI, I2C, ADC. For home appliances, BLDC motor control, smart meters, and IoT.",
+    "longDescription": "STM8S003F3P6TR is an 8-bit STM8 MCU in TSSOP-20 SMD. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. UART, SPI, I2C, ADC. For home appliances, BLDC motor control, smart meters, and IoT.",
+    "keySpecsRaw": "• Package: TSSOP-20 SMD\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• ADC: 10-bit\n• Interfaces: UART, SPI, I2C\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C",
     "specs": {
       "Package": "TSSOP-20 SMD",
       "Clock": "16MHz",
       "Flash": "8KB",
       "RAM": "1KB",
-      "EEPROM": "640B",
+      "EEPROM": "128 bytes",
       "ADC": "10-bit",
       "Interfaces": "UART, SPI, I2C",
       "Supply": "2.95V–5.5V",
@@ -631,7 +631,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STM8S003F3 STM8S003K3 Value line, 16-MHz STM8S 8-bit MCU, 8-Kbyte Flash memory, 128-byte data EEPROM, 10-bit ADC, 3 timers, UART, SPI, I²C",
+          "docNumber": "DS7147",
+          "revision": "Rev 10, August 2018",
+          "url": "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf"
+        }
+      ]
+    },
     "altMatches": [
       [
         "STM8S003K3T6",
@@ -875,12 +886,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "SNx4LS06 Hex Inverter Buffers and Drivers With Open-Collector High-Voltage Outputs",
-      "docNumber": "SDLS020F",
-      "revision": "revised July 2016",
-      "url": "https://www.ti.com/lit/ds/symlink/sn74ls06.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SNx4LS06 Hex Inverter Buffers and Drivers With Open-Collector High-Voltage Outputs",
+          "docNumber": "SDLS020F",
+          "revision": "revised July 2016",
+          "url": "https://www.ti.com/lit/ds/symlink/sn74ls06.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -1043,12 +1058,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "OP07x Precision Operational Amplifiers",
-      "docNumber": "SLOS099H",
-      "revision": "revised March 2023",
-      "url": "https://www.ti.com/lit/ds/symlink/op07.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "OP07x Precision Operational Amplifiers",
+          "docNumber": "SLOS099H",
+          "revision": "revised March 2023",
+          "url": "https://www.ti.com/lit/ds/symlink/op07.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -1127,12 +1146,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "µA741 General-Purpose Operational Amplifiers",
-      "docNumber": "SLOS094H",
-      "revision": "revised February 2026",
-      "url": "https://www.ti.com/lit/ds/symlink/ua741.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "µA741 General-Purpose Operational Amplifiers",
+          "docNumber": "SLOS094H",
+          "revision": "revised February 2026",
+          "url": "https://www.ti.com/lit/ds/symlink/ua741.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -1225,21 +1248,21 @@ export const products = [
     "brand": "ON Semiconductor",
     "package": "SOP-8",
     "pins": "8",
-    "supplyVoltage": "88V–265V AC",
+    "supplyVoltage": "80V–308V AC (application input range)",
     "currentOutput": "Constant current",
     "applications": "LED bulbs 9W–20W, LED tube lights, LED panel lights, LED street lights",
     "alternatives": "BP3316, BP3328, SM7522",
     "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fl7733a-d.pdf",
     "priority": "Medium",
-    "shortDescription": "FL7733AMX is a PSR LED driver IC from ON Semi in SOP-8. Constant-current regulation from AC mains without output feedback. QR flyback topology. OVP, SCP, open-LED protection. For LED bulbs and tube lights.",
-    "longDescription": "FL7733AMX is a PSR LED driver IC from ON Semi in SOP-8. Constant-current regulation from AC mains without output feedback. QR flyback topology. OVP, SCP, open-LED protection. For LED bulbs and tube lights.",
-    "keySpecsRaw": "• Package: SOP-8 SMD\n• Input: 88V–265V AC\n• Regulation: Constant current PSR\n• Topology: QR flyback\n• Protection: OVP, SCP, open-LED\n• Temp: -40°C to +125°C",
+    "shortDescription": "FL7733AMX is a primary-side-regulated (PSR) LED driver controller from onsemi in SOP-8. It holds a constant LED current without secondary-side feedback and corrects power factor (PF above 0.9, THD below 10%) in a single-stage flyback or buck-boost converter. Protections cover LED short/open, output diode short, sense resistor faults, VDD over-voltage and over-temperature. For LED lighting from 5W to over 60W.",
+    "longDescription": "FL7733AMX is a primary-side-regulated (PSR) LED driver controller from onsemi in SOP-8. It holds a constant LED current without secondary-side feedback and corrects power factor (PF above 0.9, THD below 10%) in a single-stage flyback or buck-boost converter. Protections cover LED short/open, output diode short, sense resistor faults, VDD over-voltage and over-temperature. For LED lighting from 5W to over 60W.",
+    "keySpecsRaw": "• Package: SOP-8 SMD\n• Input: 80V–308V AC (application range)\n• Regulation: Constant current PSR\n• Topology: Single-stage flyback or buck-boost, PF >0.9\n• Protection: LED short/open, output diode short, sense resistor short/open, VDD OVP, UVLO, over-temperature\n• Temp: -40°C to +125°C",
     "specs": {
       "Package": "SOP-8 SMD",
-      "Input": "88V–265V AC",
+      "Input": "80V–308V AC (application range)",
       "Regulation": "Constant current PSR",
-      "Topology": "QR flyback",
-      "Protection": "OVP, SCP, open-LED",
+      "Topology": "Single-stage flyback or buck-boost, PF >0.9",
+      "Protection": "LED short/open, output diode short, sense resistor short/open, VDD OVP, UVLO, over-temperature",
       "Temp": "-40°C to +125°C"
     },
     "metaTitle": "FL7733AMX – PSR LED driver controller, offline | Buy India",
@@ -1262,7 +1285,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of FL7733AMX?",
-        "a": "The FL7733AMX has 88V–265V AC supply voltage. See the official FL7733AMX datasheet for complete electrical specifications."
+        "a": "The FL7733AMX is used in LED drivers with an 80V–308V AC input, the application range onsemi gives. The IC itself is powered from its VDD pin, with an internal high-voltage start-up circuit. See the official FL7733AMX datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy FL7733AMX in bulk from Mirai Technologies?",
@@ -1287,7 +1310,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "FL7733A Primary-Side-Regulated LED Driver with Power Factor Correction",
+          "docNumber": "FL7733A/D",
+          "revision": "Rev. 3, January 2023",
+          "url": "https://www.onsemi.com/pdf/datasheet/fl7733a-d.pdf"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
@@ -1523,12 +1557,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "SNx4HC541 Octal Buffers and Line Drivers With 3-State Outputs",
-      "docNumber": "SCLS305E",
-      "revision": "revised May 2022",
-      "url": "https://www.ti.com/lit/ds/symlink/sn74hc541.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SNx4HC541 Octal Buffers and Line Drivers With 3-State Outputs",
+          "docNumber": "SCLS305E",
+          "revision": "revised May 2022",
+          "url": "https://www.ti.com/lit/ds/symlink/sn74hc541.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -1684,12 +1722,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "CD4046B Types: CMOS Micropower Phase-Locked Loop",
-      "docNumber": "SCHS043B",
-      "revision": "revised July 2003",
-      "url": "https://www.ti.com/lit/ds/symlink/cd4046b.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "CD4046B Types: CMOS Micropower Phase-Locked Loop",
+          "docNumber": "SCHS043B",
+          "revision": "revised July 2003",
+          "url": "https://www.ti.com/lit/ds/symlink/cd4046b.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -1768,12 +1810,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "ADS1230 20-Bit Analog-to-Digital Converter for Bridge Sensors",
-      "docNumber": "SBAS366B",
-      "revision": "revised September 2012",
-      "url": "https://www.ti.com/lit/ds/symlink/ads1230.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "ADS1230 20-Bit Analog-to-Digital Converter for Bridge Sensors",
+          "docNumber": "SBAS366B",
+          "revision": "revised September 2012",
+          "url": "https://www.ti.com/lit/ds/symlink/ads1230.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -2016,11 +2062,11 @@ export const products = [
   {
     "id": "si2302",
     "partNumber": "Si2302",
-    "fullSlug": "integrated-circuit/si2302",
+    "fullSlug": "mosfet-transistor/si2302",
     "name": "Si2302 N-Channel MOSFET SOT-23",
     "h1": "Si2302 N-Channel MOSFET SOT-23 – Buy Online India",
-    "category": "integrated-circuit",
-    "categoryLabel": "Integrated Circuits",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
     "categoryGroup": "Semiconductors",
     "brand": "Vishay / Siliconix",
     "package": "SOT-23",
@@ -2166,12 +2212,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "LFx5x JFET Input Operational Amplifiers",
-      "docNumber": "SNOSBH0D",
-      "revision": "revised November 2015",
-      "url": "https://www.ti.com/lit/ds/symlink/lf356.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LFx5x JFET Input Operational Amplifiers",
+          "docNumber": "SNOSBH0D",
+          "revision": "revised November 2015",
+          "url": "https://www.ti.com/lit/ds/symlink/lf356.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -2250,12 +2300,7 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": null,
-    "altMatches": [
-      [
-        "28C16",
-        "integrated-circuit/at28c16b"
-      ]
-    ]
+    "altMatches": []
   },
   {
     "id": "irfp4668",
@@ -2334,12 +2379,7 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": null,
-    "altMatches": [
-      [
-        "IRFP4668PBF",
-        "mosfet-transistor/irfp4668"
-      ]
-    ]
+    "altMatches": []
   },
   {
     "id": "irf4668",
@@ -2519,25 +2559,25 @@ export const products = [
     "package": "TO-220",
     "pins": "3",
     "supplyVoltage": "60V Vds",
-    "currentOutput": "55A Id",
+    "currentOutput": "50A Id",
     "applications": "DC motor drives, synchronous rectifiers, battery management, buck converters, H-bridges",
     "alternatives": "IRF3710, STB55NF06, IRFZ44N",
     "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp55nf06.pdf",
     "priority": "Medium",
-    "shortDescription": "P55NF06 is a 60V/55A N-channel MOSFET in TO-220 with 16mΩ Rds(on). For DC motor drives, synchronous rectifiers, battery management systems. Excellent value at ₹13/piece.",
-    "longDescription": "P55NF06 is a 60V/55A N-channel MOSFET in TO-220 with 16mΩ Rds(on). For DC motor drives, synchronous rectifiers, battery management systems. Excellent value at ₹13/piece.",
-    "keySpecsRaw": "• Package: TO-220\n• Vds: 60V\n• Id: 55A\n• Rds(on): 16mΩ\n• Qg: 42nC\n• Pd: 110W\n• Temp: -55°C to +175°C",
+    "shortDescription": "P55NF06 (ST order code STP55NF06) is a 60V/50A N-channel MOSFET in TO-220 with 18mΩ maximum Rds(on) (15mΩ typical). For DC motor drives, synchronous rectifiers, battery management systems. Excellent value at ₹13/piece.",
+    "longDescription": "P55NF06 (ST order code STP55NF06) is a 60V/50A N-channel MOSFET in TO-220 with 18mΩ maximum Rds(on) (15mΩ typical). For DC motor drives, synchronous rectifiers, battery management systems. Excellent value at ₹13/piece.",
+    "keySpecsRaw": "• Package: TO-220\n• Vds: 60V\n• Id: 50A\n• Rds(on): 18mΩ max (15mΩ typ)\n• Qg: 44.5nC typ\n• Pd: 110W\n• Temp: -55°C to +175°C",
     "specs": {
       "Package": "TO-220",
       "Vds": "60V",
-      "Id": "55A",
-      "Rds(on)": "16mΩ",
-      "Qg": "42nC",
+      "Id": "50A",
+      "Rds(on)": "18mΩ max (15mΩ typ)",
+      "Qg": "44.5nC typ",
       "Pd": "110W",
       "Temp": "-55°C to +175°C"
     },
-    "metaTitle": "P55NF06 – N-ch MOSFET, 60V, 55A | Mirai Technologies",
-    "metaDescription": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 55A, Rds(on)=16mΩ. ₹13/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaTitle": "P55NF06 – N-ch MOSFET, 60V, 50A, TO-220 | Buy India",
+    "metaDescription": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 50A, 18mΩ max Rds(on). ₹13/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "P55NF06 buy India",
     "lsiKeywords": "P55NF06 price India, P55NF06 datasheet, P55NF06 distributor Mumbai, buy p55nf06 online",
     "h2Tags": "P55NF06 Specifications & Datasheet, P55NF06 Applications, Buy P55NF06 in India, Alternatives to P55NF06, Why Mirai Technologies",
@@ -2581,7 +2621,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB55NF06, STP55NF06, STP55NF06FP N-channel 60 V, 0.015 Ω, 50 A STripFET II Power MOSFET",
+          "docNumber": "Doc ID 7544",
+          "revision": "Rev 11, May 2012",
+          "url": "https://www.st.com/resource/en/datasheet/stp55nf06.pdf"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
@@ -2599,18 +2650,19 @@ export const products = [
     "supplyVoltage": "1500V Vds",
     "currentOutput": "4A Id",
     "applications": "Ultra-high voltage power supplies, scientific instruments, EHV switching, CRT repair",
-    "alternatives": "STW5N150, IRFP460",
+    "alternatives": "STW5N150",
     "datasheetUrl": "https://www.st.com/resource/en/datasheet/stw4n150.pdf",
     "priority": "Low",
     "shortDescription": "STW4N150 is an ultra-high voltage 1500V N-channel MOSFET in TO-247. 4A drain current. For very high-voltage power supplies, EHV switching circuits, and high-voltage CRT equipment repair.",
     "longDescription": "STW4N150 is an ultra-high voltage 1500V N-channel MOSFET in TO-247. 4A drain current. For very high-voltage power supplies, EHV switching circuits, and high-voltage CRT equipment repair.",
-    "keySpecsRaw": "• Package: TO-247\n• Vds: 1500V\n• Id: 4A\n• Vgs: ±30V\n• Pd: 50W\n• Temp: -55°C to +150°C",
+    "keySpecsRaw": "• Package: TO-247\n• Vds: 1500V\n• Id: 4A\n• Vgs: ±30V\n• Pd: 160W (TO-247)\n• Rds(on): 7Ω max (6Ω typ)\n• Temp: -55°C to +150°C",
     "specs": {
       "Package": "TO-247",
       "Vds": "1500V",
       "Id": "4A",
       "Vgs": "±30V",
-      "Pd": "50W",
+      "Pd": "160W (TO-247)",
+      "Rds(on)": "7Ω max (6Ω typ)",
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "STW4N150 – N-ch MOSFET, 1500V, 4A | Buy India",
@@ -2658,13 +2710,19 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": [
-      [
-        "IRFP460",
-        "mosfet-transistor/irfp460"
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STFW4N150, STP4N150, STW4N150 N-channel 1500 V, 6 Ω typ., 4 A, PowerMESH Power MOSFET",
+          "docNumber": "DS4257",
+          "revision": "Rev 10, November 2023",
+          "url": "https://www.st.com/resource/en/datasheet/stw4n150.pdf"
+        }
       ]
-    ]
+    },
+    "altMatches": []
   },
   {
     "id": "dopf20n65",
@@ -2681,7 +2739,7 @@ export const products = [
     "supplyVoltage": "650V Vds",
     "currentOutput": "20A Id",
     "applications": "SMPS, inverters, motor drives, LED driver power stages",
-    "alternatives": "STF20NM60N, IRFP460",
+    "alternatives": "",
     "datasheetUrl": "https://datasheet.lcsc.com/szlcsc/DOINGTER-DOPF20N65C.pdf",
     "priority": "Medium",
     "shortDescription": "DOPF20N65 is a 650V/20A N-channel MOSFET in TO-220 with low gate charge for fast switching. For SMPS, inverters, motor drives, and LED driver power stages.",
@@ -2739,13 +2797,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": [
-      [
-        "IRFP460",
-        "mosfet-transistor/irfp460"
-      ]
-    ]
+    "specCheck": null
   },
   {
     "id": "16tts12",
@@ -3065,7 +3117,7 @@ export const products = [
     "supplyVoltage": "900V Vds",
     "currentOutput": "8A Id",
     "applications": "High-voltage audio amplifiers, industrial power supplies, CRT circuits",
-    "alternatives": "2SK1500, IRFP460",
+    "alternatives": "",
     "datasheetUrl": "https://www.renesas.com/2sk1500",
     "priority": "Low",
     "shortDescription": "K1500 (2SK1500) from NEC is a 900V/8A N-channel MOSFET in TO-3P. For high-voltage audio amplifiers, industrial power supplies, and high-voltage CRT circuits.",
@@ -3123,17 +3175,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": [
-      [
-        "2SK1500",
-        "mosfet-transistor/k1500"
-      ],
-      [
-        "IRFP460",
-        "mosfet-transistor/irfp460"
-      ]
-    ]
+    "specCheck": null
   },
   {
     "id": "gt40j121",
@@ -3214,11 +3256,11 @@ export const products = [
   {
     "id": "a7847",
     "partNumber": "A7847",
-    "fullSlug": "mosfet-transistor/a7847",
+    "fullSlug": "transistor/a7847",
     "name": "A7847 PNP Power Transistor Toshiba 140V",
     "h1": "A7847 PNP Power Transistor Toshiba 140V – Buy Online India",
-    "category": "mosfet-transistor",
-    "categoryLabel": "MOSFET Transistor",
+    "category": "transistor",
+    "categoryLabel": "Transistor",
     "categoryGroup": "Semiconductors",
     "brand": "Toshiba",
     "package": "TO-3P",
@@ -3226,7 +3268,7 @@ export const products = [
     "supplyVoltage": "140V Vce",
     "currentOutput": "12A Ic",
     "applications": "Power amplifiers, motor controls, switching regulators",
-    "alternatives": "2SA1943, 2SB772, MJE2955T",
+    "alternatives": "2SA1943",
     "datasheetUrl": "https://toshiba.semicon-storage.com/",
     "priority": "Low",
     "shortDescription": "A7847 is a Toshiba PNP power transistor rated 140V/12A in TO-3P (5-pin). For power amplifier output stages and motor control circuits.",
@@ -3285,12 +3327,7 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": null,
-    "altMatches": [
-      [
-        "MJE2955T",
-        "transistor/mje2955t"
-      ]
-    ]
+    "altMatches": []
   },
   {
     "id": "17n80c3",
@@ -3367,16 +3404,7 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": null,
-    "altMatches": [
-      [
-        "SPA17N80C3",
-        "mosfet-transistor/17n80c3"
-      ],
-      [
-        "SPP17N80C3",
-        "mosfet-transistor/17n80c3"
-      ]
-    ]
+    "altMatches": []
   },
   {
     "id": "20d511k",
@@ -3786,18 +3814,18 @@ export const products = [
     "pins": "3",
     "supplyVoltage": "1000V Vce",
     "currentOutput": "60A Ic",
-    "applications": "Solar inverters, industrial motor drives, UPS, induction heating",
-    "alternatives": "FGL40N150D, IRGP4062D",
-    "datasheetUrl": "https://www.onsemi.com/fgl60n100",
+    "applications": "UPS, welders, other hard-switching power stages",
+    "alternatives": "FGL40N150D",
+    "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fgl60n100bntd-d.pdf",
     "priority": "Low",
-    "shortDescription": "FGL60N100 is a 1000V/60A IGBT in TO-264. Low saturation voltage. For high-power solar inverters, industrial motor drives, and induction heating equipment.",
-    "longDescription": "FGL60N100 is a 1000V/60A IGBT in TO-264. Low saturation voltage. For high-power solar inverters, industrial motor drives, and induction heating equipment.",
-    "keySpecsRaw": "• Package: TO-264\n• Vce: 1000V\n• Ic: 60A\n• Vce(sat): 2.5V typ\n• Temp: -55°C to +150°C",
+    "shortDescription": "FGL60N100 (onsemi order code FGL60N100BNTD, a former Fairchild part) is a 1000V/60A NPT trench IGBT in TO-264 with a built-in fast recovery diode. VCE(sat) is 2.5V typical at 60A with 15V gate drive. The maker lists hard-switching uses such as UPS and welders.",
+    "longDescription": "FGL60N100 (onsemi order code FGL60N100BNTD, a former Fairchild part) is a 1000V/60A NPT trench IGBT in TO-264 with a built-in fast recovery diode. VCE(sat) is 2.5V typical at 60A with 15V gate drive. The maker lists hard-switching uses such as UPS and welders.",
+    "keySpecsRaw": "• Package: TO-264\n• Vce: 1000V\n• Ic: 60A at 25°C case (42A at 100°C)\n• Vce(sat): 2.5V typ, 2.9V max (60A, VGE 15V)\n• Temp: -55°C to +150°C",
     "specs": {
       "Package": "TO-264",
       "Vce": "1000V",
-      "Ic": "60A",
-      "Vce(sat)": "2.5V typ",
+      "Ic": "60A at 25°C case (42A at 100°C)",
+      "Vce(sat)": "2.5V typ, 2.9V max (60A, VGE 15V)",
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "FGL60N100 – N-ch IGBT, 1000V, 60A, TO-264 | Buy India",
@@ -3816,7 +3844,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is FGL60N100 used for?",
-        "a": "The FGL60N100 is used for Solar inverters, industrial motor drives, UPS, induction heating. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The FGL60N100 is meant for hard-switching power stages; onsemi names UPS and welder applications. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of FGL60N100?",
@@ -3845,7 +3873,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "FGL60N100BNTD 1000 V, 60 A NPT Trench IGBT",
+          "docNumber": "",
+          "revision": "Rev. D",
+          "url": "https://www.onsemi.com/pdf/datasheet/fgl60n100bntd-d.pdf"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
@@ -3922,12 +3961,7 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": null,
-    "altMatches": [
-      [
-        "FGH75N60",
-        "mosfet-transistor/75n60"
-      ]
-    ]
+    "altMatches": []
   },
   {
     "id": "ntc10d11",
@@ -4023,16 +4057,16 @@ export const products = [
     "priority": "Medium",
     "shortDescription": "MJE2955T is a PNP power transistor complementary to MJE3055T. -60V/-10A/75W in TO-220. For push-pull audio power amplifiers, linear regulators, and motor control circuits.",
     "longDescription": "MJE2955T is a PNP power transistor complementary to MJE3055T. -60V/-10A/75W in TO-220. For push-pull audio power amplifiers, linear regulators, and motor control circuits.",
-    "keySpecsRaw": "• Package: TO-220\n• Type: PNP\n• Vce: -60V\n• Ic: -10A\n• Pd: 75W\n• hFE: 20–70 @ Ic=4A\n• ft: 3MHz\n• Temp: -65°C to +150°C",
+    "keySpecsRaw": "• Package: TO-220\n• Type: PNP\n• Vce: -60V\n• Ic: -10A\n• Pd: 75W\n• hFE: 20 min @ Ic=4A, Vce=4V (max 100 onsemi, 70 ST)\n• fT: 2MHz min\n• Temp: -55°C to +150°C",
     "specs": {
       "Package": "TO-220",
       "Type": "PNP",
       "Vce": "-60V",
       "Ic": "-10A",
       "Pd": "75W",
-      "hFE": "20–70 @ Ic=4A",
-      "ft": "3MHz",
-      "Temp": "-65°C to +150°C"
+      "hFE": "20 min @ Ic=4A, Vce=4V (max 100 onsemi, 70 ST)",
+      "fT": "2MHz min",
+      "Temp": "-55°C to +150°C"
     },
     "metaTitle": "MJE2955T – PNP power transistor, -60V | Buy India",
     "metaDescription": "Buy MJE2955T from Mirai Technologies Mumbai. PNP power transistor, -60V, -10A. ₹9/pc. Authorized distributor. Fast pan-India delivery.",
@@ -4079,17 +4113,35 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "MJE2955T (PNP), MJE3055T (NPN) Complementary Silicon Plastic Power Transistors",
+          "docNumber": "MJE2955T/D",
+          "revision": "Rev. 13, March 2026",
+          "url": "https://www.onsemi.com/pdf/datasheet/mje2955t-d.pdf"
+        },
+        {
+          "maker": "STMicroelectronics",
+          "title": "MJE2955T, MJE3055T Complementary Silicon Power Transistors",
+          "docNumber": "",
+          "revision": "September 2003",
+          "url": "https://www.st.com/resource/en/datasheet/mje2955t.pdf"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
     "id": "hef4081bp",
     "partNumber": "HEF4081BP",
-    "fullSlug": "transistor/hef4081bp",
+    "fullSlug": "integrated-circuit/hef4081bp",
     "name": "NXP HEF4081BP Quad AND Gate IC",
     "h1": "NXP HEF4081BP Quad AND Gate IC – Buy Online India",
-    "category": "transistor",
-    "categoryLabel": "Transistor",
+    "category": "integrated-circuit",
+    "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
     "brand": "NXP Semiconductors",
     "package": "DIP-14",
@@ -4162,11 +4214,11 @@ export const products = [
   {
     "id": "f4n65",
     "partNumber": "F4N65",
-    "fullSlug": "transistor/f4n65",
+    "fullSlug": "mosfet-transistor/f4n65",
     "name": "F4N65 N-Channel MOSFET 650V 4A",
     "h1": "F4N65 N-Channel MOSFET 650V 4A – Buy Online India",
-    "category": "transistor",
-    "categoryLabel": "Transistor",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
     "categoryGroup": "Semiconductors",
     "brand": "Various",
     "package": "TO-220AB",
@@ -4237,11 +4289,11 @@ export const products = [
   {
     "id": "cd4001be",
     "partNumber": "CD4001BE",
-    "fullSlug": "transistor/cd4001be",
+    "fullSlug": "integrated-circuit/cd4001be",
     "name": "CD4001BE Quad NOR Gate IC",
     "h1": "CD4001BE Quad NOR Gate IC – Buy Online India",
-    "category": "transistor",
-    "categoryLabel": "Transistor",
+    "category": "integrated-circuit",
+    "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
     "brand": "HLF / TI",
     "package": "DIP-14",
@@ -4309,46 +4361,50 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "CD4001B, CD4002B, CD4025B Types: CMOS NOR Gates",
-      "docNumber": "SCHS015C",
-      "revision": "revised August 2003",
-      "url": "https://www.ti.com/lit/ds/symlink/cd4001b.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "CD4001B, CD4002B, CD4025B Types: CMOS NOR Gates",
+          "docNumber": "SCHS015C",
+          "revision": "revised August 2003",
+          "url": "https://www.ti.com/lit/ds/symlink/cd4001b.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
   {
     "id": "uln2804a",
     "partNumber": "ULN2804A",
-    "fullSlug": "transistor/uln2804a",
+    "fullSlug": "integrated-circuit/uln2804a",
     "name": "STMicro ULN2804A 8-Ch Darlington Array",
     "h1": "STMicro ULN2804A 8-Ch Darlington Array – Buy Online India",
-    "category": "transistor",
-    "categoryLabel": "Transistor",
+    "category": "integrated-circuit",
+    "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
     "brand": "STMicroelectronics",
     "package": "DIP-18",
     "pins": "18",
-    "supplyVoltage": "5V CMOS logic",
+    "supplyVoltage": "6–15V CMOS inputs",
     "currentOutput": "50V/500mA",
     "applications": "8-bit relay output cards, 2-phase stepper drive, LED matrix, solenoid valve arrays",
     "alternatives": "ULN2003D, ULN2803A, TBD62083APG",
-    "datasheetUrl": "https://www.st.com/resource/en/datasheet/uln2804a.pdf",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/uln2801a.pdf",
     "priority": "Medium",
-    "shortDescription": "ULN2804A is an 8-channel NPN Darlington array optimised for 5V CMOS logic inputs. 500mA/50V per channel. DIP-18. For 8-bit relay output cards, stepper motor 2-phase drive, and LED matrix control.",
-    "longDescription": "ULN2804A is an 8-channel NPN Darlington array optimised for 5V CMOS logic inputs. 500mA/50V per channel. DIP-18. For 8-bit relay output cards, stepper motor 2-phase drive, and LED matrix control.",
-    "keySpecsRaw": "• Package: DIP-18\n• Channels: 8 NPN Darlington\n• Output: 50V/500mA\n• Input: 5V CMOS optimised (10.5kΩ)\n• Clamp diodes: Built-in\n• Temp: 0°C to +70°C",
+    "shortDescription": "ULN2804A is an 8-channel NPN Darlington array with a 10.5kΩ input resistor for 6–15V CMOS logic (the ULN2803A is the 5V TTL/CMOS version). 500mA/50V per channel, integral suppression diodes, DIP-18. For relay output cards, stepper motor drive and LED matrix control.",
+    "longDescription": "ULN2804A is an 8-channel NPN Darlington array with a 10.5kΩ input resistor for 6–15V CMOS logic (the ULN2803A is the 5V TTL/CMOS version). 500mA/50V per channel, integral suppression diodes, DIP-18. For relay output cards, stepper motor drive and LED matrix control.",
+    "keySpecsRaw": "• Package: DIP-18\n• Channels: 8 NPN Darlington\n• Output: 50V/500mA\n• Input: 10.5kΩ resistor, for 6–15V CMOS\n• Clamp diodes: Built-in\n• Temp: -20°C to +85°C",
     "specs": {
       "Package": "DIP-18",
       "Channels": "8 NPN Darlington",
       "Output": "50V/500mA",
-      "Input": "5V CMOS optimised (10.5kΩ)",
+      "Input": "10.5kΩ resistor, for 6–15V CMOS",
       "Clamp diodes": "Built-in",
-      "Temp": "0°C to +70°C"
+      "Temp": "-20°C to +85°C"
     },
-    "metaTitle": "ULN2804A – 8-ch NPN Darlington, 5V CMOS optimised | Buy India",
-    "metaDescription": "Buy ULN2804A from Mirai Technologies Mumbai. 8-ch NPN Darlington, 5V CMOS optimised. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaTitle": "ULN2804A – 8-ch Darlington array, 6–15V CMOS | Buy India",
+    "metaDescription": "Buy ULN2804A from Mirai Technologies Mumbai. 8-ch Darlington array for 6–15V CMOS, 50V/500mA. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ULN2804A buy India",
     "lsiKeywords": "ULN2804A price India, ULN2804A datasheet, ULN2804A distributor Mumbai, buy uln2804a online",
     "h2Tags": "ULN2804A Specifications & Datasheet, ULN2804A Applications, Buy ULN2804A in India, Alternatives to ULN2804A, Why Mirai Technologies",
@@ -4367,7 +4423,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of ULN2804A?",
-        "a": "The ULN2804A has 5V CMOS logic supply voltage. See the official ULN2804A datasheet for complete electrical specifications."
+        "a": "The ULN2804A is designed for 6–15V CMOS logic inputs; its outputs withstand 50V. See the official ULN2804A datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy ULN2804A in bulk from Mirai Technologies?",
@@ -4392,7 +4448,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "ULN2801A, ULN2802A, ULN2803A, ULN2804A Eight Darlington arrays",
+          "docNumber": "DocID1536",
+          "revision": "Rev 4, June 2018",
+          "url": "https://www.st.com/resource/en/datasheet/uln2801a.pdf"
+        }
+      ]
+    },
     "altMatches": [
       [
         "TBD62083APG",
@@ -4484,11 +4551,11 @@ export const products = [
   {
     "id": "el817c",
     "partNumber": "EL817C",
-    "fullSlug": "transistor/el817c",
+    "fullSlug": "integrated-circuit/el817c",
     "name": "EL817C SMD Phototransistor Optocoupler",
     "h1": "EL817C SMD Phototransistor Optocoupler – Buy Online India",
-    "category": "transistor",
-    "categoryLabel": "Transistor",
+    "category": "integrated-circuit",
+    "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
     "brand": "Everlight Electronics",
     "package": "SOP-4",
@@ -4558,11 +4625,11 @@ export const products = [
   {
     "id": "lm2576adj",
     "partNumber": "LM2576ADJ",
-    "fullSlug": "transistor/lm2576adj",
+    "fullSlug": "voltage-regulator/lm2576adj",
     "name": "LM2576T-ADJ Adjustable Step-Down Regulator",
     "h1": "LM2576T-ADJ Adjustable Step-Down Regulator – Buy Online India",
     "category": "voltage-regulator",
-    "categoryLabel": "Transistor",
+    "categoryLabel": "Voltage Regulator",
     "categoryGroup": "Semiconductors",
     "brand": "HTC / TI",
     "package": "TO-220-5",
@@ -4630,12 +4697,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "LM2576xx Series SIMPLE SWITCHER Power Converter 3-A Step-Down Voltage Regulator",
-      "docNumber": "SNVS107G",
-      "revision": "revised March 2023",
-      "url": "https://www.ti.com/lit/ds/symlink/lm2576.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2576xx Series SIMPLE SWITCHER Power Converter 3-A Step-Down Voltage Regulator",
+          "docNumber": "SNVS107G",
+          "revision": "revised March 2023",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2576.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -4816,18 +4887,18 @@ export const products = [
     "currentOutput": "—",
     "applications": "Home appliances, motor control, smart meters, building automation",
     "alternatives": "STM8S003F3P6TR, STM8S105",
-    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stm8s003k3.pdf",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf",
     "priority": "Medium",
-    "shortDescription": "STM8S003K3T6 is an STM8S MCU in LQFP-32. 16MHz, 8KB Flash, 1KB RAM, 640B EEPROM. Timers, UART, SPI, I2C, ADC. For home appliances, motor control, and building automation.",
-    "longDescription": "STM8S003K3T6 is an STM8S MCU in LQFP-32. 16MHz, 8KB Flash, 1KB RAM, 640B EEPROM. Timers, UART, SPI, I2C, ADC. For home appliances, motor control, and building automation.",
-    "keySpecsRaw": "• Package: LQFP-32 SMD\n• Core: 8-bit STM8\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 640B\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C",
+    "shortDescription": "STM8S003K3T6 is an STM8S MCU in LQFP-32. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. Timers, UART, SPI, I2C, ADC. For home appliances, motor control, and building automation.",
+    "longDescription": "STM8S003K3T6 is an STM8S MCU in LQFP-32. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. Timers, UART, SPI, I2C, ADC. For home appliances, motor control, and building automation.",
+    "keySpecsRaw": "• Package: LQFP-32 SMD\n• Core: 8-bit STM8\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C",
     "specs": {
       "Package": "LQFP-32 SMD",
       "Core": "8-bit STM8",
       "Clock": "16MHz",
       "Flash": "8KB",
       "RAM": "1KB",
-      "EEPROM": "640B",
+      "EEPROM": "128 bytes",
       "Supply": "2.95V–5.5V",
       "Temp": "-40°C to +85°C"
     },
@@ -4876,7 +4947,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STM8S003F3 STM8S003K3 Value line, 16-MHz STM8S 8-bit MCU, 8-Kbyte Flash memory, 128-byte data EEPROM, 10-bit ADC, 3 timers, UART, SPI, I²C",
+          "docNumber": "DS7147",
+          "revision": "Rev 10, August 2018",
+          "url": "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf"
+        }
+      ]
+    },
     "altMatches": [
       [
         "STM8S003F3P6TR",
@@ -5196,12 +5278,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "CD4060B Types: CMOS 14-Stage Ripple-Carry Binary Counter/Divider and Oscillator",
-      "docNumber": "SCHS049C",
-      "revision": "revised October 2003",
-      "url": "https://www.ti.com/lit/ds/symlink/cd4060b.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "CD4060B Types: CMOS 14-Stage Ripple-Carry Binary Counter/Divider and Oscillator",
+          "docNumber": "SCHS049C",
+          "revision": "revised October 2003",
+          "url": "https://www.ti.com/lit/ds/symlink/cd4060b.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -5281,12 +5367,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "SNx4HCT00 Quadruple 2-Input Positive-NAND Gates",
-      "docNumber": "SCLS062F",
-      "revision": "revised October 2022",
-      "url": "https://www.ti.com/lit/ds/symlink/sn74hct00.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SNx4HCT00 Quadruple 2-Input Positive-NAND Gates",
+          "docNumber": "SCLS062F",
+          "revision": "revised October 2022",
+          "url": "https://www.ti.com/lit/ds/symlink/sn74hct00.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -5456,11 +5546,11 @@ export const products = [
   {
     "id": "byq28e200",
     "partNumber": "BYQ28E200",
-    "fullSlug": "integrated-circuit/byq28e200",
+    "fullSlug": "diode/byq28e200",
     "name": "BYQ28E-200 Dual Ultrafast Rectifier Diode",
     "h1": "BYQ28E-200 Dual Ultrafast Rectifier Diode – Buy Online India",
-    "category": "integrated-circuit",
-    "categoryLabel": "IC Chip",
+    "category": "rectifier-schottky-diode",
+    "categoryLabel": "Rectifier Diode",
     "categoryGroup": "Semiconductors",
     "brand": "WeEn Semiconductors",
     "package": "TO-220AB",
@@ -5674,12 +5764,16 @@ export const products = [
     "relatedLinks": [],
     "fbtLinks": [],
     "specCheck": {
-      "maker": "Texas Instruments",
-      "title": "CD54HC4514, CD74HC4514, CD74HC4515 High-Speed CMOS Logic 4- to 16-Line Decoder/Demultiplexer with Input Latches",
-      "docNumber": "SCHS280C",
-      "revision": "revised July 2003",
-      "url": "https://www.ti.com/lit/ds/symlink/cd74hc4514.pdf",
-      "checked": "2026-12-10"
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "CD54HC4514, CD74HC4514, CD74HC4515 High-Speed CMOS Logic 4- to 16-Line Decoder/Demultiplexer with Input Latches",
+          "docNumber": "SCHS280C",
+          "revision": "revised July 2003",
+          "url": "https://www.ti.com/lit/ds/symlink/cd74hc4514.pdf"
+        }
+      ]
     },
     "altMatches": []
   },
@@ -5769,19 +5863,19 @@ export const products = [
     "categoryLabel": "Electronic Components",
     "categoryGroup": "Semiconductors",
     "brand": "STMicroelectronics",
-    "package": "DIP-16",
-    "pins": "16",
+    "package": "Plastic DIP",
+    "pins": "",
     "supplyVoltage": "3V–15V",
     "currentOutput": "—",
     "applications": "Differential signal routing, audio switching, data acquisition, test instrumentation",
     "alternatives": "CD4051BE, ADG508",
     "datasheetUrl": "https://www.st.com/resource/en/datasheet/hcf4097b.pdf",
     "priority": "Low",
-    "shortDescription": "HCF4097BE is a differential 8-channel (16 single-ended) CMOS analog multiplexer/demultiplexer in DIP-16. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
-    "longDescription": "HCF4097BE is a differential 8-channel (16 single-ended) CMOS analog multiplexer/demultiplexer in DIP-16. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
-    "keySpecsRaw": "• Package: DIP-16\n• Channels: 8 differential\n• Supply: 3V–15V\n• On resistance: ~80Ω at 10V\n• Temp: -55°C to +125°C",
+    "shortDescription": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a plastic DIP. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
+    "longDescription": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a plastic DIP. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
+    "keySpecsRaw": "• Package: Plastic DIP\n• Channels: 8 differential\n• Supply: 3V–15V\n• On resistance: ~80Ω at 10V\n• Temp: -55°C to +125°C",
     "specs": {
-      "Package": "DIP-16",
+      "Package": "Plastic DIP",
       "Channels": "8 differential",
       "Supply": "3V–15V",
       "On resistance": "~80Ω at 10V",
@@ -5838,11 +5932,11 @@ export const products = [
   {
     "id": "mb6s",
     "partNumber": "MB6S",
-    "fullSlug": "integrated-circuit/mb6s",
+    "fullSlug": "diode/mb6s",
     "name": "MB6S Bridge Rectifier 600V 0.5A",
     "h1": "MB6S Bridge Rectifier 600V 0.5A – Buy Online India",
-    "category": "integrated-circuit",
-    "categoryLabel": "Integrated Circuits",
+    "category": "rectifier-schottky-diode",
+    "categoryLabel": "Bridge Rectifier",
     "categoryGroup": "Semiconductors",
     "brand": "Various",
     "package": "SOIC-4",
@@ -5914,11 +6008,11 @@ export const products = [
   {
     "id": "dopf2n65c",
     "partNumber": "DOPF2N65C",
-    "fullSlug": "integrated-circuit/dopf2n65c",
+    "fullSlug": "mosfet-transistor/dopf2n65c",
     "name": "DOPF2N65C N-Channel MOSFET 650V 2A",
     "h1": "DOPF2N65C N-Channel MOSFET 650V 2A – Buy Online India",
-    "category": "integrated-circuit",
-    "categoryLabel": "Integrated Circuit",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
     "categoryGroup": "Semiconductors",
     "brand": "DOINGTER",
     "package": "TO-220",

@@ -157,9 +157,15 @@ function SpecCheckNote({ check }) {
   const date = new Date(`${check.checked}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   return (
     <p className="text-xs text-slate-500 leading-relaxed mt-3">
-      Specifications checked against the {check.maker} datasheet{' '}
-      <a href={check.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-mirai-primary">{check.title}</a>{' '}
-      ({check.docNumber}, {check.revision}) on {date}.
+      Specifications checked against{' '}
+      {check.sources.map((s, i) => (
+        <span key={s.url}>
+          {i > 0 && ' and '}the {s.maker} datasheet{' '}
+          <a href={s.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-mirai-primary">{s.title}</a>{' '}
+          ({[s.docNumber, s.revision].filter(Boolean).join(', ')})
+        </span>
+      ))}{' '}
+      on {date}.
     </p>
   );
 }
@@ -454,8 +460,10 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                   {product.shortDescription}
                 </p>
                 <SpecCheckNote check={product.specCheck} />
-                {product.alternatives && (
+                {/* Only alternatives that have a page here are shown, so skip the box when none do. */}
+                {(product.altMatches?.length > 0 || product.alternativesLinks?.length > 0) && (
                   <div className="bg-slate-50 rounded-xl p-5 border border-slate-100 space-y-4">
+                    {product.altMatches?.length > 0 && (
                     <div>
                       <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest block mb-2">
                         Alternative / Compatible Parts
@@ -476,6 +484,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                           .filter(Boolean)}
                       </div>
                     </div>
+                    )}
                     {product.alternativesLinks?.length > 0 && (
                       <div className="border-t border-slate-200/60 pt-3">
                         <span className="text-[10px] font-black text-slate-400 uppercase tracking-widest block mb-2">

@@ -481,8 +481,8 @@ export const categories = [
 
 export const categoryCounts = {
   "integrated-circuit": 36,
-  "mosfet-transistor": 21,
-  "transistor": 8,
+  "mosfet-transistor": 23,
+  "transistor": 4,
   "microcontroller": 3,
   "voltage-regulator": 1,
   "smd-ceramic-capacitor": 384,
@@ -496,9 +496,9 @@ export const categoryCounts = {
   "electrolytic-capacitor": 136,
   "tantalum-capacitor": 384,
   "zener-diode": 111,
-  "rectifier-schottky-diode": 118,
+  "rectifier-schottky-diode": 120,
   "tvs-diode": 258,
-  "diode": 487,
+  "diode": 489,
   "led": 108,
   "crystal-oscillator": 140,
   "pin-header": 120,

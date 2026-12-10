@@ -1,5 +1,5 @@
 {
- "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note.",
+ "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json).",
  "SN74LS06N": {
   "checked": "2026-12-10",
   "verified": true,
@@ -192,7 +192,9 @@
    "url": "https://www.ti.com/lit/ds/symlink/cd4001b.pdf"
   },
   "set": {
-   "Key Specifications": "• Package: DIP-14\n• Gates: 4 × 2-input NOR\n• Supply: 3V–18V\n• Propagation: 60ns typ at 10V\n• Quiescent: 0.25µA max at 5V (25°C)\n• Temp: -55°C to +125°C"
+   "Key Specifications": "• Package: DIP-14\n• Gates: 4 × 2-input NOR\n• Supply: 3V–18V\n• Propagation: 60ns typ at 10V\n• Quiescent: 0.25µA max at 5V (25°C)\n• Temp: -55°C to +125°C",
+   "Category": "Integrated Circuit",
+   "URL Slug": "integrated-circuit/cd4001be"
   }
  },
  "LM2576ADJ": {
@@ -208,7 +210,184 @@
   "set": {
    "Key Specifications": "• Package: TO-220-5\n• Input: up to 40V\n• Output: 1.23V–37V adjustable\n• Current: 3A max\n• Frequency: 52kHz\n• Efficiency: 77% typ (12V in, 5V out, 3A)",
    "Supply Voltage": "Up to 40V input",
-   "FAQ A2": "The LM2576ADJ accepts up to 40V input. See the official LM2576ADJ datasheet for complete electrical specifications."
+   "FAQ A2": "The LM2576ADJ accepts up to 40V input. See the official LM2576ADJ datasheet for complete electrical specifications.",
+   "Category": "Voltage Regulator",
+   "URL Slug": "voltage-regulator/lm2576adj"
+  }
+ },
+ "STM8S003F3P6TR": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "STMicroelectronics",
+   "title": "STM8S003F3 STM8S003K3 Value line, 16-MHz STM8S 8-bit MCU, 8-Kbyte Flash memory, 128-byte data EEPROM, 10-bit ADC, 3 timers, UART, SPI, I²C",
+   "docNumber": "DS7147",
+   "revision": "Rev 10, August 2018",
+   "url": "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "STM8S003F3P6TR is an 8-bit STM8 MCU in TSSOP-20 SMD. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. UART, SPI, I2C, ADC. For home appliances, BLDC motor control, smart meters, and IoT.",
+   "Key Specifications": "• Package: TSSOP-20 SMD\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• ADC: 10-bit\n• Interfaces: UART, SPI, I2C\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C"
+  }
+ },
+ "STM8S003K3T6": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "STMicroelectronics",
+   "title": "STM8S003F3 STM8S003K3 Value line, 16-MHz STM8S 8-bit MCU, 8-Kbyte Flash memory, 128-byte data EEPROM, 10-bit ADC, 3 timers, UART, SPI, I²C",
+   "docNumber": "DS7147",
+   "revision": "Rev 10, August 2018",
+   "url": "https://www.st.com/resource/en/datasheet/stm8s003f3.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "STM8S003K3T6 is an STM8S MCU in LQFP-32. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. Timers, UART, SPI, I2C, ADC. For home appliances, motor control, and building automation.",
+   "Key Specifications": "• Package: LQFP-32 SMD\n• Core: 8-bit STM8\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C"
+  }
+ },
+ "P55NF06": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "STMicroelectronics",
+   "title": "STB55NF06, STP55NF06, STP55NF06FP N-channel 60 V, 0.015 Ω, 50 A STripFET II Power MOSFET",
+   "docNumber": "Doc ID 7544",
+   "revision": "Rev 11, May 2012",
+   "url": "https://www.st.com/resource/en/datasheet/stp55nf06.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "P55NF06 (ST order code STP55NF06) is a 60V/50A N-channel MOSFET in TO-220 with 18mΩ maximum Rds(on) (15mΩ typical). For DC motor drives, synchronous rectifiers, battery management systems. Excellent value at ₹13/piece.",
+   "Key Specifications": "• Package: TO-220\n• Vds: 60V\n• Id: 50A\n• Rds(on): 18mΩ max (15mΩ typ)\n• Qg: 44.5nC typ\n• Pd: 110W\n• Temp: -55°C to +175°C",
+   "Current/Output": "50A Id",
+   "Meta Title (≤60 chars)": "P55NF06 – N-ch MOSFET, 60V, 50A, TO-220 | Buy India",
+   "Meta Description (≤160 chars)": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 50A, 18mΩ max Rds(on). ₹13/pc. Authorized distributor. Fast pan-India delivery."
+  }
+ },
+ "STW4N150": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "STMicroelectronics",
+   "title": "STFW4N150, STP4N150, STW4N150 N-channel 1500 V, 6 Ω typ., 4 A, PowerMESH Power MOSFET",
+   "docNumber": "DS4257",
+   "revision": "Rev 10, November 2023",
+   "url": "https://www.st.com/resource/en/datasheet/stw4n150.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: TO-247\n• Vds: 1500V\n• Id: 4A\n• Vgs: ±30V\n• Pd: 160W (TO-247)\n• Rds(on): 7Ω max (6Ω typ)\n• Temp: -55°C to +150°C",
+   "Alternatives": "STW5N150"
+  }
+ },
+ "ULN2804A": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "STMicroelectronics",
+   "title": "ULN2801A, ULN2802A, ULN2803A, ULN2804A Eight Darlington arrays",
+   "docNumber": "DocID1536",
+   "revision": "Rev 4, June 2018",
+   "url": "https://www.st.com/resource/en/datasheet/uln2801a.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "ULN2804A is an 8-channel NPN Darlington array with a 10.5kΩ input resistor for 6–15V CMOS logic (the ULN2803A is the 5V TTL/CMOS version). 500mA/50V per channel, integral suppression diodes, DIP-18. For relay output cards, stepper motor drive and LED matrix control.",
+   "Key Specifications": "• Package: DIP-18\n• Channels: 8 NPN Darlington\n• Output: 50V/500mA\n• Input: 10.5kΩ resistor, for 6–15V CMOS\n• Clamp diodes: Built-in\n• Temp: -20°C to +85°C",
+   "Supply Voltage": "6–15V CMOS inputs",
+   "FAQ A2": "The ULN2804A is designed for 6–15V CMOS logic inputs; its outputs withstand 50V. See the official ULN2804A datasheet for complete electrical specifications.",
+   "Meta Title (≤60 chars)": "ULN2804A – 8-ch Darlington array, 6–15V CMOS | Buy India",
+   "Meta Description (≤160 chars)": "Buy ULN2804A from Mirai Technologies Mumbai. 8-ch Darlington array for 6–15V CMOS, 50V/500mA. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
+   "Category": "Integrated Circuit",
+   "URL Slug": "integrated-circuit/uln2804a"
+  }
+ },
+ "HCF4097BE": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Short Description (50-80 words)": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a plastic DIP. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
+   "Key Specifications": "• Package: Plastic DIP\n• Channels: 8 differential\n• Supply: 3V–15V\n• On resistance: ~80Ω at 10V\n• Temp: -55°C to +125°C",
+   "Package": "Plastic DIP",
+   "Pins": ""
+  }
+ },
+ "MJE2955T": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": [
+   {
+    "maker": "onsemi",
+    "title": "MJE2955T (PNP), MJE3055T (NPN) Complementary Silicon Plastic Power Transistors",
+    "docNumber": "MJE2955T/D",
+    "revision": "Rev. 13, March 2026",
+    "url": "https://www.onsemi.com/pdf/datasheet/mje2955t-d.pdf"
+   },
+   {
+    "maker": "STMicroelectronics",
+    "title": "MJE2955T, MJE3055T Complementary Silicon Power Transistors",
+    "docNumber": "",
+    "revision": "September 2003",
+    "url": "https://www.st.com/resource/en/datasheet/mje2955t.pdf"
+   }
+  ],
+  "set": {
+   "Key Specifications": "• Package: TO-220\n• Type: PNP\n• Vce: -60V\n• Ic: -10A\n• Pd: 75W\n• hFE: 20 min @ Ic=4A, Vce=4V (max 100 onsemi, 70 ST)\n• fT: 2MHz min\n• Temp: -55°C to +150°C"
+  }
+ },
+ "FL7733AMX": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "onsemi",
+   "title": "FL7733A Primary-Side-Regulated LED Driver with Power Factor Correction",
+   "docNumber": "FL7733A/D",
+   "revision": "Rev. 3, January 2023",
+   "url": "https://www.onsemi.com/pdf/datasheet/fl7733a-d.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "FL7733AMX is a primary-side-regulated (PSR) LED driver controller from onsemi in SOP-8. It holds a constant LED current without secondary-side feedback and corrects power factor (PF above 0.9, THD below 10%) in a single-stage flyback or buck-boost converter. Protections cover LED short/open, output diode short, sense resistor faults, VDD over-voltage and over-temperature. For LED lighting from 5W to over 60W.",
+   "Key Specifications": "• Package: SOP-8 SMD\n• Input: 80V–308V AC (application range)\n• Regulation: Constant current PSR\n• Topology: Single-stage flyback or buck-boost, PF >0.9\n• Protection: LED short/open, output diode short, sense resistor short/open, VDD OVP, UVLO, over-temperature\n• Temp: -40°C to +125°C",
+   "Supply Voltage": "80V–308V AC (application input range)",
+   "FAQ A2": "The FL7733AMX is used in LED drivers with an 80V–308V AC input, the application range onsemi gives. The IC itself is powered from its VDD pin, with an internal high-voltage start-up circuit. See the official FL7733AMX datasheet for complete electrical specifications."
+  }
+ },
+ "FGL60N100": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "onsemi",
+   "title": "FGL60N100BNTD 1000 V, 60 A NPT Trench IGBT",
+   "docNumber": "",
+   "revision": "Rev. D",
+   "url": "https://www.onsemi.com/pdf/datasheet/fgl60n100bntd-d.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "FGL60N100 (onsemi order code FGL60N100BNTD, a former Fairchild part) is a 1000V/60A NPT trench IGBT in TO-264 with a built-in fast recovery diode. VCE(sat) is 2.5V typical at 60A with 15V gate drive. The maker lists hard-switching uses such as UPS and welders.",
+   "Key Specifications": "• Package: TO-264\n• Vce: 1000V\n• Ic: 60A at 25°C case (42A at 100°C)\n• Vce(sat): 2.5V typ, 2.9V max (60A, VGE 15V)\n• Temp: -55°C to +150°C",
+   "Applications": "UPS, welders, other hard-switching power stages",
+   "FAQ A1": "The FGL60N100 is meant for hard-switching power stages; onsemi names UPS and welder applications. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery.",
+   "Alternatives": "FGL40N150D"
+  }
+ },
+ "K1500": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Alternatives": ""
+  }
+ },
+ "DOPF20N65": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Alternatives": ""
+  }
+ },
+ "A7847": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Alternatives": "2SA1943",
+   "Category": "Transistor",
+   "URL Slug": "transistor/a7847"
   }
  },
  "DS1307": {
@@ -224,6 +403,62 @@
   "verified": false,
   "set": {
    "Key Specifications": "• Package: DIP-8\n• Compatible: DS1307 pin/software\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: VBat 2V–3.5V\n• SRAM: 56 bytes NV\n• Temp: 0°C to +70°C"
+  }
+ },
+ "MB6S": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Category": "Bridge Rectifier",
+   "URL Slug": "diode/mb6s"
+  }
+ },
+ "BYQ28E200": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Category": "Rectifier Diode",
+   "URL Slug": "diode/byq28e200"
+  }
+ },
+ "Si2302": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Category": "MOSFET Transistor",
+   "URL Slug": "mosfet-transistor/si2302"
+  }
+ },
+ "DOPF2N65C": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Category": "MOSFET Transistor",
+   "URL Slug": "mosfet-transistor/dopf2n65c"
+  }
+ },
+ "HEF4081BP": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Category": "Integrated Circuit",
+   "URL Slug": "integrated-circuit/hef4081bp"
+  }
+ },
+ "EL817C": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Category": "Integrated Circuit",
+   "URL Slug": "integrated-circuit/el817c"
+  }
+ },
+ "F4N65": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Category": "MOSFET Transistor",
+   "URL Slug": "mosfet-transistor/f4n65"
   }
  }
 }

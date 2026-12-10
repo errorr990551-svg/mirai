@@ -371,7 +371,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/integrated-circuit/si2302</loc>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/si2302</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -446,7 +446,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/mosfet-transistor/a7847</loc>
+    <loc>https://miraitechnologies.net/product/transistor/a7847</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -501,22 +501,22 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/transistor/hef4081bp</loc>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/hef4081bp</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/transistor/f4n65</loc>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/f4n65</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/transistor/cd4001be</loc>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/cd4001be</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/transistor/uln2804a</loc>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/uln2804a</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -526,12 +526,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/transistor/el817c</loc>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/el817c</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/transistor/lm2576adj</loc>
+    <loc>https://miraitechnologies.net/product/voltage-regulator/lm2576adj</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -586,7 +586,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/integrated-circuit/byq28e200</loc>
+    <loc>https://miraitechnologies.net/product/diode/byq28e200</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -611,12 +611,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/integrated-circuit/mb6s</loc>
+    <loc>https://miraitechnologies.net/product/diode/mb6s</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/integrated-circuit/dopf2n65c</loc>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/dopf2n65c</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
