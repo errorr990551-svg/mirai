@@ -139,6 +139,32 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
   duplicates, canonicals present); 303,141 internal links across 8,384 HTML files, none broken;
   all 23 family pages and sample pages load in Chromium against Apache with the real .htaccess
   with no console errors; new 301s verified.
-- Open: the Excel brief's product specs are not all right (HCF4097BE is listed as DIP-16; the
-  part is 24-pin. The OP07CP and EL817C figures need checking). Verification against
-  datasheets is the next pass (task 16 in the session).
+- 2026-12-10: Excel brief specs checked against the makers' datasheets. Corrections live in
+  `frontend/content/product-fixes.json` (generator kept in the session scratchpad; applied by
+  build_products.mjs). 25 products are checked line by line and show "Specifications checked
+  against the <maker> datasheet <title> (<doc>, <rev>) on <date>" with a link (TI 13, ST 4,
+  onsemi 3, Microchip/Atmel 3, Renesas 1, plus MJE2955T citing both onsemi and ST). Examples of
+  brief errors fixed: UA741CP GBW not in TI's sheet; OP07CP offset/drift; ADS1230IPW is TSSOP-16;
+  CD4060BL outputs; ULN2804A is the 6-15 V CMOS version; P55NF06 is 50 A; AT28C16 is 24-pin with
+  hardware-only write protection; ICL8038 FM sweep is 35:1 typical and the part is obsolete;
+  FL7733A input range/topology/protections; MJE2955T fT and temperature. 13 more products had
+  unsupported claims removed without a datasheet in hand (no note shown). 31 products are from
+  makers whose sites could not be reached here (Vishay, Nexperia/NXP, ADI/Maxim, Infineon,
+  Toshiba, WCH, Everlight, Power Integrations, Cirrus, Megawin, DOINGTER, UTC, generic) and stay
+  as briefed.
+- 2026-12-10: alternatives: links to parts rated for less voltage than the part itself removed
+  (IRFP460 on STW4N150/DOPF20N65/K1500, MJE2955T on A7847); no self-links; the box is hidden when
+  nothing in it has a page.
+- 2026-12-10: 11 brief products moved out of the wrong category with single-hop 301s (owner had
+  approved the four non-ICs): MB6S, BYQ28E200 → /product/diode/; Si2302, DOPF2N65C, F4N65 →
+  /product/mosfet-transistor/; CD4001BE, HEF4081BP, ULN2804A, EL817C → /product/integrated-circuit/;
+  LM2576ADJ → /product/voltage-regulator/; A7847 → /product/transistor/. Still miscategorized for
+  want of a category: BT139, 16TTS12, 40TPS12 (thyristors), 20D511K (varistor), NTC10D11
+  (thermistor); IGBTs sit under MOSFETs.
+- 2026-12-10: "authorized" claims limited to TI, ST, Microchip and onsemi site-wide: 50 city
+  pages had claimed authorized status for Infineon, NXP and Vishay (and Infineon "authorized
+  channels" for IGBTs); category metas said "Authorized stockist of" resistors, inductors,
+  connectors, switches and relays; distributor pages called every listed maker a franchised
+  line. Unsourced market statistics ("₹1.5 lakh crore… ELCINA 2024", "₹3,000 crore") and the
+  "30+ professionals, 100+ manufacturers" line removed from the city template.
+- Open: deploy (FTP secrets); thin template blog posts; thyristor/protection-device category.
