@@ -5,6 +5,7 @@
 // - Rewrites the IC redirect block in public/.htaccess.
 import fs from 'fs';
 import path from 'path';
+import zlib from 'zlib';
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -86,6 +87,20 @@ if (errors.length) {
 }
 
 const published = families.filter(f => f.status === 'published');
+
+// Count catalogue part numbers per family: the family page hides its part-search link when there are none
+// (for example optocouplers, which are not in the IC part list).
+const PARTS = path.join(DIR, '_parts.tsv.gz');
+const partCounts = {};
+if (fs.existsSync(PARTS)) {
+  const pns = zlib.gunzipSync(fs.readFileSync(PARTS)).toString('utf8').split('\n')
+    .map(l => { const i = l.indexOf('\t'); return i < 0 ? l : l.slice(0, i); }).filter(Boolean);
+  for (const f of published) {
+    let n = 0;
+    if (f.partRegex) { const re = new RegExp(f.partRegex, 'i'); for (const pn of pns) if (re.test(pn)) n++; }
+    partCounts[f.id] = n;
+  }
+}
 const index = published.map(f => ({
   id: f.id, url: f.url, name: f.name, h1: f.h1, summary: f.summary,
   category: f.category, categoryLabel: CATEGORY_LABELS[f.category], subcategory: f.subcategory || '',
@@ -94,6 +109,7 @@ const index = published.map(f => ({
   partRegex: f.partRegex || null,
   // Seed query for the part-number search link (the id itself is not always a searchable prefix, e.g. "78xx").
   searchQuery: (f.searchQuery || f.id).toUpperCase(),
+  partCount: partCounts[f.id] ?? null,
 }));
 const redirects = {};
 for (const f of published) for (const r of f.replaces || []) {
@@ -136,3 +152,5 @@ if (ht.includes(BEGIN)) {
 fs.writeFileSync(HT, ht, 'utf8');
 
 console.log(`✅ IC families: ${families.length} files, ${published.length} published, ${Object.keys(redirects).length} redirects`);
+const noParts = published.filter(f => partCounts[f.id] === 0).map(f => f.id);
+if (noParts.length) console.log(`ℹ️  Families with no part numbers in the IC part list (search link hidden): ${noParts.join(', ')}`);

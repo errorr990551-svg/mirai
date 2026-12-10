@@ -321,11 +321,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/integrated-circuit/moc3023m</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/fl7733amx</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -20136,6 +20131,12 @@
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/max232</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/moc3021</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

@@ -13,6 +13,8 @@
  "integrated-circuit/lm358ld08t",
  "integrated-circuit/lm393",
  "integrated-circuit/max232",
+ "integrated-circuit/moc3021",
+ "integrated-circuit/moc3023m",
  "integrated-circuit/ne555",
  "integrated-circuit/pcf8574",
  "integrated-circuit/tl431",

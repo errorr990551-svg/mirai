@@ -91,9 +91,11 @@ export default function IcFamilyPage({ id }) {
             <Link to={quoteHref} className="inline-flex items-center gap-2 bg-mirai-primary hover:bg-mirai-accent text-white font-bold px-5 py-2.5 rounded-xl transition-colors">
               Request a quote <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link to={`/ic-part-search?q=${encodeURIComponent(meta.searchQuery || id.toUpperCase())}`} className="inline-flex items-center gap-2 border border-slate-300 hover:border-mirai-primary text-slate-700 font-semibold px-4 py-2.5 rounded-xl transition-colors">
-              <Search className="w-4 h-4" /> Find an exact part number
-            </Link>
+            {meta.partCount !== 0 && (
+              <Link to={`/ic-part-search?q=${encodeURIComponent(meta.searchQuery || id.toUpperCase())}`} className="inline-flex items-center gap-2 border border-slate-300 hover:border-mirai-primary text-slate-700 font-semibold px-4 py-2.5 rounded-xl transition-colors">
+                <Search className="w-4 h-4" /> Find an exact part number
+              </Link>
+            )}
           </div>
           {authorized.length > 0 && (
             <p className="mt-4 text-sm text-slate-600 flex items-start gap-2"><ShieldCheck className="w-4 h-4 text-emerald-600 mt-0.5 shrink-0" />

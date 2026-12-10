@@ -1,0 +1,418 @@
+{
+ "id": "moc302x",
+ "status": "published",
+ "url": "/product/integrated-circuit/moc3021",
+ "category": "integrated-circuit",
+ "subcategory": "Optocoupler: random-phase triac driver output, 400 V peak (250 V for MOC301xM)",
+ "name": "MOC3021 / MOC3022 / MOC3023 triac driver optocoupler",
+ "h1": "MOC3021, MOC3022 and MOC3023 Random-Phase Triac Driver Optocouplers: Pinout, Trigger Current, Circuits and Order Codes",
+ "metaTitle": "MOC3021 vs MOC3023: Pinout, Trigger Current, Circuit | Mirai",
+ "metaDescription": "MOC3020M–MOC3023M triac driver optocouplers from onsemi's datasheet: 5–30 mA trigger current, 400 V output, pinout, resistors for 230 V mains, order codes.",
+ "keywords": [
+  "MOC3021",
+  "MOC3023",
+  "MOC3022",
+  "MOC3020",
+  "MOC3021 pinout",
+  "MOC3021 datasheet",
+  "MOC3021 circuit",
+  "MOC3021M",
+  "MOC3023M",
+  "triac driver optocoupler",
+  "MOC3021 price India"
+ ],
+ "summary": "The MOC3021 lets a low-voltage circuit fire a power triac on the AC mains through an optical barrier: an infrared LED switches a light-activated silicon bilateral switch that works like a small triac. The MOC3020M to MOC3023M differ only in the LED current needed to trigger them, 30 mA down to 5 mA; the MOC3010M to MOC3012M are 250 V versions. This guide covers onsemi's datasheet: pinout, trigger currents, isolation ratings, the basic and snubbed driver circuits with resistor values for 230 V mains, and order codes.",
+ "published": "2026-12-10",
+ "lastReviewed": "2026-12-10",
+ "replaces": [
+  "/product/integrated-circuit/moc3023m"
+ ],
+ "partRegex": "^MOC30(1[0-2]|2[0-3])(?![0-9])",
+ "searchQuery": "MOC302",
+ "related": [
+  "lm393",
+  "uln2003",
+  "ir2110",
+  "ne555"
+ ],
+ "sources": [
+  {
+   "id": "o",
+   "maker": "onsemi",
+   "title": "6-Pin DIP Random-Phase Triac Driver Output Optocoupler (250/400 V Peak): MOC3010M, MOC3011M, MOC3012M, MOC3020M, MOC3021M, MOC3022M, MOC3023M",
+   "docNumber": "MOC3023M/D",
+   "revision": "Rev. 3, June 2023",
+   "url": "https://www.onsemi.com/pdf/datasheet/moc3023m-d.pdf"
+  },
+  {
+   "id": "o305",
+   "maker": "onsemi",
+   "title": "6-Pin DIP Random-Phase Triac Driver Optocoupler (600 Volt Peak): MOC3051M, MOC3052M, MOC3053M",
+   "docNumber": "MOC3052M/D",
+   "revision": "Rev. 4, September 2022",
+   "url": "https://www.onsemi.com/pdf/datasheet/moc3052m-d.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Device type",
+   "value": "Optocoupler: GaAs infrared LED driving a light-activated silicon bilateral switch that functions like a triac; random phase (non-zero-crossing)",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "Off-state output voltage (VDRM)",
+   "value": "400 V peak for MOC3020M to MOC3023M; 250 V for MOC3010M to MOC3012M",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "LED trigger current (IFT, maximum)",
+   "value": "MOC3020M 30 mA; MOC3021M 15 mA; MOC3022M 10 mA; MOC3023M 5 mA",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "LED forward current",
+   "value": "60 mA continuous, absolute maximum; reverse voltage 3 V maximum",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "LED forward voltage",
+   "value": "1.15 V typical, 1.50 V maximum at 10 mA",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "Output surge current (ITSM)",
+   "value": "1 A peak repetitive, 100 µs pulses at 120 pulses per second",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "On-state voltage",
+   "value": "1.8 V typical, 3.0 V maximum at 100 mA peak",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "Holding current",
+   "value": "100 µA typical",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "Off-state leakage",
+   "value": "10 nA typical, 100 nA maximum at rated VDRM",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "Isolation",
+   "value": "4,170 VAC RMS for 1 minute (UL1577); DIN EN/IEC 60747-5-5 option",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "Temperature",
+   "value": "Operating −40 to 85 °C; junction −40 to 100 °C",
+   "sources": [
+    "o"
+   ]
+  },
+  {
+   "label": "Package",
+   "value": "6-pin DIP, through-hole or surface-mount lead bend, with a 0.4-inch lead-spacing option",
+   "sources": [
+    "o"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "How the MOC3021 works",
+   "sources": [
+    "o"
+   ],
+   "paragraphs": [
+    "Inside each part, a GaAs infrared LED (pins 1 and 2) shines on a light-activated silicon bilateral switch (pins 4 and 6) that, in onsemi's words, functions like a triac. Current through the LED fires the switch, which then conducts in either direction. onsemi designed these parts for interfacing between electronic controls and power triacs, to control resistive and inductive loads on 115 VAC: the optocoupler fires the gate of a larger power triac, and the power triac carries the load current.",
+    "These are random-phase (non-zero-crossing) drivers: the output fires whenever the LED current is applied, at any point of the AC cycle. That is what phase control needs, and onsemi's application list includes incandescent lamp dimmers and motor control alongside solid-state relays, solenoid and valve controls and static AC power switches. onsemi's zero-crossing triac drivers have their own datasheets and are not covered here.",
+    "The MOC3020M, MOC3021M, MOC3022M and MOC3023M block 400 V peak and differ only in their guaranteed trigger current. The MOC3010M, MOC3011M and MOC3012M in the same datasheet are 250 V versions."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Trigger current and voltage by part",
+   "sources": [
+    "o"
+   ],
+   "intro": "From onsemi's transfer characteristics at 25 °C (trigger current measured with 3 V across the output):",
+   "columns": [
+    "Part",
+    "Off-state voltage (VDRM)",
+    "Maximum LED trigger current (IFT)",
+    "Recommended LED current"
+   ],
+   "rows": [
+    [
+     "MOC3020M",
+     "400 V",
+     "30 mA",
+     "30 mA to 60 mA"
+    ],
+    [
+     "MOC3021M",
+     "400 V",
+     "15 mA",
+     "15 mA to 60 mA"
+    ],
+    [
+     "MOC3022M",
+     "400 V",
+     "10 mA",
+     "10 mA to 60 mA"
+    ],
+    [
+     "MOC3023M",
+     "400 V",
+     "5 mA",
+     "5 mA to 60 mA"
+    ],
+    [
+     "MOC3010M",
+     "250 V",
+     "15 mA",
+     "15 mA to 60 mA"
+    ],
+    [
+     "MOC3011M",
+     "250 V",
+     "10 mA",
+     "10 mA to 60 mA"
+    ],
+    [
+     "MOC3012M",
+     "250 V",
+     "5 mA",
+     "5 mA to 60 mA"
+    ]
+   ],
+   "note": "onsemi guarantees every part triggers at an LED current at or below its maximum IFT, so it recommends an operating current between that maximum and the 60 mA absolute maximum. The trigger current rises at low temperature (about 1.2 times the 25 °C value at −40 °C, read from Figure 4) and for LED pulses shorter than 100 µs (Figure 5)."
+  },
+  {
+   "type": "table",
+   "title": "MOC3021 pinout",
+   "sources": [
+    "o"
+   ],
+   "intro": "All seven parts share this 6-pin pinout.",
+   "columns": [
+    "Pin",
+    "Name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1",
+     "Anode",
+     "LED anode"
+    ],
+    [
+     "2",
+     "Cathode",
+     "LED cathode"
+    ],
+    [
+     "3",
+     "N/C",
+     "No connection"
+    ],
+    [
+     "4",
+     "Main terminal",
+     "Output switch terminal"
+    ],
+    [
+     "5",
+     "NC",
+     "Do not connect: triac substrate"
+    ],
+    [
+     "6",
+     "Main terminal",
+     "Output switch terminal"
+    ]
+   ],
+   "note": "The output is bilateral, so pins 4 and 6 can go either way round. The LED tolerates only 3 V in reverse."
+  },
+  {
+   "type": "text",
+   "title": "Driver circuit and resistor values",
+   "sources": [
+    "o",
+    "o305"
+   ],
+   "paragraphs": [
+    "In onsemi's basic driver circuit (Figure 7), a transistor switches the LED from VCC through a resistor RLED, and the optocoupler output connects the power triac's gate to the line side of the triac through a resistor R. onsemi gives both formulas: RLED = (VCC − VF − VSAT) / IFT, where VF is the LED forward voltage and VSAT the transistor's saturation voltage, and R = VP / ITSM, where VP is the peak AC line voltage and ITSM is the 1 A surge rating.",
+    "Gate resistor, worked example (our arithmetic): on 230 V mains the peak is 230 × √2 ≈ 325 V, so R ≥ 325 V ÷ 1 A = 325 Ω, and the next standard value up is 330 Ω. On 115 V mains the same sum gives 163 Ω, so 180 Ω.",
+    "LED current: for the 600 V MOC305xM parts, onsemi's application notes size the LED current by multiplying the guaranteed IFT by the low-temperature factor from the trigger-current graph and adding an allowance for LED ageing (20 % in its example). The same method for a MOC3021M that must work down to −40 °C (our arithmetic, with about 1.23 read from Figure 4 of the MOC302xM datasheet): 15 mA × 1.23 × 1.2 ≈ 22 mA. From a 5 V supply, taking VF = 1.5 V (the datasheet maximum at 10 mA) and an assumed VSAT of 0.2 V, RLED = (5 − 1.5 − 0.2) V ÷ 22 mA = 150 Ω, a standard value; 22 mA is well inside the 60 mA limit.",
+    "R and the optocoupler carry current only briefly. In the MOC305xM datasheet onsemi explains that their dissipation is very small because the power triac carries the load current as soon as the current through the driver reaches the power triac's trigger current.",
+    "For noisy lines, onsemi's Figure 8 adds an RC snubber across the power triac (typical values 33 Ω and 0.01 µF) and a metal-oxide varistor (MOV) that protects the power triac and the optocoupler from transient overvoltages above VDRM."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Using the MOC3021 on 230 V mains",
+   "sources": [
+    "o",
+    "o305"
+   ],
+   "paragraphs": [
+    "onsemi describes the MOC301xM and MOC302xM as designed for 115 VAC operation. The peak of a 230 V line is about 325 V (our arithmetic), inside the MOC302xM's 400 V off-state rating with 75 V to spare; transients above VDRM are what the varistor in Figure 8 is for. The 250 V MOC3010M to MOC3012M cannot block a 230 V line's peak.",
+    "onsemi's 600 V MOC3051M, MOC3052M and MOC3053M are random-phase drivers it describes as isolating logic from 115 VAC and 240 VAC lines, with maximum trigger currents of 15 mA, 10 mA and 6 mA. They have their own datasheet, listed in the sources below; check it before substituting one for the other."
+   ],
+   "note": "Both onsemi datasheets print a static dv/dt of 1000 V/µs minimum, although the MOC305xM datasheet describes those parts as having greatly enhanced static dv/dt capability. We report both figures as printed."
+  },
+  {
+   "type": "text",
+   "title": "Isolation and safety ratings",
+   "sources": [
+    "o"
+   ],
+   "paragraphs": [
+    "The isolation voltage VISO is 4,170 VAC RMS for one minute (UL1577), tested with pins 1 and 2 joined and pins 4, 5 and 6 joined; onsemi notes that it is an internal dielectric breakdown rating.",
+    "For DIN EN/IEC 60747-5-5, onsemi lists a maximum working insulation voltage of 850 V peak, a highest allowable overvoltage of 6,000 V peak, external creepage and clearance of at least 7 mm (clearance of at least 10 mm with the 0.4-inch lead-spacing option) and insulation at least 0.5 mm thick. The 60747-5-5 option has its own order codes with a V, for example MOC3021VM, and the V also appears in the top marking of those parts."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Order codes",
+   "sources": [
+    "o"
+   ],
+   "intro": "onsemi's order table lists the MOC3010M codes and says the same system applies to the other six parts. Here it is for the MOC3021M; replace 3021 with 3020, 3022, 3023 or 3010 to 3012 for the others.",
+   "columns": [
+    "Order code",
+    "Package",
+    "Packing"
+   ],
+   "rows": [
+    [
+     "MOC3021M",
+     "6-pin DIP",
+     "50 per tube"
+    ],
+    [
+     "MOC3021SM",
+     "6-pin surface mount (lead bend)",
+     "50 per tube"
+    ],
+    [
+     "MOC3021SR2M",
+     "6-pin surface mount (lead bend)",
+     "1,000 per tape and reel"
+    ],
+    [
+     "MOC3021VM",
+     "6-pin DIP, DIN EN/IEC 60747-5-5 option",
+     "50 per tube"
+    ],
+    [
+     "MOC3021SVM",
+     "6-pin surface mount, DIN EN/IEC 60747-5-5 option",
+     "50 per tube"
+    ],
+    [
+     "MOC3021SR2VM",
+     "6-pin surface mount, DIN EN/IEC 60747-5-5 option",
+     "1,000 per tape and reel"
+    ],
+    [
+     "MOC3021TVM",
+     "6-pin DIP, 0.4-inch lead spacing, DIN EN/IEC 60747-5-5 option",
+     "50 per tube"
+    ]
+   ],
+   "note": "MOC3021 parts from other makers, and older codes without the M, have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between the MOC3020, MOC3021, MOC3022 and MOC3023?",
+   "sources": [
+    "o"
+   ],
+   "a": "Only the LED current that is guaranteed to trigger them: 30 mA for the MOC3020M, 15 mA for the MOC3021M, 10 mA for the MOC3022M and 5 mA for the MOC3023M. All four block 400 V peak and share the same pinout, package and other ratings."
+  },
+  {
+   "q": "Is the MOC3021 a zero-cross optocoupler?",
+   "sources": [
+    "o"
+   ],
+   "a": "No. It is a random-phase driver: it fires whenever the LED current is applied, at any point of the AC cycle, which suits phase control such as lamp dimmers and motor control. onsemi's zero-crossing triac drivers are separate parts with their own datasheets."
+  },
+  {
+   "q": "Can I use the MOC3021 on 230 V mains?",
+   "sources": [
+    "o",
+    "o305"
+   ],
+   "a": "onsemi designs the MOC302xM for 115 VAC operation. A 230 V line peaks at about 325 V, inside the 400 V rating with 75 V of margin, and onsemi's noisy-environment circuit adds a varistor for transients above that rating. onsemi's 600 V MOC3051M to MOC3053M are specified for 115 VAC and 240 VAC lines."
+  },
+  {
+   "q": "What resistor should I use for the MOC3021 LED?",
+   "sources": [
+    "o",
+    "o305"
+   ],
+   "a": "Use onsemi's formula RLED = (VCC − VF − VSAT) / IF with an LED current between the 15 mA trigger current and the 60 mA maximum, plus margin for cold and LED ageing. From 5 V, a 150 Ω resistor gives about 22 mA (our arithmetic, with VF = 1.5 V and VSAT = 0.2 V)."
+  },
+  {
+   "q": "What resistor goes in series with the MOC3021 output?",
+   "sources": [
+    "o"
+   ],
+   "a": "onsemi's formula is R = VP / ITSM: the peak line voltage divided by the 1 A surge rating. That gives 325 Ω for 230 V mains (325 V peak), so 330 Ω, and 163 Ω for 115 V mains, so 180 Ω (our arithmetic)."
+  },
+  {
+   "q": "Can the MOC3021 switch a load directly?",
+   "sources": [
+    "o"
+   ],
+   "a": "It is meant to fire a power triac, and onsemi's circuits always use it that way. Its own output limits are small: 300 mW dissipation at 25 °C and a 1 A surge rating that applies only to 100 µs pulses."
+  },
+  {
+   "q": "What is the isolation voltage of the MOC3021?",
+   "sources": [
+    "o"
+   ],
+   "a": "4,170 VAC RMS for one minute under UL1577. With the DIN EN/IEC 60747-5-5 option (order codes with a V), onsemi lists 850 V peak maximum working insulation voltage and 6,000 V peak highest allowable overvoltage."
+  },
+  {
+   "q": "What are pins 3 and 5 of the MOC3021?",
+   "sources": [
+    "o"
+   ],
+   "a": "Pin 3 has no connection. Pin 5 is connected to the triac substrate, and onsemi says not to connect it."
+  },
+  {
+   "q": "Does the MOC3021 need a snubber?",
+   "sources": [
+    "o"
+   ],
+   "a": "onsemi's basic circuit has none. Its circuit for noisy environments adds an RC snubber across the power triac, typically 33 Ω and 0.01 µF, and a varistor to protect the power triac and the optocoupler from transients above VDRM."
+  }
+ ]
+}

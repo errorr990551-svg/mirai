@@ -18,7 +18,8 @@ export const icFamilies = [
   "metaDescription": "74HC595 shift register from TI, onsemi and ST compared from their datasheets: pinout, cascading, LED current limits, 3.3 V use, HC vs HCT and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(SN|SNJ|CD|MC|NLV|XNLV|SC|MM|M|TC|PT|NTE)?(54|74)HCT?595(?![0-9])",
-  "searchQuery": "74HC595"
+  "searchQuery": "74HC595",
+  "partCount": 156
  },
  {
   "id": "78xx",
@@ -38,7 +39,8 @@ export const icFamilies = [
   "metaDescription": "7805, 7809, 7812, 7815 and 7824 regulators from ST, onsemi and TI compared from their datasheets: input limits, 2% and 4% grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])",
-  "searchQuery": "7805"
+  "searchQuery": "7805",
+  "partCount": 470
  },
  {
   "id": "cd4011",
@@ -57,7 +59,8 @@ export const icFamilies = [
   "metaDescription": "CD4011 quad 2-input CMOS NAND gate from TI and onsemi datasheets: pinout, 3 V to 18 V supply, output current, B vs UB, why a 74HC00 is not a drop-in swap.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4011(?![0-9])",
-  "searchQuery": "CD4011"
+  "searchQuery": "CD4011",
+  "partCount": 78
  },
  {
   "id": "cd4017",
@@ -76,7 +79,8 @@ export const icFamilies = [
   "metaDescription": "CD4017 decade counter from TI and onsemi datasheets: pinout in count order, clock and reset timing, divide-by-N, cascading, LED drive limits, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4017(?![0-9])",
-  "searchQuery": "CD4017"
+  "searchQuery": "CD4017",
+  "partCount": 42
  },
  {
   "id": "cd4051",
@@ -95,7 +99,8 @@ export const icFamilies = [
   "metaDescription": "CD4051 8-channel analog multiplexer from TI and onsemi datasheets: pinout, truth table, ON resistance, negative signals via VEE, 3.3 V logic, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^((CD|HEF|HCF|MC1|NLV1|TC|BU|NTE)4051|(SN|SNJ|CD|MC|M|MM|TC|HD)?(54|74)HCT?4051|NLVHC4051)(?![0-9])",
-  "searchQuery": "CD4051"
+  "searchQuery": "CD4051",
+  "partCount": 242
  },
  {
   "id": "ir2110",
@@ -113,7 +118,8 @@ export const icFamilies = [
   "metaDescription": "IR2110 and IR2113 half-bridge gate driver from Infineon's datasheet: 500 V vs 600 V, pinout, bootstrap capacitor sizing, 3.3 V logic wiring, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^IR211[03](?![0-9])",
-  "searchQuery": "IR2110"
+  "searchQuery": "IR2110",
+  "partCount": 20
  },
  {
   "id": "lm1117",
@@ -133,7 +139,8 @@ export const icFamilies = [
   "metaDescription": "1117 LDO regulators from TI, onsemi and ST compared from their datasheets: 800 mA vs 1 A, dropout, pinout, capacitor ESR limits, heatsinking and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(LM1117|NCP1117|NCV1117|LD1117)(?![0-9])",
-  "searchQuery": "LM1117"
+  "searchQuery": "LM1117",
+  "partCount": 307
  },
  {
   "id": "lm2596",
@@ -152,7 +159,8 @@ export const icFamilies = [
   "metaDescription": "LM2596 3 A, 150 kHz buck regulator from TI and onsemi compared from their datasheets: versions, pinout, inductor and diode choice, resistors and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^LM2596(?![0-9]|HV)",
-  "searchQuery": "LM2596"
+  "searchQuery": "LM2596",
+  "partCount": 60
  },
  {
   "id": "lm317",
@@ -172,7 +180,8 @@ export const icFamilies = [
   "metaDescription": "LM317 from TI, onsemi and ST compared from their datasheets: 1.25 V to 37 V, 1.5 A, resistor values for common outputs, pinout, minimum load and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(LM317|LM217|NCV317)(?![0-9]|L|M|HV|A)",
-  "searchQuery": "LM317"
+  "searchQuery": "LM317",
+  "partCount": 69
  },
  {
   "id": "lm324",
@@ -192,7 +201,8 @@ export const icFamilies = [
   "metaDescription": "LM324, LM324A, LM324B and LM2902 from TI, onsemi and ST compared from their datasheets: supply, offset, ESD, temperature grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(LM[123]24|LM2902|NCV2902)(?![0-9]|LV)",
-  "searchQuery": "LM324"
+  "searchQuery": "LM324",
+  "partCount": 383
  },
  {
   "id": "lm339",
@@ -212,7 +222,8 @@ export const icFamilies = [
   "metaDescription": "LM339, LM339A, LM339B and LM2901 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302)(?![0-9]|LV)",
-  "searchQuery": "LM339"
+  "searchQuery": "LM339",
+  "partCount": 327
  },
  {
   "id": "lm358",
@@ -232,7 +243,8 @@ export const icFamilies = [
   "metaDescription": "LM358, LM358A, LM358B and LM2904 from TI, onsemi and ST compared using their datasheets: supply range, offset, temperature grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(LM[123]58|LM2904|NCV2904)(?![0-9]|LV)",
-  "searchQuery": "LM358"
+  "searchQuery": "LM358",
+  "partCount": 421
  },
  {
   "id": "lm393",
@@ -252,7 +264,8 @@ export const icFamilies = [
   "metaDescription": "LM393, LM393A, LM393B and LM2903 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)",
-  "searchQuery": "LM393"
+  "searchQuery": "LM393",
+  "partCount": 350
  },
  {
   "id": "max232",
@@ -271,7 +284,27 @@ export const icFamilies = [
   "metaDescription": "MAX232 RS-232 driver/receiver from TI and ST datasheets: pinout, 1 µF vs 0.1 µF capacitors, MAX232E and MAX202 ESD versions, ST232, UART wiring, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(MAX232|MAX202|ST232|ICL232|SP232|HIN232|ADM232)(?![0-9])",
-  "searchQuery": "MAX232"
+  "searchQuery": "MAX232",
+  "partCount": 365
+ },
+ {
+  "id": "moc302x",
+  "url": "/product/integrated-circuit/moc3021",
+  "name": "MOC3021 / MOC3022 / MOC3023 triac driver optocoupler",
+  "h1": "MOC3021, MOC3022 and MOC3023 Random-Phase Triac Driver Optocouplers: Pinout, Trigger Current, Circuits and Order Codes",
+  "summary": "The MOC3021 lets a low-voltage circuit fire a power triac on the AC mains through an optical barrier: an infrared LED switches a light-activated silicon bilateral switch that works like a small triac. The MOC3020M to MOC3023M differ only in the LED current needed to trigger them, 30 mA down to 5 mA; the MOC3010M to MOC3012M are 250 V versions. This guide covers onsemi's datasheet: pinout, trigger currents, isolation ratings, the basic and snubbed driver circuits with resistor values for 230 V mains, and order codes.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Optocoupler: random-phase triac driver output, 400 V peak (250 V for MOC301xM)",
+  "makers": [
+   "onsemi"
+  ],
+  "metaTitle": "MOC3021 vs MOC3023: Pinout, Trigger Current, Circuit | Mirai",
+  "metaDescription": "MOC3020M–MOC3023M triac driver optocouplers from onsemi's datasheet: 5–30 mA trigger current, 400 V output, pinout, resistors for 230 V mains, order codes.",
+  "lastReviewed": "2026-12-10",
+  "partRegex": "^MOC30(1[0-2]|2[0-3])(?![0-9])",
+  "searchQuery": "MOC302",
+  "partCount": 0
  },
  {
   "id": "ne555",
@@ -290,7 +323,8 @@ export const icFamilies = [
   "metaDescription": "NE555, SA555, SE555 and LM555 compared from TI and onsemi datasheets: 4.5 to 16 V supply, 200 mA output, grades, pinout, timing formulas, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(NE|SA|SE|NA|LM)555(?![0-9])",
-  "searchQuery": "NE555"
+  "searchQuery": "NE555",
+  "partCount": 82
  },
  {
   "id": "pcf8574",
@@ -308,7 +342,8 @@ export const icFamilies = [
   "metaDescription": "PCF8574 and PCF8574A I2C I/O expander from TI datasheets: 0x20–0x27 vs 0x38–0x3F addresses, pinout, quasi-bidirectional ports, INT pin, pull-ups, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^PCF8574(?![0-9])",
-  "searchQuery": "PCF8574"
+  "searchQuery": "PCF8574",
+  "partCount": 41
  },
  {
   "id": "tl431",
@@ -328,7 +363,8 @@ export const icFamilies = [
   "metaDescription": "TL431 and TL432 from TI, onsemi and ST compared using their datasheets: 0.5%, 1% and 2% grades, temperature suffixes, pinouts and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(TL43[12]|NCV431|SCV431)(?![0-9])",
-  "searchQuery": "TL431"
+  "searchQuery": "TL431",
+  "partCount": 578
  },
  {
   "id": "tl494",
@@ -347,7 +383,8 @@ export const icFamilies = [
   "metaDescription": "TL494 PWM controller from TI and onsemi datasheets: pinout, RT/CT frequency, dead time and soft start, push-pull vs single-ended, KA7500C, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])",
-  "searchQuery": "TL494"
+  "searchQuery": "TL494",
+  "partCount": 47
  },
  {
   "id": "uc384x",
@@ -367,7 +404,8 @@ export const icFamilies = [
   "metaDescription": "UC3842, UC3843, UC3844 and UC3845 from TI, onsemi and ST datasheets: UVLO and duty-cycle differences, A and B versions, pinout, RT/CT frequency, order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^UC[123]84[2-5](?![0-9])",
-  "searchQuery": "UC384"
+  "searchQuery": "UC384",
+  "partCount": 456
  },
  {
   "id": "uln2003",
@@ -386,7 +424,8 @@ export const icFamilies = [
   "metaDescription": "ULN2003A from TI and ST compared using their datasheets: seven 500 mA, 50 V Darlington outputs, input versions, temperature grades, pinout and order codes.",
   "lastReviewed": "2026-12-09",
   "partRegex": "^UL[NQ]200[1-4](?![0-9]|LV|V12)",
-  "searchQuery": "ULN2003"
+  "searchQuery": "ULN2003",
+  "partCount": 90
  }
 ];
 
@@ -399,6 +438,7 @@ export const icRedirects = {
  "/product/integrated-circuit/lm2902dt": "/product/integrated-circuit/lm324",
  "/product/integrated-circuit/lm339ld14t": "/product/integrated-circuit/lm339",
  "/product/integrated-circuit/lm358ld08t": "/product/integrated-circuit/lm358",
+ "/product/integrated-circuit/moc3023m": "/product/integrated-circuit/moc3021",
  "/product/integrated-circuit/uln2003ld16t": "/product/integrated-circuit/uln2003",
  "/product/integrated-circuit/uln2003d": "/product/integrated-circuit/uln2003"
 };
