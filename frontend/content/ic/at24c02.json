@@ -1,0 +1,771 @@
+{
+ "id": "at24c02",
+ "status": "published",
+ "url": "/product/integrated-circuit/at24c02",
+ "category": "integrated-circuit",
+ "subcategory": "Memory: I2C serial EEPROM, 1 Kbit to 16 Kbit",
+ "name": "AT24C02 / 24C02 to 24C16 I2C serial EEPROM",
+ "h1": "AT24C02, 24C04, 24C08 and 24C16 I2C EEPROMs: Address, Page Size, Pinout and Which Versions Take 5 V",
+ "metaTitle": "AT24C02 & 24C16 EEPROM: I2C Address, Page Size, 5 V | Mirai",
+ "metaDescription": "24C01–24C16 I2C EEPROMs from Microchip, ST and onsemi datasheets: I2C address bits, 8- vs 16-byte pages, 5 ms writes, which versions stop at 3.6 V.",
+ "keywords": [
+  "AT24C02",
+  "24C02",
+  "AT24C16",
+  "24C16",
+  "AT24C02 datasheet",
+  "AT24C02 pinout",
+  "24C02 I2C address",
+  "AT24C02D",
+  "AT24C02C",
+  "M24C02",
+  "CAT24C02",
+  "24C04",
+  "24C08",
+  "I2C EEPROM"
+ ],
+ "summary": "The 24C02 is a 2-Kbit EEPROM on the two-wire I2C bus: 256 bytes that keep their contents without power, written a byte or a page at a time. The same number is sold by several makers and in several letter revisions, and they are not all alike. This page compares the datasheets of Microchip's AT24C01D/AT24C02D and AT24C16D, the Atmel datasheet of the AT24C01C/AT24C02C, ST's M24C01, M24C02 and M24C16, and onsemi's CAT24C02 to CAT24C16. The differences that break designs are the supply range (the AT24C01D, AT24C02D and AT24C16D stop at 3.6 V), the page size (8 or 16 bytes) and what the chip does when a write is blocked.",
+ "published": "2026-12-10",
+ "lastReviewed": "2026-12-10",
+ "replaces": [
+  "/product/integrated-circuit/at24c16"
+ ],
+ "partRegex": "^(AT24C(01|02)[CD]|AT24C16D|M24C(01|02|16)|CAT24C(02|04|08|16))(?![0-9])",
+ "searchQuery": "24C02",
+ "related": [
+  "pcf8574",
+  "74hc595",
+  "max232",
+  "78xx"
+ ],
+ "sources": [
+  {
+   "id": "m02d",
+   "maker": "Microchip Technology",
+   "title": "AT24C01D/AT24C02D I2C-Compatible (Two-Wire) Serial EEPROM, 1-Kbit (128 x 8), 2-Kbit (256 x 8)",
+   "docNumber": "DS20006100A",
+   "revision": "Revision A, November 2018",
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/AT24C01D-AT24C02D-I2C-Compatible-Two-Wire-Serial-EEPROM-1Kbit-2Kbit-20006100A.pdf"
+  },
+  {
+   "id": "m16d",
+   "maker": "Microchip Technology",
+   "title": "AT24C16D 16-Kbit I2C Serial EEPROM, Industrial Grade",
+   "docNumber": "DS20005858D",
+   "revision": "Revision D, December 2026",
+   "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/MPD/ProductDocuments/DataSheets/AT24C16D-16-Kbit-I2C-Serial-EEPROM-Industrial-Grade-DS20005858.pdf"
+  },
+  {
+   "id": "m02c",
+   "maker": "Microchip Technology",
+   "title": "AT24C01C and AT24C02C I2C-Compatible (2-wire) Serial EEPROM (Atmel datasheet)",
+   "docNumber": "Atmel-8700H",
+   "revision": "December 2016",
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/atmel-8700-seeprom-at24c01c-02c-datasheet.pdf"
+  },
+  {
+   "id": "st02",
+   "maker": "STMicroelectronics",
+   "title": "M24C01-W, M24C02-W, M24C01-R, M24C02-R, M24C02-F: 1-Kbit and 2-Kbit serial I2C bus EEPROMs",
+   "docNumber": "DS9398",
+   "revision": "Rev 8, July 2023",
+   "url": "https://www.st.com/resource/en/datasheet/m24c02-r.pdf"
+  },
+  {
+   "id": "st16",
+   "maker": "STMicroelectronics",
+   "title": "M24C16-W, M24C16-R, M24C16-F: 16-Kbit serial I2C bus EEPROM",
+   "docNumber": "DS9194",
+   "revision": "Rev 11, October 2020",
+   "url": "https://www.st.com/resource/en/datasheet/m24c16-r.pdf"
+  },
+  {
+   "id": "cat",
+   "maker": "onsemi",
+   "title": "EEPROM Serial 2/4/8/16-Kb I2C: CAT24C02, CAT24C04, CAT24C08, CAT24C16",
+   "docNumber": "CAT24C01/D",
+   "revision": "Rev. 36, July 2022",
+   "url": "https://www.onsemi.com/pdf/datasheet/cat24c01-d.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Memory size",
+   "value": "24C01: 128 × 8; 24C02: 256 × 8; 24C04: 512 × 8; 24C08: 1,024 × 8; 24C16: 2,048 × 8 bits",
+   "sources": [
+    "m02d",
+    "m16d",
+    "st02",
+    "st16",
+    "cat"
+   ]
+  },
+  {
+   "label": "Interface",
+   "value": "I2C-compatible two-wire bus, 100 kHz and 400 kHz on every part here; 1 MHz on the AT24C01D, AT24C02D and AT24C16D at 2.5 V to 3.6 V and on the AT24C01C/AT24C02C at 2.5 V and above",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ]
+  },
+  {
+   "label": "Supply voltage",
+   "value": "AT24C01D/02D/16D: 1.7 V to 3.6 V. AT24C01C/02C: 1.7 V to 5.5 V. M24C01/02/16: 2.5 V (-W), 1.8 V (-R) or 1.7 V (-F) to 5.5 V. CAT24C02–16: 1.7 V to 5.5 V",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ]
+  },
+  {
+   "label": "Absolute maximum voltage",
+   "value": "4.1 V on VCC and on any pin for the AT24C01D/02D/16D; 6.5 V for the M24C and CAT24C parts; 7.0 V on any pin for the AT24C01C/02C",
+   "sources": [
+    "m02d",
+    "m16d",
+    "st02",
+    "st16",
+    "cat",
+    "m02c"
+   ]
+  },
+  {
+   "label": "Page write buffer",
+   "value": "8 bytes on the AT24C01C/02C and AT24C01D/02D; 16 bytes on the AT24C16D, M24C01/02/16 and CAT24C02–16",
+   "sources": [
+    "m02c",
+    "m02d",
+    "m16d",
+    "st02",
+    "st16",
+    "cat"
+   ]
+  },
+  {
+   "label": "Write cycle time",
+   "value": "5 ms maximum, byte or page, self-timed",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ]
+  },
+  {
+   "label": "Endurance and retention",
+   "value": "Microchip and onsemi: 1,000,000 write cycles, 100 years. ST: 4,000,000 cycles at 25 °C (1,200,000 at 85 °C), 200 years at 55 °C",
+   "sources": [
+    "m02d",
+    "m16d",
+    "cat",
+    "st02",
+    "st16"
+   ]
+  },
+  {
+   "label": "Devices on one bus",
+   "value": "Up to eight 24C01 or 24C02; four CAT24C04; two CAT24C08; one 24C16",
+   "sources": [
+    "m02d",
+    "st02",
+    "cat",
+    "m16d",
+    "st16"
+   ]
+  },
+  {
+   "label": "Standby current (maximum)",
+   "value": "AT24C02D 0.8 µA at 3.6 V; M24C02-W 2 µA at 2.5 V and 3 µA at 5.5 V; CAT24C02–16 1 µA up to 3.3 V and 3 µA above (−40 to 85 °C)",
+   "sources": [
+    "m02d",
+    "st02",
+    "cat"
+   ]
+  },
+  {
+   "label": "Delivered state",
+   "value": "Every byte reads FFh",
+   "sources": [
+    "m02d",
+    "st02",
+    "cat"
+   ]
+  },
+  {
+   "label": "Temperature",
+   "value": "−40 to 85 °C industrial; onsemi also lists an extended −40 to 125 °C grade",
+   "sources": [
+    "m02d",
+    "m16d",
+    "st02",
+    "cat"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "8-pin PDIP (Microchip), SOIC-8, TSSOP-8, 2 × 3 mm DFN/UDFN, 5-pin SOT-23 or DFN5, and chip-scale packages",
+   "sources": [
+    "m02d",
+    "m16d",
+    "st02",
+    "st16",
+    "cat"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "text",
+   "title": "What the 24C01 to 24C16 are",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "cat"
+   ],
+   "paragraphs": [
+    "These are small serial EEPROMs for settings, calibration constants and serial numbers. Data is clocked in on SDA and SCL like any I2C device; the chip stores it in non-volatile cells with its own self-timed write cycle, so the host only sends the bytes and waits up to 5 ms.",
+    "The number after 24C is the size in kilobits: a 24C02 holds 2,048 bits, or 256 bytes. The letter after it is the maker's revision, and the revision matters. Microchip's AT24C02C and AT24C02D share a pinout and an address scheme, but the C runs from 1.7 V to 5.5 V and the D from 1.7 V to 3.6 V.",
+    "ST's M24C01, M24C02 and M24C16 and onsemi's CAT24C02 to CAT24C16 use the same 1010 device address and the same 8-pin layout. Inside, they differ in page size, speed and write-protect behaviour, as the sections below show."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Supply, speed and page size by part",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ],
+   "intro": "From each maker's datasheet (industrial temperature grade):",
+   "columns": [
+    "Part",
+    "Supply",
+    "Absolute maximum",
+    "Fastest clock",
+    "Page",
+    "Per bus"
+   ],
+   "rows": [
+    [
+     "AT24C01D, AT24C02D",
+     "1.7–3.6 V",
+     "4.1 V",
+     "1 MHz (2.5–3.6 V)",
+     "8 bytes",
+     "8"
+    ],
+    [
+     "AT24C16D",
+     "1.7–3.6 V",
+     "4.1 V",
+     "1 MHz (2.5–3.6 V)",
+     "16 bytes",
+     "1"
+    ],
+    [
+     "AT24C01C, AT24C02C",
+     "1.7–5.5 V",
+     "7.0 V on any pin",
+     "400 kHz at 1.7 V; 1 MHz at 2.5 V and above",
+     "8 bytes",
+     "8"
+    ],
+    [
+     "M24C01, M24C02",
+     "-W 2.5–5.5 V; -R 1.8–5.5 V; -F 1.7–5.5 V",
+     "6.5 V",
+     "400 kHz",
+     "16 bytes",
+     "8 (1 in DFN5)"
+    ],
+    [
+     "M24C16",
+     "-W 2.5–5.5 V; -R 1.8–5.5 V; -F 1.7–5.5 V",
+     "6.5 V",
+     "400 kHz",
+     "16 bytes",
+     "1"
+    ],
+    [
+     "CAT24C02",
+     "1.7–5.5 V",
+     "6.5 V",
+     "400 kHz",
+     "16 bytes",
+     "8"
+    ],
+    [
+     "CAT24C04",
+     "1.7–5.5 V",
+     "6.5 V",
+     "400 kHz",
+     "16 bytes",
+     "4"
+    ],
+    [
+     "CAT24C08",
+     "1.7–5.5 V",
+     "6.5 V",
+     "400 kHz",
+     "16 bytes",
+     "2"
+    ],
+    [
+     "CAT24C16",
+     "1.7–5.5 V",
+     "6.5 V",
+     "400 kHz",
+     "16 bytes",
+     "1"
+    ]
+   ],
+   "note": "The M24C02-F and M24C16-F also work from 1.6 V or 1.65 V, but ST then limits writes to 0 °C or −20 °C and above. onsemi rates the CAT24C parts from 1.8 V when they run from −40 to 125 °C."
+  },
+  {
+   "type": "text",
+   "title": "The 3.6 V limit on the AT24C01D, AT24C02D and AT24C16D",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ],
+   "paragraphs": [
+    "Microchip specifies the D-revision parts from 1.7 V to 3.6 V and gives 4.1 V as the absolute maximum on VCC and on every pin. On a 5 V board with SDA and SCL pulled up to 5 V, a D part is outside that rating, so it needs a 3.3 V supply and a 3.3 V bus, or a level shifter.",
+    "The older AT24C01C/AT24C02C datasheet specifies 1.7 V to 5.5 V and allows −1.0 V to +7.0 V on any pin. The two order codes differ in a single letter. The M in AT24C02C-SSHM-T means 1.7 V to 5.5 V in the C ordering scheme, but the M in AT24C02D-SSHM-T means 1.7 V to 3.6 V. Check the revision letter in the order code before fitting a part to a 5 V design.",
+    "For a 5 V design, the parts here that run from a 5 V supply are the AT24C01C/AT24C02C, ST's M24C01, M24C02 and M24C16 in any voltage grade, and onsemi's CAT24C02 to CAT24C16."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Device address byte",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ],
+   "intro": "The first byte after a Start condition. Bits 7 to 4 are always 1010; bit 0 is 1 for a read and 0 for a write.",
+   "columns": [
+    "Device",
+    "Bit 3",
+    "Bit 2",
+    "Bit 1",
+    "Devices per bus"
+   ],
+   "rows": [
+    [
+     "24C01, 24C02 (AT24C01D/02D, AT24C02C, M24C01/02, CAT24C02)",
+     "A2 pin",
+     "A1 pin",
+     "A0 pin",
+     "8"
+    ],
+    [
+     "CAT24C04",
+     "A2 pin",
+     "A1 pin",
+     "Memory address bit a8",
+     "4"
+    ],
+    [
+     "CAT24C08",
+     "A2 pin",
+     "Memory address bit a9",
+     "Memory address bit a8",
+     "2"
+    ],
+    [
+     "24C16 (AT24C16D, M24C16, CAT24C16)",
+     "Memory address bit A10",
+     "Memory address bit A9",
+     "Memory address bit A8",
+     "1"
+    ],
+    [
+     "AT24C01D/02D in 5-pin SOT23",
+     "0",
+     "0",
+     "0",
+     "Fixed address 1010 000"
+    ],
+    [
+     "M24C01/02 in 5-pin DFN5",
+     "0",
+     "0",
+     "0",
+     "1, and no other 1010 device"
+    ]
+   ],
+   "note": "Most I2C libraries take the 7-bit address, without the R/W bit. 1010 000 is 0x50, so a 24C02 with A2, A1 and A0 tied to ground answers at 0x50, and the eight pin settings give 0x50 to 0x57. A 24C16 uses all eight of those addresses for its upper memory-address bits, so one 24C16 fills the range and nothing else with a 1010 address can share the bus (our arithmetic from the address tables). ST says the same for its DFN5 parts."
+  },
+  {
+   "type": "text",
+   "title": "Page writes: 8 or 16 bytes, and the roll-over",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "cat"
+   ],
+   "paragraphs": [
+    "A page write sends one start address and then several data bytes, all programmed in one 5 ms cycle. The bytes must stay inside one page. The chip increments only the low address bits (three bits for an 8-byte page, four for a 16-byte page), so a write that runs past the end of the page wraps to the start of the same page. ST describes the extra bytes being written from location 0 of that page. Microchip warns that the roll-over can alter data already loaded in the page, and onsemi says earlier bytes are overwritten.",
+    "For example, an AT24C02D page starting at address 08h covers 08h to 0Fh. Sixteen bytes sent from 08h would put bytes 9 to 16 back on 08h to 0Fh, over the first eight (our arithmetic from the 8-byte page rule). Firmware written for a 16-byte page therefore corrupts data on an AT24C02C or AT24C02D. Firmware that writes 8-byte pages, aligned to multiples of 8, works on all the parts here.",
+    "Reads have no page limit. A sequential read keeps clocking out bytes and wraps only at the end of the whole memory, so a host can read any length after setting the start address once."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Write cycle and acknowledge polling",
+   "sources": [
+    "m02d",
+    "st02",
+    "cat"
+   ],
+   "paragraphs": [
+    "The internal write starts at the Stop condition that ends a byte or page write and lasts up to 5 ms. During it the chip ignores the bus: it does not acknowledge its own address. A host can wait the full 5 ms, or poll: send a Start and the device address with R/W = 0, repeat while the chip answers with no acknowledge, and continue as soon as it acknowledges. ST notes that the typical write time is shorter than the maximum, which is what polling gains.",
+    "ST also asks for VCC to stay valid until the internal write cycle ends, so the supply has to stay up for those 5 ms after a write."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Write protect: same pin, different acknowledge",
+   "sources": [
+    "m02d",
+    "m16d",
+    "st02",
+    "st16",
+    "cat"
+   ],
+   "intro": "WP (WC on ST parts) protects the whole array when it is high on all of these parts. What the bus shows during a blocked write differs:",
+   "columns": [
+    "Part",
+    "Pin name",
+    "Left open",
+    "Write attempted while protected"
+   ],
+   "rows": [
+    [
+     "AT24C01D/02D, AT24C16D",
+     "WP",
+     "Pulled low internally: writes allowed",
+     "Device address, word address and data bytes are all acknowledged; no write cycle starts at the Stop"
+    ],
+    [
+     "M24C01/02, M24C16",
+     "WC",
+     "Writes allowed",
+     "Device select and address bytes are acknowledged; data bytes are not"
+    ],
+    [
+     "CAT24C02–16",
+     "WP",
+     "Pulled low internally: writes allowed",
+     "WP is sampled just before the first data byte; if it is high, the data byte is not acknowledged and the write is rejected"
+    ]
+   ],
+   "note": "Driver code that checks the acknowledge after each data byte sees a blocked write fail on the ST and onsemi parts, but sees it succeed on the Microchip parts. Read the data back if a write must be confirmed."
+  },
+  {
+   "type": "text",
+   "title": "Pull-up resistors and unused pins",
+   "sources": [
+    "m16d",
+    "m02d",
+    "st02",
+    "cat"
+   ],
+   "paragraphs": [
+    "SDA is open-drain on every part here and needs a pull-up resistor; SCL needs one too unless the host drives it high. Microchip gives the limits as RPUP(max) = tR(max) / (0.8473 × CL) and RPUP(min) = (VCC − VOL(max)) / IOL, and caps the SDA pull-up at 10 kΩ. At 400 kHz, with a 300 ns maximum rise time and 100 pF of bus capacitance, the maximum is about 3.5 kΩ. On a 3.3 V bus, using the 0.4 V at 2.1 mA output-low rating (specified at VCC = 3.0 V), the minimum is about 1.4 kΩ (our arithmetic). Microchip's own timing tests use 1.3 kΩ at 1 MHz, 4 kΩ at 400 kHz and 10 kΩ at 100 kHz, with 100 pF.",
+    "The address pins and WP are pulled toward ground inside the Microchip and onsemi parts. The pull-down is deliberately strong until the pin rises above about half of VCC, so a pull-up driving the pin high must supply that current; Microchip recommends 10 kΩ or less. ST's E pins read as 0 when left open, and its WC pin allows writes when open. Microchip still recommends tying these pins to a known level, because capacitive coupling can disturb a floating pin, and ST says its E pins must be tied to VCC or VSS. ST also recommends a 10 nF to 100 nF decoupling capacitor close to the VCC and VSS pins."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Power-up and a stuck bus",
+   "sources": [
+    "m02d",
+    "m16d",
+    "cat",
+    "st02"
+   ],
+   "paragraphs": [
+    "Each part holds itself in reset until VCC passes an internal power-on threshold. Microchip asks for VCC to rise steadily, no faster than 0.1 V/µs, and for the host to wait at least 100 µs after VCC is stable before the first command. If VCC dips below the 1.5 V maximum power-on threshold, Microchip recommends a full power cycle with VCC held at 0 V for at least 1 ms. onsemi gives 1 ms from stable VCC to ready. ST says not to access the device while VCC is below its minimum operating voltage.",
+    "If the host resets in the middle of a transfer, the EEPROM can be left holding SDA low. Microchip's recovery is to clock SCL until the EEPROM releases SDA, which takes no more than nine clocks, then send a Start condition. If the bus is still held, only a power cycle resets the chip."
+   ]
+  },
+  {
+   "type": "table",
+   "title": "8-pin pinout (PDIP, SOIC, TSSOP, DFN/UDFN)",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ],
+   "intro": "Pins 4 to 8 are the same on every part here; pins 1 to 3 depend on the size:",
+   "columns": [
+    "Pin",
+    "24C01/24C02",
+    "CAT24C04",
+    "CAT24C08",
+    "24C16"
+   ],
+   "rows": [
+    [
+     "1",
+     "A0 (E0 on ST)",
+     "NC",
+     "NC",
+     "NC"
+    ],
+    [
+     "2",
+     "A1 (E1 on ST)",
+     "A1",
+     "NC",
+     "NC"
+    ],
+    [
+     "3",
+     "A2 (E2 on ST)",
+     "A2",
+     "A2",
+     "NC"
+    ],
+    [
+     "4",
+     "GND (VSS)",
+     "GND (VSS)",
+     "GND (VSS)",
+     "GND (VSS)"
+    ],
+    [
+     "5",
+     "SDA",
+     "SDA",
+     "SDA",
+     "SDA"
+    ],
+    [
+     "6",
+     "SCL",
+     "SCL",
+     "SCL",
+     "SCL"
+    ],
+    [
+     "7",
+     "WP (WC on ST)",
+     "WP",
+     "WP",
+     "WP (WC on ST)"
+    ],
+    [
+     "8",
+     "VCC",
+     "VCC",
+     "VCC",
+     "VCC"
+    ]
+   ],
+   "note": "The 24C01/24C02 column covers the AT24C01D/02D, AT24C01C/02C, M24C01/02 and CAT24C02; the 24C16 column covers the AT24C16D, M24C16 and CAT24C16. Microchip and onsemi say the exposed pad of their UDFN versions may be left floating or connected to ground."
+  },
+  {
+   "type": "table",
+   "title": "5-pin packages are not all wired alike",
+   "sources": [
+    "m02d",
+    "m16d",
+    "cat",
+    "st02",
+    "st16"
+   ],
+   "columns": [
+    "Pin",
+    "AT24C01D/02D and AT24C16D (SOT23)",
+    "CAT24C02–16 (TSOT-23)",
+    "M24C01/02 and M24C16 (DFN5)"
+   ],
+   "rows": [
+    [
+     "1",
+     "SCL",
+     "SCL",
+     "VCC"
+    ],
+    [
+     "2",
+     "GND",
+     "VSS",
+     "VSS"
+    ],
+    [
+     "3",
+     "SDA",
+     "SDA",
+     "SDA"
+    ],
+    [
+     "4",
+     "VCC",
+     "VCC",
+     "SCL"
+    ],
+    [
+     "5",
+     "WP",
+     "WP",
+     "WC"
+    ]
+   ],
+   "note": "None of the 5-pin versions has address pins. Microchip says to send A2, A1 and A0 as 0 to its SOT23 AT24C01D/02D; ST says the same for its DFN5 M24C01/02 and adds that no other device with a 1010 address may share the bus. On the 24C16 the three bits stay memory-address bits."
+  },
+  {
+   "type": "table",
+   "title": "Order codes in these datasheets",
+   "sources": [
+    "m02d",
+    "m16d",
+    "m02c",
+    "st02",
+    "st16",
+    "cat"
+   ],
+   "columns": [
+    "Maker",
+    "Examples",
+    "How to read them"
+   ],
+   "rows": [
+    [
+     "Microchip (D revision)",
+     "AT24C02D-SSHM-T, AT24C02D-XHM-T, AT24C02D-STUM-T, AT24C01D-PUM, AT24C16D-SSHM-T, AT24C16D-MAHM-T",
+     "SS = SOIC, X = TSSOP, ST = SOT23, P = PDIP, MA = 2 × 3 mm UDFN; H or U = −40 to 85 °C; M = 1.7–3.6 V; T = tape and reel, B = tubes, E = extended-quantity reel"
+    ],
+    [
+     "Microchip (C revision)",
+     "AT24C02C-SSHM-T, AT24C02C-XHM-B, AT24C02C-PUM, AT24C02C-STUM-T, AT24C02C-MAHM-T",
+     "Same package and shipping letters; here M = 1.7–5.5 V"
+    ],
+    [
+     "ST",
+     "M24C02-WMC6TP and M24C16-WMC6TP/12 (ST's worked examples)",
+     "-W, -R or -F voltage grade; MN = SO8, DW = TSSOP8, MC = DFN8, MH = DFN5; 6 = −40 to 85 °C (M24C16 also 5 = −20 to 85 °C); T = tape and reel, blank = tube; P or G = ECOPACK2; /12 = 12 mm tape (M24C16)"
+    ],
+    [
+     "onsemi",
+     "CAT24C02TDI-GT3A, CAT24C04WI-GT3, CAT24C08YI-GT3, CAT24C16HU4I-GT3, CAT24C16C4ATR",
+     "W = SOIC-8, Y = TSSOP-8, TD = TSOT-23-5, HU4 = UDFN8, C4A/C5A/C4U = WLCSP; I = −40 to 85 °C, E = −40 to 125 °C"
+    ]
+   ],
+   "note": "onsemi's Rev. 36 table lists a single CAT24C02 order code, the TSOT-23-5 version. Codes that are not in these tables, such as automotive grades, older letter revisions or other makers' 24C parts, have their own datasheets, which are not covered here."
+  }
+ ],
+ "faqs": [
+  {
+   "q": "Can the AT24C02 run at 5 V?",
+   "sources": [
+    "m02d",
+    "m02c",
+    "st02",
+    "cat"
+   ],
+   "a": "It depends on the revision letter. The AT24C02D is specified from 1.7 V to 3.6 V, with a 4.1 V absolute maximum, so it cannot run at 5 V. The older AT24C02C is specified from 1.7 V to 5.5 V. ST's M24C02 and onsemi's CAT24C02 also run up to 5.5 V."
+  },
+  {
+   "q": "What is the I2C address of a 24C02?",
+   "sources": [
+    "m02d",
+    "st02",
+    "cat"
+   ],
+   "a": "The address is 1010 followed by the levels on A2, A1 and A0. With all three tied to ground, the 7-bit address is 0x50; the eight pin settings give 0x50 to 0x57 (our conversion from the datasheets' address byte)."
+  },
+  {
+   "q": "Why does my 24C16 answer at eight addresses?",
+   "sources": [
+    "m16d",
+    "st16",
+    "cat"
+   ],
+   "a": "The 24C16 has no address pins. It uses the three address bits for the top three bits of its 11-bit memory address, so it answers at all eight addresses, 0x50 to 0x57 in 7-bit form, and only one 24C16 can be on a bus."
+  },
+  {
+   "q": "What is the page size of the AT24C02?",
+   "sources": [
+    "m02d",
+    "m02c",
+    "st02",
+    "cat"
+   ],
+   "a": "Eight bytes on Microchip's AT24C02C and AT24C02D. ST's M24C02 and onsemi's CAT24C02 have 16-byte pages. Writing 8-byte pages, aligned to multiples of 8, works on both."
+  },
+  {
+   "q": "How long does a write take?",
+   "sources": [
+    "m02d",
+    "m16d",
+    "st02",
+    "cat"
+   ],
+   "a": "Up to 5 ms for a byte or a full page on all of these parts. Instead of waiting, the host can poll: the chip does not acknowledge its address until the internal write has finished."
+  },
+  {
+   "q": "Do I have to connect A0, A1, A2 and WP?",
+   "sources": [
+    "m02d",
+    "st02",
+    "cat"
+   ],
+   "a": "If they are left open, Microchip and onsemi pull them low internally and ST reads them as 0, so writes are allowed and the address bits are 0. Microchip still recommends tying them to a known level, because capacitive coupling can disturb a floating pin, and ST says its address pins must be tied to VCC or VSS."
+  },
+  {
+   "q": "What pull-up resistor value should I use?",
+   "sources": [
+    "m16d"
+   ],
+   "a": "Microchip gives RPUP(max) = tR(max) / (0.8473 × CL) and RPUP(min) = (VCC − VOL) / IOL, with SDA's pull-up no larger than 10 kΩ. For 400 kHz with 100 pF, that is about 1.4 kΩ to 3.5 kΩ at 3.3 V (our arithmetic). Microchip's own tests use 4 kΩ at 400 kHz."
+  },
+  {
+   "q": "Is the CAT24C02 or M24C02 a replacement for the AT24C02?",
+   "sources": [
+    "m02d",
+    "m02c",
+    "st02",
+    "cat"
+   ],
+   "a": "The 8-pin pinout and the address scheme are the same. The differences are the page size (16 bytes on the CAT24C02 and M24C02, 8 on the AT24C02C/D), the top clock speed (400 kHz against 1 MHz) and the acknowledge behaviour when WP blocks a write. Firmware that writes 8-byte pages and runs at 400 kHz or less works on all of them."
+  },
+  {
+   "q": "What does a new 24C02 contain?",
+   "sources": [
+    "m02d",
+    "st02",
+    "cat"
+   ],
+   "a": "All three makers ship the memory erased: every byte reads FFh."
+  }
+ ]
+}

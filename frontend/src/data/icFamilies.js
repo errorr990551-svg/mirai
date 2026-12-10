@@ -43,6 +43,27 @@ export const icFamilies = [
   "partCount": 470
  },
  {
+  "id": "at24c02",
+  "url": "/product/integrated-circuit/at24c02",
+  "name": "AT24C02 / 24C02 to 24C16 I2C serial EEPROM",
+  "h1": "AT24C02, 24C04, 24C08 and 24C16 I2C EEPROMs: Address, Page Size, Pinout and Which Versions Take 5 V",
+  "summary": "The 24C02 is a 2-Kbit EEPROM on the two-wire I2C bus: 256 bytes that keep their contents without power, written a byte or a page at a time. The same number is sold by several makers and in several letter revisions, and they are not all alike. This page compares the datasheets of Microchip's AT24C01D/AT24C02D and AT24C16D, the Atmel datasheet of the AT24C01C/AT24C02C, ST's M24C01, M24C02 and M24C16, and onsemi's CAT24C02 to CAT24C16. The differences that break designs are the supply range (the AT24C01D, AT24C02D and AT24C16D stop at 3.6 V), the page size (8 or 16 bytes) and what the chip does when a write is blocked.",
+  "category": "integrated-circuit",
+  "categoryLabel": "Integrated Circuits",
+  "subcategory": "Memory: I2C serial EEPROM, 1 Kbit to 16 Kbit",
+  "makers": [
+   "Microchip Technology",
+   "STMicroelectronics",
+   "onsemi"
+  ],
+  "metaTitle": "AT24C02 & 24C16 EEPROM: I2C Address, Page Size, 5 V | Mirai",
+  "metaDescription": "24C01–24C16 I2C EEPROMs from Microchip, ST and onsemi datasheets: I2C address bits, 8- vs 16-byte pages, 5 ms writes, which versions stop at 3.6 V.",
+  "lastReviewed": "2026-12-10",
+  "partRegex": "^(AT24C(01|02)[CD]|AT24C16D|M24C(01|02|16)|CAT24C(02|04|08|16))(?![0-9])",
+  "searchQuery": "24C02",
+  "partCount": 269
+ },
+ {
   "id": "cd4011",
   "url": "/product/integrated-circuit/cd4011b",
   "name": "CD4011B / CD4011UB / MC14011B quad 2-input NAND gate",
@@ -431,6 +452,7 @@ export const icFamilies = [
 
 export const icRedirects = {
  "/product/mosfet-transistor/l7824cv": "/product/voltage-regulator/78xx",
+ "/product/integrated-circuit/at24c16": "/product/integrated-circuit/at24c02",
  "/product/integrated-circuit/cd4011be": "/product/integrated-circuit/cd4011b",
  "/product/mosfet-transistor/cd4051be": "/product/integrated-circuit/cd4051b",
  "/product/transistor/lm2596r5": "/product/voltage-regulator/lm2596",

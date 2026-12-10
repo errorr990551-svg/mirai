@@ -591,11 +591,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/integrated-circuit/at24c16</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/atmega16apu</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -20059,6 +20054,12 @@
   <url>
     <loc>https://miraitechnologies.net/product/voltage-regulator/78xx</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/at24c02</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

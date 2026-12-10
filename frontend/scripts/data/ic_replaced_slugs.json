@@ -1,5 +1,7 @@
 [
  "integrated-circuit/74hc595",
+ "integrated-circuit/at24c02",
+ "integrated-circuit/at24c16",
  "integrated-circuit/cd4011b",
  "integrated-circuit/cd4011be",
  "integrated-circuit/cd4017b",
