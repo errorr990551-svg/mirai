@@ -119,9 +119,11 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
   74HC595, CD4011B, CD4017B, CD4051B, TL494, UC3842-5, MAX232/MAX202/ST232, PCF8574/PCF8574A,
   IR2110/IR2113, MOC3020M-MOC3023M, 24C01-24C16 EEPROMs (AT24C/M24C/CAT24C) and
   AT89S51/AT89S52. 23 family pages in all; 13 old product URLs folded into them with single-hop
-  301s (LM2596R-5 ×2, CD4011BE, CD4051BE, MOC3023M, AT24C16, AT89S52-24PU, and the pilot ones).
-  Families from makers not on the authorized list say so; other makers' parts "have their own
-  datasheets, which are not covered here". Own calculations are labelled "(our arithmetic)".
+  301s (L7824CV, LM358LD08T, ULN2003LD16T, ULN2003D, LM2902DT, LM339LD14T, LM2596R-5 ×2,
+  CD4011BE, CD4051BE, MOC3023M, AT24C16, AT89S52-24PU). "Authorized" appears only next to the
+  four authorized makers (the IR2110 page, Infineon only, makes no such claim); other makers'
+  parts "have their own datasheets, which are not covered here". Own calculations are labelled
+  "(our arithmetic)".
 - 2026-12-10: part finder: each family has an optional search term; the part count comes from
   the ZS-IC list, and the search link is hidden when no part matches (MOC302x: optocouplers are
   not in the IC list).
