@@ -5490,7 +5490,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "CD4047B Types: CMOS Low-Power Monostable/Astable Multivibrator",
+          "docNumber": "SCHS044C",
+          "revision": "revised September 2003",
+          "url": "https://www.ti.com/lit/ds/symlink/cd4047b.pdf"
+        }
+      ]
+    },
     "altMatches": []
   },
   {

@@ -152,7 +152,7 @@
  },
  "CD4047BE": {
   "checked": "2026-12-10",
-  "verified": false,
+  "verified": true,
   "source": {
    "maker": "Texas Instruments",
    "title": "CD4047B Types: CMOS Low-Power Monostable/Astable Multivibrator",
