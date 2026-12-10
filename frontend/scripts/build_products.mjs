@@ -136,6 +136,27 @@ if (fs.existsSync(jsonPath)) {
   masterData = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
 }
 
+// Corrections to the brief's rows, checked against the makers' datasheets (content/product-fixes.json).
+// "set" holds the corrected value of each brief field that changed.
+const fixesPath = path.join(ROOT, 'content', 'product-fixes.json');
+if (fs.existsSync(fixesPath)) {
+  const fixes = JSON.parse(fs.readFileSync(fixesPath, 'utf8'));
+  let applied = 0;
+  for (const raw of masterData) {
+    const fx = fixes[raw['Part#']];
+    if (!fx || typeof fx !== 'object') continue;
+    for (const [field, value] of Object.entries(fx.set || {})) {
+      if (!(field in raw)) throw new Error(`product-fixes: ${raw['Part#']} has no field "${field}"`);
+      raw[field] = value;
+    }
+    raw.__fix = fx;
+    applied++;
+  }
+  const missing = Object.keys(fixes).filter(k => !k.startsWith('_') && !masterData.some(r => r['Part#'] === k));
+  if (missing.length) throw new Error(`product-fixes: no brief row for ${missing.join(', ')}`);
+  console.log(`    Product corrections from datasheets: ${applied} rows (${Object.values(fixes).filter(f => f && f.verified).length} fully checked)`);
+}
+
 const excelPath = path.join(ROOT, 'Mirai_Technologies_SEO_Brief_v3_COMPLETE.xlsx');
 let priceMap = {};
 let keywordMap = {};
@@ -266,7 +287,7 @@ const masterProducts = masterData.map(raw => {
     currentOutput:  raw['Current/Output'] || '',
     applications:   raw['Applications'] || '',
     alternatives:   raw['Alternatives'] || '',
-    datasheetUrl:   raw['Datasheet URL'] || '',
+    datasheetUrl:   raw.__fix?.source?.url || raw['Datasheet URL'] || '',
     priority:       raw['Priority'] || 'Medium',
     shortDescription: raw['Short Description (50-80 words)'] || '',
     longDescription: raw['Long Description (SEO/GEO)'] || raw['Short Description (50-80 words)'] || '',
@@ -308,6 +329,9 @@ const masterProducts = masterData.map(raw => {
     alternativesLinks,
     relatedLinks,
     fbtLinks,
+    specCheck: raw.__fix?.verified && raw.__fix.source ? { ...raw.__fix.source, checked: raw.__fix.checked } : null,
+    titleSet: Boolean(raw.__fix?.set?.['Meta Title (≤60 chars)']),
+    descSet: Boolean(raw.__fix?.set?.['Meta Description (≤160 chars)']),
   };
 });
 
@@ -755,10 +779,11 @@ if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts
     const authorized = isAuthorizedBrand(p.brand);
     let d = String(p.metaDescription || '');
     if (!authorized && /authori[sz]ed distributor/i.test(d)) { d = d.replace(/\s*Authori[sz]ed distributor\.?/gi, ''); auth++; }
-    const trimmed = trimCutSpec(d, p);
+    const trimmed = p.descSet ? d : trimCutSpec(d, p);
     if (trimmed !== d) { d = trimmed; cut++; }
-    const t = fixCutTitle(p.metaTitle, d, p);
+    const t = p.titleSet ? p.metaTitle : fixCutTitle(p.metaTitle, d, p);
     if (t !== p.metaTitle) { p.metaTitle = t; titles++; }
+    delete p.titleSet; delete p.descSet;
     // "₹—/pc." is the brief's placeholder for a part without a price: it is dropped.
     d = d.replace(/\s*₹\s*[—–-]+\s*\/\s*pc\.?/g, '');
     d = d.replace(/(Fast pan-India delivery\.)\s*Pan-India delivery\./i, '$1').replace(/\s+/g, ' ').trim();

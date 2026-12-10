@@ -551,6 +551,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -630,6 +631,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "STM8S003K3T6",
@@ -655,12 +657,12 @@ export const products = [
     "alternatives": "DS3231, PCF8563, MCP7940N, IN1307DT",
     "datasheetUrl": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS1307.pdf",
     "priority": "High",
-    "shortDescription": "DS1307 is India's most popular RTC IC. I2C interface, battery backup, BCD clock/calendar tracking seconds to year. 56-byte NV SRAM. Works with Arduino, Raspberry Pi, ESP32.",
-    "longDescription": "DS1307 is India's most popular RTC IC. I2C interface, battery backup, BCD clock/calendar tracking seconds to year. 56-byte NV SRAM. Works with Arduino, Raspberry Pi, ESP32.",
-    "keySpecsRaw": "• Package: DIP-8\n• Interface: I2C up to 400kHz\n• Supply: 4.5V–5.5V\n• Battery: 2V–3.5V VBat\n• SRAM: 56 bytes NV\n• Leap year: Auto to 2100\n• Temp: 0°C to +70°C",
+    "shortDescription": "DS1307 is a real-time clock IC with an I2C interface, battery backup, BCD clock/calendar tracking seconds to year. 56-byte NV SRAM. Works with Arduino, Raspberry Pi, ESP32.",
+    "longDescription": "DS1307 is a real-time clock IC with an I2C interface, battery backup, BCD clock/calendar tracking seconds to year. 56-byte NV SRAM. Works with Arduino, Raspberry Pi, ESP32.",
+    "keySpecsRaw": "• Package: DIP-8\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: 2V–3.5V VBat\n• SRAM: 56 bytes NV\n• Leap year: Auto to 2100\n• Temp: 0°C to +70°C",
     "specs": {
       "Package": "DIP-8",
-      "Interface": "I2C up to 400kHz",
+      "Interface": "I2C",
       "Supply": "4.5V–5.5V",
       "Battery": "2V–3.5V VBat",
       "SRAM": "56 bytes NV",
@@ -712,6 +714,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "IN1307DT",
@@ -794,6 +797,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -808,7 +812,7 @@ export const products = [
     "brand": "Texas Instruments",
     "package": "DIP-14",
     "pins": "14",
-    "supplyVoltage": "4.75V–5.25V",
+    "supplyVoltage": "4.5V–5.5V",
     "currentOutput": "30V/40mA open-collector",
     "applications": "LED drivers, relay drivers, 5V-to-12V level shift, bus drivers, lamp drivers",
     "alternatives": "SN74LS07N, SN7406, SN74HCT06",
@@ -816,13 +820,13 @@ export const products = [
     "priority": "Medium",
     "shortDescription": "SN74LS06N provides 6 inverting buffer channels with 30V/40mA open-collector outputs in DIP-14. Drives 12V/24V relays, LEDs, and lamps directly from 5V TTL logic.",
     "longDescription": "SN74LS06N provides 6 inverting buffer channels with 30V/40mA open-collector outputs in DIP-14. Drives 12V/24V relays, LEDs, and lamps directly from 5V TTL logic.",
-    "keySpecsRaw": "• Package: DIP-14\n• Channels: 6 inverting\n• Output: Open-collector 30V/40mA\n• Supply: 4.75V–5.25V TTL\n• Delay: 15ns\n• Temp: 0°C to +70°C",
+    "keySpecsRaw": "• Package: DIP-14\n• Channels: 6 inverting\n• Output: Open-collector 30V/40mA\n• Supply: 4.5V–5.5V\n• Delay: 15ns max low-to-high, 20ns max high-to-low\n• Temp: 0°C to +70°C",
     "specs": {
       "Package": "DIP-14",
       "Channels": "6 inverting",
       "Output": "Open-collector 30V/40mA",
-      "Supply": "4.75V–5.25V TTL",
-      "Delay": "15ns",
+      "Supply": "4.5V–5.5V",
+      "Delay": "15ns max low-to-high, 20ns max high-to-low",
       "Temp": "0°C to +70°C"
     },
     "metaTitle": "SN74LS06N – Hex inverter, open-collector 30V/40mA | Buy India",
@@ -845,7 +849,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of SN74LS06N?",
-        "a": "The SN74LS06N has 4.75V–5.25V supply voltage. See the official SN74LS06N datasheet for complete electrical specifications."
+        "a": "The SN74LS06N has 4.5V–5.5V supply voltage. See the official SN74LS06N datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy SN74LS06N in bulk from Mirai Technologies?",
@@ -870,6 +874,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "SNx4LS06 Hex Inverter Buffers and Drivers With Open-Collector High-Voltage Outputs",
+      "docNumber": "SDLS020F",
+      "revision": "revised July 2016",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74ls06.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -946,6 +958,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "DS1307",
@@ -969,23 +982,23 @@ export const products = [
     "currentOutput": "—",
     "applications": "Thermocouple amps, strain gauges, precision instrumentation, data acquisition, bridge amps",
     "alternatives": "LT1007, OP27, AD8221, INA128",
-    "datasheetUrl": "https://www.analog.com/media/en/technical-documentation/data-sheets/op07.pdf",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/op07.pdf",
     "priority": "Medium",
-    "shortDescription": "OP07CP has ±75µV max offset (±10µV typ) and 1.3µV/°C drift in DIP-8. 600kHz GBW. For thermocouple amplifiers, strain gauge bridges, and precision instrumentation requiring minimal offset and drift.",
-    "longDescription": "OP07CP has ±75µV max offset (±10µV typ) and 1.3µV/°C drift in DIP-8. 600kHz GBW. For thermocouple amplifiers, strain gauge bridges, and precision instrumentation requiring minimal offset and drift.",
-    "keySpecsRaw": "• Package: DIP-8\n• Offset: ±75µV max / ±10µV typ\n• Drift: 1.3µV/°C\n• GBW: 600kHz\n• Slew: 0.17V/µs\n• Bias: ±4nA max\n• Supply: ±3V–±18V\n• Noise: 0.35µV p-p",
+    "shortDescription": "OP07CP has ±60µV typical offset and ±0.5µV/°C typical drift in DIP-8. 600kHz GBW. For thermocouple amplifiers, strain gauge bridges, and precision instrumentation requiring minimal offset and drift.",
+    "longDescription": "OP07CP has ±60µV typical offset and ±0.5µV/°C typical drift in DIP-8. 600kHz GBW. For thermocouple amplifiers, strain gauge bridges, and precision instrumentation requiring minimal offset and drift.",
+    "keySpecsRaw": "• Package: DIP-8\n• Offset: ±60µV typ\n• Drift: ±0.5µV/°C typ\n• GBW: 600kHz\n• Slew: 0.3V/µs\n• Bias: ±1.8nA typ\n• Supply: ±3V–±18V\n• Noise: 0.38µV p-p (0.1Hz–10Hz)",
     "specs": {
       "Package": "DIP-8",
-      "Offset": "±75µV max / ±10µV typ",
-      "Drift": "1.3µV/°C",
+      "Offset": "±60µV typ",
+      "Drift": "±0.5µV/°C typ",
       "GBW": "600kHz",
-      "Slew": "0.17V/µs",
-      "Bias": "±4nA max",
+      "Slew": "0.3V/µs",
+      "Bias": "±1.8nA typ",
       "Supply": "±3V–±18V",
-      "Noise": "0.35µV p-p"
+      "Noise": "0.38µV p-p (0.1Hz–10Hz)"
     },
-    "metaTitle": "OP07CP – Precision op-amp, ±75µV offset | Buy India",
-    "metaDescription": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±75µV offset. ₹24/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "OP07CP – Precision op-amp, ±60µV typical offset | Buy India",
+    "metaDescription": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±60µV typical offset, 0.6MHz GBW. ₹24/pc. Fast pan-India delivery.",
     "primaryKeyword": "OP07CP buy India",
     "lsiKeywords": "OP07CP price India, OP07CP datasheet, OP07CP distributor Mumbai, buy op07cp online",
     "h2Tags": "OP07CP Specifications & Datasheet, OP07CP Applications, Buy OP07CP in India, Alternatives to OP07CP, Why Mirai Technologies",
@@ -1029,6 +1042,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "OP07x Precision Operational Amplifiers",
+      "docNumber": "SLOS099H",
+      "revision": "revised March 2023",
+      "url": "https://www.ti.com/lit/ds/symlink/op07.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -1043,26 +1064,25 @@ export const products = [
     "brand": "Texas Instruments",
     "package": "DIP-8",
     "pins": "8",
-    "supplyVoltage": "±5V–±18V",
+    "supplyVoltage": "±5V to ±15V",
     "currentOutput": "—",
     "applications": "Audio amplifiers, comparators, integrators, differentiators, summing amps, educational circuits",
     "alternatives": "LM741, LM358, TL071, NE5534",
     "datasheetUrl": "https://www.ti.com/lit/ds/symlink/ua741.pdf",
     "priority": "Medium",
-    "shortDescription": "UA741CP is the classic 741 op-amp in DIP-8. 1MHz GBW, 0.5V/µs slew rate, ±15V operation with internal frequency compensation. The standard op-amp for electronics education across India.",
-    "longDescription": "UA741CP is the classic 741 op-amp in DIP-8. 1MHz GBW, 0.5V/µs slew rate, ±15V operation with internal frequency compensation. The standard op-amp for electronics education across India.",
-    "keySpecsRaw": "• Package: DIP-8\n• Supply: ±5V–±18V\n• GBW: 1MHz\n• Slew: 0.5V/µs\n• Offset: ±5mV max\n• Bias: 500nA\n• Temp: 0°C to +70°C",
+    "shortDescription": "UA741CP is TI's µA741 general-purpose op-amp in an 8-pin PDIP: 0.5V/µs slew rate, ±15V operation, internal frequency compensation, short-circuit protection and no latch-up. A classic part for electronics teaching and simple analog circuits.",
+    "longDescription": "UA741CP is TI's µA741 general-purpose op-amp in an 8-pin PDIP: 0.5V/µs slew rate, ±15V operation, internal frequency compensation, short-circuit protection and no latch-up. A classic part for electronics teaching and simple analog circuits.",
+    "keySpecsRaw": "• Package: DIP-8\n• Supply: ±5V to ±15V (±18V absolute max)\n• Slew: 0.5V/µs\n• Offset: 6mV max at 25°C\n• Bias: 500nA max at 25°C\n• Temp: 0°C to +70°C",
     "specs": {
       "Package": "DIP-8",
-      "Supply": "±5V–±18V",
-      "GBW": "1MHz",
+      "Supply": "±5V to ±15V (±18V absolute max)",
       "Slew": "0.5V/µs",
-      "Offset": "±5mV max",
-      "Bias": "500nA",
+      "Offset": "6mV max at 25°C",
+      "Bias": "500nA max at 25°C",
       "Temp": "0°C to +70°C"
     },
-    "metaTitle": "UA741CP – Classic 741 op-amp, 1MHz GBW | Buy India",
-    "metaDescription": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 1MHz GBW, ±15V. ₹3.75/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaTitle": "UA741CP – Classic 741 op-amp, ±15V supply | Buy India",
+    "metaDescription": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 0.5V/µs slew rate, ±15V supply. ₹3.75/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "UA741CP buy India",
     "lsiKeywords": "UA741CP price India, UA741CP datasheet, UA741CP distributor Mumbai, buy ua741cp online",
     "h2Tags": "UA741CP Specifications & Datasheet, UA741CP Applications, Buy UA741CP in India, Alternatives to UA741CP, Why Mirai Technologies",
@@ -1081,7 +1101,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of UA741CP?",
-        "a": "The UA741CP has ±5V–±18V supply voltage. See the official UA741CP datasheet for complete electrical specifications."
+        "a": "The UA741CP has ±5V to ±15V supply voltage. See the official UA741CP datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy UA741CP in bulk from Mirai Technologies?",
@@ -1106,6 +1126,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "µA741 General-Purpose Operational Amplifiers",
+      "docNumber": "SLOS094H",
+      "revision": "revised February 2026",
+      "url": "https://www.ti.com/lit/ds/symlink/ua741.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -1182,6 +1210,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -1258,6 +1287,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -1336,6 +1366,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -1413,6 +1444,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -1428,21 +1460,21 @@ export const products = [
     "package": "SOIC-20",
     "pins": "20",
     "supplyVoltage": "2V–6V",
-    "currentOutput": "±25mA",
+    "currentOutput": "6mA at 4.5V (±35mA absolute max)",
     "applications": "Microprocessor bus buffering, memory address drivers, data bus expansion, FPGA I/O",
     "alternatives": "SN74HC244DWR, SN74HCT541, SN74HC245",
     "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn74hc541.pdf",
     "priority": "Medium",
-    "shortDescription": "SN74HC541DWR is an octal 3-state buffer in SOIC-20 SMD. Non-inverting. Dual active-low OE inputs. 25mA output drive. For microprocessor bus buffering and data bus expansion.",
-    "longDescription": "SN74HC541DWR is an octal 3-state buffer in SOIC-20 SMD. Non-inverting. Dual active-low OE inputs. 25mA output drive. For microprocessor bus buffering and data bus expansion.",
-    "keySpecsRaw": "• Package: SOIC-20 SMD\n• Channels: 8 non-inverting\n• Output: 3-state\n• Supply: 2V–6V\n• Drive: ±25mA\n• Propagation: 8ns at 5V\n• Temp: -40°C to +85°C",
+    "shortDescription": "SN74HC541DWR is an octal 3-state buffer in SOIC-20 SMD. Non-inverting. Dual active-low OE inputs. High-current outputs drive bus lines directly or up to 15 LSTTL loads. For microprocessor bus buffering and data bus expansion.",
+    "longDescription": "SN74HC541DWR is an octal 3-state buffer in SOIC-20 SMD. Non-inverting. Dual active-low OE inputs. High-current outputs drive bus lines directly or up to 15 LSTTL loads. For microprocessor bus buffering and data bus expansion.",
+    "keySpecsRaw": "• Package: SOIC-20 SMD\n• Channels: 8 non-inverting\n• Output: 3-state\n• Supply: 2V–6V\n• Drive: 6mA at 4.5V, up to 15 LSTTL loads\n• Propagation: 10ns typical\n• Temp: -40°C to +85°C",
     "specs": {
       "Package": "SOIC-20 SMD",
       "Channels": "8 non-inverting",
       "Output": "3-state",
       "Supply": "2V–6V",
-      "Drive": "±25mA",
-      "Propagation": "8ns at 5V",
+      "Drive": "6mA at 4.5V, up to 15 LSTTL loads",
+      "Propagation": "10ns typical",
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "SN74HC541DWR – Octal 3-state non-inverting buffer | Buy India",
@@ -1490,6 +1522,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "SNx4HC541 Octal Buffers and Line Drivers With 3-State Outputs",
+      "docNumber": "SCLS305E",
+      "revision": "revised May 2022",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hc541.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -1566,6 +1606,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -1586,15 +1627,15 @@ export const products = [
     "alternatives": "NE565, CD74HC4046",
     "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4046b.pdf",
     "priority": "Medium",
-    "shortDescription": "CD4046BE is a CMOS PLL with integrated VCO and two phase comparators in DIP-16. Frequency range 0.001Hz–1.2MHz. For FM demodulation, frequency synthesis, tone decoding, and clock recovery.",
-    "longDescription": "CD4046BE is a CMOS PLL with integrated VCO and two phase comparators in DIP-16. Frequency range 0.001Hz–1.2MHz. For FM demodulation, frequency synthesis, tone decoding, and clock recovery.",
-    "keySpecsRaw": "• Package: DIP-16\n• Supply: 3V–18V\n• VCO range: 0.001Hz–1.2MHz\n• Phase comparators: 2\n• Quiescent current: 1µA max\n• Temp: -55°C to +125°C",
+    "shortDescription": "CD4046BE is a CMOS PLL with integrated VCO and two phase comparators in DIP-16. VCO up to 1.4MHz (typical, at 10V). For FM demodulation, frequency synthesis, tone decoding, and clock recovery.",
+    "longDescription": "CD4046BE is a CMOS PLL with integrated VCO and two phase comparators in DIP-16. VCO up to 1.4MHz (typical, at 10V). For FM demodulation, frequency synthesis, tone decoding, and clock recovery.",
+    "keySpecsRaw": "• Package: DIP-16\n• Supply: 3V–18V (5V–18V for PLL operation)\n• VCO frequency: up to 1.4MHz typical at 10V\n• Phase comparators: 2\n• Standby current: 20µA max at 5V (VCO inhibited)\n• Temp: -55°C to +125°C",
     "specs": {
       "Package": "DIP-16",
-      "Supply": "3V–18V",
-      "VCO range": "0.001Hz–1.2MHz",
+      "Supply": "3V–18V (5V–18V for PLL operation)",
+      "VCO frequency": "up to 1.4MHz typical at 10V",
       "Phase comparators": "2",
-      "Quiescent current": "1µA max",
+      "Standby current": "20µA max at 5V (VCO inhibited)",
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "CD4046BE – CMOS PLL with VCO and dual phase comparators",
@@ -1642,6 +1683,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "CD4046B Types: CMOS Micropower Phase-Locked Loop",
+      "docNumber": "SCHS043B",
+      "revision": "revised July 2003",
+      "url": "https://www.ti.com/lit/ds/symlink/cd4046b.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -1654,24 +1703,24 @@ export const products = [
     "categoryLabel": "Integrated Circuits",
     "categoryGroup": "Semiconductors",
     "brand": "Texas Instruments",
-    "package": "TSSOP-10",
-    "pins": "10",
-    "supplyVoltage": "2.7V–5.25V",
+    "package": "TSSOP-16",
+    "pins": "16",
+    "supplyVoltage": "2.7V–5.3V",
     "currentOutput": "—",
     "applications": "Weigh scales, industrial load cells, strain gauges, pressure sensors, force measurement",
     "alternatives": "HX711, ADS1231, CS5530",
     "datasheetUrl": "https://www.ti.com/lit/ds/symlink/ads1230.pdf",
     "priority": "Medium",
-    "shortDescription": "ADS1230IPW is a precision 20-bit ADC with internal PGA (gain 64/128) in TSSOP-10 SMD. For bridge sensor applications: weigh scales, load cells, strain gauges, and pressure sensors.",
-    "longDescription": "ADS1230IPW is a precision 20-bit ADC with internal PGA (gain 64/128) in TSSOP-10 SMD. For bridge sensor applications: weigh scales, load cells, strain gauges, and pressure sensors.",
-    "keySpecsRaw": "• Package: TSSOP-10 SMD\n• Resolution: 20-bit\n• Speed: 80 SPS\n• PGA: 64x or 128x internal\n• Supply: 2.7V–5.25V\n• Interface: Serial SPI-like",
+    "shortDescription": "ADS1230IPW is a precision 20-bit ADC with internal PGA (gain 64/128) in a 16-pin TSSOP. For bridge sensor applications: weigh scales, load cells, strain gauges, and pressure sensors.",
+    "longDescription": "ADS1230IPW is a precision 20-bit ADC with internal PGA (gain 64/128) in a 16-pin TSSOP. For bridge sensor applications: weigh scales, load cells, strain gauges, and pressure sensors.",
+    "keySpecsRaw": "• Package: TSSOP-16 SMD\n• Resolution: 20-bit\n• Data rate: 10 or 80 SPS\n• PGA: 64x or 128x internal\n• Supply: 2.7V–5.3V\n• Interface: Two-wire serial",
     "specs": {
-      "Package": "TSSOP-10 SMD",
+      "Package": "TSSOP-16 SMD",
       "Resolution": "20-bit",
-      "Speed": "80 SPS",
+      "Data rate": "10 or 80 SPS",
       "PGA": "64x or 128x internal",
-      "Supply": "2.7V–5.25V",
-      "Interface": "Serial SPI-like"
+      "Supply": "2.7V–5.3V",
+      "Interface": "Two-wire serial"
     },
     "metaTitle": "ADS1230IPW – 20-bit delta-sigma ADC, internal PGA | Buy India",
     "metaDescription": "Buy ADS1230IPW from Mirai Technologies Mumbai. 20-bit delta-sigma ADC, internal PGA. ₹53/pc. Authorized distributor. Fast pan-India delivery.",
@@ -1693,7 +1742,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of ADS1230IPW?",
-        "a": "The ADS1230IPW has 2.7V–5.25V supply voltage. See the official ADS1230IPW datasheet for complete electrical specifications."
+        "a": "The ADS1230IPW has 2.7V–5.3V supply voltage. See the official ADS1230IPW datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy ADS1230IPW in bulk from Mirai Technologies?",
@@ -1718,6 +1767,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "ADS1230 20-Bit Analog-to-Digital Converter for Bridge Sensors",
+      "docNumber": "SBAS366B",
+      "revision": "revised September 2012",
+      "url": "https://www.ti.com/lit/ds/symlink/ads1230.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -1794,6 +1851,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "SN74HC541",
@@ -1875,6 +1933,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -1951,6 +2010,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -2028,6 +2088,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -2042,22 +2103,22 @@ export const products = [
     "brand": "National Semiconductor / TI",
     "package": "DIP-8",
     "pins": "8",
-    "supplyVoltage": "±5V–±20V",
+    "supplyVoltage": "±15V",
     "currentOutput": "—",
     "applications": "Video amplifiers, active filters, S&H circuits, fast comparators, instrumentation",
     "alternatives": "LF356, TL081, AD8065",
-    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf357.pdf",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf356.pdf",
     "priority": "Low",
-    "shortDescription": "LF357N is a wide-bandwidth JFET-input op-amp in DIP-8. 20MHz GBW, 50V/µs slew rate, 30pA input bias. For video amplifiers, active filters, sample-and-hold circuits, and fast comparators.",
-    "longDescription": "LF357N is a wide-bandwidth JFET-input op-amp in DIP-8. 20MHz GBW, 50V/µs slew rate, 30pA input bias. For video amplifiers, active filters, sample-and-hold circuits, and fast comparators.",
-    "keySpecsRaw": "• Package: DIP-8\n• GBW: 20MHz\n• Slew: 50V/µs\n• Input bias: 30pA\n• Supply: ±5V–±20V\n• Offset: ±5mV max",
+    "shortDescription": "LF357N is a wide-bandwidth JFET-input op-amp in DIP-8. 20MHz gain-bandwidth and 50V/µs slew rate (both specified at a gain of 5), 30pA typical input bias. For video amplifiers, active filters, sample-and-hold circuits, and fast comparators.",
+    "longDescription": "LF357N is a wide-bandwidth JFET-input op-amp in DIP-8. 20MHz gain-bandwidth and 50V/µs slew rate (both specified at a gain of 5), 30pA typical input bias. For video amplifiers, active filters, sample-and-hold circuits, and fast comparators.",
+    "keySpecsRaw": "• Package: DIP-8\n• GBW: 20MHz (gain of 5)\n• Slew: 50V/µs (gain of 5)\n• Input bias: 30pA typ, 200pA max\n• Supply: ±15V (±18V absolute max)\n• Offset: 3mV typ, 10mV max",
     "specs": {
       "Package": "DIP-8",
-      "GBW": "20MHz",
-      "Slew": "50V/µs",
-      "Input bias": "30pA",
-      "Supply": "±5V–±20V",
-      "Offset": "±5mV max"
+      "GBW": "20MHz (gain of 5)",
+      "Slew": "50V/µs (gain of 5)",
+      "Input bias": "30pA typ, 200pA max",
+      "Supply": "±15V (±18V absolute max)",
+      "Offset": "3mV typ, 10mV max"
     },
     "metaTitle": "LF357N – JFET op-amp, 20MHz GBW, 50V/µs slew | Buy India",
     "metaDescription": "Buy LF357N from Mirai Technologies Mumbai. JFET op-amp, 20MHz GBW, 50V/µs slew. ₹70/pc. Authorized distributor. Fast pan-India delivery.",
@@ -2079,7 +2140,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of LF357N?",
-        "a": "The LF357N has ±5V–±20V supply voltage. See the official LF357N datasheet for complete electrical specifications."
+        "a": "The LF357N has ±15V supply voltage. See the official LF357N datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy LF357N in bulk from Mirai Technologies?",
@@ -2104,6 +2165,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "LFx5x JFET Input Operational Amplifiers",
+      "docNumber": "SNOSBH0D",
+      "revision": "revised November 2015",
+      "url": "https://www.ti.com/lit/ds/symlink/lf356.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -2180,6 +2249,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "28C16",
@@ -2263,6 +2333,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "IRFP4668PBF",
@@ -2345,6 +2416,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "IRFP4668",
@@ -2431,6 +2503,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -2508,6 +2581,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -2584,6 +2658,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "IRFP460",
@@ -2664,6 +2739,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "IRFP460",
@@ -2744,6 +2820,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -2818,6 +2895,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -2893,6 +2971,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -2968,6 +3047,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3043,6 +3123,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "2SK1500",
@@ -3127,6 +3208,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3202,6 +3284,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "MJE2955T",
@@ -3283,6 +3366,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "SPA17N80C3",
@@ -3368,6 +3452,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3444,6 +3529,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3520,6 +3606,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3596,6 +3683,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3672,6 +3760,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "IRFP4668",
@@ -3756,6 +3845,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3831,6 +3921,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "FGH75N60",
@@ -3909,6 +4000,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -3987,6 +4079,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -4063,6 +4156,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -4137,6 +4231,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -4159,13 +4254,13 @@ export const products = [
     "priority": "Low",
     "shortDescription": "CD4001BE is a quad 2-input CMOS NOR gate in DIP-14. Wide 3V–18V supply range. Low power. For RS flip-flops, logic design, oscillators, and educational electronics.",
     "longDescription": "CD4001BE is a quad 2-input CMOS NOR gate in DIP-14. Wide 3V–18V supply range. Low power. For RS flip-flops, logic design, oscillators, and educational electronics.",
-    "keySpecsRaw": "• Package: DIP-14\n• Gates: 4 × 2-input NOR\n• Supply: 3V–18V\n• Propagation: 60ns at 10V\n• Quiescent: 1µA max\n• Temp: -55°C to +125°C",
+    "keySpecsRaw": "• Package: DIP-14\n• Gates: 4 × 2-input NOR\n• Supply: 3V–18V\n• Propagation: 60ns typ at 10V\n• Quiescent: 0.25µA max at 5V (25°C)\n• Temp: -55°C to +125°C",
     "specs": {
       "Package": "DIP-14",
       "Gates": "4 × 2-input NOR",
       "Supply": "3V–18V",
-      "Propagation": "60ns at 10V",
-      "Quiescent": "1µA max",
+      "Propagation": "60ns typ at 10V",
+      "Quiescent": "0.25µA max at 5V (25°C)",
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "CD4001BE – Quad 2-input CMOS NOR gate | Buy India",
@@ -4213,6 +4308,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "CD4001B, CD4002B, CD4025B Types: CMOS NOR Gates",
+      "docNumber": "SCHS015C",
+      "revision": "revised August 2003",
+      "url": "https://www.ti.com/lit/ds/symlink/cd4001b.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -4289,6 +4392,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "TBD62083APG",
@@ -4369,6 +4473,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "MJE2955T",
@@ -4447,6 +4552,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -4461,7 +4567,7 @@ export const products = [
     "brand": "HTC / TI",
     "package": "TO-220-5",
     "pins": "5",
-    "supplyVoltage": "7V–40V input",
+    "supplyVoltage": "Up to 40V input",
     "currentOutput": "1.23V–37V/3A",
     "applications": "Adjustable regulated supplies, battery chargers, 3.3V/5V/12V generation from higher voltage",
     "alternatives": "LM2596-ADJ, XL4016, MP2307",
@@ -4469,14 +4575,14 @@ export const products = [
     "priority": "High",
     "shortDescription": "LM2576T-ADJ is an adjustable 3A buck switching regulator in TO-220-5. External R divider sets output 1.23V–37V. 52kHz switching. For any fixed voltage from 3.3V to 24V regulated from up to 40V input.",
     "longDescription": "LM2576T-ADJ is an adjustable 3A buck switching regulator in TO-220-5. External R divider sets output 1.23V–37V. 52kHz switching. For any fixed voltage from 3.3V to 24V regulated from up to 40V input.",
-    "keySpecsRaw": "• Package: TO-220-5\n• Input: 7V–40V\n• Output: 1.23V–37V adjustable\n• Current: 3A max\n• Frequency: 52kHz\n• Efficiency: >80%",
+    "keySpecsRaw": "• Package: TO-220-5\n• Input: up to 40V\n• Output: 1.23V–37V adjustable\n• Current: 3A max\n• Frequency: 52kHz\n• Efficiency: 77% typ (12V in, 5V out, 3A)",
     "specs": {
       "Package": "TO-220-5",
-      "Input": "7V–40V",
+      "Input": "up to 40V",
       "Output": "1.23V–37V adjustable",
       "Current": "3A max",
       "Frequency": "52kHz",
-      "Efficiency": ">80%"
+      "Efficiency": "77% typ (12V in, 5V out, 3A)"
     },
     "metaTitle": "LM2576ADJ – Adjustable 3A step-down buck regulator | Buy India",
     "metaDescription": "Buy LM2576ADJ from Mirai Technologies Mumbai. Adjustable 3A step-down buck regulator. ₹25/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
@@ -4498,7 +4604,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of LM2576ADJ?",
-        "a": "The LM2576ADJ has 7V–40V input supply voltage. See the official LM2576ADJ datasheet for complete electrical specifications."
+        "a": "The LM2576ADJ accepts up to 40V input. See the official LM2576ADJ datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy LM2576ADJ in bulk from Mirai Technologies?",
@@ -4523,6 +4629,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "LM2576xx Series SIMPLE SWITCHER Power Converter 3-A Step-Down Voltage Regulator",
+      "docNumber": "SNVS107G",
+      "revision": "revised March 2023",
+      "url": "https://www.ti.com/lit/ds/symlink/lm2576.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -4604,6 +4718,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -4682,6 +4797,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -4760,6 +4876,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "STM8S003F3P6TR",
@@ -4787,11 +4904,11 @@ export const products = [
     "priority": "Medium",
     "shortDescription": "IN1307DT is a pin and software-compatible drop-in replacement for DS1307 from IK SEMI / HLF. Same I2C register map, battery backup, and 56-byte NV SRAM. Works with all DS1307 Arduino libraries.",
     "longDescription": "IN1307DT is a pin and software-compatible drop-in replacement for DS1307 from IK SEMI / HLF. Same I2C register map, battery backup, and 56-byte NV SRAM. Works with all DS1307 Arduino libraries.",
-    "keySpecsRaw": "• Package: DIP-8\n• Compatible: DS1307 pin/software\n• Interface: I2C 400kHz\n• Supply: 4.5V–5.5V\n• Battery: VBat 2V–3.5V\n• SRAM: 56 bytes NV\n• Temp: 0°C to +70°C",
+    "keySpecsRaw": "• Package: DIP-8\n• Compatible: DS1307 pin/software\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: VBat 2V–3.5V\n• SRAM: 56 bytes NV\n• Temp: 0°C to +70°C",
     "specs": {
       "Package": "DIP-8",
       "Compatible": "DS1307 pin/software",
-      "Interface": "I2C 400kHz",
+      "Interface": "I2C",
       "Supply": "4.5V–5.5V",
       "Battery": "VBat 2V–3.5V",
       "SRAM": "56 bytes NV",
@@ -4842,6 +4959,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "DS1307",
@@ -4923,6 +5041,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -4999,6 +5118,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -5013,22 +5133,21 @@ export const products = [
     "brand": "HLF / TI",
     "package": "DIP-16",
     "pins": "16",
-    "supplyVoltage": "3V–15V",
+    "supplyVoltage": "3V–18V",
     "currentOutput": "—",
     "applications": "Clock dividers, timers, crystal oscillators, RTC prescalers, frequency dividers",
     "alternatives": "CD4060BE, HEF4060BP",
     "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4060b.pdf",
     "priority": "Medium",
-    "shortDescription": "CD4060BL is a 14-stage binary counter with integrated oscillator in DIP-16. External RC or 32.768kHz crystal. Outputs Q3–Q14 give clock divisions. For timers, frequency dividers, and oscillator circuits.",
-    "longDescription": "CD4060BL is a 14-stage binary counter with integrated oscillator in DIP-16. External RC or 32.768kHz crystal. Outputs Q3–Q14 give clock divisions. For timers, frequency dividers, and oscillator circuits.",
-    "keySpecsRaw": "• Package: DIP-16\n• Stages: 14-stage binary counter\n• Oscillator: Built-in RC/crystal\n• Supply: 3V–15V\n• Outputs: Q3 to Q14\n• Crystal: 32.768kHz compatible\n• Temp: -55°C to +125°C",
+    "shortDescription": "CD4060BL is a 14-stage binary counter with integrated oscillator in DIP-16. External RC or crystal oscillator. Ten outputs (Q4–Q10, Q12–Q14) give clock divisions. For timers, frequency dividers, and oscillator circuits.",
+    "longDescription": "CD4060BL is a 14-stage binary counter with integrated oscillator in DIP-16. External RC or crystal oscillator. Ten outputs (Q4–Q10, Q12–Q14) give clock divisions. For timers, frequency dividers, and oscillator circuits.",
+    "keySpecsRaw": "• Package: DIP-16\n• Stages: 14-stage binary counter\n• Oscillator: Built-in RC/crystal\n• Supply: 3V–18V\n• Outputs: Q4–Q10, Q12–Q14\n• Temp: -55°C to +125°C",
     "specs": {
       "Package": "DIP-16",
       "Stages": "14-stage binary counter",
       "Oscillator": "Built-in RC/crystal",
-      "Supply": "3V–15V",
-      "Outputs": "Q3 to Q14",
-      "Crystal": "32.768kHz compatible",
+      "Supply": "3V–18V",
+      "Outputs": "Q4–Q10, Q12–Q14",
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "CD4060BL – 14-stage binary ripple counter | Buy India",
@@ -5051,7 +5170,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of CD4060BL?",
-        "a": "The CD4060BL has 3V–15V supply voltage. See the official CD4060BL datasheet for complete electrical specifications."
+        "a": "The CD4060BL has 3V–18V supply voltage. See the official CD4060BL datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy CD4060BL in bulk from Mirai Technologies?",
@@ -5076,6 +5195,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "CD4060B Types: CMOS 14-Stage Ripple-Carry Binary Counter/Divider and Oscillator",
+      "docNumber": "SCHS049C",
+      "revision": "revised October 2003",
+      "url": "https://www.ti.com/lit/ds/symlink/cd4060b.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -5098,14 +5225,14 @@ export const products = [
     "priority": "Medium",
     "shortDescription": "SN74HCT00N is a quad 2-input NAND gate with TTL-compatible inputs (HCT family) in DIP-14. For direct TTL-to-CMOS interfacing in 5V systems without level translation.",
     "longDescription": "SN74HCT00N is a quad 2-input NAND gate with TTL-compatible inputs (HCT family) in DIP-14. For direct TTL-to-CMOS interfacing in 5V systems without level translation.",
-    "keySpecsRaw": "• Package: DIP-14\n• Gates: 4 × 2-input NAND\n• Family: HCT (TTL-input compatible)\n• Supply: 4.5V–5.5V only\n• VIH: 2V (TTL threshold)\n• Propagation: 10ns at 5V\n• Temp: -40°C to +85°C",
+    "keySpecsRaw": "• Package: DIP-14\n• Gates: 4 × 2-input NAND\n• Family: HCT (TTL-input compatible)\n• Supply: 4.5V–5.5V only\n• VIH: 2V (TTL threshold)\n• Propagation: 10ns typical\n• Temp: -40°C to +85°C",
     "specs": {
       "Package": "DIP-14",
       "Gates": "4 × 2-input NAND",
       "Family": "HCT (TTL-input compatible)",
       "Supply": "4.5V–5.5V only",
       "VIH": "2V (TTL threshold)",
-      "Propagation": "10ns at 5V",
+      "Propagation": "10ns typical",
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "SN74HCT00N – HCT quad 2-input NAND, TTL-compatible | Buy India",
@@ -5153,6 +5280,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "SNx4HCT00 Quadruple 2-Input Positive-NAND Gates",
+      "docNumber": "SCLS062F",
+      "revision": "revised October 2022",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hct00.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -5167,18 +5302,18 @@ export const products = [
     "brand": "Texas Instruments",
     "package": "DIP-14",
     "pins": "14",
-    "supplyVoltage": "3V–15V",
+    "supplyVoltage": "3V–18V",
     "currentOutput": "—",
     "applications": "Inverter oscillators, pulse generators, monostable timers, push-pull inverter driver",
     "alternatives": "NE555, CD4093, ICM7555",
     "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4047b.pdf",
     "priority": "Medium",
-    "shortDescription": "CD4047BE is a CMOS monostable/astable multivibrator with external R-C timing in DIP-14. 3V–15V. Q and Q-bar outputs. Popular for low-cost inverter oscillator circuits and one-shot pulse generators.",
-    "longDescription": "CD4047BE is a CMOS monostable/astable multivibrator with external R-C timing in DIP-14. 3V–15V. Q and Q-bar outputs. Popular for low-cost inverter oscillator circuits and one-shot pulse generators.",
-    "keySpecsRaw": "• Package: DIP-14\n• Supply: 3V–15V\n• Modes: Monostable + Astable\n• Timing: External R and C\n• Outputs: Q and Q-bar\n• Astable: f ≈ 1/(4.4×R×C)\n• Monostable: t = 2.48×R×C",
+    "shortDescription": "CD4047BE is a CMOS monostable/astable multivibrator with external R-C timing in DIP-14. 3V–18V. Q and Q-bar outputs. Popular for low-cost inverter oscillator circuits and one-shot pulse generators.",
+    "longDescription": "CD4047BE is a CMOS monostable/astable multivibrator with external R-C timing in DIP-14. 3V–18V. Q and Q-bar outputs. Popular for low-cost inverter oscillator circuits and one-shot pulse generators.",
+    "keySpecsRaw": "• Package: DIP-14\n• Supply: 3V–18V\n• Modes: Monostable + Astable\n• Timing: External R and C\n• Outputs: Q and Q-bar\n• Astable: f ≈ 1/(4.4×R×C)\n• Monostable: t = 2.48×R×C",
     "specs": {
       "Package": "DIP-14",
-      "Supply": "3V–15V",
+      "Supply": "3V–18V",
       "Modes": "Monostable + Astable",
       "Timing": "External R and C",
       "Outputs": "Q and Q-bar",
@@ -5205,7 +5340,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of CD4047BE?",
-        "a": "The CD4047BE has 3V–15V supply voltage. See the official CD4047BE datasheet for complete electrical specifications."
+        "a": "The CD4047BE has 3V–18V supply voltage. See the official CD4047BE datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy CD4047BE in bulk from Mirai Technologies?",
@@ -5230,6 +5365,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -5309,6 +5445,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": [
       [
         "ATMEGA32A-AU (TQFP)",
@@ -5390,6 +5527,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -5459,6 +5597,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -5481,13 +5620,13 @@ export const products = [
     "priority": "Low",
     "shortDescription": "CD74HC4514E is a CMOS 4-to-16 line decoder with output latch in DIP-24. High-speed CMOS. Active-high outputs. For address decoding, display multiplexing, and memory chip select generation.",
     "longDescription": "CD74HC4514E is a CMOS 4-to-16 line decoder with output latch in DIP-24. High-speed CMOS. Active-high outputs. For address decoding, display multiplexing, and memory chip select generation.",
-    "keySpecsRaw": "• Package: DIP-24\n• Supply: 2V–6V\n• Outputs: 16 active-high\n• Latch: Yes (LE input)\n• Propagation: 27ns at 5V",
+    "keySpecsRaw": "• Package: DIP-24\n• Supply: 2V–6V\n• Outputs: 16 active-high\n• Latch: Yes (LE input)\n• Propagation: 23ns typ at 5V (select to output)",
     "specs": {
       "Package": "DIP-24",
       "Supply": "2V–6V",
       "Outputs": "16 active-high",
       "Latch": "Yes (LE input)",
-      "Propagation": "27ns at 5V"
+      "Propagation": "23ns typ at 5V (select to output)"
     },
     "metaTitle": "CD74HC4514E – 4-to-16 line decoder/demultiplexer | Buy India",
     "metaDescription": "Buy CD74HC4514E from Mirai Technologies Mumbai. 4-to-16 line decoder/demultiplexer. Authorized distributor. Fast pan-India delivery.",
@@ -5534,6 +5673,14 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": {
+      "maker": "Texas Instruments",
+      "title": "CD54HC4514, CD74HC4514, CD74HC4515 High-Speed CMOS Logic 4- to 16-Line Decoder/Demultiplexer with Input Latches",
+      "docNumber": "SCHS280C",
+      "revision": "revised July 2003",
+      "url": "https://www.ti.com/lit/ds/symlink/cd74hc4514.pdf",
+      "checked": "2026-12-10"
+    },
     "altMatches": []
   },
   {
@@ -5609,6 +5756,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -5684,6 +5832,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -5759,6 +5908,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {
@@ -5834,6 +5984,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
+    "specCheck": null,
     "altMatches": []
   },
   {

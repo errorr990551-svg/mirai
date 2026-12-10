@@ -151,6 +151,19 @@ async function loadProductData(cleanSlug) {
 }
 
 // ── Main Component ────────────────────────────────────────────────────────────
+// Names the maker's datasheet a product's brief specs were checked against, and when.
+function SpecCheckNote({ check }) {
+  if (!check) return null;
+  const date = new Date(`${check.checked}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return (
+    <p className="text-xs text-slate-500 leading-relaxed mt-3">
+      Specifications checked against the {check.maker} datasheet{' '}
+      <a href={check.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-mirai-primary">{check.title}</a>{' '}
+      ({check.docNumber}, {check.revision}) on {date}.
+    </p>
+  );
+}
+
 const ProductDetailPage = () => {
   const params = useParams();
   // The wildcard route gives us params['*'] = 'integrated-circuit/lm358ld08t'
@@ -440,6 +453,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                 <p className="text-sm text-slate-600 leading-relaxed font-sans">
                   {product.shortDescription}
                 </p>
+                <SpecCheckNote check={product.specCheck} />
                 {product.alternatives && (
                   <div className="bg-slate-50 rounded-xl p-5 border border-slate-100 space-y-4">
                     <div>
@@ -612,6 +626,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                     ))}
                   </tbody>
                 </table>
+                <SpecCheckNote check={product.specCheck} />
               </div>
             )}
 

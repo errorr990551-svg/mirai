@@ -1,0 +1,229 @@
+{
+ "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note.",
+ "SN74LS06N": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "SNx4LS06 Hex Inverter Buffers and Drivers With Open-Collector High-Voltage Outputs",
+   "docNumber": "SDLS020F",
+   "revision": "revised July 2016",
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls06.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: DIP-14\n• Channels: 6 inverting\n• Output: Open-collector 30V/40mA\n• Supply: 4.5V–5.5V\n• Delay: 15ns max low-to-high, 20ns max high-to-low\n• Temp: 0°C to +70°C",
+   "Supply Voltage": "4.5V–5.5V",
+   "FAQ A2": "The SN74LS06N has 4.5V–5.5V supply voltage. See the official SN74LS06N datasheet for complete electrical specifications."
+  }
+ },
+ "UA741CP": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "µA741 General-Purpose Operational Amplifiers",
+   "docNumber": "SLOS094H",
+   "revision": "revised February 2026",
+   "url": "https://www.ti.com/lit/ds/symlink/ua741.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "UA741CP is TI's µA741 general-purpose op-amp in an 8-pin PDIP: 0.5V/µs slew rate, ±15V operation, internal frequency compensation, short-circuit protection and no latch-up. A classic part for electronics teaching and simple analog circuits.",
+   "Key Specifications": "• Package: DIP-8\n• Supply: ±5V to ±15V (±18V absolute max)\n• Slew: 0.5V/µs\n• Offset: 6mV max at 25°C\n• Bias: 500nA max at 25°C\n• Temp: 0°C to +70°C",
+   "Supply Voltage": "±5V to ±15V",
+   "FAQ A2": "The UA741CP has ±5V to ±15V supply voltage. See the official UA741CP datasheet for complete electrical specifications.",
+   "Meta Title (≤60 chars)": "UA741CP – Classic 741 op-amp, ±15V supply | Buy India",
+   "Meta Description (≤160 chars)": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 0.5V/µs slew rate, ±15V supply. ₹3.75/pc. Authorized distributor. Fast pan-India delivery."
+  }
+ },
+ "SN74HC541DWR": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "SNx4HC541 Octal Buffers and Line Drivers With 3-State Outputs",
+   "docNumber": "SCLS305E",
+   "revision": "revised May 2022",
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc541.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "SN74HC541DWR is an octal 3-state buffer in SOIC-20 SMD. Non-inverting. Dual active-low OE inputs. High-current outputs drive bus lines directly or up to 15 LSTTL loads. For microprocessor bus buffering and data bus expansion.",
+   "Key Specifications": "• Package: SOIC-20 SMD\n• Channels: 8 non-inverting\n• Output: 3-state\n• Supply: 2V–6V\n• Drive: 6mA at 4.5V, up to 15 LSTTL loads\n• Propagation: 10ns typical\n• Temp: -40°C to +85°C",
+   "Current/Output": "6mA at 4.5V (±35mA absolute max)"
+  }
+ },
+ "CD4046BE": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "CD4046B Types: CMOS Micropower Phase-Locked Loop",
+   "docNumber": "SCHS043B",
+   "revision": "revised July 2003",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4046b.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "CD4046BE is a CMOS PLL with integrated VCO and two phase comparators in DIP-16. VCO up to 1.4MHz (typical, at 10V). For FM demodulation, frequency synthesis, tone decoding, and clock recovery.",
+   "Key Specifications": "• Package: DIP-16\n• Supply: 3V–18V (5V–18V for PLL operation)\n• VCO frequency: up to 1.4MHz typical at 10V\n• Phase comparators: 2\n• Standby current: 20µA max at 5V (VCO inhibited)\n• Temp: -55°C to +125°C"
+  }
+ },
+ "ADS1230IPW": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "ADS1230 20-Bit Analog-to-Digital Converter for Bridge Sensors",
+   "docNumber": "SBAS366B",
+   "revision": "revised September 2012",
+   "url": "https://www.ti.com/lit/ds/symlink/ads1230.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "ADS1230IPW is a precision 20-bit ADC with internal PGA (gain 64/128) in a 16-pin TSSOP. For bridge sensor applications: weigh scales, load cells, strain gauges, and pressure sensors.",
+   "Key Specifications": "• Package: TSSOP-16 SMD\n• Resolution: 20-bit\n• Data rate: 10 or 80 SPS\n• PGA: 64x or 128x internal\n• Supply: 2.7V–5.3V\n• Interface: Two-wire serial",
+   "Package": "TSSOP-16",
+   "Pins": "16",
+   "Supply Voltage": "2.7V–5.3V",
+   "FAQ A2": "The ADS1230IPW has 2.7V–5.3V supply voltage. See the official ADS1230IPW datasheet for complete electrical specifications."
+  }
+ },
+ "LF357N": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "LFx5x JFET Input Operational Amplifiers",
+   "docNumber": "SNOSBH0D",
+   "revision": "revised November 2015",
+   "url": "https://www.ti.com/lit/ds/symlink/lf356.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "LF357N is a wide-bandwidth JFET-input op-amp in DIP-8. 20MHz gain-bandwidth and 50V/µs slew rate (both specified at a gain of 5), 30pA typical input bias. For video amplifiers, active filters, sample-and-hold circuits, and fast comparators.",
+   "Key Specifications": "• Package: DIP-8\n• GBW: 20MHz (gain of 5)\n• Slew: 50V/µs (gain of 5)\n• Input bias: 30pA typ, 200pA max\n• Supply: ±15V (±18V absolute max)\n• Offset: 3mV typ, 10mV max",
+   "Supply Voltage": "±15V",
+   "FAQ A2": "The LF357N has ±15V supply voltage. See the official LF357N datasheet for complete electrical specifications."
+  }
+ },
+ "OP07CP": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "OP07x Precision Operational Amplifiers",
+   "docNumber": "SLOS099H",
+   "revision": "revised March 2023",
+   "url": "https://www.ti.com/lit/ds/symlink/op07.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "OP07CP has ±60µV typical offset and ±0.5µV/°C typical drift in DIP-8. 600kHz GBW. For thermocouple amplifiers, strain gauge bridges, and precision instrumentation requiring minimal offset and drift.",
+   "Key Specifications": "• Package: DIP-8\n• Offset: ±60µV typ\n• Drift: ±0.5µV/°C typ\n• GBW: 600kHz\n• Slew: 0.3V/µs\n• Bias: ±1.8nA typ\n• Supply: ±3V–±18V\n• Noise: 0.38µV p-p (0.1Hz–10Hz)",
+   "Meta Title (≤60 chars)": "OP07CP – Precision op-amp, ±60µV typical offset | Buy India",
+   "Meta Description (≤160 chars)": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±60µV typical offset, 0.6MHz GBW. ₹24/pc. Authorized distributor. Fast pan-India delivery."
+  }
+ },
+ "CD4060BL": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "CD4060B Types: CMOS 14-Stage Ripple-Carry Binary Counter/Divider and Oscillator",
+   "docNumber": "SCHS049C",
+   "revision": "revised October 2003",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4060b.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "CD4060BL is a 14-stage binary counter with integrated oscillator in DIP-16. External RC or crystal oscillator. Ten outputs (Q4–Q10, Q12–Q14) give clock divisions. For timers, frequency dividers, and oscillator circuits.",
+   "Key Specifications": "• Package: DIP-16\n• Stages: 14-stage binary counter\n• Oscillator: Built-in RC/crystal\n• Supply: 3V–18V\n• Outputs: Q4–Q10, Q12–Q14\n• Temp: -55°C to +125°C",
+   "Supply Voltage": "3V–18V",
+   "FAQ A2": "The CD4060BL has 3V–18V supply voltage. See the official CD4060BL datasheet for complete electrical specifications."
+  }
+ },
+ "SN74HCT00N": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "SNx4HCT00 Quadruple 2-Input Positive-NAND Gates",
+   "docNumber": "SCLS062F",
+   "revision": "revised October 2022",
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hct00.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: DIP-14\n• Gates: 4 × 2-input NAND\n• Family: HCT (TTL-input compatible)\n• Supply: 4.5V–5.5V only\n• VIH: 2V (TTL threshold)\n• Propagation: 10ns typical\n• Temp: -40°C to +85°C"
+  }
+ },
+ "CD4047BE": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "CD4047B Types: CMOS Low-Power Monostable/Astable Multivibrator",
+   "docNumber": "SCHS044C",
+   "revision": "revised September 2003",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4047b.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "CD4047BE is a CMOS monostable/astable multivibrator with external R-C timing in DIP-14. 3V–18V. Q and Q-bar outputs. Popular for low-cost inverter oscillator circuits and one-shot pulse generators.",
+   "Key Specifications": "• Package: DIP-14\n• Supply: 3V–18V\n• Modes: Monostable + Astable\n• Timing: External R and C\n• Outputs: Q and Q-bar\n• Astable: f ≈ 1/(4.4×R×C)\n• Monostable: t = 2.48×R×C",
+   "Supply Voltage": "3V–18V",
+   "FAQ A2": "The CD4047BE has 3V–18V supply voltage. See the official CD4047BE datasheet for complete electrical specifications."
+  }
+ },
+ "CD74HC4514E": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "CD54HC4514, CD74HC4514, CD74HC4515 High-Speed CMOS Logic 4- to 16-Line Decoder/Demultiplexer with Input Latches",
+   "docNumber": "SCHS280C",
+   "revision": "revised July 2003",
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hc4514.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: DIP-24\n• Supply: 2V–6V\n• Outputs: 16 active-high\n• Latch: Yes (LE input)\n• Propagation: 23ns typ at 5V (select to output)"
+  }
+ },
+ "CD4001BE": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "CD4001B, CD4002B, CD4025B Types: CMOS NOR Gates",
+   "docNumber": "SCHS015C",
+   "revision": "revised August 2003",
+   "url": "https://www.ti.com/lit/ds/symlink/cd4001b.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: DIP-14\n• Gates: 4 × 2-input NOR\n• Supply: 3V–18V\n• Propagation: 60ns typ at 10V\n• Quiescent: 0.25µA max at 5V (25°C)\n• Temp: -55°C to +125°C"
+  }
+ },
+ "LM2576ADJ": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Texas Instruments",
+   "title": "LM2576xx Series SIMPLE SWITCHER Power Converter 3-A Step-Down Voltage Regulator",
+   "docNumber": "SNVS107G",
+   "revision": "revised March 2023",
+   "url": "https://www.ti.com/lit/ds/symlink/lm2576.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: TO-220-5\n• Input: up to 40V\n• Output: 1.23V–37V adjustable\n• Current: 3A max\n• Frequency: 52kHz\n• Efficiency: 77% typ (12V in, 5V out, 3A)",
+   "Supply Voltage": "Up to 40V input",
+   "FAQ A2": "The LM2576ADJ accepts up to 40V input. See the official LM2576ADJ datasheet for complete electrical specifications."
+  }
+ },
+ "DS1307": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Short Description (50-80 words)": "DS1307 is a real-time clock IC with an I2C interface, battery backup, BCD clock/calendar tracking seconds to year. 56-byte NV SRAM. Works with Arduino, Raspberry Pi, ESP32.",
+   "Key Specifications": "• Package: DIP-8\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: 2V–3.5V VBat\n• SRAM: 56 bytes NV\n• Leap year: Auto to 2100\n• Temp: 0°C to +70°C"
+  }
+ },
+ "IN1307DT": {
+  "checked": "2026-12-10",
+  "verified": false,
+  "set": {
+   "Key Specifications": "• Package: DIP-8\n• Compatible: DS1307 pin/software\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: VBat 2V–3.5V\n• SRAM: 56 bytes NV\n• Temp: 0°C to +70°C"
+  }
+ }
+}

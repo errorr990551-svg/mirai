@@ -1358,6 +1358,14 @@ categories.forEach(category => {
 console.log(`✅ Prerendered: ${categories.length} category listing pages`);
 
 // 7. Product Detail Pages
+// Products whose brief specs were checked against the maker's datasheet say which one, and when.
+function specCheckNote(product) {
+  const c = product.specCheck;
+  if (!c) return '';
+  const esc = (v) => String(v).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const date = new Date(`${c.checked}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  return `<p>Specifications checked against the ${esc(c.maker)} datasheet <a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a> (${esc(c.docNumber)}, ${esc(c.revision)}) on ${date}.</p>`;
+}
 products.forEach(product => {
   const specList = Object.entries(product.specs || {})
     .map(([key, val]) => `<li><strong>${key}:</strong> ${val}</li>`)
@@ -1378,6 +1386,7 @@ products.forEach(product => {
     <ul>
       ${specList}
     </ul>
+    ${specCheckNote(product)}
     
     <h2>Pricing & Sourcing Status</h2>
     <p><strong>Landed Pricing:</strong> ${product.priceDisplay || 'Request pricing for large orders'}</p>
