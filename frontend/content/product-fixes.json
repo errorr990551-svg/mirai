@@ -367,6 +367,70 @@
    "Alternatives": "FGL40N150D"
   }
  },
+ "AT28C16B": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Atmel (now Microchip)",
+   "title": "AT28C16 16K (2K x 8) Parallel EEPROMs",
+   "docNumber": "0540B",
+   "revision": "10/98",
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0540.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "AT28C16B is a 16Kbit (2K×8) parallel EEPROM in a 24-pin DIP with the JEDEC byte-wide pinout, specified in Atmel's AT28C16 datasheet. It has a 150ns read access time, a self-timed byte write with DATA polling, and hardware write protection. Standard parts are rated for 10,000 write cycles and 10 years of data retention. For embedded non-volatile storage and replacing 2K×8 parallel memories.",
+   "Key Specifications": "• Package: 24-pin PDIP (0.6in wide)\n• Capacity: 16Kbit (2K×8)\n• Interface: Parallel\n• Access time: 150ns\n• Write endurance: 10,000 cycles (100,000 for the AT28C16E)\n• Data retention: 10 years\n• Supply: 4.5V–5.5V",
+   "Package": "DIP-24",
+   "Pins": "24"
+  }
+ },
+ "ATMEGA32A-AU": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Microchip",
+   "title": "ATmega32A Data Sheet Complete",
+   "docNumber": "DS40002072A",
+   "revision": "2018",
+   "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/ATmega32A-DataSheet-Complete-DS40002072A.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: TQFP-44 SMD\n• Core: 8-bit AVR RISC\n• Clock: 16MHz max\n• Flash: 32KB\n• SRAM: 2KB\n• EEPROM: 1KB\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C"
+  }
+ },
+ "ATMEGA16A-PU": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Atmel (now Microchip)",
+   "title": "ATmega16A 8-bit Microcontroller with 16K Bytes In-System Programmable Flash",
+   "docNumber": "Atmel-8154C",
+   "revision": "07/2014",
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8154-8-bit-AVR-ATmega16A_Datasheet.pdf"
+  },
+  "set": {
+   "Key Specifications": "• Package: DIP-40\n• Core: 8-bit AVR RISC\n• Flash: 16KB\n• SRAM: 1KB\n• EEPROM: 512B\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Clock: 16MHz max\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C"
+  }
+ },
+ "ICL8038CCPD": {
+  "checked": "2026-12-10",
+  "verified": true,
+  "source": {
+   "maker": "Renesas (Intersil)",
+   "title": "ICL8038 Precision Waveform Generator/Voltage Controlled Oscillator",
+   "docNumber": "FN2864",
+   "revision": "Rev. 4.00, April 2001",
+   "url": "https://www.renesas.com/en/document/dst/icl8038-datasheet"
+  },
+  "set": {
+   "Short Description (50-80 words)": "ICL8038CCPD produces simultaneous sine, square and triangle waves. External resistors and a capacitor set the frequency, from 0.001Hz up to 300kHz (at least 100kHz is guaranteed), and the duty cycle is adjustable from 2% to 98%. It runs from a single 10–30V supply or from ±5V to ±15V. Intersil (now Renesas) lists the ICL8038 as obsolete. For function generators, VCOs and sweep generators.",
+   "Key Specifications": "• Package: DIP-14\n• Supply: 10V–30V single, or ±5V to ±15V dual\n• Freq: 0.001Hz–300kHz (maximum frequency at least 100kHz guaranteed)\n• Outputs: Sine, Square, Triangle\n• FM Sweep: 35:1 typical, extendable to 1000:1\n• Duty Cycle: 2–98%\n• Distortion: 1% sine typical, near 0.5% with trimming\n• Temp: 0°C to +70°C",
+   "Supply Voltage": "10V–30V single, ±5V to ±15V dual",
+   "FAQ A2": "The ICL8038CCPD runs from a single 10V–30V supply or from dual supplies of ±5V to ±15V. See the official ICL8038CCPD datasheet for complete electrical specifications.",
+   "Meta Title (≤60 chars)": "ICL8038CCPD – Sine, square, triangle generator | Buy India",
+   "Meta Description (≤160 chars)": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Sine, square and triangle waveform generator, 0.001Hz–300kHz, DIP-14. ₹55/pc. Fast pan-India delivery."
+  }
+ },
  "K1500": {
   "checked": "2026-12-10",
   "verified": false,

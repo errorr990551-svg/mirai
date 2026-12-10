@@ -745,26 +745,27 @@ export const products = [
     "brand": "Intersil / HLF",
     "package": "DIP-14",
     "pins": "14",
-    "supplyVoltage": "10V–30V",
+    "supplyVoltage": "10V–30V single, ±5V to ±15V dual",
     "currentOutput": "—",
     "applications": "Function generators, VCO circuits, FSK modulators, sweep generators, audio test equipment",
     "alternatives": "XR2206, MAX038",
     "datasheetUrl": "https://www.renesas.com/en/document/dst/icl8038-datasheet",
     "priority": "Medium",
-    "shortDescription": "ICL8038CCPD produces simultaneous sine, square, and triangle waves from 0.001Hz to 300kHz. External R-C sets frequency. Duty cycle 2–98% adjustable. For function generators, VCOs, FSK modulators.",
-    "longDescription": "ICL8038CCPD produces simultaneous sine, square, and triangle waves from 0.001Hz to 300kHz. External R-C sets frequency. Duty cycle 2–98% adjustable. For function generators, VCOs, FSK modulators.",
-    "keySpecsRaw": "• Package: DIP-14\n• Supply: 10V–30V single\n• Freq: 0.001Hz–300kHz\n• Outputs: Sine, Square, Triangle\n• FM Sweep: 1000:1\n• Duty Cycle: 2–98%\n• Distortion: <1% adjusted",
+    "shortDescription": "ICL8038CCPD produces simultaneous sine, square and triangle waves. External resistors and a capacitor set the frequency, from 0.001Hz up to 300kHz (at least 100kHz is guaranteed), and the duty cycle is adjustable from 2% to 98%. It runs from a single 10–30V supply or from ±5V to ±15V. Intersil (now Renesas) lists the ICL8038 as obsolete. For function generators, VCOs and sweep generators.",
+    "longDescription": "ICL8038CCPD produces simultaneous sine, square and triangle waves. External resistors and a capacitor set the frequency, from 0.001Hz up to 300kHz (at least 100kHz is guaranteed), and the duty cycle is adjustable from 2% to 98%. It runs from a single 10–30V supply or from ±5V to ±15V. Intersil (now Renesas) lists the ICL8038 as obsolete. For function generators, VCOs and sweep generators.",
+    "keySpecsRaw": "• Package: DIP-14\n• Supply: 10V–30V single, or ±5V to ±15V dual\n• Freq: 0.001Hz–300kHz (maximum frequency at least 100kHz guaranteed)\n• Outputs: Sine, Square, Triangle\n• FM Sweep: 35:1 typical, extendable to 1000:1\n• Duty Cycle: 2–98%\n• Distortion: 1% sine typical, near 0.5% with trimming\n• Temp: 0°C to +70°C",
     "specs": {
       "Package": "DIP-14",
-      "Supply": "10V–30V single",
-      "Freq": "0.001Hz–300kHz",
+      "Supply": "10V–30V single, or ±5V to ±15V dual",
+      "Freq": "0.001Hz–300kHz (maximum frequency at least 100kHz guaranteed)",
       "Outputs": "Sine, Square, Triangle",
-      "FM Sweep": "1000:1",
+      "FM Sweep": "35:1 typical, extendable to 1000:1",
       "Duty Cycle": "2–98%",
-      "Distortion": "<1% adjusted"
+      "Distortion": "1% sine typical, near 0.5% with trimming",
+      "Temp": "0°C to +70°C"
     },
-    "metaTitle": "ICL8038CCPD – Function generator | Buy India",
-    "metaDescription": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Function generator. ₹55/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "ICL8038CCPD – Sine, square, triangle generator | Buy India",
+    "metaDescription": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Sine, square and triangle waveform generator, 0.001Hz–300kHz, DIP-14. ₹55/pc. Fast pan-India delivery.",
     "primaryKeyword": "ICL8038CCPD buy India",
     "lsiKeywords": "ICL8038CCPD price India, ICL8038CCPD datasheet, ICL8038CCPD distributor Mumbai, buy icl8038ccpd online",
     "h2Tags": "ICL8038CCPD Specifications & Datasheet, ICL8038CCPD Applications, Buy ICL8038CCPD in India, Alternatives to ICL8038CCPD, Why Mirai Technologies",
@@ -783,7 +784,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of ICL8038CCPD?",
-        "a": "The ICL8038CCPD has 10V–30V supply voltage. See the official ICL8038CCPD datasheet for complete electrical specifications."
+        "a": "The ICL8038CCPD runs from a single 10V–30V supply or from dual supplies of ±5V to ±15V. See the official ICL8038CCPD datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy ICL8038CCPD in bulk from Mirai Technologies?",
@@ -808,7 +809,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Renesas (Intersil)",
+          "title": "ICL8038 Precision Waveform Generator/Voltage Controlled Oscillator",
+          "docNumber": "FN2864",
+          "revision": "Rev. 4.00, April 2001",
+          "url": "https://www.renesas.com/en/document/dst/icl8038-datasheet"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
@@ -2235,23 +2247,24 @@ export const products = [
     "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
     "brand": "Atmel / Microchip",
-    "package": "DIP-28",
-    "pins": "28",
+    "package": "DIP-24",
+    "pins": "24",
     "supplyVoltage": "4.5V–5.5V",
     "currentOutput": "—",
     "applications": "Embedded NV storage, code tables, calibration data, legacy system replacement",
     "alternatives": "28C16, AT28C64, 2716 replacement",
-    "datasheetUrl": "https://www.microchip.com/en-us/product/AT28C16",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0540.pdf",
     "priority": "Low",
-    "shortDescription": "AT28C16B is a 16Kbit (2K×8) parallel EEPROM in DIP-28. 150ns access time. Self-timed write cycle. Hardware and software data protection. For embedded non-volatile storage in legacy and new designs.",
-    "longDescription": "AT28C16B is a 16Kbit (2K×8) parallel EEPROM in DIP-28. 150ns access time. Self-timed write cycle. Hardware and software data protection. For embedded non-volatile storage in legacy and new designs.",
-    "keySpecsRaw": "• Package: DIP-28\n• Capacity: 16Kbit (2K×8)\n• Interface: Parallel\n• Access time: 150ns\n• Write endurance: 10,000 cycles\n• Supply: 4.5V–5.5V",
+    "shortDescription": "AT28C16B is a 16Kbit (2K×8) parallel EEPROM in a 24-pin DIP with the JEDEC byte-wide pinout, specified in Atmel's AT28C16 datasheet. It has a 150ns read access time, a self-timed byte write with DATA polling, and hardware write protection. Standard parts are rated for 10,000 write cycles and 10 years of data retention. For embedded non-volatile storage and replacing 2K×8 parallel memories.",
+    "longDescription": "AT28C16B is a 16Kbit (2K×8) parallel EEPROM in a 24-pin DIP with the JEDEC byte-wide pinout, specified in Atmel's AT28C16 datasheet. It has a 150ns read access time, a self-timed byte write with DATA polling, and hardware write protection. Standard parts are rated for 10,000 write cycles and 10 years of data retention. For embedded non-volatile storage and replacing 2K×8 parallel memories.",
+    "keySpecsRaw": "• Package: 24-pin PDIP (0.6in wide)\n• Capacity: 16Kbit (2K×8)\n• Interface: Parallel\n• Access time: 150ns\n• Write endurance: 10,000 cycles (100,000 for the AT28C16E)\n• Data retention: 10 years\n• Supply: 4.5V–5.5V",
     "specs": {
-      "Package": "DIP-28",
+      "Package": "24-pin PDIP (0.6in wide)",
       "Capacity": "16Kbit (2K×8)",
       "Interface": "Parallel",
       "Access time": "150ns",
-      "Write endurance": "10,000 cycles",
+      "Write endurance": "10,000 cycles (100,000 for the AT28C16E)",
+      "Data retention": "10 years",
       "Supply": "4.5V–5.5V"
     },
     "metaTitle": "AT28C16B – 16Kbit parallel EEPROM, 2K×8 | Buy India",
@@ -2299,7 +2312,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Atmel (now Microchip)",
+          "title": "AT28C16 16K (2K x 8) Parallel EEPROMs",
+          "docNumber": "0540B",
+          "revision": "10/98",
+          "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0540.pdf"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
@@ -4726,11 +4750,11 @@ export const products = [
     "currentOutput": "—",
     "applications": "Industrial automation, robotics, data acquisition, embedded controllers, motor control",
     "alternatives": "ATMEGA32-16PU (DIP), ATMEGA644PA, ATMEGA328P",
-    "datasheetUrl": "https://www.microchip.com/en-us/product/ATmega32A",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/ATmega32A-DataSheet-Complete-DS40002072A.pdf",
     "priority": "High",
     "shortDescription": "ATMEGA32A-AU is Microchip's 8-bit AVR MCU in TQFP-44 SMD. 32KB Flash, 2KB SRAM, 1KB EEPROM, 32 GPIO, 8-ch 10-bit ADC, UART/SPI/I2C/JTAG. -40°C to +85°C. Arduino IDE compatible via MightyCore.",
     "longDescription": "ATMEGA32A-AU is Microchip's 8-bit AVR MCU in TQFP-44 SMD. 32KB Flash, 2KB SRAM, 1KB EEPROM, 32 GPIO, 8-ch 10-bit ADC, UART/SPI/I2C/JTAG. -40°C to +85°C. Arduino IDE compatible via MightyCore.",
-    "keySpecsRaw": "• Package: TQFP-44 SMD\n• Core: 8-bit AVR RISC\n• Clock: 16MHz max\n• Flash: 32KB\n• SRAM: 2KB\n• EEPROM: 1KB\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: UART, SPI, I2C, JTAG\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C",
+    "keySpecsRaw": "• Package: TQFP-44 SMD\n• Core: 8-bit AVR RISC\n• Clock: 16MHz max\n• Flash: 32KB\n• SRAM: 2KB\n• EEPROM: 1KB\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C",
     "specs": {
       "Package": "TQFP-44 SMD",
       "Core": "8-bit AVR RISC",
@@ -4740,7 +4764,7 @@ export const products = [
       "EEPROM": "1KB",
       "GPIO": "32",
       "ADC": "8-ch 10-bit",
-      "Interfaces": "UART, SPI, I2C, JTAG",
+      "Interfaces": "USART, SPI, two-wire (I2C-compatible), JTAG",
       "Supply": "2.7V–5.5V",
       "Temp": "-40°C to +85°C"
     },
@@ -4789,7 +4813,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Microchip",
+          "title": "ATmega32A Data Sheet Complete",
+          "docNumber": "DS40002072A",
+          "revision": "2018",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/ATmega32A-DataSheet-Complete-DS40002072A.pdf"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
@@ -5474,11 +5509,11 @@ export const products = [
     "currentOutput": "—",
     "applications": "Breadboard prototyping, educational embedded systems, data acquisition, motor control",
     "alternatives": "ATMEGA32A-PU (32KB), ATMEGA32A-AU (TQFP)",
-    "datasheetUrl": "https://www.microchip.com/en-us/product/ATmega16A",
+    "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8154-8-bit-AVR-ATmega16A_Datasheet.pdf",
     "priority": "Medium",
     "shortDescription": "ATMEGA16A-PU is the DIP-40 through-hole version of Microchip's AVR MCU. 16KB Flash, 1KB SRAM, 512B EEPROM, 32 GPIO, 8-ch ADC, JTAG. Arduino IDE compatible via MightyCore. Great for breadboard prototyping.",
     "longDescription": "ATMEGA16A-PU is the DIP-40 through-hole version of Microchip's AVR MCU. 16KB Flash, 1KB SRAM, 512B EEPROM, 32 GPIO, 8-ch ADC, JTAG. Arduino IDE compatible via MightyCore. Great for breadboard prototyping.",
-    "keySpecsRaw": "• Package: DIP-40\n• Core: 8-bit AVR RISC\n• Flash: 16KB\n• SRAM: 1KB\n• EEPROM: 512B\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: UART, SPI, I2C, JTAG\n• Temp: -40°C to +85°C",
+    "keySpecsRaw": "• Package: DIP-40\n• Core: 8-bit AVR RISC\n• Flash: 16KB\n• SRAM: 1KB\n• EEPROM: 512B\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Clock: 16MHz max\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C",
     "specs": {
       "Package": "DIP-40",
       "Core": "8-bit AVR RISC",
@@ -5487,7 +5522,9 @@ export const products = [
       "EEPROM": "512B",
       "GPIO": "32",
       "ADC": "8-ch 10-bit",
-      "Interfaces": "UART, SPI, I2C, JTAG",
+      "Interfaces": "USART, SPI, two-wire (I2C-compatible), JTAG",
+      "Clock": "16MHz max",
+      "Supply": "2.7V–5.5V",
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "ATMEGA16A-PU – 8-bit AVR, 16KB Flash, 1KB SRAM | Buy India",
@@ -5535,7 +5572,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-10",
+      "sources": [
+        {
+          "maker": "Atmel (now Microchip)",
+          "title": "ATmega16A 8-bit Microcontroller with 16K Bytes In-System Programmable Flash",
+          "docNumber": "Atmel-8154C",
+          "revision": "07/2014",
+          "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8154-8-bit-AVR-ATmega16A_Datasheet.pdf"
+        }
+      ]
+    },
     "altMatches": [
       [
         "ATMEGA32A-AU (TQFP)",
