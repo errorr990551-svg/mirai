@@ -511,7 +511,7 @@ export const products = [
       "Temp": "-55°C to +100°C"
     },
     "metaTitle": "4N33M – Phototransistor optocoupler, | Buy India",
-    "metaDescription": "Buy 4N33M from Mirai Technologies Mumbai. Phototransistor optocoupler, 3.55kV. ₹9.50/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy 4N33M from Mirai Technologies Mumbai. Phototransistor optocoupler, 3.55kV. ₹9.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "4N33M buy India",
     "lsiKeywords": "4N33M price India, 4N33M datasheet, 4N33M distributor Mumbai, buy 4n33m online",
     "h2Tags": "4N33M Specifications & Datasheet, 4N33M Applications, Buy 4N33M in India, Alternatives to 4N33M, Why Mirai Technologies",
@@ -526,11 +526,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is 4N33M used for?",
-        "a": "The 4N33M is used for SMPS feedback isolation, industrial I/O isolation, motor drive control, medical equipment. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
-      },
-      {
-        "q": "What is the voltage rating of 4N33M?",
-        "a": "The 4N33M has — voltage rating. See the official 4N33M datasheet for complete electrical specifications."
+        "a": "The 4N33M is used for SMPS feedback isolation, industrial I/O isolation, motor drive control, medical equipment. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "Can I buy 4N33M in bulk from Mirai Technologies?",
@@ -590,7 +586,7 @@ export const products = [
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "STM8S003F3P6TR – 8-bit STM8S, 16MHz, 8KB Flas | Buy India",
-    "metaDescription": "Buy STM8S003F3P6TR from Mirai Technologies Mumbai. 8-bit STM8S, 16MHz, 8KB Flash, 1KB . ₹22/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy STM8S003F3P6TR from Mirai Technologies Mumbai. 8-bit STM8S, 16MHz, 8KB Flash, 1KB RAM. ₹22/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "STM8S003F3P6TR buy India",
     "lsiKeywords": "STM8S003F3P6TR price India, STM8S003F3P6TR datasheet, STM8S003F3P6TR distributor Mumbai, buy stm8s003f3p6tr online",
     "h2Tags": "STM8S003F3P6TR Specifications & Datasheet, STM8S003F3P6TR Applications, Buy STM8S003F3P6TR in India, Alternatives to STM8S003F3P6TR, Why Mirai Technologies",
@@ -672,7 +668,7 @@ export const products = [
       "Temp": "0°C to +70°C"
     },
     "metaTitle": "DS1307 – I2C RTC, battery backup, 56- | Buy India",
-    "metaDescription": "Buy DS1307 from Mirai Technologies Mumbai. I2C RTC, battery backup, 56-byte NV. ₹12.50/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy DS1307 from Mirai Technologies Mumbai. I2C RTC, battery backup, 56-byte NV. ₹12.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DS1307 buy India",
     "lsiKeywords": "DS1307 price India, DS1307 datasheet, DS1307 distributor Mumbai, buy ds1307 online",
     "h2Tags": "DS1307 Specifications & Datasheet, DS1307 Applications, Buy DS1307 in India, Alternatives to DS1307, Why Mirai Technologies",
@@ -687,7 +683,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is DS1307 used for?",
-        "a": "The DS1307 is used for Arduino RTC projects, data loggers, attendance systems, energy meters, industrial timestamps. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The DS1307 is used for Arduino RTC projects, data loggers, attendance systems, energy meters, industrial timestamps. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of DS1307?",
@@ -754,7 +750,7 @@ export const products = [
       "Distortion": "<1% adjusted"
     },
     "metaTitle": "ICL8038CCPD – Function generator, sine/squ | Buy India",
-    "metaDescription": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Function generator, sine/square/tri. ₹55/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Function generator. ₹55/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "ICL8038CCPD buy India",
     "lsiKeywords": "ICL8038CCPD price India, ICL8038CCPD datasheet, ICL8038CCPD distributor Mumbai, buy icl8038ccpd online",
     "h2Tags": "ICL8038CCPD Specifications & Datasheet, ICL8038CCPD Applications, Buy ICL8038CCPD in India, Alternatives to ICL8038CCPD, Why Mirai Technologies",
@@ -769,7 +765,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is ICL8038CCPD used for?",
-        "a": "The ICL8038CCPD is used for Function generators, VCO circuits, FSK modulators, sweep generators, audio test equipment. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The ICL8038CCPD is used for Function generators, VCO circuits, FSK modulators, sweep generators, audio test equipment. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of ICL8038CCPD?",
@@ -830,7 +826,7 @@ export const products = [
       "Temp": "0°C to +70°C"
     },
     "metaTitle": "SN74LS06N – Hex inverter, open-collector | Buy India",
-    "metaDescription": "Buy SN74LS06N from Mirai Technologies Mumbai. Hex inverter, open-collector 30V/40. ₹9/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy SN74LS06N from Mirai Technologies Mumbai. Hex inverter, open-collector 30V/40mA. ₹9/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "SN74LS06N buy India",
     "lsiKeywords": "SN74LS06N price India, SN74LS06N datasheet, SN74LS06N distributor Mumbai, buy sn74ls06n online",
     "h2Tags": "SN74LS06N Specifications & Datasheet, SN74LS06N Applications, Buy SN74LS06N in India, Alternatives to SN74LS06N, Why Mirai Technologies",
@@ -906,7 +902,7 @@ export const products = [
       "Battery life": "10 years"
     },
     "metaTitle": "DS12C887 – Self-contained RTC, built-in | Buy India",
-    "metaDescription": "Buy DS12C887 from Mirai Technologies Mumbai. Self-contained RTC, built-in crysta. ₹300/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy DS12C887 from Mirai Technologies Mumbai. Self-contained RTC, built-in crystal. ₹300/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DS12C887 buy India",
     "lsiKeywords": "DS12C887 price India, DS12C887 datasheet, DS12C887 distributor Mumbai, buy ds12c887 online",
     "h2Tags": "DS12C887 Specifications & Datasheet, DS12C887 Applications, Buy DS12C887 in India, Alternatives to DS12C887, Why Mirai Technologies",
@@ -921,7 +917,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is DS12C887 used for?",
-        "a": "The DS12C887 is used for Legacy PC/AT systems, industrial timers, data loggers, custom embedded hardware. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The DS12C887 is used for Legacy PC/AT systems, industrial timers, data loggers, custom embedded hardware. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of DS12C887?",
@@ -989,7 +985,7 @@ export const products = [
       "Noise": "0.35µV p-p"
     },
     "metaTitle": "OP07CP – Precision op-amp, ±75µV offs | Buy India",
-    "metaDescription": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±75µV offset, 1.3. ₹24/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±75µV offset. ₹24/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "OP07CP buy India",
     "lsiKeywords": "OP07CP price India, OP07CP datasheet, OP07CP distributor Mumbai, buy op07cp online",
     "h2Tags": "OP07CP Specifications & Datasheet, OP07CP Applications, Buy OP07CP in India, Alternatives to OP07CP, Why Mirai Technologies",
@@ -1004,7 +1000,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is OP07CP used for?",
-        "a": "The OP07CP is used for Thermocouple amps, strain gauges, precision instrumentation, data acquisition, bridge amps. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The OP07CP is used for Thermocouple amps, strain gauges, precision instrumentation, data acquisition, bridge amps. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of OP07CP?",
@@ -1066,7 +1062,7 @@ export const products = [
       "Temp": "0°C to +70°C"
     },
     "metaTitle": "UA741CP – Classic 741 op-amp, 1MHz GBW | Buy India",
-    "metaDescription": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 1MHz GBW, ±15V. ₹3.75/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 1MHz GBW, ±15V. ₹3.75/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "UA741CP buy India",
     "lsiKeywords": "UA741CP price India, UA741CP datasheet, UA741CP distributor Mumbai, buy ua741cp online",
     "h2Tags": "UA741CP Specifications & Datasheet, UA741CP Applications, Buy UA741CP in India, Alternatives to UA741CP, Why Mirai Technologies",
@@ -1142,7 +1138,7 @@ export const products = [
       "No-load": "<30mW"
     },
     "metaTitle": "LNK364PN – Off-line switcher, integrate | Buy India",
-    "metaDescription": "Buy LNK364PN from Mirai Technologies Mumbai. Off-line switcher, integrated MOSFE. ₹29/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy LNK364PN from Mirai Technologies Mumbai. Off-line switcher, integrated MOSFET. ₹29/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "LNK364PN buy India",
     "lsiKeywords": "LNK364PN price India, LNK364PN datasheet, LNK364PN distributor Mumbai, buy lnk364pn online",
     "h2Tags": "LNK364PN Specifications & Datasheet, LNK364PN Applications, Buy LNK364PN in India, Alternatives to LNK364PN, Why Mirai Technologies",
@@ -1157,7 +1153,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is LNK364PN used for?",
-        "a": "The LNK364PN is used for Mobile chargers, power adapters, standby SMPS, LED drivers, industrial sensor power. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The LNK364PN is used for Mobile chargers, power adapters, standby SMPS, LED drivers, industrial sensor power. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of LNK364PN?",
@@ -1218,7 +1214,7 @@ export const products = [
       "Temp": "-40°C to +125°C"
     },
     "metaTitle": "FL7733AMX – PSR LED driver controller, o | Buy India",
-    "metaDescription": "Buy FL7733AMX from Mirai Technologies Mumbai. PSR LED driver controller, offline. ₹15/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy FL7733AMX from Mirai Technologies Mumbai. PSR LED driver controller, offline. ₹15/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "FL7733AMX buy India",
     "lsiKeywords": "FL7733AMX price India, FL7733AMX datasheet, FL7733AMX distributor Mumbai, buy fl7733amx online",
     "h2Tags": "FL7733AMX Specifications & Datasheet, FL7733AMX Applications, Buy FL7733AMX in India, Alternatives to FL7733AMX, Why Mirai Technologies",
@@ -1296,7 +1292,7 @@ export const products = [
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "CH340G – USB to UART bridge, virtual | Buy India",
-    "metaDescription": "Buy CH340G from Mirai Technologies Mumbai. USB to UART bridge, virtual COM por. ₹29/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy CH340G from Mirai Technologies Mumbai. USB to UART bridge, virtual COM port. ₹29/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "CH340G buy India",
     "lsiKeywords": "CH340G price India, CH340G datasheet, CH340G distributor Mumbai, buy ch340g online",
     "h2Tags": "CH340G Specifications & Datasheet, CH340G Applications, Buy CH340G in India, Alternatives to CH340G, Why Mirai Technologies",
@@ -1311,7 +1307,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is CH340G used for?",
-        "a": "The CH340G is used for Arduino Nano/Pro Mini boards, USB-UART debuggers, serial programming adapters, IoT programming. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The CH340G is used for Arduino Nano/Pro Mini boards, USB-UART debuggers, serial programming adapters, IoT programming. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of CH340G?",
@@ -1373,7 +1369,7 @@ export const products = [
       "Slew": "20V/µs"
     },
     "metaTitle": "AD633JN – Precision analog multiplier, | Buy India",
-    "metaDescription": "Buy AD633JN from Mirai Technologies Mumbai. Precision analog multiplier, ±10V i. ₹325/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy AD633JN from Mirai Technologies Mumbai. Precision analog multiplier, ±10V input/output. ₹325/pc. Fast pan-India delivery.",
     "primaryKeyword": "AD633JN buy India",
     "lsiKeywords": "AD633JN price India, AD633JN datasheet, AD633JN distributor Mumbai, buy ad633jn online",
     "h2Tags": "AD633JN Specifications & Datasheet, AD633JN Applications, Buy AD633JN in India, Alternatives to AD633JN, Why Mirai Technologies",
@@ -1388,7 +1384,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is AD633JN used for?",
-        "a": "The AD633JN is used for AC power measurement, AM modulation, AGC, vector math, squaring, RMS-to-DC. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The AD633JN is used for AC power measurement, AM modulation, AGC, vector math, squaring, RMS-to-DC. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of AD633JN?",
@@ -1526,7 +1522,7 @@ export const products = [
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "HEF4049BT – Hex inverting CMOS buffer, 3 | Buy India",
-    "metaDescription": "Buy HEF4049BT from Mirai Technologies Mumbai. Hex inverting CMOS buffer, 3V–15V. ₹18/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy HEF4049BT from Mirai Technologies Mumbai. Hex inverting CMOS buffer, 3V–15V. ₹18/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "HEF4049BT buy India",
     "lsiKeywords": "HEF4049BT price India, HEF4049BT datasheet, HEF4049BT distributor Mumbai, buy hef4049bt online",
     "h2Tags": "HEF4049BT Specifications & Datasheet, HEF4049BT Applications, Buy HEF4049BT in India, Alternatives to HEF4049BT, Why Mirai Technologies",
@@ -1541,7 +1537,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is HEF4049BT used for?",
-        "a": "The HEF4049BT is used for CMOS-to-TTL level translation, mixed-voltage logic, bus drivers. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The HEF4049BT is used for CMOS-to-TTL level translation, mixed-voltage logic, bus drivers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of HEF4049BT?",
@@ -1602,7 +1598,7 @@ export const products = [
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "CD4046BE – CMOS PLL with VCO and dual p | Buy India",
-    "metaDescription": "Buy CD4046BE from Mirai Technologies Mumbai. CMOS PLL with VCO and dual phase co. ₹16/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy CD4046BE from Mirai Technologies Mumbai. CMOS PLL with VCO and dual phase comparators. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "CD4046BE buy India",
     "lsiKeywords": "CD4046BE price India, CD4046BE datasheet, CD4046BE distributor Mumbai, buy cd4046be online",
     "h2Tags": "CD4046BE Specifications & Datasheet, CD4046BE Applications, Buy CD4046BE in India, Alternatives to CD4046BE, Why Mirai Technologies",
@@ -1678,7 +1674,7 @@ export const products = [
       "Interface": "Serial SPI-like"
     },
     "metaTitle": "ADS1230IPW – 20-bit delta-sigma ADC, inte | Buy India",
-    "metaDescription": "Buy ADS1230IPW from Mirai Technologies Mumbai. 20-bit delta-sigma ADC, internal PG. ₹53/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy ADS1230IPW from Mirai Technologies Mumbai. 20-bit delta-sigma ADC, internal PGA. ₹53/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ADS1230IPW buy India",
     "lsiKeywords": "ADS1230IPW price India, ADS1230IPW datasheet, ADS1230IPW distributor Mumbai, buy ads1230ipw online",
     "h2Tags": "ADS1230IPW Specifications & Datasheet, ADS1230IPW Applications, Buy ADS1230IPW in India, Alternatives to ADS1230IPW, Why Mirai Technologies",
@@ -1754,7 +1750,7 @@ export const products = [
       "Propagation": "8ns at 5V"
     },
     "metaTitle": "74HC245D – 8-bit bidirectional 3-state | Buy India",
-    "metaDescription": "Buy 74HC245D from Mirai Technologies Mumbai. 8-bit bidirectional 3-state bus tra. ₹10/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy 74HC245D from Mirai Technologies Mumbai. 8-bit bidirectional 3-state bus transceiver. ₹10/pc. Fast pan-India delivery.",
     "primaryKeyword": "74HC245D buy India",
     "lsiKeywords": "74HC245D price India, 74HC245D datasheet, 74HC245D distributor Mumbai, buy 74hc245d online",
     "h2Tags": "74HC245D Specifications & Datasheet, 74HC245D Applications, Buy 74HC245D in India, Alternatives to 74HC245D, Why Mirai Technologies",
@@ -1769,7 +1765,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is 74HC245D used for?",
-        "a": "The 74HC245D is used for Data bus interfaces, memory bus buffering, 8051/Arduino bus expansion, FPGA I/O. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The 74HC245D is used for Data bus interfaces, memory bus buffering, 8051/Arduino bus expansion, FPGA I/O. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of 74HC245D?",
@@ -1835,7 +1831,7 @@ export const products = [
       "Temp": "-20°C to +80°C"
     },
     "metaTitle": "M57962L – Hybrid IGBT gate driver, ±15 | Buy India",
-    "metaDescription": "Buy M57962L from Mirai Technologies Mumbai. Hybrid IGBT gate driver, ±15V suppl. ₹270/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy M57962L from Mirai Technologies Mumbai. Hybrid IGBT gate driver, ±15V supply. ₹270/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "M57962L buy India",
     "lsiKeywords": "M57962L price India, M57962L datasheet, M57962L distributor Mumbai, buy m57962l online",
     "h2Tags": "M57962L Specifications & Datasheet, M57962L Applications, Buy M57962L in India, Alternatives to M57962L, Why Mirai Technologies",
@@ -1850,7 +1846,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is M57962L used for?",
-        "a": "The M57962L is used for IGBT inverters, three-phase motor drives, industrial power converters, UPS, welding machines. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The M57962L is used for IGBT inverters, three-phase motor drives, industrial power converters, UPS, welding machines. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of M57962L?",
@@ -1911,7 +1907,7 @@ export const products = [
       "Accuracy": "0.1% typical"
     },
     "metaTitle": "CS5460A – Precision power meter IC, du | Buy India",
-    "metaDescription": "Buy CS5460A from Mirai Technologies Mumbai. Precision power meter IC, dual 24-b. ₹90/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy CS5460A from Mirai Technologies Mumbai. Precision power meter IC, dual 24-bit. ₹90/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "CS5460A buy India",
     "lsiKeywords": "CS5460A price India, CS5460A datasheet, CS5460A distributor Mumbai, buy cs5460a online",
     "h2Tags": "CS5460A Specifications & Datasheet, CS5460A Applications, Buy CS5460A in India, Alternatives to CS5460A, Why Mirai Technologies",
@@ -1926,7 +1922,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is CS5460A used for?",
-        "a": "The CS5460A is used for Smart meters, energy billing, power monitors, industrial measurement, electrical audit instruments. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The CS5460A is used for Smart meters, energy billing, power monitors, industrial measurement, electrical audit instruments. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of CS5460A?",
@@ -1988,7 +1984,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "Si2302 – N-ch MOSFET, 30V, 4A | Mirai Technologies",
-    "metaDescription": "Buy Si2302 from Mirai Technologies Mumbai. N-ch MOSFET, 30V, 4A, Rds(on)=8mΩ. ₹8/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy Si2302 from Mirai Technologies Mumbai. N-ch MOSFET, 30V, 4A, Rds(on)=8mΩ. ₹8/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "Si2302 buy India",
     "lsiKeywords": "Si2302 price India, Si2302 datasheet, Si2302 distributor Mumbai, buy si2302 online",
     "h2Tags": "Si2302 Specifications & Datasheet, Si2302 Applications, Buy Si2302 in India, Alternatives to Si2302, Why Mirai Technologies",
@@ -2003,7 +1999,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is Si2302 used for?",
-        "a": "The Si2302 is used for Load switches, battery protection, small DC-DC converters, motor drivers (small). Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The Si2302 is used for Load switches, battery protection, small DC-DC converters, motor drivers (small). Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of Si2302?",
@@ -2064,7 +2060,7 @@ export const products = [
       "Offset": "±5mV max"
     },
     "metaTitle": "LF357N – JFET op-amp, 20MHz GBW, 50V/ | Buy India",
-    "metaDescription": "Buy LF357N from Mirai Technologies Mumbai. JFET op-amp, 20MHz GBW, 50V/µs slew. ₹70/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy LF357N from Mirai Technologies Mumbai. JFET op-amp, 20MHz GBW, 50V/µs slew. ₹70/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "LF357N buy India",
     "lsiKeywords": "LF357N price India, LF357N datasheet, LF357N distributor Mumbai, buy lf357n online",
     "h2Tags": "LF357N Specifications & Datasheet, LF357N Applications, Buy LF357N in India, Alternatives to LF357N, Why Mirai Technologies",
@@ -2140,7 +2136,7 @@ export const products = [
       "Supply": "4.5V–5.5V"
     },
     "metaTitle": "AT28C16B – 16Kbit parallel EEPROM, 2K×8 | Buy India",
-    "metaDescription": "Buy AT28C16B from Mirai Technologies Mumbai. 16Kbit parallel EEPROM, 2K×8, 150ns. ₹175/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy AT28C16B from Mirai Technologies Mumbai. 16Kbit parallel EEPROM, 2K×8, 150ns. ₹175/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "AT28C16B buy India",
     "lsiKeywords": "AT28C16B price India, AT28C16B datasheet, AT28C16B distributor Mumbai, buy at28c16b online",
     "h2Tags": "AT28C16B Specifications & Datasheet, AT28C16B Applications, Buy AT28C16B in India, Alternatives to AT28C16B, Why Mirai Technologies",
@@ -2223,7 +2219,7 @@ export const products = [
       "Temp": "-55°C to +175°C"
     },
     "metaTitle": "IRFP4668 – N-ch MOSFET, 200V, 130A | Mirai Technologies",
-    "metaDescription": "Buy IRFP4668 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 130A, Rds(on)=3.0mΩ. ₹195/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy IRFP4668 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 130A, Rds(on)=3.0mΩ. ₹195/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IRFP4668 buy India",
     "lsiKeywords": "IRFP4668 price India, IRFP4668 datasheet, IRFP4668 distributor Mumbai, buy irfp4668 online",
     "h2Tags": "IRFP4668 Specifications & Datasheet, IRFP4668 Applications, Buy IRFP4668 in India, Alternatives to IRFP4668, Why Mirai Technologies",
@@ -2238,7 +2234,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is IRFP4668 used for?",
-        "a": "The IRFP4668 is used for Solar inverters, three-phase motor drives, UPS, EV chargers, DC-DC converters. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The IRFP4668 is used for Solar inverters, three-phase motor drives, UPS, EV chargers, DC-DC converters. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IRFP4668?",
@@ -2305,7 +2301,7 @@ export const products = [
       "Rth(j-c)": "0.38°C/W"
     },
     "metaTitle": "IRF4668 – N-ch MOSFET, 200V, 130A | Mirai Technologies",
-    "metaDescription": "Buy IRF4668 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 130A, Rds(on)=3.2mΩ. ₹270/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy IRF4668 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 130A, Rds(on)=3.2mΩ. ₹270/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IRF4668 buy India",
     "lsiKeywords": "IRF4668 price India, IRF4668 datasheet, IRF4668 distributor Mumbai, buy irf4668 online",
     "h2Tags": "IRF4668 Specifications & Datasheet, IRF4668 Applications, Buy IRF4668 in India, Alternatives to IRF4668, Why Mirai Technologies",
@@ -2320,7 +2316,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is IRF4668 used for?",
-        "a": "The IRF4668 is used for Compact motor drives, EV auxiliary, PCB-mount inverters, industrial power modules. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The IRF4668 is used for Compact motor drives, EV auxiliary, PCB-mount inverters, industrial power modules. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IRF4668?",
@@ -2391,7 +2387,7 @@ export const products = [
       "Avalanche-rated": "Yes"
     },
     "metaTitle": "IRFP460 – N-ch MOSFET, 500V, 20A | Mirai Technologies",
-    "metaDescription": "Buy IRFP460 from Mirai Technologies Mumbai. N-ch MOSFET, 500V, 20A, Rds(on)=0.27Ω. ₹68/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy IRFP460 from Mirai Technologies Mumbai. N-ch MOSFET, 500V, 20A, Rds(on)=0.27Ω. ₹68/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IRFP460 buy India",
     "lsiKeywords": "IRFP460 price India, IRFP460 datasheet, IRFP460 distributor Mumbai, buy irfp460 online",
     "h2Tags": "IRFP460 Specifications & Datasheet, IRFP460 Applications, Buy IRFP460 in India, Alternatives to IRFP460, Why Mirai Technologies",
@@ -2406,7 +2402,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is IRFP460 used for?",
-        "a": "The IRFP460 is used for SMPS 100W–500W, motor speed controllers, electronic ballasts, high-voltage inverters. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The IRFP460 is used for SMPS 100W–500W, motor speed controllers, electronic ballasts, high-voltage inverters. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IRFP460?",
@@ -2468,7 +2464,7 @@ export const products = [
       "Temp": "-55°C to +175°C"
     },
     "metaTitle": "P55NF06 – N-ch MOSFET, 60V, 55A | Mirai Technologies",
-    "metaDescription": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 55A, Rds(on)=16mΩ. ₹13/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 55A, Rds(on)=16mΩ. ₹13/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "P55NF06 buy India",
     "lsiKeywords": "P55NF06 price India, P55NF06 datasheet, P55NF06 distributor Mumbai, buy p55nf06 online",
     "h2Tags": "P55NF06 Specifications & Datasheet, P55NF06 Applications, Buy P55NF06 in India, Alternatives to P55NF06, Why Mirai Technologies",
@@ -2544,7 +2540,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "STW4N150 – N-ch MOSFET, 1500V, 4A, ultr | Buy India",
-    "metaDescription": "Buy STW4N150 from Mirai Technologies Mumbai. N-ch MOSFET, 1500V, 4A, ultra-high . ₹75/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy STW4N150 from Mirai Technologies Mumbai. N-ch MOSFET, 1500V, 4A. ₹75/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "STW4N150 buy India",
     "lsiKeywords": "STW4N150 price India, STW4N150 datasheet, STW4N150 distributor Mumbai, buy stw4n150 online",
     "h2Tags": "STW4N150 Specifications & Datasheet, STW4N150 Applications, Buy STW4N150 in India, Alternatives to STW4N150, Why Mirai Technologies",
@@ -2624,7 +2620,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "DOPF20N65 – N-ch MOSFET, 650V, 20A, low | Buy India",
-    "metaDescription": "Buy DOPF20N65 from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 20A, low gate ch. ₹35/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy DOPF20N65 from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 20A, low gate charge. ₹35/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DOPF20N65 buy India",
     "lsiKeywords": "DOPF20N65 price India, DOPF20N65 datasheet, DOPF20N65 distributor Mumbai, buy dopf20n65 online",
     "h2Tags": "DOPF20N65 Specifications & Datasheet, DOPF20N65 Applications, Buy DOPF20N65 in India, Alternatives to DOPF20N65, Why Mirai Technologies",
@@ -2639,7 +2635,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is DOPF20N65 used for?",
-        "a": "The DOPF20N65 is used for SMPS, inverters, motor drives, LED driver power stages. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The DOPF20N65 is used for SMPS, inverters, motor drives, LED driver power stages. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of DOPF20N65?",
@@ -2704,7 +2700,7 @@ export const products = [
       "Temp": "-40°C to +125°C"
     },
     "metaTitle": "16TTS12 – SCR thyristor, 1200V, 16A, T | Buy India",
-    "metaDescription": "Buy 16TTS12 from Mirai Technologies Mumbai. SCR thyristor, 1200V, 16A, TO-220. ₹25/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy 16TTS12 from Mirai Technologies Mumbai. SCR thyristor, 1200V, 16A, TO-220. ₹25/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "16TTS12 buy India",
     "lsiKeywords": "16TTS12 price India, 16TTS12 datasheet, 16TTS12 distributor Mumbai, buy 16tts12 online",
     "h2Tags": "16TTS12 Specifications & Datasheet, 16TTS12 Applications, Buy 16TTS12 in India, Alternatives to 16TTS12, Why Mirai Technologies",
@@ -2719,7 +2715,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is 16TTS12 used for?",
-        "a": "The 16TTS12 is used for AC motor controls, battery chargers, power controllers, crowbar circuits. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The 16TTS12 is used for AC motor controls, battery chargers, power controllers, crowbar circuits. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of 16TTS12?",
@@ -2778,7 +2774,7 @@ export const products = [
       "Temp": "-40°C to +125°C"
     },
     "metaTitle": "40TPS12 – High-current SCR, 1200V, 40A | Buy India",
-    "metaDescription": "Buy 40TPS12 from Mirai Technologies Mumbai. High-current SCR, 1200V, 40A, TO-24. ₹240/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy 40TPS12 from Mirai Technologies Mumbai. High-current SCR, 1200V, 40A. ₹240/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "40TPS12 buy India",
     "lsiKeywords": "40TPS12 price India, 40TPS12 datasheet, 40TPS12 distributor Mumbai, buy 40tps12 online",
     "h2Tags": "40TPS12 Specifications & Datasheet, 40TPS12 Applications, Buy 40TPS12 in India, Alternatives to 40TPS12, Why Mirai Technologies",
@@ -2793,7 +2789,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is 40TPS12 used for?",
-        "a": "The 40TPS12 is used for High-power AC controllers, industrial motor drives, welding machines. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The 40TPS12 is used for High-power AC controllers, industrial motor drives, welding machines. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of 40TPS12?",
@@ -2853,7 +2849,7 @@ export const products = [
       "Temp": "-55°C to +175°C"
     },
     "metaTitle": "DOP90NF06 – N-ch MOSFET, 60V, 90A | Mirai Technologies",
-    "metaDescription": "Buy DOP90NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 90A, Rds(on)=8mΩ. ₹15/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy DOP90NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 90A, Rds(on)=8mΩ. ₹15/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DOP90NF06 buy India",
     "lsiKeywords": "DOP90NF06 price India, DOP90NF06 datasheet, DOP90NF06 distributor Mumbai, buy dop90nf06 online",
     "h2Tags": "DOP90NF06 Specifications & Datasheet, DOP90NF06 Applications, Buy DOP90NF06 in India, Alternatives to DOP90NF06, Why Mirai Technologies",
@@ -2868,7 +2864,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is DOP90NF06 used for?",
-        "a": "The DOP90NF06 is used for Synchronous DC-DC converters, battery management, motor drives, high-current OR-ing. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The DOP90NF06 is used for Synchronous DC-DC converters, battery management, motor drives, high-current OR-ing. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of DOP90NF06?",
@@ -2928,7 +2924,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "UTC4N80L – N-ch MOSFET, 800V, 4A, isola | Buy India",
-    "metaDescription": "Buy UTC4N80L from Mirai Technologies Mumbai. N-ch MOSFET, 800V, 4A, isolated TO-. ₹15/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy UTC4N80L from Mirai Technologies Mumbai. N-ch MOSFET, 800V, 4A, isolated TO-220F. ₹15/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "UTC4N80L buy India",
     "lsiKeywords": "UTC4N80L price India, UTC4N80L datasheet, UTC4N80L distributor Mumbai, buy utc4n80l online",
     "h2Tags": "UTC4N80L Specifications & Datasheet, UTC4N80L Applications, Buy UTC4N80L in India, Alternatives to UTC4N80L, Why Mirai Technologies",
@@ -2943,7 +2939,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is UTC4N80L used for?",
-        "a": "The UTC4N80L is used for Flyback converters, UPS, offline SMPS, motor drives requiring isolated mounting. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The UTC4N80L is used for Flyback converters, UPS, offline SMPS, motor drives requiring isolated mounting. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of UTC4N80L?",
@@ -3003,7 +2999,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "K1500 – N-ch MOSFET, 900V, 8A, TO-3P | Buy India",
-    "metaDescription": "Buy K1500 from Mirai Technologies Mumbai. N-ch MOSFET, 900V, 8A, TO-3P throug. ₹100/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy K1500 from Mirai Technologies Mumbai. N-ch MOSFET, 900V, 8A. ₹100/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "K1500 buy India",
     "lsiKeywords": "K1500 price India, K1500 datasheet, K1500 distributor Mumbai, buy k1500 online",
     "h2Tags": "K1500 Specifications & Datasheet, K1500 Applications, Buy K1500 in India, Alternatives to K1500, Why Mirai Technologies",
@@ -3018,7 +3014,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is K1500 used for?",
-        "a": "The K1500 is used for High-voltage audio amplifiers, industrial power supplies, CRT circuits. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The K1500 is used for High-voltage audio amplifiers, industrial power supplies, CRT circuits. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of K1500?",
@@ -3087,7 +3083,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "GT40J121 – N-ch IGBT, 600V, 50A, TO-3P | Buy India",
-    "metaDescription": "Buy GT40J121 from Mirai Technologies Mumbai. N-ch IGBT, 600V, 50A, TO-3P. ₹110/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy GT40J121 from Mirai Technologies Mumbai. N-ch IGBT, 600V, 50A, TO-3P. ₹110/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "GT40J121 buy India",
     "lsiKeywords": "GT40J121 price India, GT40J121 datasheet, GT40J121 distributor Mumbai, buy gt40j121 online",
     "h2Tags": "GT40J121 Specifications & Datasheet, GT40J121 Applications, Buy GT40J121 in India, Alternatives to GT40J121, Why Mirai Technologies",
@@ -3102,7 +3098,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is GT40J121 used for?",
-        "a": "The GT40J121 is used for Inverters, motor drives, welding machines, industrial UPS, induction heating. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The GT40J121 is used for Inverters, motor drives, welding machines, industrial UPS, induction heating. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of GT40J121?",
@@ -3162,7 +3158,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "A7847 – PNP power transistor, 140V, | Buy India",
-    "metaDescription": "Buy A7847 from Mirai Technologies Mumbai. PNP power transistor, 140V, 12A, 5-. ₹70/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy A7847 from Mirai Technologies Mumbai. PNP power transistor, 140V, 12A. ₹70/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "A7847 buy India",
     "lsiKeywords": "A7847 price India, A7847 datasheet, A7847 distributor Mumbai, buy a7847 online",
     "h2Tags": "A7847 Specifications & Datasheet, A7847 Applications, Buy A7847 in India, Alternatives to A7847, Why Mirai Technologies",
@@ -3177,7 +3173,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is A7847 used for?",
-        "a": "The A7847 is used for Power amplifiers, motor controls, switching regulators. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The A7847 is used for Power amplifiers, motor controls, switching regulators. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of A7847?",
@@ -3243,7 +3239,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "17N80C3 – N-ch CoolMOS, 800V, 17A | Mirai Technologies",
-    "metaDescription": "Buy 17N80C3 from Mirai Technologies Mumbai. N-ch CoolMOS, 800V, 17A, Rds(on)=0.29Ω. ₹95/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy 17N80C3 from Mirai Technologies Mumbai. N-ch CoolMOS, 800V, 17A, Rds(on)=0.29Ω. ₹95/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "17N80C3 buy India",
     "lsiKeywords": "17N80C3 price India, 17N80C3 datasheet, 17N80C3 distributor Mumbai, buy 17n80c3 online",
     "h2Tags": "17N80C3 Specifications & Datasheet, 17N80C3 Applications, Buy 17N80C3 in India, Alternatives to 17N80C3, Why Mirai Technologies",
@@ -3258,7 +3254,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is 17N80C3 used for?",
-        "a": "The 17N80C3 is used for SMPS, PFC converters, flyback converters, half-bridge inverters. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The 17N80C3 is used for SMPS, PFC converters, flyback converters, half-bridge inverters. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of 17N80C3?",
@@ -3328,7 +3324,7 @@ export const products = [
       "Operating AC": "320V RMS max"
     },
     "metaTitle": "20D511K – MOV varistor, 510V clamping, | Buy India",
-    "metaDescription": "Buy 20D511K from Mirai Technologies Mumbai. MOV varistor, 510V clamping, 20mm d. ₹4/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy 20D511K from Mirai Technologies Mumbai. MOV varistor, 510V clamping, 20mm disc. ₹4/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "20D511K buy India",
     "lsiKeywords": "20D511K price India, 20D511K datasheet, 20D511K distributor Mumbai, buy 20d511k online",
     "h2Tags": "20D511K Specifications & Datasheet, 20D511K Applications, Buy 20D511K in India, Alternatives to 20D511K, Why Mirai Technologies",
@@ -3343,7 +3339,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is 20D511K used for?",
-        "a": "The 20D511K is used for AC mains surge protection, SMPS input, inverter input, motor drive panels, UPS input. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The 20D511K is used for AC mains surge protection, SMPS input, inverter input, motor drive panels, UPS input. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of 20D511K?",
@@ -3404,7 +3400,7 @@ export const products = [
       "Pd": "45W"
     },
     "metaTitle": "IRF9Z24N – P-ch MOSFET, -55V, -11A | Mirai Technologies",
-    "metaDescription": "Buy IRF9Z24N from Mirai Technologies Mumbai. P-ch MOSFET, -55V, -11A, Rds(on)=0.175Ω. ₹12/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy IRF9Z24N from Mirai Technologies Mumbai. P-ch MOSFET, -55V, -11A, Rds(on)=0.175Ω. ₹12/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IRF9Z24N buy India",
     "lsiKeywords": "IRF9Z24N price India, IRF9Z24N datasheet, IRF9Z24N distributor Mumbai, buy irf9z24n online",
     "h2Tags": "IRF9Z24N Specifications & Datasheet, IRF9Z24N Applications, Buy IRF9Z24N in India, Alternatives to IRF9Z24N, Why Mirai Technologies",
@@ -3419,7 +3415,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is IRF9Z24N used for?",
-        "a": "The IRF9Z24N is used for Complementary H-bridges, P-ch load switches, motor H-bridge high-side. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The IRF9Z24N is used for Complementary H-bridges, P-ch load switches, motor H-bridge high-side. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IRF9Z24N?",
@@ -3480,7 +3476,7 @@ export const products = [
       "Pd": "45W"
     },
     "metaTitle": "IRFZ24N – N-ch logic-level MOSFET, 55V | Buy India",
-    "metaDescription": "Buy IRFZ24N from Mirai Technologies Mumbai. N-ch logic-level MOSFET, 55V, 17A. ₹12/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy IRFZ24N from Mirai Technologies Mumbai. N-ch logic-level MOSFET, 55V, 17A. ₹12/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IRFZ24N buy India",
     "lsiKeywords": "IRFZ24N price India, IRFZ24N datasheet, IRFZ24N distributor Mumbai, buy irfz24n online",
     "h2Tags": "IRFZ24N Specifications & Datasheet, IRFZ24N Applications, Buy IRFZ24N in India, Alternatives to IRFZ24N, Why Mirai Technologies",
@@ -3495,7 +3491,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is IRFZ24N used for?",
-        "a": "The IRFZ24N is used for DC motor H-bridges, battery management, Arduino motor drivers, LED dimmers, 12V–48V converters. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The IRFZ24N is used for DC motor H-bridges, battery management, Arduino motor drivers, LED dimmers, 12V–48V converters. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IRFZ24N?",
@@ -3556,7 +3552,7 @@ export const products = [
       "Temp": "-40°C to +125°C"
     },
     "metaTitle": "BT139 – TRIAC, 16A, 600V, sensitive | Buy India",
-    "metaDescription": "Buy BT139 from Mirai Technologies Mumbai. TRIAC, 16A, 600V, sensitive gate, T. ₹7/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy BT139 from Mirai Technologies Mumbai. TRIAC, 16A, 600V, sensitive gate. ₹7/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "BT139 buy India",
     "lsiKeywords": "BT139 price India, BT139 datasheet, BT139 distributor Mumbai, buy bt139 online",
     "h2Tags": "BT139 Specifications & Datasheet, BT139 Applications, Buy BT139 in India, Alternatives to BT139, Why Mirai Technologies",
@@ -3571,7 +3567,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is BT139 used for?",
-        "a": "The BT139 is used for AC lamp dimmers, heater controllers, fan speed control, solid-state relays. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The BT139 is used for AC lamp dimmers, heater controllers, fan speed control, solid-state relays. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of BT139?",
@@ -3632,7 +3628,7 @@ export const products = [
       "Pd": "170W"
     },
     "metaTitle": "IRFB4227 – N-ch MOSFET, 200V, 76A | Mirai Technologies",
-    "metaDescription": "Buy IRFB4227 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 76A, Rds(on)=20mΩ. ₹75/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy IRFB4227 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 76A, Rds(on)=20mΩ. ₹75/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IRFB4227 buy India",
     "lsiKeywords": "IRFB4227 price India, IRFB4227 datasheet, IRFB4227 distributor Mumbai, buy irfb4227 online",
     "h2Tags": "IRFB4227 Specifications & Datasheet, IRFB4227 Applications, Buy IRFB4227 in India, Alternatives to IRFB4227, Why Mirai Technologies",
@@ -3647,7 +3643,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is IRFB4227 used for?",
-        "a": "The IRFB4227 is used for Motor drive H-bridges, DC-DC converters, synchronous rectifiers, industrial drive repair. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The IRFB4227 is used for Motor drive H-bridges, DC-DC converters, synchronous rectifiers, industrial drive repair. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IRFB4227?",
@@ -3716,7 +3712,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "FGL60N100 – N-ch IGBT, 1000V, 60A, TO-26 | Buy India",
-    "metaDescription": "Buy FGL60N100 from Mirai Technologies Mumbai. N-ch IGBT, 1000V, 60A, TO-264. ₹350/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy FGL60N100 from Mirai Technologies Mumbai. N-ch IGBT, 1000V, 60A, TO-264. ₹350/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "FGL60N100 buy India",
     "lsiKeywords": "FGL60N100 price India, FGL60N100 datasheet, FGL60N100 distributor Mumbai, buy fgl60n100 online",
     "h2Tags": "FGL60N100 Specifications & Datasheet, FGL60N100 Applications, Buy FGL60N100 in India, Alternatives to FGL60N100, Why Mirai Technologies",
@@ -3791,7 +3787,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "75N60 – N-ch IGBT, 600V, 75A, TO-247 | Buy India",
-    "metaDescription": "Buy 75N60 from Mirai Technologies Mumbai. N-ch IGBT, 600V, 75A, TO-247. ₹440/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy 75N60 from Mirai Technologies Mumbai. N-ch IGBT, 600V, 75A, TO-247. ₹440/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "75N60 buy India",
     "lsiKeywords": "75N60 price India, 75N60 datasheet, 75N60 distributor Mumbai, buy 75n60 online",
     "h2Tags": "75N60 Specifications & Datasheet, 75N60 Applications, Buy 75N60 in India, Alternatives to 75N60, Why Mirai Technologies",
@@ -3806,7 +3802,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is 75N60 used for?",
-        "a": "The 75N60 is used for Inverters, UPS repair, induction cookers, welding machines. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The 75N60 is used for Inverters, UPS repair, induction cookers, welding machines. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of 75N60?",
@@ -3873,7 +3869,7 @@ export const products = [
       "Temp": "-40°C to +105°C"
     },
     "metaTitle": "NTC10D11 – 10Ω NTC thermistor, 11mm dis | Buy India",
-    "metaDescription": "Buy NTC10D11 from Mirai Technologies Mumbai. 10Ω NTC thermistor, 11mm disc, inru. ₹1/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy NTC10D11 from Mirai Technologies Mumbai. 10Ω NTC thermistor, 11mm disc, inrush. ₹1/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "NTC10D11 buy India",
     "lsiKeywords": "NTC10D11 price India, NTC10D11 datasheet, NTC10D11 distributor Mumbai, buy ntc10d11 online",
     "h2Tags": "NTC10D11 Specifications & Datasheet, NTC10D11 Applications, Buy NTC10D11 in India, Alternatives to NTC10D11, Why Mirai Technologies",
@@ -3888,11 +3884,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is NTC10D11 used for?",
-        "a": "The NTC10D11 is used for Inrush current limiting in SMPS and inverters, temperature sensing, temperature compensation. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
-      },
-      {
-        "q": "What is the voltage rating of NTC10D11?",
-        "a": "The NTC10D11 has — voltage rating. See the official NTC10D11 datasheet for complete electrical specifications."
+        "a": "The NTC10D11 is used for Inrush current limiting in SMPS and inverters, temperature sensing, temperature compensation. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "Can I buy NTC10D11 in bulk from Mirai Technologies?",
@@ -3951,7 +3943,7 @@ export const products = [
       "Temp": "-65°C to +150°C"
     },
     "metaTitle": "MJE2955T – PNP power transistor, -60V, | Buy India",
-    "metaDescription": "Buy MJE2955T from Mirai Technologies Mumbai. PNP power transistor, -60V, -10A, 7. ₹9/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy MJE2955T from Mirai Technologies Mumbai. PNP power transistor, -60V, -10A. ₹9/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "MJE2955T buy India",
     "lsiKeywords": "MJE2955T price India, MJE2955T datasheet, MJE2955T distributor Mumbai, buy mje2955t online",
     "h2Tags": "MJE2955T Specifications & Datasheet, MJE2955T Applications, Buy MJE2955T in India, Alternatives to MJE2955T, Why Mirai Technologies",
@@ -4027,7 +4019,7 @@ export const products = [
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "HEF4081BP – Quad 2-input CMOS AND gate, | Buy India",
-    "metaDescription": "Buy HEF4081BP from Mirai Technologies Mumbai. Quad 2-input CMOS AND gate, 3V–15V. ₹16/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy HEF4081BP from Mirai Technologies Mumbai. Quad 2-input CMOS AND gate, 3V–15V. ₹16/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "HEF4081BP buy India",
     "lsiKeywords": "HEF4081BP price India, HEF4081BP datasheet, HEF4081BP distributor Mumbai, buy hef4081bp online",
     "h2Tags": "HEF4081BP Specifications & Datasheet, HEF4081BP Applications, Buy HEF4081BP in India, Alternatives to HEF4081BP, Why Mirai Technologies",
@@ -4042,7 +4034,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is HEF4081BP used for?",
-        "a": "The HEF4081BP is used for Digital enable logic, coincidence detection, gate arrays, CMOS logic design. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The HEF4081BP is used for Digital enable logic, coincidence detection, gate arrays, CMOS logic design. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of HEF4081BP?",
@@ -4101,7 +4093,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "F4N65 – N-ch MOSFET, 650V, 4A, low g | Buy India",
-    "metaDescription": "Buy F4N65 from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 4A, low gate cha. ₹7.50/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy F4N65 from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 4A, low gate charge. ₹7.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "F4N65 buy India",
     "lsiKeywords": "F4N65 price India, F4N65 datasheet, F4N65 distributor Mumbai, buy f4n65 online",
     "h2Tags": "F4N65 Specifications & Datasheet, F4N65 Applications, Buy F4N65 in India, Alternatives to F4N65, Why Mirai Technologies",
@@ -4116,7 +4108,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is F4N65 used for?",
-        "a": "The F4N65 is used for SMPS, flyback converters, LED drivers, offline power supplies. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The F4N65 is used for SMPS, flyback converters, LED drivers, offline power supplies. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of F4N65?",
@@ -4177,7 +4169,7 @@ export const products = [
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "CD4001BE – Quad 2-input CMOS NOR gate, | Buy India",
-    "metaDescription": "Buy CD4001BE from Mirai Technologies Mumbai. Quad 2-input CMOS NOR gate, 3V–18V. ₹7/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy CD4001BE from Mirai Technologies Mumbai. Quad 2-input CMOS NOR gate, 3V–18V. ₹7/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "CD4001BE buy India",
     "lsiKeywords": "CD4001BE price India, CD4001BE datasheet, CD4001BE distributor Mumbai, buy cd4001be online",
     "h2Tags": "CD4001BE Specifications & Datasheet, CD4001BE Applications, Buy CD4001BE in India, Alternatives to CD4001BE, Why Mirai Technologies",
@@ -4192,7 +4184,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is CD4001BE used for?",
-        "a": "The CD4001BE is used for Logic design, RS flip-flops, gate oscillators, educational circuits. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The CD4001BE is used for Logic design, RS flip-flops, gate oscillators, educational circuits. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of CD4001BE?",
@@ -4253,7 +4245,7 @@ export const products = [
       "Temp": "0°C to +70°C"
     },
     "metaTitle": "ULN2804A – 8-ch NPN Darlington, 5V CMOS | Buy India",
-    "metaDescription": "Buy ULN2804A from Mirai Technologies Mumbai. 8-ch NPN Darlington, 5V CMOS optimi. ₹16/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy ULN2804A from Mirai Technologies Mumbai. 8-ch NPN Darlington, 5V CMOS optimised. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ULN2804A buy India",
     "lsiKeywords": "ULN2804A price India, ULN2804A datasheet, ULN2804A distributor Mumbai, buy uln2804a online",
     "h2Tags": "ULN2804A Specifications & Datasheet, ULN2804A Applications, Buy ULN2804A in India, Alternatives to ULN2804A, Why Mirai Technologies",
@@ -4333,7 +4325,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "A2031 – PNP power transistor, 60V, 7 | Buy India",
-    "metaDescription": "Buy A2031 from Mirai Technologies Mumbai. PNP power transistor, 60V, 7A, meta. ₹50/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy A2031 from Mirai Technologies Mumbai. PNP power transistor, 60V, 7A, metal. ₹50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "A2031 buy India",
     "lsiKeywords": "A2031 price India, A2031 datasheet, A2031 distributor Mumbai, buy a2031 online",
     "h2Tags": "A2031 Specifications & Datasheet, A2031 Applications, Buy A2031 in India, Alternatives to A2031, Why Mirai Technologies",
@@ -4348,7 +4340,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is A2031 used for?",
-        "a": "The A2031 is used for Audio power amplifiers, linear regulators, switching applications. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The A2031 is used for Audio power amplifiers, linear regulators, switching applications. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of A2031?",
@@ -4415,7 +4407,7 @@ export const products = [
       "Temp": "-55°C to +110°C"
     },
     "metaTitle": "EL817C – SMD optocoupler PC817 equiva | Buy India",
-    "metaDescription": "Buy EL817C from Mirai Technologies Mumbai. SMD optocoupler PC817 equivalent, 5. ₹2/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy EL817C from Mirai Technologies Mumbai. SMD optocoupler PC817. ₹2/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "EL817C buy India",
     "lsiKeywords": "EL817C price India, EL817C datasheet, EL817C distributor Mumbai, buy el817c online",
     "h2Tags": "EL817C Specifications & Datasheet, EL817C Applications, Buy EL817C in India, Alternatives to EL817C, Why Mirai Technologies",
@@ -4430,11 +4422,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is EL817C used for?",
-        "a": "The EL817C is used for SMPS feedback isolation, battery monitoring, industrial I/O, digital signal isolation. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
-      },
-      {
-        "q": "What is the voltage rating of EL817C?",
-        "a": "The EL817C has — voltage rating. See the official EL817C datasheet for complete electrical specifications."
+        "a": "The EL817C is used for SMPS feedback isolation, battery monitoring, industrial I/O, digital signal isolation. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "Can I buy EL817C in bulk from Mirai Technologies?",
@@ -4491,7 +4479,7 @@ export const products = [
       "Efficiency": ">80%"
     },
     "metaTitle": "LM2576ADJ – Adjustable 3A step-down buck | Buy India",
-    "metaDescription": "Buy LM2576ADJ from Mirai Technologies Mumbai. Adjustable 3A step-down buck regula. ₹25/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy LM2576ADJ from Mirai Technologies Mumbai. Adjustable 3A step-down buck regulator. ₹25/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "LM2576ADJ buy India",
     "lsiKeywords": "LM2576ADJ price India, LM2576ADJ datasheet, LM2576ADJ distributor Mumbai, buy lm2576adj online",
     "h2Tags": "LM2576ADJ Specifications & Datasheet, LM2576ADJ Applications, Buy LM2576ADJ in India, Alternatives to LM2576ADJ, Why Mirai Technologies",
@@ -4506,7 +4494,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is LM2576ADJ used for?",
-        "a": "The LM2576ADJ is used for Adjustable regulated supplies, battery chargers, 3.3V/5V/12V generation from higher voltage. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The LM2576ADJ is used for Adjustable regulated supplies, battery chargers, 3.3V/5V/12V generation from higher voltage. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of LM2576ADJ?",
@@ -4572,7 +4560,7 @@ export const products = [
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "ATMEGA32A-AU – 8-bit AVR, 32KB Flash, 2KB S | Buy India",
-    "metaDescription": "Buy ATMEGA32A-AU from Mirai Technologies Mumbai. 8-bit AVR, 32KB Flash, 2KB SRAM, 16. ₹120/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy ATMEGA32A-AU from Mirai Technologies Mumbai. 8-bit AVR, 32KB Flash, 2KB SRAM. ₹120/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ATMEGA32A-AU buy India",
     "lsiKeywords": "ATMEGA32A-AU price India, ATMEGA32A-AU datasheet, ATMEGA32A-AU distributor Mumbai, buy atmega32a-au online",
     "h2Tags": "ATMEGA32A-AU Specifications & Datasheet, ATMEGA32A-AU Applications, Buy ATMEGA32A-AU in India, Alternatives to ATMEGA32A-AU, Why Mirai Technologies",
@@ -4651,7 +4639,7 @@ export const products = [
       "Supply": "4.0V–5.5V"
     },
     "metaTitle": "AT89S52 – 8051-compatible, 8KB ISP Fla | Buy India",
-    "metaDescription": "Buy AT89S52 from Mirai Technologies Mumbai. 8051-compatible, 8KB ISP Flash, 256. ₹125/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy AT89S52 from Mirai Technologies Mumbai. 8051-compatible, 8KB ISP Flash, 256B. ₹125/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "AT89S52 buy India",
     "lsiKeywords": "AT89S52 price India, AT89S52 datasheet, AT89S52 distributor Mumbai, buy at89s52 online",
     "h2Tags": "AT89S52 Specifications & Datasheet, AT89S52 Applications, Buy AT89S52 in India, Alternatives to AT89S52, Why Mirai Technologies",
@@ -4729,7 +4717,7 @@ export const products = [
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "MG82F6D17AE20 – Enhanced 8051, built-in Flas | Buy India",
-    "metaDescription": "Buy MG82F6D17AE20 from Mirai Technologies Mumbai. Enhanced 8051, built-in Flash, 20MH. ₹33/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy MG82F6D17AE20 from Mirai Technologies Mumbai. Enhanced 8051, built-in Flash, 20MHz. ₹33/pc. Fast pan-India delivery.",
     "primaryKeyword": "MG82F6D17AE20 buy India",
     "lsiKeywords": "MG82F6D17AE20 price India, MG82F6D17AE20 datasheet, MG82F6D17AE20 distributor Mumbai, buy mg82f6d17ae20 online",
     "h2Tags": "MG82F6D17AE20 Specifications & Datasheet, MG82F6D17AE20 Applications, Buy MG82F6D17AE20 in India, Alternatives to MG82F6D17AE20, Why Mirai Technologies",
@@ -4744,7 +4732,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is MG82F6D17AE20 used for?",
-        "a": "The MG82F6D17AE20 is used for Home appliances, LED controllers, small motor drives, consumer electronics, IoT. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The MG82F6D17AE20 is used for Home appliances, LED controllers, small motor drives, consumer electronics, IoT. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of MG82F6D17AE20?",
@@ -4893,7 +4881,7 @@ export const products = [
       "Supply": "4.0V–5.5V"
     },
     "metaTitle": "AT89S5224PU – 8051-compatible, 8KB ISP Fla | Buy India",
-    "metaDescription": "Buy AT89S5224PU from Mirai Technologies Mumbai. 8051-compatible, 8KB ISP Flash, 24M. ₹125/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy AT89S5224PU from Mirai Technologies Mumbai. 8051-compatible, 8KB ISP Flash. ₹125/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "AT89S5224PU buy India",
     "lsiKeywords": "AT89S5224PU price India, AT89S5224PU datasheet, AT89S5224PU distributor Mumbai, buy at89s5224pu online",
     "h2Tags": "AT89S5224PU Specifications & Datasheet, AT89S5224PU Applications, Buy AT89S5224PU in India, Alternatives to AT89S5224PU, Why Mirai Technologies",
@@ -4975,7 +4963,7 @@ export const products = [
       "Temp": "0°C to +70°C"
     },
     "metaTitle": "IN1307DT – DS1307-compatible RTC, I2C, | Buy India",
-    "metaDescription": "Buy IN1307DT from Mirai Technologies Mumbai. DS1307-compatible RTC, I2C, battery. ₹12.50/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy IN1307DT from Mirai Technologies Mumbai. DS1307-compatible RTC, I2C, battery. ₹12.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IN1307DT buy India",
     "lsiKeywords": "IN1307DT price India, IN1307DT datasheet, IN1307DT distributor Mumbai, buy in1307dt online",
     "h2Tags": "IN1307DT Specifications & Datasheet, IN1307DT Applications, Buy IN1307DT in India, Alternatives to IN1307DT, Why Mirai Technologies",
@@ -4990,7 +4978,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is IN1307DT used for?",
-        "a": "The IN1307DT is used for Arduino RTC projects, data loggers, attendance machines, industrial timing. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The IN1307DT is used for Arduino RTC projects, data loggers, attendance machines, industrial timing. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IN1307DT?",
@@ -5056,7 +5044,7 @@ export const products = [
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "PCF85163T – Ultra-precise RTC, built-in | Buy India",
-    "metaDescription": "Buy PCF85163T from Mirai Technologies Mumbai. Ultra-precise RTC, built-in crystal. ₹55/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy PCF85163T from Mirai Technologies Mumbai. Ultra-precise RTC, built-in crystal. ₹55/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "PCF85163T buy India",
     "lsiKeywords": "PCF85163T price India, PCF85163T datasheet, PCF85163T distributor Mumbai, buy pcf85163t online",
     "h2Tags": "PCF85163T Specifications & Datasheet, PCF85163T Applications, Buy PCF85163T in India, Alternatives to PCF85163T, Why Mirai Technologies",
@@ -5071,7 +5059,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is PCF85163T used for?",
-        "a": "The PCF85163T is used for Smart meters, billing systems, industrial loggers, precision timestamps, telecom. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The PCF85163T is used for Smart meters, billing systems, industrial loggers, precision timestamps, telecom. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of PCF85163T?",
@@ -5132,7 +5120,7 @@ export const products = [
       "Temp": "-20°C to +85°C"
     },
     "metaTitle": "TBD62083APG – 7-ch NPN Darlington, ULN2003 | Buy India",
-    "metaDescription": "Buy TBD62083APG from Mirai Technologies Mumbai. 7-ch NPN Darlington, ULN2003-compat. ₹14/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy TBD62083APG from Mirai Technologies Mumbai. 7-ch NPN Darlington. ₹14/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "TBD62083APG buy India",
     "lsiKeywords": "TBD62083APG price India, TBD62083APG datasheet, TBD62083APG distributor Mumbai, buy tbd62083apg online",
     "h2Tags": "TBD62083APG Specifications & Datasheet, TBD62083APG Applications, Buy TBD62083APG in India, Alternatives to TBD62083APG, Why Mirai Technologies",
@@ -5147,7 +5135,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is TBD62083APG used for?",
-        "a": "The TBD62083APG is used for Relay arrays, stepper motor drives, solenoid drivers, LED matrix, PLC digital output. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The TBD62083APG is used for Relay arrays, stepper motor drives, solenoid drivers, LED matrix, PLC digital output. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of TBD62083APG?",
@@ -5209,7 +5197,7 @@ export const products = [
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "CD4060BL – 14-stage binary ripple count | Buy India",
-    "metaDescription": "Buy CD4060BL from Mirai Technologies Mumbai. 14-stage binary ripple counter with. ₹6/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy CD4060BL from Mirai Technologies Mumbai. 14-stage binary ripple counter. ₹6/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "CD4060BL buy India",
     "lsiKeywords": "CD4060BL price India, CD4060BL datasheet, CD4060BL distributor Mumbai, buy cd4060bl online",
     "h2Tags": "CD4060BL Specifications & Datasheet, CD4060BL Applications, Buy CD4060BL in India, Alternatives to CD4060BL, Why Mirai Technologies",
@@ -5224,7 +5212,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is CD4060BL used for?",
-        "a": "The CD4060BL is used for Clock dividers, timers, crystal oscillators, RTC prescalers, frequency dividers. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The CD4060BL is used for Clock dividers, timers, crystal oscillators, RTC prescalers, frequency dividers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of CD4060BL?",
@@ -5286,7 +5274,7 @@ export const products = [
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "SN74HCT00N – HCT quad 2-input NAND, TTL-c | Buy India",
-    "metaDescription": "Buy SN74HCT00N from Mirai Technologies Mumbai. HCT quad 2-input NAND, TTL-compatib. ₹12/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy SN74HCT00N from Mirai Technologies Mumbai. HCT quad 2-input NAND, TTL-compatible. ₹12/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "SN74HCT00N buy India",
     "lsiKeywords": "SN74HCT00N price India, SN74HCT00N datasheet, SN74HCT00N distributor Mumbai, buy sn74hct00n online",
     "h2Tags": "SN74HCT00N Specifications & Datasheet, SN74HCT00N Applications, Buy SN74HCT00N in India, Alternatives to SN74HCT00N, Why Mirai Technologies",
@@ -5363,7 +5351,7 @@ export const products = [
       "Monostable": "t = 2.48×R×C"
     },
     "metaTitle": "CD4047BE – CMOS monostable/astable mult | Buy India",
-    "metaDescription": "Buy CD4047BE from Mirai Technologies Mumbai. CMOS monostable/astable multivibrat. ₹15/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy CD4047BE from Mirai Technologies Mumbai. CMOS monostable/astable multivibrator. ₹15/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "CD4047BE buy India",
     "lsiKeywords": "CD4047BE price India, CD4047BE datasheet, CD4047BE distributor Mumbai, buy cd4047be online",
     "h2Tags": "CD4047BE Specifications & Datasheet, CD4047BE Applications, Buy CD4047BE in India, Alternatives to CD4047BE, Why Mirai Technologies",
@@ -5440,7 +5428,7 @@ export const products = [
       "Page write": "16 bytes"
     },
     "metaTitle": "AT24C16 – 16Kbit I2C EEPROM, 2K×8, 400 | Buy India",
-    "metaDescription": "Buy AT24C16 from Mirai Technologies Mumbai. 16Kbit I2C EEPROM, 2K×8, 400kHz, 1M. ₹9/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy AT24C16 from Mirai Technologies Mumbai. 16Kbit I2C EEPROM, 2K×8, 400kHz. ₹9/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "AT24C16 buy India",
     "lsiKeywords": "AT24C16 price India, AT24C16 datasheet, AT24C16 distributor Mumbai, buy at24c16 online",
     "h2Tags": "AT24C16 Specifications & Datasheet, AT24C16 Applications, Buy AT24C16 in India, Alternatives to AT24C16, Why Mirai Technologies",
@@ -5455,7 +5443,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is AT24C16 used for?",
-        "a": "The AT24C16 is used for Arduino EEPROM, settings storage, calibration data, user preferences, NV parameter storage. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The AT24C16 is used for Arduino EEPROM, settings storage, calibration data, user preferences, NV parameter storage. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of AT24C16?",
@@ -5519,7 +5507,7 @@ export const products = [
       "Temp": "-40°C to +85°C"
     },
     "metaTitle": "ATMEGA16A-PU – 8-bit AVR, 16KB Flash, 1KB S | Buy India",
-    "metaDescription": "Buy ATMEGA16A-PU from Mirai Technologies Mumbai. 8-bit AVR, 16KB Flash, 1KB SRAM, DI. ₹135/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaDescription": "Buy ATMEGA16A-PU from Mirai Technologies Mumbai. 8-bit AVR, 16KB Flash, 1KB SRAM. ₹135/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ATMEGA16A-PU buy India",
     "lsiKeywords": "ATMEGA16A-PU price India, ATMEGA16A-PU datasheet, ATMEGA16A-PU distributor Mumbai, buy atmega16a-pu online",
     "h2Tags": "ATMEGA16A-PU Specifications & Datasheet, ATMEGA16A-PU Applications, Buy ATMEGA16A-PU in India, Alternatives to ATMEGA16A-PU, Why Mirai Technologies",
@@ -5600,7 +5588,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "BYQ28E200 – Dual ultrafast rectifier, 20 | Buy India",
-    "metaDescription": "Buy BYQ28E200 from Mirai Technologies Mumbai. Dual ultrafast rectifier, 200V, 10A. ₹12/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy BYQ28E200 from Mirai Technologies Mumbai. Dual ultrafast rectifier, 200V, 10A. ₹12/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "BYQ28E200 buy India",
     "lsiKeywords": "BYQ28E200 price India, BYQ28E200 datasheet, BYQ28E200 distributor Mumbai, buy byq28e200 online",
     "h2Tags": "BYQ28E200 Specifications & Datasheet, BYQ28E200 Applications, Buy BYQ28E200 in India, Alternatives to BYQ28E200, Why Mirai Technologies",
@@ -5615,7 +5603,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is BYQ28E200 used for?",
-        "a": "The BYQ28E200 is used for SMPS output rectifiers, freewheeling diodes, inverter snubbers, PFC circuits. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The BYQ28E200 is used for SMPS output rectifiers, freewheeling diodes, inverter snubbers, PFC circuits. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of BYQ28E200?",
@@ -5689,10 +5677,6 @@ export const products = [
       {
         "q": "What is NSIP83086CD used for?",
         "a": "The NSIP83086CD is used for LED bulb drivers, LED display backlight, LED array constant current control. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
-      },
-      {
-        "q": "What is the voltage rating of NSIP83086CD?",
-        "a": "The NSIP83086CD has — voltage rating. See the official NSIP83086CD datasheet for complete electrical specifications."
       },
       {
         "q": "Can I buy NSIP83086CD in bulk from Mirai Technologies?",
@@ -5823,7 +5807,7 @@ export const products = [
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "HCF4075BEY – Triple 3-input CMOS OR gate, | Buy India",
-    "metaDescription": "Buy HCF4075BEY from Mirai Technologies Mumbai. Triple 3-input CMOS OR gate, 3V–15V. ₹—/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy HCF4075BEY from Mirai Technologies Mumbai. Triple 3-input CMOS OR gate, 3V–15V. ₹—/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "HCF4075BEY buy India",
     "lsiKeywords": "HCF4075BEY price India, HCF4075BEY datasheet, HCF4075BEY distributor Mumbai, buy hcf4075bey online",
     "h2Tags": "HCF4075BEY Specifications & Datasheet, HCF4075BEY Applications, Buy HCF4075BEY in India, Alternatives to HCF4075BEY, Why Mirai Technologies",
@@ -5898,7 +5882,7 @@ export const products = [
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "HCF4097BE – Differential 8-channel analo | Buy India",
-    "metaDescription": "Buy HCF4097BE from Mirai Technologies Mumbai. Differential 8-channel analog switc. ₹—/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy HCF4097BE from Mirai Technologies Mumbai. Differential 8-channel analog switching. ₹—/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "HCF4097BE buy India",
     "lsiKeywords": "HCF4097BE price India, HCF4097BE datasheet, HCF4097BE distributor Mumbai, buy hcf4097be online",
     "h2Tags": "HCF4097BE Specifications & Datasheet, HCF4097BE Applications, Buy HCF4097BE in India, Alternatives to HCF4097BE, Why Mirai Technologies",
@@ -5973,7 +5957,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "MB6S – SMD bridge rectifier, 600V, | Buy India",
-    "metaDescription": "Buy MB6S from Mirai Technologies Mumbai. SMD bridge rectifier, 600V, 0.5A, S. ₹1/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy MB6S from Mirai Technologies Mumbai. SMD bridge rectifier, 600V, 0.5A. ₹1/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "MB6S buy India",
     "lsiKeywords": "MB6S price India, MB6S datasheet, MB6S distributor Mumbai, buy mb6s online",
     "h2Tags": "MB6S Specifications & Datasheet, MB6S Applications, Buy MB6S in India, Alternatives to MB6S, Why Mirai Technologies",
@@ -5988,7 +5972,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is MB6S used for?",
-        "a": "The MB6S is used for Low-power AC-DC rectification, charger input, adapter circuits, instrumentation power. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The MB6S is used for Low-power AC-DC rectification, charger input, adapter circuits, instrumentation power. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of MB6S?",
@@ -6048,7 +6032,7 @@ export const products = [
       "Temp": "-55°C to +150°C"
     },
     "metaTitle": "DOPF2N65C – N-ch MOSFET, 650V, 2A, low g | Buy India",
-    "metaDescription": "Buy DOPF2N65C from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 2A, low gate cha. ₹8/pc. Authorized distributor. Fast pan-India delivery. Pan-India delivery.",
+    "metaDescription": "Buy DOPF2N65C from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 2A, low gate charge. ₹8/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DOPF2N65C buy India",
     "lsiKeywords": "DOPF2N65C price India, DOPF2N65C datasheet, DOPF2N65C distributor Mumbai, buy dopf2n65c online",
     "h2Tags": "DOPF2N65C Specifications & Datasheet, DOPF2N65C Applications, Buy DOPF2N65C in India, Alternatives to DOPF2N65C, Why Mirai Technologies",
@@ -6063,7 +6047,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is DOPF2N65C used for?",
-        "a": "The DOPF2N65C is used for Offline SMPS, flyback converters, small LED drivers. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "The DOPF2N65C is used for Offline SMPS, flyback converters, small LED drivers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of DOPF2N65C?",
@@ -209333,7 +209317,7 @@ export const products = [
       "Current Rating": "1A"
     },
     "metaTitle": "1A 20V Schottky Diode DO-41 | Mirai Technologies",
-    "metaDescription": "Buy 1A 20V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 1A 20V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-DO-41-1A-20V India",
     "lsiKeywords": "SCHK-DO-41-1A-20V price, 1A 20V Schottky Diode (DO-41) distributor Mumbai, buy SCHK-DO-41-1A-20V online",
     "h2Tags": "1A 20V Schottky Diode (DO-41) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209403,7 +209387,7 @@ export const products = [
       "Current Rating": "1A"
     },
     "metaTitle": "1A 30V Schottky Diode DO-41 | Mirai Technologies",
-    "metaDescription": "Buy 1A 30V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 1A 30V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-DO-41-1A-30V India",
     "lsiKeywords": "SCHK-DO-41-1A-30V price, 1A 30V Schottky Diode (DO-41) distributor Mumbai, buy SCHK-DO-41-1A-30V online",
     "h2Tags": "1A 30V Schottky Diode (DO-41) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209473,7 +209457,7 @@ export const products = [
       "Current Rating": "1A"
     },
     "metaTitle": "1A 40V Schottky Diode DO-41 | Mirai Technologies",
-    "metaDescription": "Buy 1A 40V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 1A 40V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-DO-41-1A-40V India",
     "lsiKeywords": "SCHK-DO-41-1A-40V price, 1A 40V Schottky Diode (DO-41) distributor Mumbai, buy SCHK-DO-41-1A-40V online",
     "h2Tags": "1A 40V Schottky Diode (DO-41) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209543,7 +209527,7 @@ export const products = [
       "Current Rating": "1A"
     },
     "metaTitle": "1A 60V Schottky Diode DO-41 | Mirai Technologies",
-    "metaDescription": "Buy 1A 60V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 1A 60V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-DO-41-1A-60V India",
     "lsiKeywords": "SCHK-DO-41-1A-60V price, 1A 60V Schottky Diode (DO-41) distributor Mumbai, buy SCHK-DO-41-1A-60V online",
     "h2Tags": "1A 60V Schottky Diode (DO-41) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209613,7 +209597,7 @@ export const products = [
       "Current Rating": "1A"
     },
     "metaTitle": "1A 100V Schottky Diode DO-41 | Mirai Technologies",
-    "metaDescription": "Buy 1A 100V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 1A 100V Schottky barrier diode, DO-41 package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-DO-41-1A-100V India",
     "lsiKeywords": "SCHK-DO-41-1A-100V price, 1A 100V Schottky Diode (DO-41) distributor Mumbai, buy SCHK-DO-41-1A-100V online",
     "h2Tags": "1A 100V Schottky Diode (DO-41) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209683,7 +209667,7 @@ export const products = [
       "Current Rating": "2A"
     },
     "metaTitle": "2A 20V Schottky Diode SMA | Mirai Technologies",
-    "metaDescription": "Buy 2A 20V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2A 20V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMA-2A-20V India",
     "lsiKeywords": "SCHK-SMA-2A-20V price, 2A 20V Schottky Diode (SMA) distributor Mumbai, buy SCHK-SMA-2A-20V online",
     "h2Tags": "2A 20V Schottky Diode (SMA) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209753,7 +209737,7 @@ export const products = [
       "Current Rating": "2A"
     },
     "metaTitle": "2A 30V Schottky Diode SMA | Mirai Technologies",
-    "metaDescription": "Buy 2A 30V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2A 30V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMA-2A-30V India",
     "lsiKeywords": "SCHK-SMA-2A-30V price, 2A 30V Schottky Diode (SMA) distributor Mumbai, buy SCHK-SMA-2A-30V online",
     "h2Tags": "2A 30V Schottky Diode (SMA) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209823,7 +209807,7 @@ export const products = [
       "Current Rating": "2A"
     },
     "metaTitle": "2A 40V Schottky Diode SMA | Mirai Technologies",
-    "metaDescription": "Buy 2A 40V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2A 40V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMA-2A-40V India",
     "lsiKeywords": "SCHK-SMA-2A-40V price, 2A 40V Schottky Diode (SMA) distributor Mumbai, buy SCHK-SMA-2A-40V online",
     "h2Tags": "2A 40V Schottky Diode (SMA) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209893,7 +209877,7 @@ export const products = [
       "Current Rating": "2A"
     },
     "metaTitle": "2A 60V Schottky Diode SMA | Mirai Technologies",
-    "metaDescription": "Buy 2A 60V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2A 60V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMA-2A-60V India",
     "lsiKeywords": "SCHK-SMA-2A-60V price, 2A 60V Schottky Diode (SMA) distributor Mumbai, buy SCHK-SMA-2A-60V online",
     "h2Tags": "2A 60V Schottky Diode (SMA) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -209963,7 +209947,7 @@ export const products = [
       "Current Rating": "2A"
     },
     "metaTitle": "2A 100V Schottky Diode SMA | Mirai Technologies",
-    "metaDescription": "Buy 2A 100V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2A 100V Schottky barrier diode, SMA package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMA-2A-100V India",
     "lsiKeywords": "SCHK-SMA-2A-100V price, 2A 100V Schottky Diode (SMA) distributor Mumbai, buy SCHK-SMA-2A-100V online",
     "h2Tags": "2A 100V Schottky Diode (SMA) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210033,7 +210017,7 @@ export const products = [
       "Current Rating": "3A"
     },
     "metaTitle": "3A 20V Schottky Diode SMB | Mirai Technologies",
-    "metaDescription": "Buy 3A 20V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3A 20V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMB-3A-20V India",
     "lsiKeywords": "SCHK-SMB-3A-20V price, 3A 20V Schottky Diode (SMB) distributor Mumbai, buy SCHK-SMB-3A-20V online",
     "h2Tags": "3A 20V Schottky Diode (SMB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210103,7 +210087,7 @@ export const products = [
       "Current Rating": "3A"
     },
     "metaTitle": "3A 30V Schottky Diode SMB | Mirai Technologies",
-    "metaDescription": "Buy 3A 30V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3A 30V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMB-3A-30V India",
     "lsiKeywords": "SCHK-SMB-3A-30V price, 3A 30V Schottky Diode (SMB) distributor Mumbai, buy SCHK-SMB-3A-30V online",
     "h2Tags": "3A 30V Schottky Diode (SMB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210173,7 +210157,7 @@ export const products = [
       "Current Rating": "3A"
     },
     "metaTitle": "3A 40V Schottky Diode SMB | Mirai Technologies",
-    "metaDescription": "Buy 3A 40V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3A 40V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMB-3A-40V India",
     "lsiKeywords": "SCHK-SMB-3A-40V price, 3A 40V Schottky Diode (SMB) distributor Mumbai, buy SCHK-SMB-3A-40V online",
     "h2Tags": "3A 40V Schottky Diode (SMB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210243,7 +210227,7 @@ export const products = [
       "Current Rating": "3A"
     },
     "metaTitle": "3A 60V Schottky Diode SMB | Mirai Technologies",
-    "metaDescription": "Buy 3A 60V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3A 60V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMB-3A-60V India",
     "lsiKeywords": "SCHK-SMB-3A-60V price, 3A 60V Schottky Diode (SMB) distributor Mumbai, buy SCHK-SMB-3A-60V online",
     "h2Tags": "3A 60V Schottky Diode (SMB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210313,7 +210297,7 @@ export const products = [
       "Current Rating": "3A"
     },
     "metaTitle": "3A 100V Schottky Diode SMB | Mirai Technologies",
-    "metaDescription": "Buy 3A 100V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3A 100V Schottky barrier diode, SMB package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMB-3A-100V India",
     "lsiKeywords": "SCHK-SMB-3A-100V price, 3A 100V Schottky Diode (SMB) distributor Mumbai, buy SCHK-SMB-3A-100V online",
     "h2Tags": "3A 100V Schottky Diode (SMB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210383,7 +210367,7 @@ export const products = [
       "Current Rating": "5A"
     },
     "metaTitle": "5A 20V Schottky Diode SMC | Mirai Technologies",
-    "metaDescription": "Buy 5A 20V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5A 20V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMC-5A-20V India",
     "lsiKeywords": "SCHK-SMC-5A-20V price, 5A 20V Schottky Diode (SMC) distributor Mumbai, buy SCHK-SMC-5A-20V online",
     "h2Tags": "5A 20V Schottky Diode (SMC) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210453,7 +210437,7 @@ export const products = [
       "Current Rating": "5A"
     },
     "metaTitle": "5A 30V Schottky Diode SMC | Mirai Technologies",
-    "metaDescription": "Buy 5A 30V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5A 30V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMC-5A-30V India",
     "lsiKeywords": "SCHK-SMC-5A-30V price, 5A 30V Schottky Diode (SMC) distributor Mumbai, buy SCHK-SMC-5A-30V online",
     "h2Tags": "5A 30V Schottky Diode (SMC) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210523,7 +210507,7 @@ export const products = [
       "Current Rating": "5A"
     },
     "metaTitle": "5A 40V Schottky Diode SMC | Mirai Technologies",
-    "metaDescription": "Buy 5A 40V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5A 40V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMC-5A-40V India",
     "lsiKeywords": "SCHK-SMC-5A-40V price, 5A 40V Schottky Diode (SMC) distributor Mumbai, buy SCHK-SMC-5A-40V online",
     "h2Tags": "5A 40V Schottky Diode (SMC) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210593,7 +210577,7 @@ export const products = [
       "Current Rating": "5A"
     },
     "metaTitle": "5A 60V Schottky Diode SMC | Mirai Technologies",
-    "metaDescription": "Buy 5A 60V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5A 60V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMC-5A-60V India",
     "lsiKeywords": "SCHK-SMC-5A-60V price, 5A 60V Schottky Diode (SMC) distributor Mumbai, buy SCHK-SMC-5A-60V online",
     "h2Tags": "5A 60V Schottky Diode (SMC) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -210663,7 +210647,7 @@ export const products = [
       "Current Rating": "5A"
     },
     "metaTitle": "5A 100V Schottky Diode SMC | Mirai Technologies",
-    "metaDescription": "Buy 5A 100V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5A 100V Schottky barrier diode, SMC package, low forward voltage drop. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SCHK-SMC-5A-100V India",
     "lsiKeywords": "SCHK-SMC-5A-100V price, 5A 100V Schottky Diode (SMC) distributor Mumbai, buy SCHK-SMC-5A-100V online",
     "h2Tags": "5A 100V Schottky Diode (SMC) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250438,7 +250422,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "2-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 2-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-2P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-2P-M-StraightTHT price, 2-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-2P-M-StraightTHT online",
     "h2Tags": "2-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250509,7 +250493,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "3-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 3-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-3P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-3P-M-StraightTHT price, 3-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-3P-M-StraightTHT online",
     "h2Tags": "3-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250580,7 +250564,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "4-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 4-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-4P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-4P-M-StraightTHT price, 4-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-4P-M-StraightTHT online",
     "h2Tags": "4-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250651,7 +250635,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "5-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 5-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-5P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-5P-M-StraightTHT price, 5-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-5P-M-StraightTHT online",
     "h2Tags": "5-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250722,7 +250706,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "6-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 6-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-6P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-6P-M-StraightTHT price, 6-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-6P-M-StraightTHT online",
     "h2Tags": "6-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250793,7 +250777,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "8-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 8-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-8P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-8P-M-StraightTHT price, 8-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-8P-M-StraightTHT online",
     "h2Tags": "8-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250864,7 +250848,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "10-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 10-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-10P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-10P-M-StraightTHT price, 10-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-10P-M-StraightTHT online",
     "h2Tags": "10-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -250935,7 +250919,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "12-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 12-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-12P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-12P-M-StraightTHT price, 12-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-12P-M-StraightTHT online",
     "h2Tags": "12-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251006,7 +250990,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "14-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 14-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-14P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-14P-M-StraightTHT price, 14-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-14P-M-StraightTHT online",
     "h2Tags": "14-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251077,7 +251061,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "16-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 16-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-16P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-16P-M-StraightTHT price, 16-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-16P-M-StraightTHT online",
     "h2Tags": "16-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251148,7 +251132,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "20-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 20-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-20P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-20P-M-StraightTHT price, 20-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-20P-M-StraightTHT online",
     "h2Tags": "20-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251219,7 +251203,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "24-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 24-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-24P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-24P-M-StraightTHT price, 24-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-24P-M-StraightTHT online",
     "h2Tags": "24-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251290,7 +251274,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "26-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 26-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-26P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-26P-M-StraightTHT price, 26-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-26P-M-StraightTHT online",
     "h2Tags": "26-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251361,7 +251345,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "32-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 32-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-32P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-32P-M-StraightTHT price, 32-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-32P-M-StraightTHT online",
     "h2Tags": "32-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251432,7 +251416,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "40-Pin 2.54mm Male Header 1-Row, Straight THT",
-    "metaDescription": "Buy 40-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 2.54mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-40P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-40P-M-StraightTHT price, 40-Pin 2.54mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-40P-M-StraightTHT online",
     "h2Tags": "40-Pin 2.54mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251503,7 +251487,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "2-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 2-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-2P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-2P-F-StraightTHT price, 2-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-2P-F-StraightTHT online",
     "h2Tags": "2-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251574,7 +251558,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "3-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 3-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-3P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-3P-F-StraightTHT price, 3-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-3P-F-StraightTHT online",
     "h2Tags": "3-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251645,7 +251629,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "4-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-4P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-4P-F-StraightTHT price, 4-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-4P-F-StraightTHT online",
     "h2Tags": "4-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251716,7 +251700,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "5-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 5-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-5P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-5P-F-StraightTHT price, 5-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-5P-F-StraightTHT online",
     "h2Tags": "5-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251787,7 +251771,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "6-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-6P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-6P-F-StraightTHT price, 6-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-6P-F-StraightTHT online",
     "h2Tags": "6-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251858,7 +251842,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "8-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-8P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-8P-F-StraightTHT price, 8-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-8P-F-StraightTHT online",
     "h2Tags": "8-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -251929,7 +251913,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "10-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-10P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-10P-F-StraightTHT price, 10-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-10P-F-StraightTHT online",
     "h2Tags": "10-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252000,7 +251984,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "12-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-12P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-12P-F-StraightTHT price, 12-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-12P-F-StraightTHT online",
     "h2Tags": "12-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252071,7 +252055,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "14-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-14P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-14P-F-StraightTHT price, 14-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-14P-F-StraightTHT online",
     "h2Tags": "14-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252142,7 +252126,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "16-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-16P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-16P-F-StraightTHT price, 16-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-16P-F-StraightTHT online",
     "h2Tags": "16-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252213,7 +252197,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "20-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-20P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-20P-F-StraightTHT price, 20-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-20P-F-StraightTHT online",
     "h2Tags": "20-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252284,7 +252268,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "24-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-24P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-24P-F-StraightTHT price, 24-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-24P-F-StraightTHT online",
     "h2Tags": "24-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252355,7 +252339,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "26-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-26P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-26P-F-StraightTHT price, 26-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-26P-F-StraightTHT online",
     "h2Tags": "26-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252426,7 +252410,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "32-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-32P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-32P-F-StraightTHT price, 32-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-32P-F-StraightTHT online",
     "h2Tags": "32-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252497,7 +252481,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "40-Pin 2.54mm Female Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 2.54mm pitch 1-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-40P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-40P-F-StraightTHT price, 40-Pin 2.54mm 1-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-1R-40P-F-StraightTHT online",
     "h2Tags": "40-Pin 2.54mm 1-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252568,7 +252552,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "2-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 2-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-2P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-2P-M-StraightTHT price, 2-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-2P-M-StraightTHT online",
     "h2Tags": "2-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252639,7 +252623,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "3-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 3-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-3P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-3P-M-StraightTHT price, 3-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-3P-M-StraightTHT online",
     "h2Tags": "3-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252710,7 +252694,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "4-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-4P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-4P-M-StraightTHT price, 4-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-4P-M-StraightTHT online",
     "h2Tags": "4-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252781,7 +252765,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "5-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 5-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-5P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-5P-M-StraightTHT price, 5-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-5P-M-StraightTHT online",
     "h2Tags": "5-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252852,7 +252836,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "6-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-6P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-6P-M-StraightTHT price, 6-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-6P-M-StraightTHT online",
     "h2Tags": "6-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252923,7 +252907,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "8-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-8P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-8P-M-StraightTHT price, 8-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-8P-M-StraightTHT online",
     "h2Tags": "8-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -252994,7 +252978,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "10-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-10P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-10P-M-StraightTHT price, 10-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-10P-M-StraightTHT online",
     "h2Tags": "10-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253065,7 +253049,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "12-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-12P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-12P-M-StraightTHT price, 12-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-12P-M-StraightTHT online",
     "h2Tags": "12-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253136,7 +253120,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "14-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-14P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-14P-M-StraightTHT price, 14-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-14P-M-StraightTHT online",
     "h2Tags": "14-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253207,7 +253191,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "16-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-16P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-16P-M-StraightTHT price, 16-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-16P-M-StraightTHT online",
     "h2Tags": "16-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253278,7 +253262,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "20-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-20P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-20P-M-StraightTHT price, 20-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-20P-M-StraightTHT online",
     "h2Tags": "20-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253349,7 +253333,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "24-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-24P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-24P-M-StraightTHT price, 24-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-24P-M-StraightTHT online",
     "h2Tags": "24-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253420,7 +253404,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "26-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-26P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-26P-M-StraightTHT price, 26-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-26P-M-StraightTHT online",
     "h2Tags": "26-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253491,7 +253475,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "32-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-32P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-32P-M-StraightTHT price, 32-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-32P-M-StraightTHT online",
     "h2Tags": "32-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253562,7 +253546,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "40-Pin 2.54mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 2.54mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-40P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-40P-M-StraightTHT price, 40-Pin 2.54mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-40P-M-StraightTHT online",
     "h2Tags": "40-Pin 2.54mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253633,7 +253617,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "2-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 2-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-2P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-2P-F-StraightTHT price, 2-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-2P-F-StraightTHT online",
     "h2Tags": "2-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253704,7 +253688,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "3-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 3-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-3P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-3P-F-StraightTHT price, 3-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-3P-F-StraightTHT online",
     "h2Tags": "3-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253775,7 +253759,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "4-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-4P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-4P-F-StraightTHT price, 4-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-4P-F-StraightTHT online",
     "h2Tags": "4-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253846,7 +253830,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "5-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 5-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-5P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-5P-F-StraightTHT price, 5-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-5P-F-StraightTHT online",
     "h2Tags": "5-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253917,7 +253901,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "6-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-6P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-6P-F-StraightTHT price, 6-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-6P-F-StraightTHT online",
     "h2Tags": "6-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -253988,7 +253972,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "8-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-8P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-8P-F-StraightTHT price, 8-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-8P-F-StraightTHT online",
     "h2Tags": "8-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254059,7 +254043,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "10-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-10P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-10P-F-StraightTHT price, 10-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-10P-F-StraightTHT online",
     "h2Tags": "10-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254130,7 +254114,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "12-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-12P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-12P-F-StraightTHT price, 12-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-12P-F-StraightTHT online",
     "h2Tags": "12-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254201,7 +254185,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "14-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-14P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-14P-F-StraightTHT price, 14-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-14P-F-StraightTHT online",
     "h2Tags": "14-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254272,7 +254256,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "16-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-16P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-16P-F-StraightTHT price, 16-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-16P-F-StraightTHT online",
     "h2Tags": "16-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254343,7 +254327,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "20-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-20P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-20P-F-StraightTHT price, 20-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-20P-F-StraightTHT online",
     "h2Tags": "20-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254414,7 +254398,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "24-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-24P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-24P-F-StraightTHT price, 24-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-24P-F-StraightTHT online",
     "h2Tags": "24-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254485,7 +254469,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "26-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-26P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-26P-F-StraightTHT price, 26-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-26P-F-StraightTHT online",
     "h2Tags": "26-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254556,7 +254540,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "32-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-32P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-32P-F-StraightTHT price, 32-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-32P-F-StraightTHT online",
     "h2Tags": "32-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254627,7 +254611,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "40-Pin 2.54mm Female Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 2.54mm pitch 2-row female pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-2R-40P-F-StraightTHT India",
     "lsiKeywords": "HDR-2p54mm-2R-40P-F-StraightTHT price, 40-Pin 2.54mm 2-Row Female Header (Straight THT) distributor Mumbai, buy HDR-2p54mm-2R-40P-F-StraightTHT online",
     "h2Tags": "40-Pin 2.54mm 2-Row Female Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254698,7 +254682,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "2-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 2-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-2P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-2P-M-RightAngleTHT price, 2-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-2P-M-RightAngleTHT online",
     "h2Tags": "2-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254769,7 +254753,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "3-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 3-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-3P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-3P-M-RightAngleTHT price, 3-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-3P-M-RightAngleTHT online",
     "h2Tags": "3-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254840,7 +254824,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "4-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 4-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-4P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-4P-M-RightAngleTHT price, 4-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-4P-M-RightAngleTHT online",
     "h2Tags": "4-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254911,7 +254895,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "5-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 5-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-5P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-5P-M-RightAngleTHT price, 5-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-5P-M-RightAngleTHT online",
     "h2Tags": "5-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -254982,7 +254966,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "6-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 6-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-6P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-6P-M-RightAngleTHT price, 6-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-6P-M-RightAngleTHT online",
     "h2Tags": "6-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255053,7 +255037,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "8-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 8-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-8P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-8P-M-RightAngleTHT price, 8-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-8P-M-RightAngleTHT online",
     "h2Tags": "8-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255124,7 +255108,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "10-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 10-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-10P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-10P-M-RightAngleTHT price, 10-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-10P-M-RightAngleTHT online",
     "h2Tags": "10-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255195,7 +255179,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "12-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 12-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-12P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-12P-M-RightAngleTHT price, 12-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-12P-M-RightAngleTHT online",
     "h2Tags": "12-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255266,7 +255250,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "14-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 14-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-14P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-14P-M-RightAngleTHT price, 14-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-14P-M-RightAngleTHT online",
     "h2Tags": "14-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255337,7 +255321,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "16-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 16-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-16P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-16P-M-RightAngleTHT price, 16-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-16P-M-RightAngleTHT online",
     "h2Tags": "16-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255408,7 +255392,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "20-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 20-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-20P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-20P-M-RightAngleTHT price, 20-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-20P-M-RightAngleTHT online",
     "h2Tags": "20-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255479,7 +255463,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "24-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 24-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-24P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-24P-M-RightAngleTHT price, 24-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-24P-M-RightAngleTHT online",
     "h2Tags": "24-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255550,7 +255534,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "26-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 26-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-26P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-26P-M-RightAngleTHT price, 26-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-26P-M-RightAngleTHT online",
     "h2Tags": "26-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255621,7 +255605,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "32-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 32-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-32P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-32P-M-RightAngleTHT price, 32-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-32P-M-RightAngleTHT online",
     "h2Tags": "32-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255692,7 +255676,7 @@ export const products = [
       "Mount Type": "Right-Angle THT"
     },
     "metaTitle": "40-Pin 2.54mm Male Header 1-Row, Right-Angle THT",
-    "metaDescription": "Buy 40-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 2.54mm pitch 1-row male pin header, Right-Angle THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p54mm-1R-40P-M-RightAngleTHT India",
     "lsiKeywords": "HDR-2p54mm-1R-40P-M-RightAngleTHT price, 40-Pin 2.54mm 1-Row Male Header (Right-Angle THT) distributor Mumbai, buy HDR-2p54mm-1R-40P-M-RightAngleTHT online",
     "h2Tags": "40-Pin 2.54mm 1-Row Male Header (Right-Angle THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255763,7 +255747,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "2-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 2-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-2P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-2P-M-StraightTHT price, 2-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-2P-M-StraightTHT online",
     "h2Tags": "2-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255834,7 +255818,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "3-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 3-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-3P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-3P-M-StraightTHT price, 3-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-3P-M-StraightTHT online",
     "h2Tags": "3-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255905,7 +255889,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "4-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-4P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-4P-M-StraightTHT price, 4-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-4P-M-StraightTHT online",
     "h2Tags": "4-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -255976,7 +255960,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "5-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 5-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-5P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-5P-M-StraightTHT price, 5-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-5P-M-StraightTHT online",
     "h2Tags": "5-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256047,7 +256031,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "6-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-6P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-6P-M-StraightTHT price, 6-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-6P-M-StraightTHT online",
     "h2Tags": "6-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256118,7 +256102,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "8-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-8P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-8P-M-StraightTHT price, 8-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-8P-M-StraightTHT online",
     "h2Tags": "8-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256189,7 +256173,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "10-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-10P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-10P-M-StraightTHT price, 10-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-10P-M-StraightTHT online",
     "h2Tags": "10-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256260,7 +256244,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "12-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-12P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-12P-M-StraightTHT price, 12-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-12P-M-StraightTHT online",
     "h2Tags": "12-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256331,7 +256315,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "14-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-14P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-14P-M-StraightTHT price, 14-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-14P-M-StraightTHT online",
     "h2Tags": "14-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256402,7 +256386,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "16-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-16P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-16P-M-StraightTHT price, 16-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-16P-M-StraightTHT online",
     "h2Tags": "16-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256473,7 +256457,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "20-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-20P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-20P-M-StraightTHT price, 20-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-20P-M-StraightTHT online",
     "h2Tags": "20-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256544,7 +256528,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "24-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-24P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-24P-M-StraightTHT price, 24-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-24P-M-StraightTHT online",
     "h2Tags": "24-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256615,7 +256599,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "26-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-26P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-26P-M-StraightTHT price, 26-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-26P-M-StraightTHT online",
     "h2Tags": "26-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256686,7 +256670,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "32-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-32P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-32P-M-StraightTHT price, 32-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-32P-M-StraightTHT online",
     "h2Tags": "32-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256757,7 +256741,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "40-Pin 2.0mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 2.0mm pitch 1-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-1R-40P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-1R-40P-M-StraightTHT price, 40-Pin 2.0mm 1-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-1R-40P-M-StraightTHT online",
     "h2Tags": "40-Pin 2.0mm 1-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256828,7 +256812,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "2-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 2-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-2P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-2P-M-StraightTHT price, 2-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-2P-M-StraightTHT online",
     "h2Tags": "2-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256899,7 +256883,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "3-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 3-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-3P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-3P-M-StraightTHT price, 3-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-3P-M-StraightTHT online",
     "h2Tags": "3-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -256970,7 +256954,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "4-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-4P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-4P-M-StraightTHT price, 4-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-4P-M-StraightTHT online",
     "h2Tags": "4-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257041,7 +257025,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "5-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 5-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-5P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-5P-M-StraightTHT price, 5-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-5P-M-StraightTHT online",
     "h2Tags": "5-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257112,7 +257096,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "6-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-6P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-6P-M-StraightTHT price, 6-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-6P-M-StraightTHT online",
     "h2Tags": "6-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257183,7 +257167,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "8-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-8P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-8P-M-StraightTHT price, 8-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-8P-M-StraightTHT online",
     "h2Tags": "8-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257254,7 +257238,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "10-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-10P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-10P-M-StraightTHT price, 10-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-10P-M-StraightTHT online",
     "h2Tags": "10-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257325,7 +257309,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "12-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-12P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-12P-M-StraightTHT price, 12-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-12P-M-StraightTHT online",
     "h2Tags": "12-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257396,7 +257380,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "14-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-14P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-14P-M-StraightTHT price, 14-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-14P-M-StraightTHT online",
     "h2Tags": "14-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257467,7 +257451,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "16-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-16P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-16P-M-StraightTHT price, 16-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-16P-M-StraightTHT online",
     "h2Tags": "16-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257538,7 +257522,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "20-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-20P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-20P-M-StraightTHT price, 20-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-20P-M-StraightTHT online",
     "h2Tags": "20-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257609,7 +257593,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "24-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-24P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-24P-M-StraightTHT price, 24-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-24P-M-StraightTHT online",
     "h2Tags": "24-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257680,7 +257664,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "26-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-26P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-26P-M-StraightTHT price, 26-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-26P-M-StraightTHT online",
     "h2Tags": "26-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257751,7 +257735,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "32-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-32P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-32P-M-StraightTHT price, 32-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-32P-M-StraightTHT online",
     "h2Tags": "32-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257822,7 +257806,7 @@ export const products = [
       "Mount Type": "Straight THT"
     },
     "metaTitle": "40-Pin 2.0mm Male Header 2-Row | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 2.0mm pitch 2-row male pin header, Straight THT. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-2p0mm-2R-40P-M-StraightTHT India",
     "lsiKeywords": "HDR-2p0mm-2R-40P-M-StraightTHT price, 40-Pin 2.0mm 2-Row Male Header (Straight THT) distributor Mumbai, buy HDR-2p0mm-2R-40P-M-StraightTHT online",
     "h2Tags": "40-Pin 2.0mm 2-Row Male Header (Straight THT) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257893,7 +257877,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "2-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 2-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-2P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-2P-M-StraightSMD price, 2-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-2P-M-StraightSMD online",
     "h2Tags": "2-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -257964,7 +257948,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "3-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 3-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-3P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-3P-M-StraightSMD price, 3-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-3P-M-StraightSMD online",
     "h2Tags": "3-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258035,7 +258019,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "4-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-4P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-4P-M-StraightSMD price, 4-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-4P-M-StraightSMD online",
     "h2Tags": "4-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258106,7 +258090,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "5-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 5-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-5P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-5P-M-StraightSMD price, 5-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-5P-M-StraightSMD online",
     "h2Tags": "5-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258177,7 +258161,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "6-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-6P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-6P-M-StraightSMD price, 6-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-6P-M-StraightSMD online",
     "h2Tags": "6-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258248,7 +258232,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "8-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-8P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-8P-M-StraightSMD price, 8-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-8P-M-StraightSMD online",
     "h2Tags": "8-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258319,7 +258303,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "10-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-10P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-10P-M-StraightSMD price, 10-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-10P-M-StraightSMD online",
     "h2Tags": "10-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258390,7 +258374,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "12-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-12P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-12P-M-StraightSMD price, 12-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-12P-M-StraightSMD online",
     "h2Tags": "12-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258461,7 +258445,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "14-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-14P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-14P-M-StraightSMD price, 14-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-14P-M-StraightSMD online",
     "h2Tags": "14-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258532,7 +258516,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "16-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-16P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-16P-M-StraightSMD price, 16-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-16P-M-StraightSMD online",
     "h2Tags": "16-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258603,7 +258587,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "20-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-20P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-20P-M-StraightSMD price, 20-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-20P-M-StraightSMD online",
     "h2Tags": "20-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258674,7 +258658,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "24-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-24P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-24P-M-StraightSMD price, 24-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-24P-M-StraightSMD online",
     "h2Tags": "24-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258745,7 +258729,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "26-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-26P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-26P-M-StraightSMD price, 26-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-26P-M-StraightSMD online",
     "h2Tags": "26-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258816,7 +258800,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "32-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-32P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-32P-M-StraightSMD price, 32-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-32P-M-StraightSMD online",
     "h2Tags": "32-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258887,7 +258871,7 @@ export const products = [
       "Mount Type": "Straight SMD"
     },
     "metaTitle": "40-Pin 1.27mm Male Header 1-Row | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 1.27mm pitch 1-row male pin header, Straight SMD. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy HDR-1p27mm-1R-40P-M-StraightSMD India",
     "lsiKeywords": "HDR-1p27mm-1R-40P-M-StraightSMD price, 40-Pin 1.27mm 1-Row Male Header (Straight SMD) distributor Mumbai, buy HDR-1p27mm-1R-40P-M-StraightSMD online",
     "h2Tags": "40-Pin 1.27mm 1-Row Male Header (Straight SMD) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -258956,7 +258940,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "2-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 2-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-2P-MALE India",
     "lsiKeywords": "CONN-JSTXH-2P-MALE price, 2-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-2P-MALE online",
     "h2Tags": "2-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259025,7 +259009,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "2-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 2-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-2P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-2P-FEMALE price, 2-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-2P-FEMALE online",
     "h2Tags": "2-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259094,7 +259078,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "3-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 3-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-3P-MALE India",
     "lsiKeywords": "CONN-JSTXH-3P-MALE price, 3-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-3P-MALE online",
     "h2Tags": "3-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259163,7 +259147,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "3-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 3-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-3P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-3P-FEMALE price, 3-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-3P-FEMALE online",
     "h2Tags": "3-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259232,7 +259216,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "4-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 4-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-4P-MALE India",
     "lsiKeywords": "CONN-JSTXH-4P-MALE price, 4-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-4P-MALE online",
     "h2Tags": "4-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259301,7 +259285,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "4-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 4-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-4P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-4P-FEMALE price, 4-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-4P-FEMALE online",
     "h2Tags": "4-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259370,7 +259354,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "5-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 5-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-5P-MALE India",
     "lsiKeywords": "CONN-JSTXH-5P-MALE price, 5-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-5P-MALE online",
     "h2Tags": "5-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259439,7 +259423,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "5-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 5-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-5P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-5P-FEMALE price, 5-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-5P-FEMALE online",
     "h2Tags": "5-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259508,7 +259492,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "6-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 6-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-6P-MALE India",
     "lsiKeywords": "CONN-JSTXH-6P-MALE price, 6-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-6P-MALE online",
     "h2Tags": "6-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259577,7 +259561,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "6-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 6-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-6P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-6P-FEMALE price, 6-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-6P-FEMALE online",
     "h2Tags": "6-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259646,7 +259630,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "7-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 7-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-7P-MALE India",
     "lsiKeywords": "CONN-JSTXH-7P-MALE price, 7-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-7P-MALE online",
     "h2Tags": "7-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259715,7 +259699,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "7-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 7-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-7P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-7P-FEMALE price, 7-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-7P-FEMALE online",
     "h2Tags": "7-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259784,7 +259768,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "8-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 8-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-8P-MALE India",
     "lsiKeywords": "CONN-JSTXH-8P-MALE price, 8-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-8P-MALE online",
     "h2Tags": "8-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259853,7 +259837,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "8-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 8-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-8P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-8P-FEMALE price, 8-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-8P-FEMALE online",
     "h2Tags": "8-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259922,7 +259906,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "9-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 9-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-9P-MALE India",
     "lsiKeywords": "CONN-JSTXH-9P-MALE price, 9-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-9P-MALE online",
     "h2Tags": "9-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -259991,7 +259975,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "9-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 9-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-9P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-9P-FEMALE price, 9-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-9P-FEMALE online",
     "h2Tags": "9-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260060,7 +260044,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "10-Pin JST-XH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 10-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin JST-XH male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-10P-MALE India",
     "lsiKeywords": "CONN-JSTXH-10P-MALE price, 10-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-10P-MALE online",
     "h2Tags": "10-Pin JST-XH Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260129,7 +260113,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "10-Pin JST-XH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 10-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin JST-XH female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTXH-10P-FEMALE India",
     "lsiKeywords": "CONN-JSTXH-10P-FEMALE price, 10-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTXH-10P-FEMALE online",
     "h2Tags": "10-Pin JST-XH Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260198,7 +260182,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "2-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 2-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-2P-MALE India",
     "lsiKeywords": "CONN-JSTPH-2P-MALE price, 2-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-2P-MALE online",
     "h2Tags": "2-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260267,7 +260251,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "2-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 2-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-2P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-2P-FEMALE price, 2-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-2P-FEMALE online",
     "h2Tags": "2-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260336,7 +260320,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "3-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 3-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-3P-MALE India",
     "lsiKeywords": "CONN-JSTPH-3P-MALE price, 3-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-3P-MALE online",
     "h2Tags": "3-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260405,7 +260389,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "3-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 3-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-3P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-3P-FEMALE price, 3-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-3P-FEMALE online",
     "h2Tags": "3-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260474,7 +260458,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "4-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 4-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-4P-MALE India",
     "lsiKeywords": "CONN-JSTPH-4P-MALE price, 4-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-4P-MALE online",
     "h2Tags": "4-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260543,7 +260527,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "4-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 4-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-4P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-4P-FEMALE price, 4-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-4P-FEMALE online",
     "h2Tags": "4-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260612,7 +260596,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "5-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 5-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-5P-MALE India",
     "lsiKeywords": "CONN-JSTPH-5P-MALE price, 5-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-5P-MALE online",
     "h2Tags": "5-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260681,7 +260665,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "5-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 5-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-5P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-5P-FEMALE price, 5-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-5P-FEMALE online",
     "h2Tags": "5-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260750,7 +260734,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "6-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 6-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-6P-MALE India",
     "lsiKeywords": "CONN-JSTPH-6P-MALE price, 6-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-6P-MALE online",
     "h2Tags": "6-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260819,7 +260803,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "6-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 6-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-6P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-6P-FEMALE price, 6-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-6P-FEMALE online",
     "h2Tags": "6-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260888,7 +260872,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "7-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 7-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-7P-MALE India",
     "lsiKeywords": "CONN-JSTPH-7P-MALE price, 7-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-7P-MALE online",
     "h2Tags": "7-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -260957,7 +260941,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "7-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 7-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-7P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-7P-FEMALE price, 7-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-7P-FEMALE online",
     "h2Tags": "7-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261026,7 +261010,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "8-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 8-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-8P-MALE India",
     "lsiKeywords": "CONN-JSTPH-8P-MALE price, 8-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-8P-MALE online",
     "h2Tags": "8-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261095,7 +261079,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "8-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 8-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-8P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-8P-FEMALE price, 8-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-8P-FEMALE online",
     "h2Tags": "8-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261164,7 +261148,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "9-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 9-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-9P-MALE India",
     "lsiKeywords": "CONN-JSTPH-9P-MALE price, 9-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-9P-MALE online",
     "h2Tags": "9-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261233,7 +261217,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "9-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 9-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-9P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-9P-FEMALE price, 9-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-9P-FEMALE online",
     "h2Tags": "9-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261302,7 +261286,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "10-Pin JST-PH Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 10-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin JST-PH male plug (wire side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-10P-MALE India",
     "lsiKeywords": "CONN-JSTPH-10P-MALE price, 10-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-10P-MALE online",
     "h2Tags": "10-Pin JST-PH Connector - Male Plug (Wire Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261371,7 +261355,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "10-Pin JST-PH Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 10-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin JST-PH female receptacle (pcb side) connector, 2.0mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTPH-10P-FEMALE India",
     "lsiKeywords": "CONN-JSTPH-10P-FEMALE price, 10-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) distributor Mumbai, buy CONN-JSTPH-10P-FEMALE online",
     "h2Tags": "10-Pin JST-PH Connector - Female Receptacle (PCB Side) (2.0mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261440,7 +261424,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "2-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 2-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-2P-MALE India",
     "lsiKeywords": "CONN-JSTSM-2P-MALE price, 2-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-2P-MALE online",
     "h2Tags": "2-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261509,7 +261493,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "2-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 2-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-2P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-2P-FEMALE price, 2-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-2P-FEMALE online",
     "h2Tags": "2-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261578,7 +261562,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "3-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 3-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-3P-MALE India",
     "lsiKeywords": "CONN-JSTSM-3P-MALE price, 3-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-3P-MALE online",
     "h2Tags": "3-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261647,7 +261631,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "3-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 3-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-3P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-3P-FEMALE price, 3-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-3P-FEMALE online",
     "h2Tags": "3-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261716,7 +261700,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "4-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 4-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-4P-MALE India",
     "lsiKeywords": "CONN-JSTSM-4P-MALE price, 4-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-4P-MALE online",
     "h2Tags": "4-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261785,7 +261769,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "4-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 4-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-4P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-4P-FEMALE price, 4-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-4P-FEMALE online",
     "h2Tags": "4-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261854,7 +261838,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "5-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 5-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-5P-MALE India",
     "lsiKeywords": "CONN-JSTSM-5P-MALE price, 5-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-5P-MALE online",
     "h2Tags": "5-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261923,7 +261907,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "5-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 5-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-5P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-5P-FEMALE price, 5-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-5P-FEMALE online",
     "h2Tags": "5-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -261992,7 +261976,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "6-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 6-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-6P-MALE India",
     "lsiKeywords": "CONN-JSTSM-6P-MALE price, 6-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-6P-MALE online",
     "h2Tags": "6-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262061,7 +262045,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "6-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 6-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-6P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-6P-FEMALE price, 6-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-6P-FEMALE online",
     "h2Tags": "6-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262130,7 +262114,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "7-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 7-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-7P-MALE India",
     "lsiKeywords": "CONN-JSTSM-7P-MALE price, 7-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-7P-MALE online",
     "h2Tags": "7-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262199,7 +262183,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "7-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 7-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-7P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-7P-FEMALE price, 7-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-7P-FEMALE online",
     "h2Tags": "7-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262268,7 +262252,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "8-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 8-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-8P-MALE India",
     "lsiKeywords": "CONN-JSTSM-8P-MALE price, 8-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-8P-MALE online",
     "h2Tags": "8-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262337,7 +262321,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "8-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 8-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-8P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-8P-FEMALE price, 8-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-8P-FEMALE online",
     "h2Tags": "8-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262406,7 +262390,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "9-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 9-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-9P-MALE India",
     "lsiKeywords": "CONN-JSTSM-9P-MALE price, 9-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-9P-MALE online",
     "h2Tags": "9-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262475,7 +262459,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "9-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 9-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-9P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-9P-FEMALE price, 9-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-9P-FEMALE online",
     "h2Tags": "9-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262544,7 +262528,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "10-Pin JST-SM Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 10-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin JST-SM male plug (wire side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-10P-MALE India",
     "lsiKeywords": "CONN-JSTSM-10P-MALE price, 10-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-10P-MALE online",
     "h2Tags": "10-Pin JST-SM Connector - Male Plug (Wire Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262613,7 +262597,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "10-Pin JST-SM Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 10-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin JST-SM female receptacle (pcb side) connector, 2.5mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-JSTSM-10P-FEMALE India",
     "lsiKeywords": "CONN-JSTSM-10P-FEMALE price, 10-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) distributor Mumbai, buy CONN-JSTSM-10P-FEMALE online",
     "h2Tags": "10-Pin JST-SM Connector - Female Receptacle (PCB Side) (2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262682,7 +262666,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "2-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 2-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-2P-MALE India",
     "lsiKeywords": "CONN-Dupont-2P-MALE price, 2-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-2P-MALE online",
     "h2Tags": "2-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262751,7 +262735,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "2-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 2-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-2P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-2P-FEMALE price, 2-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-2P-FEMALE online",
     "h2Tags": "2-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262820,7 +262804,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "3-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 3-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-3P-MALE India",
     "lsiKeywords": "CONN-Dupont-3P-MALE price, 3-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-3P-MALE online",
     "h2Tags": "3-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262889,7 +262873,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "3-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 3-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-3P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-3P-FEMALE price, 3-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-3P-FEMALE online",
     "h2Tags": "3-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -262958,7 +262942,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "4-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 4-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-4P-MALE India",
     "lsiKeywords": "CONN-Dupont-4P-MALE price, 4-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-4P-MALE online",
     "h2Tags": "4-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263027,7 +263011,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "4-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 4-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-4P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-4P-FEMALE price, 4-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-4P-FEMALE online",
     "h2Tags": "4-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263096,7 +263080,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "5-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 5-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-5P-MALE India",
     "lsiKeywords": "CONN-Dupont-5P-MALE price, 5-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-5P-MALE online",
     "h2Tags": "5-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263165,7 +263149,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "5-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 5-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-5P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-5P-FEMALE price, 5-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-5P-FEMALE online",
     "h2Tags": "5-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263234,7 +263218,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "6-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 6-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-6P-MALE India",
     "lsiKeywords": "CONN-Dupont-6P-MALE price, 6-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-6P-MALE online",
     "h2Tags": "6-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263303,7 +263287,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "6-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 6-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-6P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-6P-FEMALE price, 6-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-6P-FEMALE online",
     "h2Tags": "6-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263372,7 +263356,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "7-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 7-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-7P-MALE India",
     "lsiKeywords": "CONN-Dupont-7P-MALE price, 7-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-7P-MALE online",
     "h2Tags": "7-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263441,7 +263425,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "7-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 7-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 7-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-7P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-7P-FEMALE price, 7-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-7P-FEMALE online",
     "h2Tags": "7-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263510,7 +263494,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "8-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 8-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-8P-MALE India",
     "lsiKeywords": "CONN-Dupont-8P-MALE price, 8-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-8P-MALE online",
     "h2Tags": "8-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263579,7 +263563,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "8-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 8-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-8P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-8P-FEMALE price, 8-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-8P-FEMALE online",
     "h2Tags": "8-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263648,7 +263632,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "9-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 9-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-9P-MALE India",
     "lsiKeywords": "CONN-Dupont-9P-MALE price, 9-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-9P-MALE online",
     "h2Tags": "9-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263717,7 +263701,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "9-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 9-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 9-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-9P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-9P-FEMALE price, 9-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-9P-FEMALE online",
     "h2Tags": "9-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263786,7 +263770,7 @@ export const products = [
       "Side": "Male Plug (Wire Side)"
     },
     "metaTitle": "10-Pin Dupont Connector Male | Mirai Technologies",
-    "metaDescription": "Buy 10-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin Dupont male plug (wire side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-10P-MALE India",
     "lsiKeywords": "CONN-Dupont-10P-MALE price, 10-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-10P-MALE online",
     "h2Tags": "10-Pin Dupont Connector - Male Plug (Wire Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263855,7 +263839,7 @@ export const products = [
       "Side": "Female Receptacle (PCB Side)"
     },
     "metaTitle": "10-Pin Dupont Connector Female | Mirai Technologies",
-    "metaDescription": "Buy 10-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin Dupont female receptacle (pcb side) connector, 2.54mm pitch. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy CONN-Dupont-10P-FEMALE India",
     "lsiKeywords": "CONN-Dupont-10P-FEMALE price, 10-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) distributor Mumbai, buy CONN-Dupont-10P-FEMALE online",
     "h2Tags": "10-Pin Dupont Connector - Female Receptacle (PCB Side) (2.54mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263924,7 +263908,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "2-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 2-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-2P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-2P-STRAIGHT price, 2-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-2P-STRAIGHT online",
     "h2Tags": "2-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -263993,7 +263977,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "2-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 2-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-2P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-2P-RIGHT-ANGLE price, 2-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-2P-RIGHT-ANGLE online",
     "h2Tags": "2-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264062,7 +264046,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "3-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 3-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-3P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-3P-STRAIGHT price, 3-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-3P-STRAIGHT online",
     "h2Tags": "3-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264131,7 +264115,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "3-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 3-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-3P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-3P-RIGHT-ANGLE price, 3-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-3P-RIGHT-ANGLE online",
     "h2Tags": "3-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264200,7 +264184,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "4-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 4-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-4P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-4P-STRAIGHT price, 4-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-4P-STRAIGHT online",
     "h2Tags": "4-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264269,7 +264253,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "4-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 4-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-4P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-4P-RIGHT-ANGLE price, 4-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-4P-RIGHT-ANGLE online",
     "h2Tags": "4-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264338,7 +264322,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "5-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 5-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-5P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-5P-STRAIGHT price, 5-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-5P-STRAIGHT online",
     "h2Tags": "5-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264407,7 +264391,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "5-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 5-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-5P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-5P-RIGHT-ANGLE price, 5-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-5P-RIGHT-ANGLE online",
     "h2Tags": "5-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264476,7 +264460,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "6-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 6-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-6P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-6P-STRAIGHT price, 6-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-6P-STRAIGHT online",
     "h2Tags": "6-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264545,7 +264529,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "6-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 6-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-6P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-6P-RIGHT-ANGLE price, 6-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-6P-RIGHT-ANGLE online",
     "h2Tags": "6-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264614,7 +264598,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "8-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 8-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-8P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-8P-STRAIGHT price, 8-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-8P-STRAIGHT online",
     "h2Tags": "8-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264683,7 +264667,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "8-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 8-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-8P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-8P-RIGHT-ANGLE price, 8-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-8P-RIGHT-ANGLE online",
     "h2Tags": "8-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264752,7 +264736,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "10-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 10-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-10P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-10P-STRAIGHT price, 10-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-10P-STRAIGHT online",
     "h2Tags": "10-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264821,7 +264805,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "10-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 10-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-10P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-10P-RIGHT-ANGLE price, 10-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-10P-RIGHT-ANGLE online",
     "h2Tags": "10-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264890,7 +264874,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "12-Pin 2.54mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 12-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.54mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-12P-STRAIGHT India",
     "lsiKeywords": "TB-2P54MM-12P-STRAIGHT price, 12-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-2P54MM-12P-STRAIGHT online",
     "h2Tags": "12-Pin 2.54mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -264959,7 +264943,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "12-Pin 2.54mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 12-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 2.54mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-2P54MM-12P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-2P54MM-12P-RIGHT-ANGLE price, 12-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-2P54MM-12P-RIGHT-ANGLE online",
     "h2Tags": "12-Pin 2.54mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265028,7 +265012,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "2-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 2-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-2P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-2P-STRAIGHT price, 2-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-2P-STRAIGHT online",
     "h2Tags": "2-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265097,7 +265081,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "2-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 2-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-2P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-2P-RIGHT-ANGLE price, 2-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-2P-RIGHT-ANGLE online",
     "h2Tags": "2-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265166,7 +265150,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "3-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 3-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-3P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-3P-STRAIGHT price, 3-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-3P-STRAIGHT online",
     "h2Tags": "3-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265235,7 +265219,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "3-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 3-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-3P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-3P-RIGHT-ANGLE price, 3-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-3P-RIGHT-ANGLE online",
     "h2Tags": "3-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265304,7 +265288,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "4-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 4-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-4P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-4P-STRAIGHT price, 4-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-4P-STRAIGHT online",
     "h2Tags": "4-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265373,7 +265357,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "4-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 4-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-4P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-4P-RIGHT-ANGLE price, 4-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-4P-RIGHT-ANGLE online",
     "h2Tags": "4-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265442,7 +265426,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "5-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 5-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-5P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-5P-STRAIGHT price, 5-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-5P-STRAIGHT online",
     "h2Tags": "5-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265511,7 +265495,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "5-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 5-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-5P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-5P-RIGHT-ANGLE price, 5-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-5P-RIGHT-ANGLE online",
     "h2Tags": "5-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265580,7 +265564,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "6-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 6-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-6P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-6P-STRAIGHT price, 6-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-6P-STRAIGHT online",
     "h2Tags": "6-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265649,7 +265633,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "6-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 6-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-6P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-6P-RIGHT-ANGLE price, 6-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-6P-RIGHT-ANGLE online",
     "h2Tags": "6-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265718,7 +265702,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "8-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 8-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-8P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-8P-STRAIGHT price, 8-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-8P-STRAIGHT online",
     "h2Tags": "8-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265787,7 +265771,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "8-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 8-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-8P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-8P-RIGHT-ANGLE price, 8-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-8P-RIGHT-ANGLE online",
     "h2Tags": "8-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265856,7 +265840,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "10-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 10-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-10P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-10P-STRAIGHT price, 10-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-10P-STRAIGHT online",
     "h2Tags": "10-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265925,7 +265909,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "10-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 10-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-10P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-10P-RIGHT-ANGLE price, 10-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-10P-RIGHT-ANGLE online",
     "h2Tags": "10-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -265994,7 +265978,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "12-Pin 3.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 12-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 3.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-12P-STRAIGHT India",
     "lsiKeywords": "TB-3P5MM-12P-STRAIGHT price, 12-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-3P5MM-12P-STRAIGHT online",
     "h2Tags": "12-Pin 3.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266063,7 +266047,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "12-Pin 3.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 12-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 3.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-3P5MM-12P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-3P5MM-12P-RIGHT-ANGLE price, 12-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-3P5MM-12P-RIGHT-ANGLE online",
     "h2Tags": "12-Pin 3.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266132,7 +266116,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "2-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 2-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-2P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-2P-STRAIGHT price, 2-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-2P-STRAIGHT online",
     "h2Tags": "2-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266201,7 +266185,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "2-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 2-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-2P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-2P-RIGHT-ANGLE price, 2-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-2P-RIGHT-ANGLE online",
     "h2Tags": "2-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266270,7 +266254,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "3-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 3-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-3P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-3P-STRAIGHT price, 3-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-3P-STRAIGHT online",
     "h2Tags": "3-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266339,7 +266323,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "3-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 3-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-3P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-3P-RIGHT-ANGLE price, 3-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-3P-RIGHT-ANGLE online",
     "h2Tags": "3-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266408,7 +266392,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "4-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 4-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-4P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-4P-STRAIGHT price, 4-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-4P-STRAIGHT online",
     "h2Tags": "4-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266477,7 +266461,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "4-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 4-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-4P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-4P-RIGHT-ANGLE price, 4-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-4P-RIGHT-ANGLE online",
     "h2Tags": "4-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266546,7 +266530,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "5-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 5-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-5P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-5P-STRAIGHT price, 5-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-5P-STRAIGHT online",
     "h2Tags": "5-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266615,7 +266599,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "5-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 5-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-5P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-5P-RIGHT-ANGLE price, 5-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-5P-RIGHT-ANGLE online",
     "h2Tags": "5-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266684,7 +266668,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "6-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 6-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-6P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-6P-STRAIGHT price, 6-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-6P-STRAIGHT online",
     "h2Tags": "6-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266753,7 +266737,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "6-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 6-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-6P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-6P-RIGHT-ANGLE price, 6-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-6P-RIGHT-ANGLE online",
     "h2Tags": "6-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266822,7 +266806,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "8-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 8-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-8P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-8P-STRAIGHT price, 8-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-8P-STRAIGHT online",
     "h2Tags": "8-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266891,7 +266875,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "8-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 8-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-8P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-8P-RIGHT-ANGLE price, 8-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-8P-RIGHT-ANGLE online",
     "h2Tags": "8-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -266960,7 +266944,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "10-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 10-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-10P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-10P-STRAIGHT price, 10-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-10P-STRAIGHT online",
     "h2Tags": "10-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267029,7 +267013,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "10-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 10-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-10P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-10P-RIGHT-ANGLE price, 10-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-10P-RIGHT-ANGLE online",
     "h2Tags": "10-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267098,7 +267082,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "12-Pin 5.0mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 12-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 5.0mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-12P-STRAIGHT India",
     "lsiKeywords": "TB-5P0MM-12P-STRAIGHT price, 12-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P0MM-12P-STRAIGHT online",
     "h2Tags": "12-Pin 5.0mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267167,7 +267151,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "12-Pin 5.0mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 12-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 5.0mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P0MM-12P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P0MM-12P-RIGHT-ANGLE price, 12-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P0MM-12P-RIGHT-ANGLE online",
     "h2Tags": "12-Pin 5.0mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267236,7 +267220,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "2-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 2-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-2P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-2P-STRAIGHT price, 2-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-2P-STRAIGHT online",
     "h2Tags": "2-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267305,7 +267289,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "2-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 2-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-2P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-2P-RIGHT-ANGLE price, 2-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-2P-RIGHT-ANGLE online",
     "h2Tags": "2-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267374,7 +267358,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "3-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 3-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-3P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-3P-STRAIGHT price, 3-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-3P-STRAIGHT online",
     "h2Tags": "3-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267443,7 +267427,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "3-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 3-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-3P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-3P-RIGHT-ANGLE price, 3-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-3P-RIGHT-ANGLE online",
     "h2Tags": "3-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267512,7 +267496,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "4-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 4-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-4P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-4P-STRAIGHT price, 4-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-4P-STRAIGHT online",
     "h2Tags": "4-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267581,7 +267565,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "4-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 4-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-4P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-4P-RIGHT-ANGLE price, 4-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-4P-RIGHT-ANGLE online",
     "h2Tags": "4-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267650,7 +267634,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "5-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 5-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-5P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-5P-STRAIGHT price, 5-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-5P-STRAIGHT online",
     "h2Tags": "5-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267719,7 +267703,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "5-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 5-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-5P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-5P-RIGHT-ANGLE price, 5-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-5P-RIGHT-ANGLE online",
     "h2Tags": "5-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267788,7 +267772,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "6-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 6-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-6P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-6P-STRAIGHT price, 6-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-6P-STRAIGHT online",
     "h2Tags": "6-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267857,7 +267841,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "6-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 6-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-6P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-6P-RIGHT-ANGLE price, 6-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-6P-RIGHT-ANGLE online",
     "h2Tags": "6-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267926,7 +267910,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "8-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 8-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-8P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-8P-STRAIGHT price, 8-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-8P-STRAIGHT online",
     "h2Tags": "8-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -267995,7 +267979,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "8-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 8-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-8P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-8P-RIGHT-ANGLE price, 8-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-8P-RIGHT-ANGLE online",
     "h2Tags": "8-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268064,7 +268048,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "10-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 10-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-10P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-10P-STRAIGHT price, 10-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-10P-STRAIGHT online",
     "h2Tags": "10-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268133,7 +268117,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "10-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 10-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-10P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-10P-RIGHT-ANGLE price, 10-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-10P-RIGHT-ANGLE online",
     "h2Tags": "10-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268202,7 +268186,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "12-Pin 5.08mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 12-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 5.08mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-12P-STRAIGHT India",
     "lsiKeywords": "TB-5P08MM-12P-STRAIGHT price, 12-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-5P08MM-12P-STRAIGHT online",
     "h2Tags": "12-Pin 5.08mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268271,7 +268255,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "12-Pin 5.08mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 12-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 5.08mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-5P08MM-12P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-5P08MM-12P-RIGHT-ANGLE price, 12-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-5P08MM-12P-RIGHT-ANGLE online",
     "h2Tags": "12-Pin 5.08mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268340,7 +268324,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "2-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 2-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-2P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-2P-STRAIGHT price, 2-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-2P-STRAIGHT online",
     "h2Tags": "2-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268409,7 +268393,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "2-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 2-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 2-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-2P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-2P-RIGHT-ANGLE price, 2-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-2P-RIGHT-ANGLE online",
     "h2Tags": "2-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268478,7 +268462,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "3-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 3-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-3P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-3P-STRAIGHT price, 3-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-3P-STRAIGHT online",
     "h2Tags": "3-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268547,7 +268531,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "3-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 3-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-3P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-3P-RIGHT-ANGLE price, 3-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-3P-RIGHT-ANGLE online",
     "h2Tags": "3-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268616,7 +268600,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "4-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 4-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-4P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-4P-STRAIGHT price, 4-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-4P-STRAIGHT online",
     "h2Tags": "4-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268685,7 +268669,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "4-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 4-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-4P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-4P-RIGHT-ANGLE price, 4-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-4P-RIGHT-ANGLE online",
     "h2Tags": "4-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268754,7 +268738,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "5-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 5-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-5P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-5P-STRAIGHT price, 5-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-5P-STRAIGHT online",
     "h2Tags": "5-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268823,7 +268807,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "5-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 5-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 5-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-5P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-5P-RIGHT-ANGLE price, 5-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-5P-RIGHT-ANGLE online",
     "h2Tags": "5-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268892,7 +268876,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "6-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 6-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-6P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-6P-STRAIGHT price, 6-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-6P-STRAIGHT online",
     "h2Tags": "6-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -268961,7 +268945,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "6-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 6-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-6P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-6P-RIGHT-ANGLE price, 6-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-6P-RIGHT-ANGLE online",
     "h2Tags": "6-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269030,7 +269014,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "8-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 8-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-8P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-8P-STRAIGHT price, 8-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-8P-STRAIGHT online",
     "h2Tags": "8-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269099,7 +269083,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "8-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 8-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-8P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-8P-RIGHT-ANGLE price, 8-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-8P-RIGHT-ANGLE online",
     "h2Tags": "8-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269168,7 +269152,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "10-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 10-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-10P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-10P-STRAIGHT price, 10-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-10P-STRAIGHT online",
     "h2Tags": "10-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269237,7 +269221,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "10-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 10-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-10P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-10P-RIGHT-ANGLE price, 10-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-10P-RIGHT-ANGLE online",
     "h2Tags": "10-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269306,7 +269290,7 @@ export const products = [
       "Orientation": "Straight (Vertical)"
     },
     "metaTitle": "12-Pin 7.5mm Terminal Block, Straight, Vertical",
-    "metaDescription": "Buy 12-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 7.5mm pitch PCB screw terminal block, straight (vertical). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-12P-STRAIGHT India",
     "lsiKeywords": "TB-7P5MM-12P-STRAIGHT price, 12-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) distributor Mumbai, buy TB-7P5MM-12P-STRAIGHT online",
     "h2Tags": "12-Pin 7.5mm Screw Terminal Block (Straight (Vertical)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269375,7 +269359,7 @@ export const products = [
       "Orientation": "Right-Angle (Horizontal)"
     },
     "metaTitle": "12-Pin 7.5mm Terminal Block, Right-Angle, Horizontal",
-    "metaDescription": "Buy 12-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 7.5mm pitch PCB screw terminal block, right-angle (horizontal). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy TB-7P5MM-12P-RIGHT-ANGLE India",
     "lsiKeywords": "TB-7P5MM-12P-RIGHT-ANGLE price, 12-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) distributor Mumbai, buy TB-7P5MM-12P-RIGHT-ANGLE online",
     "h2Tags": "12-Pin 7.5mm Screw Terminal Block (Right-Angle (Horizontal)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269444,7 +269428,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "4-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-4P-TOP India",
     "lsiKeywords": "FFC-0P5MM-4P-TOP price, 4-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-4P-TOP online",
     "h2Tags": "4-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269513,7 +269497,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "4-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-4P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-4P-BOTTOM price, 4-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-4P-BOTTOM online",
     "h2Tags": "4-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269582,7 +269566,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "6-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-6P-TOP India",
     "lsiKeywords": "FFC-0P5MM-6P-TOP price, 6-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-6P-TOP online",
     "h2Tags": "6-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269651,7 +269635,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "6-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-6P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-6P-BOTTOM price, 6-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-6P-BOTTOM online",
     "h2Tags": "6-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269720,7 +269704,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "8-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-8P-TOP India",
     "lsiKeywords": "FFC-0P5MM-8P-TOP price, 8-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-8P-TOP online",
     "h2Tags": "8-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269789,7 +269773,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "8-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-8P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-8P-BOTTOM price, 8-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-8P-BOTTOM online",
     "h2Tags": "8-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269858,7 +269842,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "10-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-10P-TOP India",
     "lsiKeywords": "FFC-0P5MM-10P-TOP price, 10-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-10P-TOP online",
     "h2Tags": "10-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269927,7 +269911,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "10-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-10P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-10P-BOTTOM price, 10-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-10P-BOTTOM online",
     "h2Tags": "10-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -269996,7 +269980,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "12-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-12P-TOP India",
     "lsiKeywords": "FFC-0P5MM-12P-TOP price, 12-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-12P-TOP online",
     "h2Tags": "12-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270065,7 +270049,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "12-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-12P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-12P-BOTTOM price, 12-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-12P-BOTTOM online",
     "h2Tags": "12-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270134,7 +270118,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "14-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-14P-TOP India",
     "lsiKeywords": "FFC-0P5MM-14P-TOP price, 14-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-14P-TOP online",
     "h2Tags": "14-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270203,7 +270187,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "14-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-14P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-14P-BOTTOM price, 14-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-14P-BOTTOM online",
     "h2Tags": "14-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270272,7 +270256,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "16-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-16P-TOP India",
     "lsiKeywords": "FFC-0P5MM-16P-TOP price, 16-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-16P-TOP online",
     "h2Tags": "16-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270341,7 +270325,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "16-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-16P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-16P-BOTTOM price, 16-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-16P-BOTTOM online",
     "h2Tags": "16-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270410,7 +270394,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "20-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-20P-TOP India",
     "lsiKeywords": "FFC-0P5MM-20P-TOP price, 20-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-20P-TOP online",
     "h2Tags": "20-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270479,7 +270463,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "20-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-20P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-20P-BOTTOM price, 20-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-20P-BOTTOM online",
     "h2Tags": "20-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270548,7 +270532,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "24-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-24P-TOP India",
     "lsiKeywords": "FFC-0P5MM-24P-TOP price, 24-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-24P-TOP online",
     "h2Tags": "24-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270617,7 +270601,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "24-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-24P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-24P-BOTTOM price, 24-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-24P-BOTTOM online",
     "h2Tags": "24-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270686,7 +270670,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "26-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-26P-TOP India",
     "lsiKeywords": "FFC-0P5MM-26P-TOP price, 26-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-26P-TOP online",
     "h2Tags": "26-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270755,7 +270739,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "26-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-26P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-26P-BOTTOM price, 26-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-26P-BOTTOM online",
     "h2Tags": "26-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270824,7 +270808,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "30-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 30-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 30-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-30P-TOP India",
     "lsiKeywords": "FFC-0P5MM-30P-TOP price, 30-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-30P-TOP online",
     "h2Tags": "30-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270893,7 +270877,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "30-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 30-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 30-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-30P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-30P-BOTTOM price, 30-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-30P-BOTTOM online",
     "h2Tags": "30-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -270962,7 +270946,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "32-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-32P-TOP India",
     "lsiKeywords": "FFC-0P5MM-32P-TOP price, 32-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-32P-TOP online",
     "h2Tags": "32-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271031,7 +271015,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "32-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-32P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-32P-BOTTOM price, 32-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-32P-BOTTOM online",
     "h2Tags": "32-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271100,7 +271084,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "40-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-40P-TOP India",
     "lsiKeywords": "FFC-0P5MM-40P-TOP price, 40-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-40P-TOP online",
     "h2Tags": "40-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271169,7 +271153,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "40-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-40P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-40P-BOTTOM price, 40-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-40P-BOTTOM online",
     "h2Tags": "40-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271238,7 +271222,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "50-Pin 0.5mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 50-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 50-pin 0.5mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-50P-TOP India",
     "lsiKeywords": "FFC-0P5MM-50P-TOP price, 50-Pin 0.5mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-0P5MM-50P-TOP online",
     "h2Tags": "50-Pin 0.5mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271307,7 +271291,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "50-Pin 0.5mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 50-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 50-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-0P5MM-50P-BOTTOM India",
     "lsiKeywords": "FFC-0P5MM-50P-BOTTOM price, 50-Pin 0.5mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-0P5MM-50P-BOTTOM online",
     "h2Tags": "50-Pin 0.5mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271376,7 +271360,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "4-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-4P-TOP India",
     "lsiKeywords": "FFC-1P0MM-4P-TOP price, 4-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-4P-TOP online",
     "h2Tags": "4-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271445,7 +271429,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "4-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 4-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-4P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-4P-BOTTOM price, 4-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-4P-BOTTOM online",
     "h2Tags": "4-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271514,7 +271498,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "6-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-6P-TOP India",
     "lsiKeywords": "FFC-1P0MM-6P-TOP price, 6-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-6P-TOP online",
     "h2Tags": "6-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271583,7 +271567,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "6-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 6-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-6P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-6P-BOTTOM price, 6-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-6P-BOTTOM online",
     "h2Tags": "6-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271652,7 +271636,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "8-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-8P-TOP India",
     "lsiKeywords": "FFC-1P0MM-8P-TOP price, 8-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-8P-TOP online",
     "h2Tags": "8-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271721,7 +271705,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "8-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 8-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 8-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-8P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-8P-BOTTOM price, 8-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-8P-BOTTOM online",
     "h2Tags": "8-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271790,7 +271774,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "10-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-10P-TOP India",
     "lsiKeywords": "FFC-1P0MM-10P-TOP price, 10-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-10P-TOP online",
     "h2Tags": "10-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271859,7 +271843,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "10-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 10-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 10-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-10P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-10P-BOTTOM price, 10-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-10P-BOTTOM online",
     "h2Tags": "10-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271928,7 +271912,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "12-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-12P-TOP India",
     "lsiKeywords": "FFC-1P0MM-12P-TOP price, 12-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-12P-TOP online",
     "h2Tags": "12-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -271997,7 +271981,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "12-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 12-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-12P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-12P-BOTTOM price, 12-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-12P-BOTTOM online",
     "h2Tags": "12-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272066,7 +272050,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "14-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-14P-TOP India",
     "lsiKeywords": "FFC-1P0MM-14P-TOP price, 14-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-14P-TOP online",
     "h2Tags": "14-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272135,7 +272119,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "14-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 14-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 14-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-14P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-14P-BOTTOM price, 14-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-14P-BOTTOM online",
     "h2Tags": "14-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272204,7 +272188,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "16-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-16P-TOP India",
     "lsiKeywords": "FFC-1P0MM-16P-TOP price, 16-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-16P-TOP online",
     "h2Tags": "16-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272273,7 +272257,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "16-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 16-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 16-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-16P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-16P-BOTTOM price, 16-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-16P-BOTTOM online",
     "h2Tags": "16-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272342,7 +272326,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "20-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-20P-TOP India",
     "lsiKeywords": "FFC-1P0MM-20P-TOP price, 20-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-20P-TOP online",
     "h2Tags": "20-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272411,7 +272395,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "20-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 20-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 20-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-20P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-20P-BOTTOM price, 20-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-20P-BOTTOM online",
     "h2Tags": "20-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272480,7 +272464,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "24-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-24P-TOP India",
     "lsiKeywords": "FFC-1P0MM-24P-TOP price, 24-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-24P-TOP online",
     "h2Tags": "24-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272549,7 +272533,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "24-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 24-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 24-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-24P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-24P-BOTTOM price, 24-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-24P-BOTTOM online",
     "h2Tags": "24-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272618,7 +272602,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "26-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-26P-TOP India",
     "lsiKeywords": "FFC-1P0MM-26P-TOP price, 26-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-26P-TOP online",
     "h2Tags": "26-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272687,7 +272671,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "26-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 26-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 26-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-26P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-26P-BOTTOM price, 26-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-26P-BOTTOM online",
     "h2Tags": "26-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272756,7 +272740,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "30-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 30-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 30-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-30P-TOP India",
     "lsiKeywords": "FFC-1P0MM-30P-TOP price, 30-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-30P-TOP online",
     "h2Tags": "30-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272825,7 +272809,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "30-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 30-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 30-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-30P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-30P-BOTTOM price, 30-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-30P-BOTTOM online",
     "h2Tags": "30-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272894,7 +272878,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "32-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-32P-TOP India",
     "lsiKeywords": "FFC-1P0MM-32P-TOP price, 32-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-32P-TOP online",
     "h2Tags": "32-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -272963,7 +272947,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "32-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 32-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 32-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-32P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-32P-BOTTOM price, 32-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-32P-BOTTOM online",
     "h2Tags": "32-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -273032,7 +273016,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "40-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-40P-TOP India",
     "lsiKeywords": "FFC-1P0MM-40P-TOP price, 40-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-40P-TOP online",
     "h2Tags": "40-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -273101,7 +273085,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "40-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 40-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 40-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-40P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-40P-BOTTOM price, 40-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-40P-BOTTOM online",
     "h2Tags": "40-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -273170,7 +273154,7 @@ export const products = [
       "Contact Orientation": "Top Contact"
     },
     "metaTitle": "50-Pin 1.0mm FFC Connector Top Contact | Mirai Technologies",
-    "metaDescription": "Buy 50-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 50-pin 1.0mm pitch FFC/FPC ZIF connector, top contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-50P-TOP India",
     "lsiKeywords": "FFC-1P0MM-50P-TOP price, 50-Pin 1.0mm FFC/FPC Connector (Top Contact) distributor Mumbai, buy FFC-1P0MM-50P-TOP online",
     "h2Tags": "50-Pin 1.0mm FFC/FPC Connector (Top Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -273239,7 +273223,7 @@ export const products = [
       "Contact Orientation": "Bottom Contact"
     },
     "metaTitle": "50-Pin 1.0mm FFC Connector Bottom Contact | Mirai Technologies",
-    "metaDescription": "Buy 50-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 50-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy FFC-1P0MM-50P-BOTTOM India",
     "lsiKeywords": "FFC-1P0MM-50P-BOTTOM price, 50-Pin 1.0mm FFC/FPC Connector (Bottom Contact) distributor Mumbai, buy FFC-1P0MM-50P-BOTTOM online",
     "h2Tags": "50-Pin 1.0mm FFC/FPC Connector (Bottom Contact) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274328,7 +274312,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "3x3mm Tactile Switch H=2.5mm | Mirai Technologies",
-    "metaDescription": "Buy 3x3mm 4-pin tactile push button switch, 2.5mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3x3mm 4-pin tactile push button switch, 2.5mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-3X3MM-2P5MM India",
     "lsiKeywords": "SW-TACT-3X3MM-2P5MM price, 3x3mm Tactile Push Button Switch (H=2.5mm) distributor Mumbai, buy SW-TACT-3X3MM-2P5MM online",
     "h2Tags": "3x3mm Tactile Push Button Switch (H=2.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274397,7 +274381,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "3x3mm Tactile Switch H=4.3mm | Mirai Technologies",
-    "metaDescription": "Buy 3x3mm 4-pin tactile push button switch, 4.3mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 3x3mm 4-pin tactile push button switch, 4.3mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-3X3MM-4P3MM India",
     "lsiKeywords": "SW-TACT-3X3MM-4P3MM price, 3x3mm Tactile Push Button Switch (H=4.3mm) distributor Mumbai, buy SW-TACT-3X3MM-4P3MM online",
     "h2Tags": "3x3mm Tactile Push Button Switch (H=4.3mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274466,7 +274450,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "4x4mm Tactile Switch H=3.5mm | Mirai Technologies",
-    "metaDescription": "Buy 4x4mm 4-pin tactile push button switch, 3.5mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4x4mm 4-pin tactile push button switch, 3.5mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-4X4MM-3P5MM India",
     "lsiKeywords": "SW-TACT-4X4MM-3P5MM price, 4x4mm Tactile Push Button Switch (H=3.5mm) distributor Mumbai, buy SW-TACT-4X4MM-3P5MM online",
     "h2Tags": "4x4mm Tactile Push Button Switch (H=3.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274535,7 +274519,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "4x4mm Tactile Switch H=5mm | Mirai Technologies",
-    "metaDescription": "Buy 4x4mm 4-pin tactile push button switch, 5mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 4x4mm 4-pin tactile push button switch, 5mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-4X4MM-5MM India",
     "lsiKeywords": "SW-TACT-4X4MM-5MM price, 4x4mm Tactile Push Button Switch (H=5mm) distributor Mumbai, buy SW-TACT-4X4MM-5MM online",
     "h2Tags": "4x4mm Tactile Push Button Switch (H=5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274604,7 +274588,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "6x6mm Tactile Switch H=4.3mm | Mirai Technologies",
-    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 4.3mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 4.3mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-6X6MM-4P3MM India",
     "lsiKeywords": "SW-TACT-6X6MM-4P3MM price, 6x6mm Tactile Push Button Switch (H=4.3mm) distributor Mumbai, buy SW-TACT-6X6MM-4P3MM online",
     "h2Tags": "6x6mm Tactile Push Button Switch (H=4.3mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274673,7 +274657,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "6x6mm Tactile Switch H=5mm | Mirai Technologies",
-    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 5mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 5mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-6X6MM-5MM India",
     "lsiKeywords": "SW-TACT-6X6MM-5MM price, 6x6mm Tactile Push Button Switch (H=5mm) distributor Mumbai, buy SW-TACT-6X6MM-5MM online",
     "h2Tags": "6x6mm Tactile Push Button Switch (H=5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274742,7 +274726,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "6x6mm Tactile Switch H=7.3mm | Mirai Technologies",
-    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 7.3mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 7.3mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-6X6MM-7P3MM India",
     "lsiKeywords": "SW-TACT-6X6MM-7P3MM price, 6x6mm Tactile Push Button Switch (H=7.3mm) distributor Mumbai, buy SW-TACT-6X6MM-7P3MM online",
     "h2Tags": "6x6mm Tactile Push Button Switch (H=7.3mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274811,7 +274795,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "6x6mm Tactile Switch H=9.5mm | Mirai Technologies",
-    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 9.5mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 9.5mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-6X6MM-9P5MM India",
     "lsiKeywords": "SW-TACT-6X6MM-9P5MM price, 6x6mm Tactile Push Button Switch (H=9.5mm) distributor Mumbai, buy SW-TACT-6X6MM-9P5MM online",
     "h2Tags": "6x6mm Tactile Push Button Switch (H=9.5mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274880,7 +274864,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "6x6mm Tactile Switch H=13mm | Mirai Technologies",
-    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 13mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 6x6mm 4-pin tactile push button switch, 13mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-6X6MM-13MM India",
     "lsiKeywords": "SW-TACT-6X6MM-13MM price, 6x6mm Tactile Push Button Switch (H=13mm) distributor Mumbai, buy SW-TACT-6X6MM-13MM online",
     "h2Tags": "6x6mm Tactile Push Button Switch (H=13mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -274949,7 +274933,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "12x12mm Tactile Switch H=6mm | Mirai Technologies",
-    "metaDescription": "Buy 12x12mm 4-pin tactile push button switch, 6mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12x12mm 4-pin tactile push button switch, 6mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-12X12MM-6MM India",
     "lsiKeywords": "SW-TACT-12X12MM-6MM price, 12x12mm Tactile Push Button Switch (H=6mm) distributor Mumbai, buy SW-TACT-12X12MM-6MM online",
     "h2Tags": "12x12mm Tactile Push Button Switch (H=6mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -275018,7 +275002,7 @@ export const products = [
       "Switch Type": "SPST Momentary"
     },
     "metaTitle": "12x12mm Tactile Switch H=7.3mm | Mirai Technologies",
-    "metaDescription": "Buy 12x12mm 4-pin tactile push button switch, 7.3mm actuator height. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy 12x12mm 4-pin tactile push button switch, 7.3mm actuator height. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-TACT-12X12MM-7P3MM India",
     "lsiKeywords": "SW-TACT-12X12MM-7P3MM price, 12x12mm Tactile Push Button Switch (H=7.3mm) distributor Mumbai, buy SW-TACT-12X12MM-7P3MM online",
     "h2Tags": "12x12mm Tactile Push Button Switch (H=7.3mm) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278114,7 +278098,7 @@ export const products = [
       "Contact Rating": "6A 250VAC"
     },
     "metaTitle": "SPST Rocker Switch 6A 250VAC, Non-Illuminated",
-    "metaDescription": "Buy SPST panel rocker switch, rated 6A 250VAC, non-illuminated. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPST panel rocker switch, rated 6A 250VAC, non-illuminated. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-SPST-6A-250VAC-NON-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-SPST-6A-250VAC-NON-ILLUMINATED price, SPST Rocker Switch, 6A 250VAC (Non-Illuminated) distributor Mumbai, buy SW-ROCKER-SPST-6A-250VAC-NON-ILLUMINATED online",
     "h2Tags": "SPST Rocker Switch, 6A 250VAC (Non-Illuminated) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278182,7 +278166,7 @@ export const products = [
       "Contact Rating": "6A 250VAC"
     },
     "metaTitle": "SPST Rocker Switch 6A 250VAC, Illuminated, Red",
-    "metaDescription": "Buy SPST panel rocker switch, rated 6A 250VAC, illuminated (red). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPST panel rocker switch, rated 6A 250VAC, illuminated (red). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-SPST-6A-250VAC-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-SPST-6A-250VAC-ILLUMINATED price, SPST Rocker Switch, 6A 250VAC (Illuminated (Red)) distributor Mumbai, buy SW-ROCKER-SPST-6A-250VAC-ILLUMINATED online",
     "h2Tags": "SPST Rocker Switch, 6A 250VAC (Illuminated (Red)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278250,7 +278234,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPST Rocker Switch 10A 250VAC, Non-Illuminated",
-    "metaDescription": "Buy SPST panel rocker switch, rated 10A 250VAC, non-illuminated. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPST panel rocker switch, rated 10A 250VAC, non-illuminated. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-SPST-10A-250VAC-NON-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-SPST-10A-250VAC-NON-ILLUMINATED price, SPST Rocker Switch, 10A 250VAC (Non-Illuminated) distributor Mumbai, buy SW-ROCKER-SPST-10A-250VAC-NON-ILLUMINATED online",
     "h2Tags": "SPST Rocker Switch, 10A 250VAC (Non-Illuminated) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278318,7 +278302,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPST Rocker Switch 10A 250VAC, Illuminated, Red",
-    "metaDescription": "Buy SPST panel rocker switch, rated 10A 250VAC, illuminated (red). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPST panel rocker switch, rated 10A 250VAC, illuminated (red). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-SPST-10A-250VAC-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-SPST-10A-250VAC-ILLUMINATED price, SPST Rocker Switch, 10A 250VAC (Illuminated (Red)) distributor Mumbai, buy SW-ROCKER-SPST-10A-250VAC-ILLUMINATED online",
     "h2Tags": "SPST Rocker Switch, 10A 250VAC (Illuminated (Red)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278386,7 +278370,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPST Rocker Switch 15A 250VAC, Non-Illuminated",
-    "metaDescription": "Buy SPST panel rocker switch, rated 15A 250VAC, non-illuminated. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPST panel rocker switch, rated 15A 250VAC, non-illuminated. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-SPST-15A-250VAC-NON-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-SPST-15A-250VAC-NON-ILLUMINATED price, SPST Rocker Switch, 15A 250VAC (Non-Illuminated) distributor Mumbai, buy SW-ROCKER-SPST-15A-250VAC-NON-ILLUMINATED online",
     "h2Tags": "SPST Rocker Switch, 15A 250VAC (Non-Illuminated) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278454,7 +278438,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPST Rocker Switch 15A 250VAC, Illuminated, Red",
-    "metaDescription": "Buy SPST panel rocker switch, rated 15A 250VAC, illuminated (red). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPST panel rocker switch, rated 15A 250VAC, illuminated (red). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-SPST-15A-250VAC-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-SPST-15A-250VAC-ILLUMINATED price, SPST Rocker Switch, 15A 250VAC (Illuminated (Red)) distributor Mumbai, buy SW-ROCKER-SPST-15A-250VAC-ILLUMINATED online",
     "h2Tags": "SPST Rocker Switch, 15A 250VAC (Illuminated (Red)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278522,7 +278506,7 @@ export const products = [
       "Contact Rating": "6A 250VAC"
     },
     "metaTitle": "DPST Rocker Switch 6A 250VAC, Non-Illuminated",
-    "metaDescription": "Buy DPST panel rocker switch, rated 6A 250VAC, non-illuminated. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPST panel rocker switch, rated 6A 250VAC, non-illuminated. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-DPST-6A-250VAC-NON-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-DPST-6A-250VAC-NON-ILLUMINATED price, DPST Rocker Switch, 6A 250VAC (Non-Illuminated) distributor Mumbai, buy SW-ROCKER-DPST-6A-250VAC-NON-ILLUMINATED online",
     "h2Tags": "DPST Rocker Switch, 6A 250VAC (Non-Illuminated) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278590,7 +278574,7 @@ export const products = [
       "Contact Rating": "6A 250VAC"
     },
     "metaTitle": "DPST Rocker Switch 6A 250VAC, Illuminated, Red",
-    "metaDescription": "Buy DPST panel rocker switch, rated 6A 250VAC, illuminated (red). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPST panel rocker switch, rated 6A 250VAC, illuminated (red). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-DPST-6A-250VAC-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-DPST-6A-250VAC-ILLUMINATED price, DPST Rocker Switch, 6A 250VAC (Illuminated (Red)) distributor Mumbai, buy SW-ROCKER-DPST-6A-250VAC-ILLUMINATED online",
     "h2Tags": "DPST Rocker Switch, 6A 250VAC (Illuminated (Red)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278658,7 +278642,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPST Rocker Switch 10A 250VAC, Non-Illuminated",
-    "metaDescription": "Buy DPST panel rocker switch, rated 10A 250VAC, non-illuminated. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPST panel rocker switch, rated 10A 250VAC, non-illuminated. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-DPST-10A-250VAC-NON-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-DPST-10A-250VAC-NON-ILLUMINATED price, DPST Rocker Switch, 10A 250VAC (Non-Illuminated) distributor Mumbai, buy SW-ROCKER-DPST-10A-250VAC-NON-ILLUMINATED online",
     "h2Tags": "DPST Rocker Switch, 10A 250VAC (Non-Illuminated) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278726,7 +278710,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPST Rocker Switch 10A 250VAC, Illuminated, Red",
-    "metaDescription": "Buy DPST panel rocker switch, rated 10A 250VAC, illuminated (red). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPST panel rocker switch, rated 10A 250VAC, illuminated (red). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-DPST-10A-250VAC-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-DPST-10A-250VAC-ILLUMINATED price, DPST Rocker Switch, 10A 250VAC (Illuminated (Red)) distributor Mumbai, buy SW-ROCKER-DPST-10A-250VAC-ILLUMINATED online",
     "h2Tags": "DPST Rocker Switch, 10A 250VAC (Illuminated (Red)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278794,7 +278778,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPST Rocker Switch 15A 250VAC, Non-Illuminated",
-    "metaDescription": "Buy DPST panel rocker switch, rated 15A 250VAC, non-illuminated. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPST panel rocker switch, rated 15A 250VAC, non-illuminated. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-DPST-15A-250VAC-NON-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-DPST-15A-250VAC-NON-ILLUMINATED price, DPST Rocker Switch, 15A 250VAC (Non-Illuminated) distributor Mumbai, buy SW-ROCKER-DPST-15A-250VAC-NON-ILLUMINATED online",
     "h2Tags": "DPST Rocker Switch, 15A 250VAC (Non-Illuminated) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278862,7 +278846,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPST Rocker Switch 15A 250VAC, Illuminated, Red",
-    "metaDescription": "Buy DPST panel rocker switch, rated 15A 250VAC, illuminated (red). In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPST panel rocker switch, rated 15A 250VAC, illuminated (red). In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy SW-ROCKER-DPST-15A-250VAC-ILLUMINATED India",
     "lsiKeywords": "SW-ROCKER-DPST-15A-250VAC-ILLUMINATED price, DPST Rocker Switch, 15A 250VAC (Illuminated (Red)) distributor Mumbai, buy SW-ROCKER-DPST-15A-250VAC-ILLUMINATED online",
     "h2Tags": "DPST Rocker Switch, 15A 250VAC (Illuminated (Red)) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -278932,7 +278916,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-3V-5A-250VAC-THTPCB price, SPDT 3V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-3V-5A-250VAC-THTPCB online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279002,7 +278986,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-3V-5A-250VAC-PLUGINSOCKET price, SPDT 3V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-3V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279072,7 +279056,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-3V-10A-250VAC-THTPCB price, SPDT 3V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-3V-10A-250VAC-THTPCB online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279142,7 +279126,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-3V-10A-250VAC-PLUGINSOCKET price, SPDT 3V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-3V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279212,7 +279196,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-3V-15A-250VAC-THTPCB price, SPDT 3V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-3V-15A-250VAC-THTPCB online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279282,7 +279266,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-3V-15A-250VAC-PLUGINSOCKET price, SPDT 3V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-3V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279352,7 +279336,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-3V-20A-250VAC-THTPCB price, SPDT 3V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-3V-20A-250VAC-THTPCB online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279422,7 +279406,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 3V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 3V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-3V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-3V-20A-250VAC-PLUGINSOCKET price, SPDT 3V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-3V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 3V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279492,7 +279476,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-5V-5A-250VAC-THTPCB price, SPDT 5V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-5V-5A-250VAC-THTPCB online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279562,7 +279546,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-5V-5A-250VAC-PLUGINSOCKET price, SPDT 5V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-5V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279632,7 +279616,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-5V-10A-250VAC-THTPCB price, SPDT 5V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-5V-10A-250VAC-THTPCB online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279702,7 +279686,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-5V-10A-250VAC-PLUGINSOCKET price, SPDT 5V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-5V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279772,7 +279756,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-5V-15A-250VAC-THTPCB price, SPDT 5V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-5V-15A-250VAC-THTPCB online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279842,7 +279826,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-5V-15A-250VAC-PLUGINSOCKET price, SPDT 5V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-5V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279912,7 +279896,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-5V-20A-250VAC-THTPCB price, SPDT 5V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-5V-20A-250VAC-THTPCB online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -279982,7 +279966,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 5V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 5V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-5V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-5V-20A-250VAC-PLUGINSOCKET price, SPDT 5V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-5V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 5V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280052,7 +280036,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-6V-5A-250VAC-THTPCB price, SPDT 6V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-6V-5A-250VAC-THTPCB online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280122,7 +280106,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-6V-5A-250VAC-PLUGINSOCKET price, SPDT 6V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-6V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280192,7 +280176,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-6V-10A-250VAC-THTPCB price, SPDT 6V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-6V-10A-250VAC-THTPCB online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280262,7 +280246,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-6V-10A-250VAC-PLUGINSOCKET price, SPDT 6V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-6V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280332,7 +280316,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-6V-15A-250VAC-THTPCB price, SPDT 6V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-6V-15A-250VAC-THTPCB online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280402,7 +280386,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-6V-15A-250VAC-PLUGINSOCKET price, SPDT 6V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-6V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280472,7 +280456,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-6V-20A-250VAC-THTPCB price, SPDT 6V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-6V-20A-250VAC-THTPCB online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280542,7 +280526,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 6V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 6V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-6V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-6V-20A-250VAC-PLUGINSOCKET price, SPDT 6V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-6V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 6V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280612,7 +280596,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-9V-5A-250VAC-THTPCB price, SPDT 9V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-9V-5A-250VAC-THTPCB online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280682,7 +280666,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-9V-5A-250VAC-PLUGINSOCKET price, SPDT 9V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-9V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280752,7 +280736,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-9V-10A-250VAC-THTPCB price, SPDT 9V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-9V-10A-250VAC-THTPCB online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280822,7 +280806,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-9V-10A-250VAC-PLUGINSOCKET price, SPDT 9V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-9V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280892,7 +280876,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-9V-15A-250VAC-THTPCB price, SPDT 9V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-9V-15A-250VAC-THTPCB online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -280962,7 +280946,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-9V-15A-250VAC-PLUGINSOCKET price, SPDT 9V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-9V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281032,7 +281016,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-9V-20A-250VAC-THTPCB price, SPDT 9V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-9V-20A-250VAC-THTPCB online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281102,7 +281086,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 9V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 9V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-9V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-9V-20A-250VAC-PLUGINSOCKET price, SPDT 9V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-9V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 9V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281172,7 +281156,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-12V-5A-250VAC-THTPCB price, SPDT 12V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-12V-5A-250VAC-THTPCB online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281242,7 +281226,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 5A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-12V-5A-250VAC-PLUGINSOCKET price, SPDT 12V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-12V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281312,7 +281296,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-12V-10A-250VAC-THTPCB price, SPDT 12V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-12V-10A-250VAC-THTPCB online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281382,7 +281366,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-12V-10A-250VAC-PLUGINSOCKET price, SPDT 12V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-12V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281452,7 +281436,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-12V-15A-250VAC-THTPCB price, SPDT 12V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-12V-15A-250VAC-THTPCB online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281522,7 +281506,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-12V-15A-250VAC-PLUGINSOCKET price, SPDT 12V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-12V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281592,7 +281576,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-12V-20A-250VAC-THTPCB price, SPDT 12V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-12V-20A-250VAC-THTPCB online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281662,7 +281646,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 12V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 12V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-12V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-12V-20A-250VAC-PLUGINSOCKET price, SPDT 12V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-12V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 12V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281732,7 +281716,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-24V-5A-250VAC-THTPCB price, SPDT 24V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-24V-5A-250VAC-THTPCB online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281802,7 +281786,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 5A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-24V-5A-250VAC-PLUGINSOCKET price, SPDT 24V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-24V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281872,7 +281856,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-24V-10A-250VAC-THTPCB price, SPDT 24V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-24V-10A-250VAC-THTPCB online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -281942,7 +281926,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-24V-10A-250VAC-PLUGINSOCKET price, SPDT 24V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-24V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282012,7 +281996,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-24V-15A-250VAC-THTPCB price, SPDT 24V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-24V-15A-250VAC-THTPCB online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282082,7 +282066,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-24V-15A-250VAC-PLUGINSOCKET price, SPDT 24V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-24V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282152,7 +282136,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-24V-20A-250VAC-THTPCB price, SPDT 24V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-24V-20A-250VAC-THTPCB online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282222,7 +282206,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 24V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 24V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-24V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-24V-20A-250VAC-PLUGINSOCKET price, SPDT 24V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-24V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 24V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282292,7 +282276,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-48V-5A-250VAC-THTPCB price, SPDT 48V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-48V-5A-250VAC-THTPCB online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282362,7 +282346,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 5A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-48V-5A-250VAC-PLUGINSOCKET price, SPDT 48V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-48V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282432,7 +282416,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-48V-10A-250VAC-THTPCB price, SPDT 48V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-48V-10A-250VAC-THTPCB online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282502,7 +282486,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-48V-10A-250VAC-PLUGINSOCKET price, SPDT 48V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-48V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282572,7 +282556,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-48V-15A-250VAC-THTPCB price, SPDT 48V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-48V-15A-250VAC-THTPCB online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282642,7 +282626,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-48V-15A-250VAC-PLUGINSOCKET price, SPDT 48V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-48V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282712,7 +282696,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-SPDT-48V-20A-250VAC-THTPCB price, SPDT 48V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-SPDT-48V-20A-250VAC-THTPCB online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282782,7 +282766,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "SPDT 48V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy SPDT 48V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-SPDT-48V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-SPDT-48V-20A-250VAC-PLUGINSOCKET price, SPDT 48V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-SPDT-48V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "SPDT 48V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282852,7 +282836,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-3V-5A-250VAC-THTPCB price, DPDT 3V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-3V-5A-250VAC-THTPCB online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282922,7 +282906,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-3V-5A-250VAC-PLUGINSOCKET price, DPDT 3V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-3V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -282992,7 +282976,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-3V-10A-250VAC-THTPCB price, DPDT 3V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-3V-10A-250VAC-THTPCB online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283062,7 +283046,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-3V-10A-250VAC-PLUGINSOCKET price, DPDT 3V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-3V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283132,7 +283116,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-3V-15A-250VAC-THTPCB price, DPDT 3V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-3V-15A-250VAC-THTPCB online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283202,7 +283186,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-3V-15A-250VAC-PLUGINSOCKET price, DPDT 3V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-3V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283272,7 +283256,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-3V-20A-250VAC-THTPCB price, DPDT 3V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-3V-20A-250VAC-THTPCB online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283342,7 +283326,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 3V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 3V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-3V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-3V-20A-250VAC-PLUGINSOCKET price, DPDT 3V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-3V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 3V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283412,7 +283396,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-5V-5A-250VAC-THTPCB price, DPDT 5V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-5V-5A-250VAC-THTPCB online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283482,7 +283466,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-5V-5A-250VAC-PLUGINSOCKET price, DPDT 5V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-5V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283552,7 +283536,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-5V-10A-250VAC-THTPCB price, DPDT 5V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-5V-10A-250VAC-THTPCB online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283622,7 +283606,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-5V-10A-250VAC-PLUGINSOCKET price, DPDT 5V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-5V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283692,7 +283676,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-5V-15A-250VAC-THTPCB price, DPDT 5V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-5V-15A-250VAC-THTPCB online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283762,7 +283746,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-5V-15A-250VAC-PLUGINSOCKET price, DPDT 5V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-5V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283832,7 +283816,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-5V-20A-250VAC-THTPCB price, DPDT 5V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-5V-20A-250VAC-THTPCB online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283902,7 +283886,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 5V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 5V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-5V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-5V-20A-250VAC-PLUGINSOCKET price, DPDT 5V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-5V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 5V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -283972,7 +283956,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-6V-5A-250VAC-THTPCB price, DPDT 6V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-6V-5A-250VAC-THTPCB online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284042,7 +284026,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-6V-5A-250VAC-PLUGINSOCKET price, DPDT 6V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-6V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284112,7 +284096,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-6V-10A-250VAC-THTPCB price, DPDT 6V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-6V-10A-250VAC-THTPCB online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284182,7 +284166,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-6V-10A-250VAC-PLUGINSOCKET price, DPDT 6V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-6V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284252,7 +284236,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-6V-15A-250VAC-THTPCB price, DPDT 6V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-6V-15A-250VAC-THTPCB online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284322,7 +284306,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-6V-15A-250VAC-PLUGINSOCKET price, DPDT 6V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-6V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284392,7 +284376,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-6V-20A-250VAC-THTPCB price, DPDT 6V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-6V-20A-250VAC-THTPCB online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284462,7 +284446,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 6V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 6V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-6V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-6V-20A-250VAC-PLUGINSOCKET price, DPDT 6V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-6V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 6V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284532,7 +284516,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-9V-5A-250VAC-THTPCB price, DPDT 9V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-9V-5A-250VAC-THTPCB online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284602,7 +284586,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 5A 250VAC, Plug-In Socket | Mirai Technologies",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-9V-5A-250VAC-PLUGINSOCKET price, DPDT 9V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-9V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284672,7 +284656,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-9V-10A-250VAC-THTPCB price, DPDT 9V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-9V-10A-250VAC-THTPCB online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284742,7 +284726,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-9V-10A-250VAC-PLUGINSOCKET price, DPDT 9V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-9V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284812,7 +284796,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-9V-15A-250VAC-THTPCB price, DPDT 9V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-9V-15A-250VAC-THTPCB online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284882,7 +284866,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-9V-15A-250VAC-PLUGINSOCKET price, DPDT 9V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-9V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -284952,7 +284936,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-9V-20A-250VAC-THTPCB price, DPDT 9V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-9V-20A-250VAC-THTPCB online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285022,7 +285006,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 9V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 9V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-9V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-9V-20A-250VAC-PLUGINSOCKET price, DPDT 9V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-9V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 9V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285092,7 +285076,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-12V-5A-250VAC-THTPCB price, DPDT 12V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-12V-5A-250VAC-THTPCB online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285162,7 +285146,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 5A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-12V-5A-250VAC-PLUGINSOCKET price, DPDT 12V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-12V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285232,7 +285216,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-12V-10A-250VAC-THTPCB price, DPDT 12V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-12V-10A-250VAC-THTPCB online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285302,7 +285286,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-12V-10A-250VAC-PLUGINSOCKET price, DPDT 12V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-12V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285372,7 +285356,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-12V-15A-250VAC-THTPCB price, DPDT 12V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-12V-15A-250VAC-THTPCB online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285442,7 +285426,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-12V-15A-250VAC-PLUGINSOCKET price, DPDT 12V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-12V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285512,7 +285496,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-12V-20A-250VAC-THTPCB price, DPDT 12V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-12V-20A-250VAC-THTPCB online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285582,7 +285566,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 12V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 12V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-12V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-12V-20A-250VAC-PLUGINSOCKET price, DPDT 12V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-12V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 12V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285652,7 +285636,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-24V-5A-250VAC-THTPCB price, DPDT 24V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-24V-5A-250VAC-THTPCB online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285722,7 +285706,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 5A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-24V-5A-250VAC-PLUGINSOCKET price, DPDT 24V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-24V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285792,7 +285776,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-24V-10A-250VAC-THTPCB price, DPDT 24V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-24V-10A-250VAC-THTPCB online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285862,7 +285846,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-24V-10A-250VAC-PLUGINSOCKET price, DPDT 24V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-24V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -285932,7 +285916,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-24V-15A-250VAC-THTPCB price, DPDT 24V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-24V-15A-250VAC-THTPCB online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286002,7 +285986,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-24V-15A-250VAC-PLUGINSOCKET price, DPDT 24V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-24V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286072,7 +286056,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-24V-20A-250VAC-THTPCB price, DPDT 24V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-24V-20A-250VAC-THTPCB online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286142,7 +286126,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 24V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 24V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-24V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-24V-20A-250VAC-PLUGINSOCKET price, DPDT 24V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-24V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 24V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286212,7 +286196,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 5A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 5A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-5A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-48V-5A-250VAC-THTPCB price, DPDT 48V Coil Electromechanical Relay (5A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-48V-5A-250VAC-THTPCB online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (5A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286282,7 +286266,7 @@ export const products = [
       "Contact Rating": "5A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 5A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 5A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-5A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-48V-5A-250VAC-PLUGINSOCKET price, DPDT 48V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-48V-5A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (5A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286352,7 +286336,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 10A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 10A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-10A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-48V-10A-250VAC-THTPCB price, DPDT 48V Coil Electromechanical Relay (10A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-48V-10A-250VAC-THTPCB online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (10A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286422,7 +286406,7 @@ export const products = [
       "Contact Rating": "10A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 10A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 10A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-10A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-48V-10A-250VAC-PLUGINSOCKET price, DPDT 48V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-48V-10A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (10A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286492,7 +286476,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 15A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 15A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-15A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-48V-15A-250VAC-THTPCB price, DPDT 48V Coil Electromechanical Relay (15A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-48V-15A-250VAC-THTPCB online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (15A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286562,7 +286546,7 @@ export const products = [
       "Contact Rating": "15A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 15A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 15A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-15A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-48V-15A-250VAC-PLUGINSOCKET price, DPDT 48V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-48V-15A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (15A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286632,7 +286616,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 20A 250VAC, THT PCB | Mirai Technologies",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 20A 250VAC contact rating, THT PCB. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-20A-250VAC-THTPCB India",
     "lsiKeywords": "RLY-DPDT-48V-20A-250VAC-THTPCB price, DPDT 48V Coil Electromechanical Relay (20A 250VAC, THT PCB) distributor Mumbai, buy RLY-DPDT-48V-20A-250VAC-THTPCB online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (20A 250VAC, THT PCB) Specifications, Applications, Buy in India, Why Mirai Technologies",
@@ -286702,7 +286686,7 @@ export const products = [
       "Contact Rating": "20A 250VAC"
     },
     "metaTitle": "DPDT 48V Relay 20A 250VAC, Plug-In Socket",
-    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies.",
+    "metaDescription": "Buy DPDT 48V coil electromechanical relay, 20A 250VAC contact rating, Plug-In Socket. In-stock at Mirai Technologies. Low MOQ, GST invoice.",
     "primaryKeyword": "buy RLY-DPDT-48V-20A-250VAC-PLUGINSOCKET India",
     "lsiKeywords": "RLY-DPDT-48V-20A-250VAC-PLUGINSOCKET price, DPDT 48V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) distributor Mumbai, buy RLY-DPDT-48V-20A-250VAC-PLUGINSOCKET online",
     "h2Tags": "DPDT 48V Coil Electromechanical Relay (20A 250VAC, Plug-In Socket) Specifications, Applications, Buy in India, Why Mirai Technologies",

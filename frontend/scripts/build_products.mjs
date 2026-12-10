@@ -11,6 +11,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
+import { isAuthorizedBrand } from '../src/utils/brandAuth.js';
 import XLSX from 'xlsx';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -104,7 +105,7 @@ function cleanMetaDescription(desc, partNumber, specs) {
   
   if (desc.length > 160) {
     desc = fitDescription(desc);
-  } else if (desc.length < 140) {
+  } else if (desc.length < 140 && !/pan-india delivery/i.test(desc)) {
     const suffix = ' Pan-India delivery.';
     if (desc.length + suffix.length <= 160) {
       desc = desc + suffix;
@@ -634,6 +635,96 @@ const icReplacedPath = path.join(ROOT, 'scripts', 'data', 'ic_replaced_slugs.jso
 const icReplaced = new Set(fs.existsSync(icReplacedPath) ? JSON.parse(fs.readFileSync(icReplacedPath, 'utf8')) : []);
 const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
 if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts.length - products.length} product pages`);
+
+// Product-level wording fixes on the content-brief text:
+// - "authorized distributor" stays only for the owner's authorized makers (isAuthorizedBrand);
+// - a spec phrase the brief cut mid-word ("built-in crysta", "integrated MOSFE") is trimmed back
+//   to its last whole item, judged against the words of the product's own descriptions;
+// - "Fast pan-India delivery. Pan-India delivery." loses the repeat;
+// - FAQ answers with a missing value ("has — voltage rating") are dropped.
+{
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const sourceText = (p) => [p.name, p.h1, p.shortDescription, p.longDescription, p.keySpecsRaw, p.applications, p.package]
+    .filter(Boolean).join(' \n ');
+  // A token is a whole word when the product's own text has it with no letter or digit right
+  // after it ("crysta" fails because the text has "crystal").
+  // A bare number ("256", "1M", "5") at the end of a phrase is a value whose unit was cut off.
+  const isWhole = (token, text) => {
+    const t = token.replace(/[.,;]+$/, '');
+    if (!t || /^rds\(on\)=/i.test(t)) return true;
+    if (/^[\d.]+[kKmM]?$/.test(t)) return false;
+    return new RegExp(`(?:^|[^\\p{L}\\p{N}])${esc(t)}(?![\\p{L}\\p{N}])`, 'iu').test(text);
+  };
+  const DANGLING = /\s+(?:with|and|or|for|of|to|in|on|the|a|an)$/i;
+  const trimCutSpec = (desc, p) => {
+    // The brief cut every spec phrase longer than 35 characters at exactly 35, so only those
+    // are touched; shorter phrases are complete as written.
+    const m = desc.match(/^(.*?Mirai Technologies,? Mumbai\.\s+)(.+?)(\.\s*₹.*)$/);
+    if (!m || m[2].length !== 35) return desc;
+    const text = sourceText(p);
+    let spec = m[2].trim();
+    const tokens = spec.split(/\s+/);
+    const last = tokens[tokens.length - 1];
+    if (/\s$/.test(m[2])) {
+      // Cut just after a whole word: add the word that follows it in the product's own text.
+      const tail = tokens.slice(-2).join(' ');
+      const next = text.match(new RegExp(`${esc(tail)}\\s+([\\p{L}\\p{N}µΩ%/-]+)`, 'iu'));
+      if (next) return `${m[1]}${spec} ${next[1]}${m[3]}`;
+      const comma = spec.lastIndexOf(',');
+      return comma > 0 ? `${m[1]}${spec.slice(0, comma)}${m[3]}` : desc;
+    }
+    if (isWhole(last, text)) return DANGLING.test(spec) ? `${m[1]}${spec.replace(DANGLING, '')}${m[3]}` : desc;
+    // First try to finish the cut word from the same phrase in the product's own text,
+    // keeping the brief's own wording and adding only the missing letters.
+    for (let n = Math.min(4, tokens.length); n >= 2; n--) {
+      const tail = tokens.slice(-n).join(' ');
+      const hit = text.match(new RegExp(`${esc(tail)}[\\p{L}\\p{N}µΩ%/-]*`, 'iu'));
+      if (hit && hit[0].length > tail.length) return `${m[1]}${spec}${hit[0].slice(tail.length)}${m[3]}`;
+    }
+    // Then from a single word of the text that starts with the cut letters (shortest such word).
+    const frag = last.replace(/[.,;]+$/, '');
+    if (frag.length >= 4 && /\p{L}$/u.test(frag)) {
+      const words = [...text.matchAll(new RegExp(`(?:^|[^\\p{L}\\p{N}])(${esc(frag)}[\\p{L}]+)`, 'giu'))].map(x => x[1]);
+      if (words.length) {
+        const best = words.sort((a, b) => a.length - b.length)[0];
+        return `${m[1]}${spec}${best.slice(frag.length)}${m[3]}`;
+      }
+    }
+    // Otherwise drop the cut item (back to the last comma) or the cut word.
+    for (let i = 0; i < 4 && spec; i++) {
+      if (isWhole(spec.split(/\s+/).pop(), text)) break;
+      const comma = spec.lastIndexOf(',');
+      spec = (comma > 0 ? spec.slice(0, comma) : spec.split(/\s+/).slice(0, -1).join(' ')).replace(/[\s,;:–-]+$/, '');
+    }
+    spec = spec.replace(DANGLING, '');
+    return spec ? `${m[1]}${spec}${m[3]}` : desc;
+  };
+  let auth = 0, cut = 0, faqDropped = 0, faqAuth = 0;
+  for (const p of products) {
+    const authorized = isAuthorizedBrand(p.brand);
+    let d = String(p.metaDescription || '');
+    if (!authorized && /authori[sz]ed distributor/i.test(d)) { d = d.replace(/\s*Authori[sz]ed distributor\.?/gi, ''); auth++; }
+    const trimmed = trimCutSpec(d, p);
+    if (trimmed !== d) { d = trimmed; cut++; }
+    d = d.replace(/(Fast pan-India delivery\.)\s*Pan-India delivery\./i, '$1').replace(/\s+/g, ' ').trim();
+    for (const filler of [' Low MOQ, GST invoice.', ' GST invoice.']) {
+      if (d.length < 120 && !/GST invoice/i.test(d) && (d + filler).length <= 158) d += filler;
+    }
+    p.metaDescription = d;
+    if (Array.isArray(p.faqs)) {
+      const before = p.faqs.length;
+      p.faqs = p.faqs.filter(f => !/\b(?:has|is) — /.test(f.a || ''));
+      faqDropped += before - p.faqs.length;
+      if (!authorized) {
+        for (const f of p.faqs) {
+          const a = String(f.a || '').replace(/\s*–\s*authori[sz]ed distributor since (\d{4})/gi, ', supplying electronic components since $1');
+          if (a !== f.a) { f.a = a; faqAuth++; }
+        }
+      }
+    }
+  }
+  console.log(`    Wording: ${auth} descriptions and ${faqAuth} FAQ answers lost an "authorized" claim for a brand not on the list; ${cut} cut spec phrases trimmed; ${faqDropped} FAQ answers without a value dropped`);
+}
 
 // Variants that share a meta title (straight vs right-angle header, PCB vs socket relay,
 // lit vs unlit switch) get the part of their name that tells them apart, so no two pages

@@ -9,6 +9,7 @@ import {
 } from 'lucide-react';
 import { getCategoryById } from '../data/productCategories';
 import { updateMeta, injectProductSchema } from '../utils/seo';
+import { isAuthorizedBrand } from '../utils/brandAuth';
 
 // ── FAQ Accordion Item ────────────────────────────────────────────────────────
 function FaqItem({ q, a, idx }) {
@@ -184,7 +185,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
     if (product) {
       updateMeta(
         product.metaTitle || `${product.partNumber} Supplier in India | Mirai Technologies`,
-        product.metaDescription || `Buy ${product.partNumber} from Mirai Technologies Mumbai. Authorized distributor. Fast pan-India delivery.`,
+        product.metaDescription || `Get a quote for ${product.partNumber} from Mirai Technologies, Mumbai. Low MOQ, GST invoice and pan-India delivery.`,
         product.lsiKeywords,
         'Mirai Technologies',
         'Mirai Technologies'
@@ -492,8 +493,8 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                     <div className="flex items-start gap-2.5">
                       <span className="text-mirai-primary font-bold">✓</span>
                       <div>
-                        <span className="text-xs font-bold text-slate-700 block">Authorized Distributor Since 1999</span>
-                        <span className="text-[10px] text-slate-500 block">Over 25 years of trusted semiconductor sourcing experience.</span>
+                        <span className="text-xs font-bold text-slate-700 block">{isAuthorizedBrand(product.brand) ? 'Authorized Distributor Since 1999' : 'Supplying Components Since 1999'}</span>
+                        <span className="text-[10px] text-slate-500 block">Over 25 years of semiconductor sourcing experience.</span>
                       </div>
                     </div>
                     <div className="flex items-start gap-2.5">
