@@ -111,7 +111,7 @@ const CategoryDistributorPage = ({ pageSlug }) => {
 
           <div className="max-w-4xl space-y-4">
             <div className="inline-flex items-center gap-2 bg-mirai-primary/20 border border-mirai-primary/40 px-3 py-1 rounded-full text-xs font-bold text-mirai-primary uppercase tracking-wider">
-              <Award className="w-3.5 h-3.5" /> Authorized B2B Distributor Channel
+              <Award className="w-3.5 h-3.5" /> B2B Distributor Channel
             </div>
             
             <h1 className="text-3xl sm:text-4xl md:text-5xl font-heading font-black tracking-tight leading-tight text-white">

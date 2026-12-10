@@ -5,25 +5,25 @@ export const categoryDistributorData = {
   'mosfet-distributor': {
     slug: 'mosfet-distributor',
     categorySlug: 'mosfet-transistor',
-    title: 'Power MOSFET Distributor in India | Authorized Stockist',
-    metaTitle: 'Power MOSFET Distributor in India | Authorized Stockist — Mirai Technologies',
-    metaDescription: 'Authorized Power MOSFET distributor for OEMs & EMS companies across India. Genuine stock from Infineon, ON Semi, STMicroelectronics, Vishay & IR. Low MOQ, RFQ-based pricing.',
+    title: 'Power MOSFET Distributor in India | Genuine Stock',
+    metaTitle: 'Power MOSFET Distributor India | Mirai Tech',
+    metaDescription: 'Power MOSFET distributor for OEMs & EMS across India: ST and onsemi authorized lines, plus Infineon and Vishay parts. Low MOQ, GST invoice, fast quote.',
     h1: 'Power MOSFET Distributor in India',
     author: 'Mirai Technologies Technical Sourcing Desk',
     updatedDate: '2026-08-19',
-    intro: 'Mirai Technologies is an authorized stockist and B2B distributor of power MOSFETs for OEM and EMS manufacturers across India. We supply N-Channel and P-Channel power MOSFETs in through-hole and surface-mount packages with 100% factory traceability, low MOQs, and direct GST billing.',
+    intro: 'Mirai Technologies is a B2B distributor of power MOSFETs for OEM and EMS manufacturers across India, with authorized STMicroelectronics and onsemi lines. We supply N-Channel and P-Channel power MOSFETs in through-hole and surface-mount packages with low MOQs and direct GST billing.',
     sections: [
       {
         heading: 'What is a Power MOSFET & Typical Applications',
         content: 'Power Metal-Oxide-Semiconductor Field-Effect Transistors (MOSFETs) are voltage-controlled semiconductor switches used for high-frequency DC-DC converters, motor drives, switched-mode power supplies (SMPS), solar inverters, and battery management systems (BMS). High input impedance and fast switching speeds make power MOSFETs essential for modern energy-efficient power electronics.'
       },
       {
-        heading: 'Why Buy from an Authorized Distributor (Counterfeit Risk Angle)',
-        content: 'Power MOSFETs in high-power circuits face intense electrical and thermal stress. Counterfeit or re-marked MOSFETs often have higher Rds(on) or lower breakdown voltage, leading to thermal runaway and explosive failure in field equipment. Sourcing from Mirai guarantees original factory date codes, Certificate of Conformance (CoC), and zero open-market risk.'
+        heading: 'Why Sourcing Matters (Counterfeit Risk)',
+        content: 'Power MOSFETs in high-power circuits face intense electrical and thermal stress. Counterfeit or re-marked MOSFETs often have higher Rds(on) or lower breakdown voltage, leading to thermal runaway and explosive failure in field equipment. Parts from our authorized ST and onsemi lines carry original factory date codes, and genuine parts ship with a Certificate of Conformance (CoC).'
       },
       {
-        heading: 'Brands We Stock & Franchised Distribution Channels',
-        content: 'We stock genuine power MOSFETs from leading global manufacturers including Infineon Technologies, ON Semiconductor (onsemi), STMicroelectronics, Vishay Intertechnology, and International Rectifier (IR).'
+        heading: 'Brands We Stock',
+        content: 'We stock genuine power MOSFETs from STMicroelectronics and onsemi (authorized lines), and from Infineon Technologies, Vishay Intertechnology and International Rectifier (now part of Infineon).'
       }
     ],
     packageTable: [
@@ -55,8 +55,8 @@ export const categoryDistributorData = {
     slug: 'transistor-distributor',
     categorySlug: 'transistor',
     title: 'Transistor Distributor in India | BJT & Power Transistors',
-    metaTitle: 'Transistor Distributor in India | BJT & Power Transistors — Mirai Technologies',
-    metaDescription: 'Bulk transistor distributor for OEM and EMS buyers in India. Genuine BJT & power transistors, GST invoice, low MOQ, same-day quotation.',
+    metaTitle: 'BJT & Power Transistor Distributor | Mirai Tech',
+    metaDescription: 'Bulk transistor distributor for OEM and EMS buyers in India. Genuine BJT & power transistors, GST invoice, low MOQ and same-day technical quotation.',
     h1: 'Transistor Distributor in India',
     author: 'Mirai Technologies Technical Sourcing Desk',
     updatedDate: '2026-08-19',
@@ -67,7 +67,7 @@ export const categoryDistributorData = {
         content: 'Bipolar Junction Transistors (NPN and PNP) are current-controlled switching and amplifying devices. Standard BJTs like BC547, BC557, 2N2222, and 2N3904 handle small signal amplification, sensor signal conditioning, and relay driving, while power BJTs handle industrial current switching.'
       },
       {
-        heading: 'Why Authorized Sourcing Matters for Transistors',
+        heading: 'Why Sourcing Matters for Transistors',
         content: 'BJT hFE (current gain) and breakdown voltage must conform strictly to datasheet tolerances in precision analog circuits. Open-market unverified transistors frequently exhibit wide gain variance and poor thermal endurance.'
       }
     ],
@@ -92,9 +92,9 @@ export const categoryDistributorData = {
   'microcontroller-distributor': {
     slug: 'microcontroller-distributor',
     categorySlug: 'microcontroller',
-    title: 'Microcontroller Distributor in India | Authorized MCU Supplier',
-    metaTitle: 'Microcontroller Distributor in India | Authorized MCU Supplier — Mirai Technologies',
-    metaDescription: 'Authorized microcontroller distributor for OEM & EMS design teams. Genuine MCUs, low MOQ, same-day quotation, GST invoicing.',
+    title: 'Microcontroller Distributor in India | MCU Supplier',
+    metaTitle: 'Microcontroller Distributor India | Mirai Tech',
+    metaDescription: 'Microcontroller distributor for OEM & EMS design teams, with authorized Microchip, ST and TI lines. Genuine MCUs, low MOQ, same-day quote, GST invoice.',
     h1: 'Microcontroller Distributor in India',
     author: 'Embedded Systems Sourcing Team',
     updatedDate: '2026-08-19',
@@ -105,8 +105,8 @@ export const categoryDistributorData = {
         content: 'Procurement teams require guaranteed factory date codes, genuine program memory, Certificate of Conformance (CoC), and reliable long-term supply continuity for production microcontrollers.'
       },
       {
-        heading: 'Brands Stocked & Franchised MCU Lines',
-        content: 'We stock genuine microcontrollers from Microchip Technology (PIC / AVR families), STMicroelectronics (STM32 / STM8), NXP Semiconductors, and Texas Instruments.'
+        heading: 'Brands Stocked',
+        content: 'We stock genuine microcontrollers from Microchip Technology (PIC / AVR families), STMicroelectronics (STM32 / STM8) and Texas Instruments, all authorized lines, plus NXP Semiconductors parts.'
       }
     ],
     packageTable: [
@@ -130,12 +130,12 @@ export const categoryDistributorData = {
     slug: 'voltage-regulator-distributor',
     categorySlug: 'voltage-regulator',
     title: 'Voltage Regulator IC Distributor in India | Linear & Switching',
-    metaTitle: 'Voltage Regulator IC Distributor in India — Mirai Technologies',
-    metaDescription: 'Authorized voltage regulator distributor for OEMs. Genuine linear & switching regulator ICs, low MOQ, GST invoice, pan-India delivery.',
+    metaTitle: 'Voltage Regulator IC Distributor | Mirai Tech',
+    metaDescription: 'Voltage regulator distributor for OEMs, with authorized TI, ST and onsemi lines. Genuine linear & switching regulator ICs, low MOQ, GST invoice.',
     h1: 'Voltage Regulator IC Distributor in India',
     author: 'Power IC Sourcing Specialist',
     updatedDate: '2026-08-19',
-    intro: 'Mirai Technologies is an authorized stockist of linear, low-dropout (LDO), and switching voltage regulator ICs for power supply designs across India.',
+    intro: 'Mirai Technologies stocks linear, low-dropout (LDO) and switching voltage regulator ICs for power supply designs across India, including authorized TI, STMicroelectronics and onsemi lines.',
     sections: [
       {
         heading: 'Linear vs. Switching Voltage Regulators Explained',
@@ -163,8 +163,8 @@ export const categoryDistributorData = {
     slug: 'diode-rectifier-distributor',
     categorySlug: 'diode',
     title: 'Diode & Rectifier Distributor in India | Genuine Stock',
-    metaTitle: 'Diode & Rectifier Distributor in India | Genuine Stock — Mirai Technologies',
-    metaDescription: 'Authorized diode & rectifier distributor for OEM and EMS buyers. Genuine parts, GST invoice, low MOQ, pan-India delivery.',
+    metaTitle: 'Diode & Rectifier Distributor | Mirai Tech',
+    metaDescription: 'Diode & rectifier distributor for OEM and EMS buyers, with authorized onsemi and ST lines. Genuine parts, GST invoice, low MOQ, pan-India delivery.',
     h1: 'Diode & Rectifier Distributor in India',
     author: 'Mirai Technical Sourcing Team',
     updatedDate: '2026-08-19',
@@ -195,9 +195,9 @@ export const categoryDistributorData = {
   'optocoupler-distributor': {
     slug: 'optocoupler-distributor',
     categorySlug: 'integrated-circuit',
-    title: 'Optocoupler Distributor in India | Authorized Stockist',
-    metaTitle: 'Optocoupler Distributor in India | Authorized Stockist — Mirai Technologies',
-    metaDescription: 'Authorized optocoupler distributor for OEM & EMS design teams. Genuine parts, low MOQ, GST invoice, same-day quotation.',
+    title: 'Optocoupler Distributor in India | Genuine Stock',
+    metaTitle: 'Optocoupler Distributor in India | Mirai Tech',
+    metaDescription: 'Optocoupler distributor for OEM & EMS design teams, with an authorized onsemi line. Genuine parts, low MOQ, GST invoice and same-day quotation.',
     h1: 'Optocoupler Distributor in India',
     author: 'Mirai Signal Isolation Desk',
     updatedDate: '2026-08-19',
@@ -229,12 +229,12 @@ export const categoryDistributorData = {
     slug: 'igbt-distributor',
     categorySlug: 'integrated-circuit',
     title: 'IGBT Distributor in India | Modules & Discrete IGBTs',
-    metaTitle: 'IGBT Distributor India | Modules & Discrete IGBTs — Mirai Technologies',
-    metaDescription: 'Authorized IGBT distributor for EV, solar inverter & industrial motor drive applications. Genuine stock, low MOQ, GST invoice.',
+    metaTitle: 'IGBT Modules & Discrete Distributor | Mirai Tech',
+    metaDescription: 'IGBT distributor for EV, solar inverter & motor drive designs, with authorized onsemi and ST lines. Genuine stock, low MOQ, GST invoice.',
     h1: 'IGBT Distributor in India',
     author: 'Power Electronics Sourcing Team',
     updatedDate: '2026-08-19',
-    intro: 'Mirai Technologies is an authorized stockist and distributor of discrete IGBTs and IGBT power modules for solar inverters, EV traction drives, welding machines, and VFDs.',
+    intro: 'Mirai Technologies distributes discrete IGBTs and IGBT power modules for solar inverters, EV traction drives, welding machines and VFDs, including authorized onsemi and STMicroelectronics lines.',
     sections: [
       {
         heading: 'IGBT Applications in High-Power Converters',
@@ -263,9 +263,9 @@ export const categoryDistributorData = {
   'ic-distributor': {
     slug: 'ic-distributor',
     categorySlug: 'integrated-circuit',
-    title: 'Integrated Circuit (IC) Distributor in India | Authorized Stockist',
-    metaTitle: 'IC Distributor India | Integrated Circuits — Op-Amps, Comparators, RTCs — Mirai Technologies',
-    metaDescription: 'Authorized IC distributor stocking 279+ integrated circuits — op-amps, voltage comparators, real-time clocks, waveform generators & more. Low MOQ, GST invoice.',
+    title: 'Integrated Circuit (IC) Distributor in India | Genuine Stock',
+    metaTitle: 'Integrated Circuits (IC) Distributor | Mirai Tech',
+    metaDescription: 'IC distributor with authorized TI, ST, Microchip and onsemi lines: op-amps, comparators, timers, RTCs and interface ICs. CoC, GST invoice, low MOQ.',
     h1: 'Integrated Circuit (IC) Distributor in India',
     author: 'Mirai Semiconductor Desk',
     updatedDate: '2026-08-19',

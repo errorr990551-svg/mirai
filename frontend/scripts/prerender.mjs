@@ -1087,12 +1087,12 @@ console.log('✅ Prerendered: /authorized-distributor-brands');
 const distributorPages = [
   { slug: 'mosfet-distributor', title: 'Power MOSFET Distributor India | Mirai Tech', desc: 'Power MOSFET distributor for OEMs & EMS across India: ST and onsemi authorized lines, plus Infineon and Vishay parts. Low MOQ, GST invoice, fast quote.' },
   { slug: 'transistor-distributor', title: 'BJT & Power Transistor Distributor | Mirai Tech', desc: 'Bulk transistor distributor for OEM and EMS buyers in India. Genuine BJT & power transistors, GST invoice, low MOQ and same-day technical quotation.' },
-  { slug: 'microcontroller-distributor', title: 'Microcontroller Distributor India | Mirai Tech', desc: 'Authorized microcontroller distributor for OEM & EMS design teams. Genuine MCUs, low MOQ, same-day quotation, GST invoicing and pan-India delivery.' },
-  { slug: 'voltage-regulator-distributor', title: 'Voltage Regulator IC Distributor | Mirai Tech', desc: 'Authorized voltage regulator distributor for OEMs. Genuine linear & switching regulator ICs, low MOQ, GST invoice and fast pan-India delivery.' },
-  { slug: 'diode-rectifier-distributor', title: 'Diode & Rectifier Distributor | Mirai Tech', desc: 'Authorized diode & rectifier distributor for OEM and EMS buyers. Genuine parts, GST invoice, low MOQ and reliable pan-India delivery.' },
-  { slug: 'optocoupler-distributor', title: 'Optocoupler Distributor in India | Mirai Tech', desc: 'Authorized optocoupler distributor for OEM & EMS design teams. Genuine parts, low MOQ, GST invoice and same-day quotation across India.' },
-  { slug: 'igbt-distributor', title: 'IGBT Modules & Discrete Distributor | Mirai Tech', desc: 'Authorized IGBT distributor for EV, solar inverter & industrial motor drive applications. Genuine stock, low MOQ, GST invoice & pan-India dispatch.' },
-  { slug: 'ic-distributor', title: 'Integrated Circuits (IC) Distributor | Mirai Tech', desc: 'Authorized IC distributor stocking genuine op-amps, comparators, timers and interface ICs. CoC, GST invoice, low MOQ and pan-India shipping.' }
+  { slug: 'microcontroller-distributor', title: 'Microcontroller Distributor India | Mirai Tech', desc: 'Microcontroller distributor for OEM & EMS design teams, with authorized Microchip, ST and TI lines. Genuine MCUs, low MOQ, same-day quote, GST invoice.' },
+  { slug: 'voltage-regulator-distributor', title: 'Voltage Regulator IC Distributor | Mirai Tech', desc: 'Voltage regulator distributor for OEMs, with authorized TI, ST and onsemi lines. Genuine linear & switching regulator ICs, low MOQ, GST invoice.' },
+  { slug: 'diode-rectifier-distributor', title: 'Diode & Rectifier Distributor | Mirai Tech', desc: 'Diode & rectifier distributor for OEM and EMS buyers, with authorized onsemi and ST lines. Genuine parts, GST invoice, low MOQ, pan-India delivery.' },
+  { slug: 'optocoupler-distributor', title: 'Optocoupler Distributor in India | Mirai Tech', desc: 'Optocoupler distributor for OEM & EMS design teams, with an authorized onsemi line. Genuine parts, low MOQ, GST invoice and same-day quotation.' },
+  { slug: 'igbt-distributor', title: 'IGBT Modules & Discrete Distributor | Mirai Tech', desc: 'IGBT distributor for EV, solar inverter & motor drive designs, with authorized onsemi and ST lines. Genuine stock, low MOQ, GST invoice.' },
+  { slug: 'ic-distributor', title: 'Integrated Circuits (IC) Distributor | Mirai Tech', desc: 'IC distributor with authorized TI, ST, Microchip and onsemi lines: op-amps, comparators, timers, RTCs and interface ICs. CoC, GST invoice, low MOQ.' }
 ];
 
 distributorPages.forEach(p => {
