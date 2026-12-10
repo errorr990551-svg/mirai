@@ -4607,85 +4607,6 @@ export const products = [
     "altMatches": []
   },
   {
-    "id": "at89s52",
-    "partNumber": "AT89S52",
-    "fullSlug": "microcontroller/at89s52",
-    "name": "AT89S52 8-bit 8051 Microcontroller",
-    "h1": "AT89S52 8-bit 8051 Microcontroller – Buy Online India",
-    "category": "microcontroller",
-    "categoryLabel": "Microcontroller",
-    "categoryGroup": "Semiconductors",
-    "brand": "Microchip / Atmel",
-    "package": "DIP-40",
-    "pins": "40",
-    "supplyVoltage": "4.0V–5.5V",
-    "currentOutput": "—",
-    "applications": "Engineering lab projects, 8051 learning, legacy industrial control, home automation, educational robotics",
-    "alternatives": "AT89S51, STC89C52RC, P89V51RD2",
-    "datasheetUrl": "https://www.microchip.com/en-us/product/AT89S52",
-    "priority": "Medium",
-    "shortDescription": "AT89S52 is India's most widely used 8051 MCU for education. 8KB ISP Flash, 256B RAM, 3 timers, UART, 32 GPIO, SPI in-system programming. 24MHz max. Compatible with all standard 8051 tools and code.",
-    "longDescription": "AT89S52 is India's most widely used 8051 MCU for education. 8KB ISP Flash, 256B RAM, 3 timers, UART, 32 GPIO, SPI in-system programming. 24MHz max. Compatible with all standard 8051 tools and code.",
-    "keySpecsRaw": "• Package: DIP-40\n• Core: 8051-compatible\n• Clock: 24MHz max\n• Flash: 8KB ISP\n• RAM: 256 bytes\n• GPIO: 32\n• Timers: 3 × 16-bit\n• UART: Full-duplex\n• Supply: 4.0V–5.5V",
-    "specs": {
-      "Package": "DIP-40",
-      "Core": "8051-compatible",
-      "Clock": "24MHz max",
-      "Flash": "8KB ISP",
-      "RAM": "256 bytes",
-      "GPIO": "32",
-      "Timers": "3 × 16-bit",
-      "UART": "Full-duplex",
-      "Supply": "4.0V–5.5V"
-    },
-    "metaTitle": "AT89S52 – 8051-compatible, 8KB ISP Fla | Buy India",
-    "metaDescription": "Buy AT89S52 from Mirai Technologies Mumbai. 8051-compatible, 8KB ISP Flash, 256B. ₹125/pc. Authorized distributor. Fast pan-India delivery.",
-    "primaryKeyword": "AT89S52 buy India",
-    "lsiKeywords": "AT89S52 price India, AT89S52 datasheet, AT89S52 distributor Mumbai, buy at89s52 online",
-    "h2Tags": "AT89S52 Specifications & Datasheet, AT89S52 Applications, Buy AT89S52 in India, Alternatives to AT89S52, Why Mirai Technologies",
-    "price": null,
-    "priceDisplay": null,
-    "moq": "10",
-    "stockStatus": "In Stock",
-    "whatsappUrl": "",
-    "whatsappMsg": "",
-    "bulkNote": "",
-    "gstRate": "18% GST applicable",
-    "faqs": [
-      {
-        "q": "What is AT89S52 used for?",
-        "a": "The AT89S52 is used for Engineering lab projects, 8051 learning, legacy industrial control, home automation, educational robotics. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
-      },
-      {
-        "q": "What is the supply voltage of AT89S52?",
-        "a": "The AT89S52 has 4.0V–5.5V supply voltage. See the official AT89S52 datasheet for complete electrical specifications."
-      },
-      {
-        "q": "Can I buy AT89S52 in bulk from Mirai Technologies?",
-        "a": "Yes, Mirai Technologies offers bulk/OEM pricing on AT89S52. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
-      }
-    ],
-    "heroImage": {
-      "filename": "at89s52-mirai-technologies.webp",
-      "alt": "at89s52-mirai-technologies.webp",
-      "title": "Buy AT89S52 Online India"
-    },
-    "pinoutImage": {
-      "filename": "at89s52-pinout-diagram.webp",
-      "alt": "at89s52-pinout-diagram.webp",
-      "title": "AT89S52 Pinout Diagram"
-    },
-    "appCircuitImage": {
-      "filename": "at89s52-application-circuit.webp",
-      "alt": "at89s52-application-circuit.webp",
-      "title": "AT89S52 Application Circuit"
-    },
-    "alternativesLinks": [],
-    "relatedLinks": [],
-    "fbtLinks": [],
-    "altMatches": []
-  },
-  {
     "id": "mg82f6d17ae20",
     "partNumber": "MG82F6D17AE20",
     "fullSlug": "microcontroller/mg82f6d17ae20",
@@ -4761,12 +4682,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "altMatches": [
-      [
-        "AT89S52",
-        "microcontroller/at89s52"
-      ]
-    ]
+    "altMatches": []
   },
   {
     "id": "stm8s003k3t6",
@@ -4848,87 +4764,6 @@ export const products = [
       [
         "STM8S003F3P6TR",
         "integrated-circuit/stm8s003f3p6tr"
-      ]
-    ]
-  },
-  {
-    "id": "at89s5224pu",
-    "partNumber": "AT89S5224PU",
-    "fullSlug": "microcontroller/at89s5224pu",
-    "name": "AT89S52-24PU 8051 Flash Microcontroller",
-    "h1": "AT89S52-24PU 8051 Flash Microcontroller – Buy Online India",
-    "category": "microcontroller",
-    "categoryLabel": "Microcontroller",
-    "categoryGroup": "Semiconductors",
-    "brand": "Microchip / Atmel",
-    "package": "DIP-40",
-    "pins": "40",
-    "supplyVoltage": "4.0V–5.5V",
-    "currentOutput": "—",
-    "applications": "8051 educational projects, legacy industrial control, embedded systems",
-    "alternatives": "AT89S52, STC89C52, P89V51",
-    "datasheetUrl": "https://www.microchip.com/en-us/product/AT89S52",
-    "priority": "Medium",
-    "shortDescription": "AT89S52-24PU is the -24PU suffix variant of AT89S52. 8KB ISP Flash, 256B RAM, 24MHz, DIP-40. Identical to AT89S52 in function; -24PU denotes 24MHz/plastic DIP package designation.",
-    "longDescription": "AT89S52-24PU is the -24PU suffix variant of AT89S52. 8KB ISP Flash, 256B RAM, 24MHz, DIP-40. Identical to AT89S52 in function; -24PU denotes 24MHz/plastic DIP package designation.",
-    "keySpecsRaw": "• Package: DIP-40\n• Core: 8051\n• Clock: 24MHz\n• Flash: 8KB ISP\n• RAM: 256 bytes\n• Same as AT89S52\n• Supply: 4.0V–5.5V",
-    "specs": {
-      "Package": "DIP-40",
-      "Core": "8051",
-      "Clock": "24MHz",
-      "Flash": "8KB ISP",
-      "RAM": "256 bytes",
-      "Supply": "4.0V–5.5V"
-    },
-    "metaTitle": "AT89S5224PU – 8051-compatible, 8KB ISP Fla | Buy India",
-    "metaDescription": "Buy AT89S5224PU from Mirai Technologies Mumbai. 8051-compatible, 8KB ISP Flash. ₹125/pc. Authorized distributor. Fast pan-India delivery.",
-    "primaryKeyword": "AT89S5224PU buy India",
-    "lsiKeywords": "AT89S5224PU price India, AT89S5224PU datasheet, AT89S5224PU distributor Mumbai, buy at89s5224pu online",
-    "h2Tags": "AT89S5224PU Specifications & Datasheet, AT89S5224PU Applications, Buy AT89S5224PU in India, Alternatives to AT89S5224PU, Why Mirai Technologies",
-    "price": null,
-    "priceDisplay": null,
-    "moq": "10",
-    "stockStatus": "In Stock",
-    "whatsappUrl": "",
-    "whatsappMsg": "",
-    "bulkNote": "",
-    "gstRate": "18% GST applicable",
-    "faqs": [
-      {
-        "q": "What is AT89S5224PU used for?",
-        "a": "The AT89S5224PU is used for 8051 educational projects, legacy industrial control, embedded systems. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
-      },
-      {
-        "q": "What is the supply voltage of AT89S5224PU?",
-        "a": "The AT89S5224PU has 4.0V–5.5V supply voltage. See the official AT89S5224PU datasheet for complete electrical specifications."
-      },
-      {
-        "q": "Can I buy AT89S5224PU in bulk from Mirai Technologies?",
-        "a": "Yes, Mirai Technologies offers bulk/OEM pricing on AT89S5224PU. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
-      }
-    ],
-    "heroImage": {
-      "filename": "at89s5224pu-mirai-technologies.webp",
-      "alt": "at89s5224pu-mirai-technologies.webp",
-      "title": "Buy AT89S5224PU Online India"
-    },
-    "pinoutImage": {
-      "filename": "at89s5224pu-pinout-diagram.webp",
-      "alt": "at89s5224pu-pinout-diagram.webp",
-      "title": "AT89S5224PU Pinout Diagram"
-    },
-    "appCircuitImage": {
-      "filename": "at89s5224pu-application-circuit.webp",
-      "alt": "at89s5224pu-application-circuit.webp",
-      "title": "AT89S5224PU Application Circuit"
-    },
-    "alternativesLinks": [],
-    "relatedLinks": [],
-    "fbtLinks": [],
-    "altMatches": [
-      [
-        "AT89S52",
-        "microcontroller/at89s52"
       ]
     ]
   },

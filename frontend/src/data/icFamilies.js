@@ -64,6 +64,25 @@ export const icFamilies = [
   "partCount": 269
  },
  {
+  "id": "at89s5x",
+  "url": "/product/microcontroller/at89s52",
+  "name": "AT89S52 / AT89S51 8051 microcontroller",
+  "h1": "AT89S52 and AT89S51 8051 Microcontrollers: Pinout, Speed Grades, Port Limits, Watchdog and ISP Programming",
+  "summary": "The AT89S52 and AT89S51 are 8-bit microcontrollers that run the standard 8051 (MCS-51) instruction set and use the classic 40-pin 8051 pinout. Both have on-chip Flash that can be reprogrammed in the circuit over a three-pin serial (SPI) interface, a full-duplex UART, a watchdog timer and 32 I/O lines. The AT89S52 doubles the AT89S51's memory (8 KB Flash and 256 bytes RAM instead of 4 KB and 128 bytes) and adds a third timer. This page covers both from the original Atmel datasheets, now published by Microchip: the speed grades, the port current limits, the reset and EA pins, baud-rate arithmetic, the watchdog and programming.",
+  "category": "microcontroller",
+  "categoryLabel": "Microcontrollers",
+  "subcategory": "8-bit 8051-compatible microcontroller with in-system programmable Flash",
+  "makers": [
+   "Microchip Technology"
+  ],
+  "metaTitle": "AT89S52 vs AT89S51: Pinout, ISP, Ports, Watchdog | Mirai",
+  "metaDescription": "AT89S51 and AT89S52 8051 microcontrollers from Microchip's datasheets: 4K vs 8K Flash, -24 vs -33 speed grades, pinout, port current limits, ISP, watchdog.",
+  "lastReviewed": "2026-12-10",
+  "partRegex": "^AT89S5[12](?![0-9])",
+  "searchQuery": "AT89S5",
+  "partCount": 27
+ },
+ {
   "id": "cd4011",
   "url": "/product/integrated-circuit/cd4011b",
   "name": "CD4011B / CD4011UB / MC14011B quad 2-input NAND gate",
@@ -453,6 +472,7 @@ export const icFamilies = [
 export const icRedirects = {
  "/product/mosfet-transistor/l7824cv": "/product/voltage-regulator/78xx",
  "/product/integrated-circuit/at24c16": "/product/integrated-circuit/at24c02",
+ "/product/microcontroller/at89s5224pu": "/product/microcontroller/at89s52",
  "/product/integrated-circuit/cd4011be": "/product/integrated-circuit/cd4011b",
  "/product/mosfet-transistor/cd4051be": "/product/integrated-circuit/cd4051b",
  "/product/transistor/lm2596r5": "/product/voltage-regulator/lm2596",

@@ -25,6 +25,8 @@
  "integrated-circuit/uln2003",
  "integrated-circuit/uln2003d",
  "integrated-circuit/uln2003ld16t",
+ "microcontroller/at89s52",
+ "microcontroller/at89s5224pu",
  "mosfet-transistor/cd4051be",
  "mosfet-transistor/l7824cv",
  "transistor/lm2596r5",

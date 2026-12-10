@@ -541,22 +541,12 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://miraitechnologies.net/product/microcontroller/at89s52</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://miraitechnologies.net/product/microcontroller/mg82f6d17ae20</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/microcontroller/stm8s003k3t6</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://miraitechnologies.net/product/microcontroller/at89s5224pu</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -20059,6 +20049,12 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/at24c02</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/microcontroller/at89s52</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

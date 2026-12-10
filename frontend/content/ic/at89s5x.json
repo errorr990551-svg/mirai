@@ -1,0 +1,477 @@
+{
+ "id": "at89s5x",
+ "status": "published",
+ "url": "/product/microcontroller/at89s52",
+ "category": "microcontroller",
+ "subcategory": "8-bit 8051-compatible microcontroller with in-system programmable Flash",
+ "name": "AT89S52 / AT89S51 8051 microcontroller",
+ "h1": "AT89S52 and AT89S51 8051 Microcontrollers: Pinout, Speed Grades, Port Limits, Watchdog and ISP Programming",
+ "metaTitle": "AT89S52 vs AT89S51: Pinout, ISP, Ports, Watchdog | Mirai",
+ "metaDescription": "AT89S51 and AT89S52 8051 microcontrollers from Microchip's datasheets: 4K vs 8K Flash, -24 vs -33 speed grades, pinout, port current limits, ISP, watchdog.",
+ "keywords": [
+  "AT89S52",
+  "AT89S51",
+  "AT89S52 pinout",
+  "AT89S52 datasheet",
+  "AT89S52-24PU",
+  "8051 microcontroller",
+  "AT89S52 programming",
+  "AT89S52 ISP",
+  "AT89S52 vs AT89S51",
+  "AT89S52 watchdog",
+  "AT89S52 price India"
+ ],
+ "summary": "The AT89S52 and AT89S51 are 8-bit microcontrollers that run the standard 8051 (MCS-51) instruction set and use the classic 40-pin 8051 pinout. Both have on-chip Flash that can be reprogrammed in the circuit over a three-pin serial (SPI) interface, a full-duplex UART, a watchdog timer and 32 I/O lines. The AT89S52 doubles the AT89S51's memory (8 KB Flash and 256 bytes RAM instead of 4 KB and 128 bytes) and adds a third timer. This page covers both from the original Atmel datasheets, now published by Microchip: the speed grades, the port current limits, the reset and EA pins, baud-rate arithmetic, the watchdog and programming.",
+ "published": "2026-12-10",
+ "lastReviewed": "2026-12-10",
+ "replaces": [
+  "/product/microcontroller/at89s5224pu"
+ ],
+ "partRegex": "^AT89S5[12](?![0-9])",
+ "searchQuery": "AT89S5",
+ "related": [
+  "uln2003",
+  "max232",
+  "at24c02",
+  "74hc595"
+ ],
+ "sources": [
+  {
+   "id": "s52",
+   "maker": "Microchip Technology",
+   "title": "AT89S52 8-bit Microcontroller with 8K Bytes In-System Programmable Flash (Atmel datasheet)",
+   "docNumber": "Atmel-1919D",
+   "revision": "1919D–MICRO–6/08, June 2008",
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc1919.pdf"
+  },
+  {
+   "id": "s51",
+   "maker": "Microchip Technology",
+   "title": "AT89S51 8-bit Microcontroller with 4K Bytes In-System Programmable Flash (Atmel datasheet)",
+   "docNumber": "Atmel-2487D",
+   "revision": "2487D–MICRO–6/08, June 2008",
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc2487.pdf"
+  }
+ ],
+ "keyFacts": [
+  {
+   "label": "Core",
+   "value": "8-bit CMOS, compatible with the 80C51 (MCS-51) instruction set and pinout; 12 oscillator periods per machine cycle (stated in the AT89S52 datasheet)",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "Flash program memory",
+   "value": "AT89S51: 4 KB; AT89S52: 8 KB. In-system programmable, 10,000 write/erase cycles",
+   "sources": [
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "label": "RAM",
+   "value": "AT89S51: 128 bytes; AT89S52: 256 bytes",
+   "sources": [
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "label": "Supply and clock",
+   "value": "-24 grade: 4.0 V to 5.5 V, up to 24 MHz. -33 grade: 4.5 V to 5.5 V, up to 33 MHz. Fully static down to 0 Hz",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "I/O",
+   "value": "32 lines: Port 0 open-drain; Ports 1, 2 and 3 with internal pull-ups",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "Timers and interrupts",
+   "value": "AT89S51: two 16-bit timers, six interrupt sources. AT89S52: three 16-bit timers, eight interrupt sources",
+   "sources": [
+    "s51",
+    "s52"
+   ]
+  },
+  {
+   "label": "Other peripherals",
+   "value": "Full-duplex UART, watchdog timer, two data pointers, power-off flag, idle and power-down modes",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "Supply current (maximum)",
+   "value": "25 mA active and 6.5 mA idle at 12 MHz; 50 µA in power-down at 5.5 V",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "Pin current (steady state)",
+   "value": "Sink up to 10 mA per pin, 15 mA per port on Ports 1 to 3, 26 mA on Port 0, 71 mA for all outputs together",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "Absolute maximum",
+   "value": "−1.0 V to +7.0 V on any pin; 6.6 V maximum operating voltage",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "Packages",
+   "value": "40-pin PDIP (PU), 44-lead PLCC (JU), 44-lead TQFP (AU); green (Pb/halide-free)",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  },
+  {
+   "label": "Temperature",
+   "value": "Industrial, −40 to 85 °C",
+   "sources": [
+    "s52",
+    "s51"
+   ]
+  }
+ ],
+ "blocks": [
+  {
+   "type": "table",
+   "title": "AT89S51 vs AT89S52",
+   "sources": [
+    "s51",
+    "s52"
+   ],
+   "intro": "The two parts share the pinout, the instruction set, the programming method and the electrical ratings. The differences:",
+   "columns": [
+    "Feature",
+    "AT89S51",
+    "AT89S52"
+   ],
+   "rows": [
+    [
+     "Flash",
+     "4 KB (internal code at 0000H–0FFFH)",
+     "8 KB (internal code at 0000H–1FFFH)"
+    ],
+    [
+     "RAM",
+     "128 bytes",
+     "256 bytes; the upper 128 bytes use the same addresses as the SFRs but are physically separate, and indirect addressing reaches them"
+    ],
+    [
+     "Timer/counters",
+     "Two (Timer 0, Timer 1)",
+     "Three: Timer 2 adds capture, up/down auto-reload, baud-rate generation and a clock output on P1.0"
+    ],
+    [
+     "Interrupt sources",
+     "Six (five vectors)",
+     "Eight (six vectors)"
+    ],
+    [
+     "P1.0 and P1.1",
+     "Port pins only",
+     "Also T2 (Timer 2 input, clock-out) and T2EX (capture/reload trigger)"
+    ],
+    [
+     "Signature bytes at 000H, 100H, 200H",
+     "1EH, 51H, 06H",
+     "1EH, 52H, 06H"
+    ]
+   ],
+   "note": "With EA tied to VCC, code above the internal Flash (from 1000H on the AT89S51, 2000H on the AT89S52) is fetched from external program memory."
+  },
+  {
+   "type": "table",
+   "title": "Speed grades and order codes",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "intro": "Both datasheets list the same six green (Pb/halide-free) versions per part, all for −40 to 85 °C:",
+   "columns": [
+    "Order code",
+    "Clock",
+    "Supply",
+    "Package"
+   ],
+   "rows": [
+    [
+     "AT89S52-24PU, AT89S51-24PU",
+     "24 MHz",
+     "4.0–5.5 V",
+     "40-pin PDIP, 0.600 inch"
+    ],
+    [
+     "AT89S52-24JU, AT89S51-24JU",
+     "24 MHz",
+     "4.0–5.5 V",
+     "44-lead PLCC"
+    ],
+    [
+     "AT89S52-24AU, AT89S51-24AU",
+     "24 MHz",
+     "4.0–5.5 V",
+     "44-lead TQFP"
+    ],
+    [
+     "AT89S52-33PU, AT89S51-33PU",
+     "33 MHz",
+     "4.5–5.5 V",
+     "40-pin PDIP, 0.600 inch"
+    ],
+    [
+     "AT89S52-33JU, AT89S51-33JU",
+     "33 MHz",
+     "4.5–5.5 V",
+     "44-lead PLCC"
+    ],
+    [
+     "AT89S52-33AU, AT89S51-33AU",
+     "33 MHz",
+     "4.5–5.5 V",
+     "44-lead TQFP"
+    ]
+   ],
+   "note": "The number after the dash is the speed grade, and the faster grade needs the narrower supply range. Neither grade runs from 3.3 V. Codes ending in C or I (AT89S52-24PC, for example) do not appear in the June 2008 ordering tables, which list only the AU, JU and PU versions."
+  },
+  {
+   "type": "table",
+   "title": "40-pin PDIP pinout",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "columns": [
+    "Pin",
+    "Name",
+    "Function"
+   ],
+   "rows": [
+    [
+     "1–8",
+     "P1.0–P1.7",
+     "Port 1, internal pull-ups. P1.5 MOSI, P1.6 MISO, P1.7 SCK for in-system programming. On the AT89S52, P1.0 is also T2 (Timer 2 input, clock-out) and P1.1 is T2EX"
+    ],
+    [
+     "9",
+     "RST",
+     "Reset, active high; internal pull-down of 50 kΩ to 300 kΩ"
+    ],
+    [
+     "10–17",
+     "P3.0–P3.7",
+     "Port 3, internal pull-ups. RXD, TXD, INT0, INT1, T0, T1, WR (write strobe), RD (read strobe)"
+    ],
+    [
+     "18",
+     "XTAL2",
+     "Oscillator amplifier output"
+    ],
+    [
+     "19",
+     "XTAL1",
+     "Oscillator amplifier input; external clock input"
+    ],
+    [
+     "20",
+     "GND",
+     "Ground"
+    ],
+    [
+     "21–28",
+     "P2.0–P2.7",
+     "Port 2, internal pull-ups. High address byte A8–A15 for external memory"
+    ],
+    [
+     "29",
+     "PSEN",
+     "Read strobe for external program memory"
+    ],
+    [
+     "30",
+     "ALE/PROG",
+     "Address latch enable, 1/6 of the oscillator frequency; program pulse in parallel programming"
+    ],
+    [
+     "31",
+     "EA/VPP",
+     "Tie to VCC to run from internal Flash; tied to GND, all code comes from external memory. 12 V in parallel programming"
+    ],
+    [
+     "32–39",
+     "P0.7–P0.0",
+     "Port 0, open-drain. Multiplexed address/data AD7–AD0 for external memory"
+    ],
+    [
+     "40",
+     "VCC",
+     "Supply"
+    ]
+   ],
+   "note": "The 44-lead PLCC and TQFP carry the same signals plus unconnected pins; their pin numbers differ from the PDIP."
+  },
+  {
+   "type": "text",
+   "title": "Port 0 needs pull-ups; Ports 1 to 3 source very little current",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "paragraphs": [
+    "Port 0 is open-drain: it can pull a pin low but not drive it high, so as a general-purpose output it needs external pull-up resistors, and the datasheet requires them during program verification. Port 0 has internal pull-ups only while it works as the external-memory address/data bus.",
+    "Ports 1, 2 and 3 have internal pull-ups, and their high level is weak: the datasheet guarantees 2.4 V at only 60 µA, while a low output is specified at 0.45 V with 1.6 mA. So LEDs and similar loads are best connected so that the pin sinks their current (our reading of these figures). The steady-state limits are 10 mA per pin and 15 mA for each of Ports 1 to 3 (26 mA for Port 0), with 71 mA across all outputs. The 10 mA figure is a limit, not a guarantee of a valid low level: the datasheet notes that above the test current VOL may exceed its specification, and that pins are not guaranteed to sink more than the test current. If all eight pins of one port drive LEDs at once, the 15 mA port limit leaves under 2 mA for each (our arithmetic). Larger loads need an external driver such as a ULN2003.",
+    "To use a pin as an input, write a 1 to it first: the datasheet says pins written with 1s are pulled high by the internal pull-ups and can then be used as inputs (on Port 0, as high-impedance inputs). A Port 1 to 3 pin held low by a switch then sources up to 50 µA through its pull-up, with up to 300 µA while it passes from 1 to 0, so a switch to ground needs no external pull-up on these ports."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Reset, EA and the clock",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "paragraphs": [
+    "RST is active high. Holding it high for two machine cycles while the oscillator runs resets the chip, and an internal 50 kΩ to 300 kΩ resistor pulls it low otherwise. When the watchdog times out, the chip drives RST high itself for 98 oscillator periods. The DISRTO bit in the AUXR register (8EH) disables that output.",
+    "EA/VPP decides where code comes from. It must be tied to VCC for the chip to run from its own Flash; tied to ground, every fetch goes to external program memory. A board that never starts its program is worth checking for this pin first. If lock bit 1 is programmed, EA is sampled and latched at reset.",
+    "The on-chip oscillator takes a crystal or a ceramic resonator between XTAL1 and XTAL2, with 30 pF ± 10 pF capacitors to ground for a crystal or 40 pF ± 10 pF for a resonator. To use an external clock, drive XTAL1 and leave XTAL2 open; there is no duty-cycle requirement because the clock passes through a divide-by-two flip-flop, but the minimum high and low times still apply. The AT89S52 datasheet gives a machine cycle as 12 oscillator periods, so a 12 MHz crystal gives 1 µs machine cycles (our arithmetic), and ALE runs at one sixth of the oscillator frequency."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Baud rates: why 11.0592 MHz",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "paragraphs": [
+    "On the AT89S52, Timer 2 can generate the UART baud rate for serial modes 1 and 3: baud rate = oscillator frequency / (32 × (65536 − RCAP2)), where RCAP2 is the 16-bit reload value in RCAP2H and RCAP2L. The divisor must be a whole number.",
+    "With an 11.0592 MHz crystal the standard rates divide exactly: 9600 baud needs a divisor of 36 (RCAP2 = FFDCH) and 115200 baud a divisor of 3 (RCAP2 = FFFDH). With a 12 MHz crystal, 9600 baud needs 39.06, and the nearest whole value, 39, gives 9615 baud, 0.16 % fast. 115200 baud would need 3.26, and 3 gives 125000 baud, 8.5 % fast (all our arithmetic from the formula). The AT89S51 has no Timer 2. Its datasheet says the UART and Timers 0 and 1 work as on the AT89C51 and points to a separate Atmel document for the details."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Watchdog timer",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "paragraphs": [
+    "The watchdog is off after reset. Writing 01EH and then 0E1H to the WDTRST register (address 0A6H) starts it, and the same two writes service it. It is a 14-bit counter that advances every machine cycle and resets the chip when it passes 16383 (3FFFH), so it must be serviced at least every 16383 machine cycles. Once started, only a reset stops it.",
+    "At 11.0592 MHz that is about 17.8 ms between services; at 12 MHz about 16.4 ms (our arithmetic). The watchdog stops with the oscillator in power-down. In idle mode it keeps counting unless the WDIDLE bit in AUXR is set, so a program that idles must wake up in time to service it."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Programming: in-system over SPI, or parallel with 12 V",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "paragraphs": [
+    "In-system programming uses three Port 1 pins: P1.5 (MOSI, data in), P1.6 (MISO, data out) and P1.7 (SCK). With RST held high, the programmer sends the four-byte Programming Enable instruction, 1010 1100 0101 0011 followed by two don't-care bytes (AC 53 in hex), and the chip answers 0110 1001 (69 in hex) in the fourth byte. A Chip Erase, about 500 ms, must come before reprogramming and sets every Flash byte to FFH. Bytes are then written one at a time or in page mode, each write typically taking under 0.5 ms at 5 V.",
+    "The chip needs a clock during programming: a crystal, or a 3 MHz to 33 MHz clock on XTAL1 followed by a 10 ms wait after power-up. SCK must stay below one sixteenth of that clock, so 2 MHz at 33 MHz. Parallel programming instead puts 12 V on EA/VPP and pulses ALE/PROG for each byte.",
+    "Three lock bits protect the code. With lock bit 1 programmed, further programming is disabled, EA is latched at reset and MOVC instructions running from external memory cannot read the internal Flash. Programming lock bit 2 as well also disables verify, and programming all three also disables external execution."
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Idle and power-down",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "paragraphs": [
+    "Idle stops the CPU while the RAM, timers, serial port and interrupts keep running; any enabled interrupt or a reset ends it. At 12 MHz the maximum supply current is 6.5 mA in idle, against 25 mA when running. After an idle mode ended by reset, the CPU can run up to two machine cycles before the reset takes over, so the instruction after the one that enters idle should not write to a port pin or to external memory.",
+    "Power-down stops the oscillator; RAM and the special function registers keep their values, and VCC may drop to 2 V. The current is at most 50 µA at 5.5 V. A reset or an enabled external interrupt ends it. A reset redefines the SFRs but leaves the RAM unchanged, and it should not be applied before VCC is back at its operating level; it must then be held long enough for the oscillator to restart and stabilize."
+   ]
+  }
+ ],
+ "faqs": [
+  {
+   "q": "What is the difference between the AT89S51 and the AT89S52?",
+   "sources": [
+    "s51",
+    "s52"
+   ],
+   "a": "The AT89S52 has 8 KB of Flash and 256 bytes of RAM, against 4 KB and 128 bytes on the AT89S51. It also has a third timer (Timer 2) and eight interrupt sources instead of six. Pinout, instruction set and programming are the same."
+  },
+  {
+   "q": "What does -24PU mean in AT89S52-24PU?",
+   "sources": [
+    "s52"
+   ],
+   "a": "24 is the speed grade: up to 24 MHz from a 4.0 V to 5.5 V supply. PU is the green 40-pin PDIP for −40 to 85 °C. The -33 grade runs up to 33 MHz but needs 4.5 V to 5.5 V; JU is the 44-lead PLCC and AU the 44-lead TQFP."
+  },
+  {
+   "q": "Can the AT89S52 run at 3.3 V?",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "a": "No. The datasheet specifies 4.0 V to 5.5 V for the -24 grade and 4.5 V to 5.5 V for the -33 grade. Only in power-down mode, where nothing runs, may VCC fall to 2 V."
+  },
+  {
+   "q": "Why does my AT89S52 not run its program?",
+   "sources": [
+    "s52"
+   ],
+   "a": "Three datasheet points to check first. EA/VPP (pin 31) must be tied to VCC, or the chip fetches code from external memory. RST (pin 9) is active high: a high level resets the chip, so check that it returns low after power-up. The oscillator needs a crystal with 30 pF ± 10 pF capacitors, or an external clock on XTAL1."
+  },
+  {
+   "q": "Does Port 0 need pull-up resistors?",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "a": "Yes, when it is used as general-purpose I/O. Port 0 is open-drain and cannot drive a high level by itself. The datasheet also requires external pull-ups on Port 0 during program verification. Ports 1 to 3 have internal pull-ups."
+  },
+  {
+   "q": "How much current can an AT89S52 pin sink?",
+   "sources": [
+    "s52"
+   ],
+   "a": "Up to 10 mA per pin in steady state, within 15 mA per port for Ports 1 to 3, 26 mA for Port 0 and 71 mA for all outputs together. The low-level voltage is guaranteed only at the test current, 1.6 mA (3.2 mA on Port 0)."
+  },
+  {
+   "q": "How do I program the AT89S52?",
+   "sources": [
+    "s52"
+   ],
+   "a": "In the circuit, over SPI: hold RST high and connect the programmer to P1.5 (MOSI), P1.6 (MISO) and P1.7 (SCK), with a crystal fitted or a clock on XTAL1, and SCK below one sixteenth of that clock. Parallel mode, with 12 V on EA/VPP, is the alternative."
+  },
+  {
+   "q": "Which crystal gives standard baud rates?",
+   "sources": [
+    "s52"
+   ],
+   "a": "11.0592 MHz. With Timer 2 as the baud-rate generator, 9600 and 115200 baud need whole divisors of 36 and 3. A 12 MHz crystal gives 9615 baud (0.16 % fast) for 9600, and its nearest rate to 115200 is 125000, 8.5 % fast (our arithmetic)."
+  },
+  {
+   "q": "How do I use the AT89S52 watchdog?",
+   "sources": [
+    "s52",
+    "s51"
+   ],
+   "a": "Write 01EH and then 0E1H to WDTRST (0A6H) to start it, and repeat the same two writes at least every 16383 machine cycles, about 17.8 ms at 11.0592 MHz (our arithmetic). Once started, it can only be stopped by a reset."
+  }
+ ]
+}
