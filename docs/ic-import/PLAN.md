@@ -142,8 +142,8 @@ Hostinger). Roll back with `git revert -m 1 <merge>` on `main` and push.
 - 2026-12-10: Excel brief specs checked against the makers' datasheets. Corrections live in
   `frontend/content/product-fixes.json` (generator kept in the session scratchpad; applied by
   build_products.mjs). 25 products are checked line by line and show "Specifications checked
-  against the <maker> datasheet <title> (<doc>, <rev>) on <date>" with a link (TI 13, ST 4,
-  onsemi 3, Microchip/Atmel 3, Renesas 1, plus MJE2955T citing both onsemi and ST). Examples of
+  against the <maker> datasheet <title> (<doc>, <rev>) on <date>" with a link (TI 13, ST 5,
+  onsemi 2, Microchip/Atmel 3, Renesas 1, and MJE2955T citing both onsemi and ST). Examples of
   brief errors fixed: UA741CP GBW not in TI's sheet; OP07CP offset/drift; ADS1230IPW is TSSOP-16;
   CD4060BL outputs; ULN2804A is the 6-15 V CMOS version; P55NF06 is 50 A; AT28C16 is 24-pin with
   hardware-only write protection; ICL8038 FM sweep is 35:1 typical and the part is obsolete;
