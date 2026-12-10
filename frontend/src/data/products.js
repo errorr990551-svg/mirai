@@ -510,7 +510,7 @@ export const products = [
       "Rise/Fall": "3µs",
       "Temp": "-55°C to +100°C"
     },
-    "metaTitle": "4N33M – Phototransistor optocoupler, | Buy India",
+    "metaTitle": "4N33M – Phototransistor optocoupler | Buy India",
     "metaDescription": "Buy 4N33M from Mirai Technologies Mumbai. Phototransistor optocoupler, 3.55kV. ₹9.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "4N33M buy India",
     "lsiKeywords": "4N33M price India, 4N33M datasheet, 4N33M distributor Mumbai, buy 4n33m online",
@@ -585,7 +585,7 @@ export const products = [
       "Supply": "2.95V–5.5V",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "STM8S003F3P6TR – 8-bit STM8S, 16MHz, 8KB Flas | Buy India",
+    "metaTitle": "STM8S003F3P6TR – 8-bit STM8S, 16MHz, 8KB Flash | Buy India",
     "metaDescription": "Buy STM8S003F3P6TR from Mirai Technologies Mumbai. 8-bit STM8S, 16MHz, 8KB Flash, 1KB RAM. ₹22/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "STM8S003F3P6TR buy India",
     "lsiKeywords": "STM8S003F3P6TR price India, STM8S003F3P6TR datasheet, STM8S003F3P6TR distributor Mumbai, buy stm8s003f3p6tr online",
@@ -667,8 +667,8 @@ export const products = [
       "Leap year": "Auto to 2100",
       "Temp": "0°C to +70°C"
     },
-    "metaTitle": "DS1307 – I2C RTC, battery backup, 56- | Buy India",
-    "metaDescription": "Buy DS1307 from Mirai Technologies Mumbai. I2C RTC, battery backup, 56-byte NV. ₹12.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "DS1307 – I2C RTC, battery backup, 56-byte NV SRAM | Buy India",
+    "metaDescription": "Buy DS1307 from Mirai Technologies Mumbai. I2C RTC, battery backup, 56-byte NV SRAM. ₹12.50/pc. Fast pan-India delivery.",
     "primaryKeyword": "DS1307 buy India",
     "lsiKeywords": "DS1307 price India, DS1307 datasheet, DS1307 distributor Mumbai, buy ds1307 online",
     "h2Tags": "DS1307 Specifications & Datasheet, DS1307 Applications, Buy DS1307 in India, Alternatives to DS1307, Why Mirai Technologies",
@@ -749,7 +749,7 @@ export const products = [
       "Duty Cycle": "2–98%",
       "Distortion": "<1% adjusted"
     },
-    "metaTitle": "ICL8038CCPD – Function generator, sine/squ | Buy India",
+    "metaTitle": "ICL8038CCPD – Function generator | Buy India",
     "metaDescription": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Function generator. ₹55/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "ICL8038CCPD buy India",
     "lsiKeywords": "ICL8038CCPD price India, ICL8038CCPD datasheet, ICL8038CCPD distributor Mumbai, buy icl8038ccpd online",
@@ -825,7 +825,7 @@ export const products = [
       "Delay": "15ns",
       "Temp": "0°C to +70°C"
     },
-    "metaTitle": "SN74LS06N – Hex inverter, open-collector | Buy India",
+    "metaTitle": "SN74LS06N – Hex inverter, open-collector 30V/40mA | Buy India",
     "metaDescription": "Buy SN74LS06N from Mirai Technologies Mumbai. Hex inverter, open-collector 30V/40mA. ₹9/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "SN74LS06N buy India",
     "lsiKeywords": "SN74LS06N price India, SN74LS06N datasheet, SN74LS06N distributor Mumbai, buy sn74ls06n online",
@@ -901,7 +901,7 @@ export const products = [
       "SRAM": "114 bytes user",
       "Battery life": "10 years"
     },
-    "metaTitle": "DS12C887 – Self-contained RTC, built-in | Buy India",
+    "metaTitle": "DS12C887 – Self-contained RTC, built-in crystal | Buy India",
     "metaDescription": "Buy DS12C887 from Mirai Technologies Mumbai. Self-contained RTC, built-in crystal. ₹300/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DS12C887 buy India",
     "lsiKeywords": "DS12C887 price India, DS12C887 datasheet, DS12C887 distributor Mumbai, buy ds12c887 online",
@@ -984,7 +984,7 @@ export const products = [
       "Supply": "±3V–±18V",
       "Noise": "0.35µV p-p"
     },
-    "metaTitle": "OP07CP – Precision op-amp, ±75µV offs | Buy India",
+    "metaTitle": "OP07CP – Precision op-amp, ±75µV offset | Buy India",
     "metaDescription": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±75µV offset. ₹24/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "OP07CP buy India",
     "lsiKeywords": "OP07CP price India, OP07CP datasheet, OP07CP distributor Mumbai, buy op07cp online",
@@ -1137,7 +1137,7 @@ export const products = [
       "Switching": "66kHz typ",
       "No-load": "<30mW"
     },
-    "metaTitle": "LNK364PN – Off-line switcher, integrate | Buy India",
+    "metaTitle": "LNK364PN – Off-line switcher, integrated MOSFET | Buy India",
     "metaDescription": "Buy LNK364PN from Mirai Technologies Mumbai. Off-line switcher, integrated MOSFET. ₹29/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "LNK364PN buy India",
     "lsiKeywords": "LNK364PN price India, LNK364PN datasheet, LNK364PN distributor Mumbai, buy lnk364pn online",
@@ -1213,7 +1213,7 @@ export const products = [
       "Protection": "OVP, SCP, open-LED",
       "Temp": "-40°C to +125°C"
     },
-    "metaTitle": "FL7733AMX – PSR LED driver controller, o | Buy India",
+    "metaTitle": "FL7733AMX – PSR LED driver controller, offline | Buy India",
     "metaDescription": "Buy FL7733AMX from Mirai Technologies Mumbai. PSR LED driver controller, offline. ₹15/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "FL7733AMX buy India",
     "lsiKeywords": "FL7733AMX price India, FL7733AMX datasheet, FL7733AMX distributor Mumbai, buy fl7733amx online",
@@ -1291,7 +1291,7 @@ export const products = [
       "Crystal": "External 12MHz",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "CH340G – USB to UART bridge, virtual | Buy India",
+    "metaTitle": "CH340G – USB to UART bridge, virtual COM port | Buy India",
     "metaDescription": "Buy CH340G from Mirai Technologies Mumbai. USB to UART bridge, virtual COM port. ₹29/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "CH340G buy India",
     "lsiKeywords": "CH340G price India, CH340G datasheet, CH340G distributor Mumbai, buy ch340g online",
@@ -1368,7 +1368,7 @@ export const products = [
       "Accuracy": "1% typ",
       "Slew": "20V/µs"
     },
-    "metaTitle": "AD633JN – Precision analog multiplier, | Buy India",
+    "metaTitle": "AD633JN – Precision analog multiplier | Buy India",
     "metaDescription": "Buy AD633JN from Mirai Technologies Mumbai. Precision analog multiplier, ±10V input/output. ₹325/pc. Fast pan-India delivery.",
     "primaryKeyword": "AD633JN buy India",
     "lsiKeywords": "AD633JN price India, AD633JN datasheet, AD633JN distributor Mumbai, buy ad633jn online",
@@ -1445,7 +1445,7 @@ export const products = [
       "Propagation": "8ns at 5V",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "SN74HC541DWR – Octal 3-state non-inverting | Buy India",
+    "metaTitle": "SN74HC541DWR – Octal 3-state non-inverting buffer | Buy India",
     "metaDescription": "Buy SN74HC541DWR from Mirai Technologies Mumbai. Octal 3-state non-inverting buffer. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "SN74HC541DWR buy India",
     "lsiKeywords": "SN74HC541DWR price India, SN74HC541DWR datasheet, SN74HC541DWR distributor Mumbai, buy sn74hc541dwr online",
@@ -1521,7 +1521,7 @@ export const products = [
       "Propagation": "90ns at 10V",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "HEF4049BT – Hex inverting CMOS buffer, 3 | Buy India",
+    "metaTitle": "HEF4049BT – Hex inverting CMOS buffer, 3V–15V | Buy India",
     "metaDescription": "Buy HEF4049BT from Mirai Technologies Mumbai. Hex inverting CMOS buffer, 3V–15V. ₹18/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "HEF4049BT buy India",
     "lsiKeywords": "HEF4049BT price India, HEF4049BT datasheet, HEF4049BT distributor Mumbai, buy hef4049bt online",
@@ -1597,7 +1597,7 @@ export const products = [
       "Quiescent current": "1µA max",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "CD4046BE – CMOS PLL with VCO and dual p | Buy India",
+    "metaTitle": "CD4046BE – CMOS PLL with VCO and dual phase comparators",
     "metaDescription": "Buy CD4046BE from Mirai Technologies Mumbai. CMOS PLL with VCO and dual phase comparators. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "CD4046BE buy India",
     "lsiKeywords": "CD4046BE price India, CD4046BE datasheet, CD4046BE distributor Mumbai, buy cd4046be online",
@@ -1673,7 +1673,7 @@ export const products = [
       "Supply": "2.7V–5.25V",
       "Interface": "Serial SPI-like"
     },
-    "metaTitle": "ADS1230IPW – 20-bit delta-sigma ADC, inte | Buy India",
+    "metaTitle": "ADS1230IPW – 20-bit delta-sigma ADC, internal PGA | Buy India",
     "metaDescription": "Buy ADS1230IPW from Mirai Technologies Mumbai. 20-bit delta-sigma ADC, internal PGA. ₹53/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ADS1230IPW buy India",
     "lsiKeywords": "ADS1230IPW price India, ADS1230IPW datasheet, ADS1230IPW distributor Mumbai, buy ads1230ipw online",
@@ -1749,7 +1749,7 @@ export const products = [
       "Drive": "±25mA",
       "Propagation": "8ns at 5V"
     },
-    "metaTitle": "74HC245D – 8-bit bidirectional 3-state | Buy India",
+    "metaTitle": "74HC245D – 8-bit bidirectional 3-state bus transceiver",
     "metaDescription": "Buy 74HC245D from Mirai Technologies Mumbai. 8-bit bidirectional 3-state bus transceiver. ₹10/pc. Fast pan-India delivery.",
     "primaryKeyword": "74HC245D buy India",
     "lsiKeywords": "74HC245D price India, 74HC245D datasheet, 74HC245D distributor Mumbai, buy 74hc245d online",
@@ -1830,7 +1830,7 @@ export const products = [
       "Fault output": "Yes",
       "Temp": "-20°C to +80°C"
     },
-    "metaTitle": "M57962L – Hybrid IGBT gate driver, ±15 | Buy India",
+    "metaTitle": "M57962L – Hybrid IGBT gate driver, ±15V supply | Buy India",
     "metaDescription": "Buy M57962L from Mirai Technologies Mumbai. Hybrid IGBT gate driver, ±15V supply. ₹270/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "M57962L buy India",
     "lsiKeywords": "M57962L price India, M57962L datasheet, M57962L distributor Mumbai, buy m57962l online",
@@ -1906,8 +1906,8 @@ export const products = [
       "Interface": "SPI",
       "Accuracy": "0.1% typical"
     },
-    "metaTitle": "CS5460A – Precision power meter IC, du | Buy India",
-    "metaDescription": "Buy CS5460A from Mirai Technologies Mumbai. Precision power meter IC, dual 24-bit. ₹90/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "CS5460A – Precision power meter IC, dual 24-bit ADCs | Buy India",
+    "metaDescription": "Buy CS5460A from Mirai Technologies Mumbai. Precision power meter IC, dual 24-bit ADCs. ₹90/pc. Fast pan-India delivery.",
     "primaryKeyword": "CS5460A buy India",
     "lsiKeywords": "CS5460A price India, CS5460A datasheet, CS5460A distributor Mumbai, buy cs5460a online",
     "h2Tags": "CS5460A Specifications & Datasheet, CS5460A Applications, Buy CS5460A in India, Alternatives to CS5460A, Why Mirai Technologies",
@@ -2059,7 +2059,7 @@ export const products = [
       "Supply": "±5V–±20V",
       "Offset": "±5mV max"
     },
-    "metaTitle": "LF357N – JFET op-amp, 20MHz GBW, 50V/ | Buy India",
+    "metaTitle": "LF357N – JFET op-amp, 20MHz GBW, 50V/µs slew | Buy India",
     "metaDescription": "Buy LF357N from Mirai Technologies Mumbai. JFET op-amp, 20MHz GBW, 50V/µs slew. ₹70/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "LF357N buy India",
     "lsiKeywords": "LF357N price India, LF357N datasheet, LF357N distributor Mumbai, buy lf357n online",
@@ -2539,7 +2539,7 @@ export const products = [
       "Pd": "50W",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "STW4N150 – N-ch MOSFET, 1500V, 4A, ultr | Buy India",
+    "metaTitle": "STW4N150 – N-ch MOSFET, 1500V, 4A | Buy India",
     "metaDescription": "Buy STW4N150 from Mirai Technologies Mumbai. N-ch MOSFET, 1500V, 4A. ₹75/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "STW4N150 buy India",
     "lsiKeywords": "STW4N150 price India, STW4N150 datasheet, STW4N150 distributor Mumbai, buy stw4n150 online",
@@ -2619,7 +2619,7 @@ export const products = [
       "Gate charge": "Low",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "DOPF20N65 – N-ch MOSFET, 650V, 20A, low | Buy India",
+    "metaTitle": "DOPF20N65 – N-ch MOSFET, 650V, 20A, low gate charge | Buy India",
     "metaDescription": "Buy DOPF20N65 from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 20A, low gate charge. ₹35/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DOPF20N65 buy India",
     "lsiKeywords": "DOPF20N65 price India, DOPF20N65 datasheet, DOPF20N65 distributor Mumbai, buy dopf20n65 online",
@@ -2699,7 +2699,7 @@ export const products = [
       "Igt": "40mA",
       "Temp": "-40°C to +125°C"
     },
-    "metaTitle": "16TTS12 – SCR thyristor, 1200V, 16A, T | Buy India",
+    "metaTitle": "16TTS12 – SCR thyristor, 1200V, 16A, TO-220 | Buy India",
     "metaDescription": "Buy 16TTS12 from Mirai Technologies Mumbai. SCR thyristor, 1200V, 16A, TO-220. ₹25/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "16TTS12 buy India",
     "lsiKeywords": "16TTS12 price India, 16TTS12 datasheet, 16TTS12 distributor Mumbai, buy 16tts12 online",
@@ -2923,7 +2923,7 @@ export const products = [
       "Full-pak": "Electrically isolated tab",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "UTC4N80L – N-ch MOSFET, 800V, 4A, isola | Buy India",
+    "metaTitle": "UTC4N80L – N-ch MOSFET, 800V, 4A, isolated TO-220F | Buy India",
     "metaDescription": "Buy UTC4N80L from Mirai Technologies Mumbai. N-ch MOSFET, 800V, 4A, isolated TO-220F. ₹15/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "UTC4N80L buy India",
     "lsiKeywords": "UTC4N80L price India, UTC4N80L datasheet, UTC4N80L distributor Mumbai, buy utc4n80l online",
@@ -3157,7 +3157,7 @@ export const products = [
       "Type": "PNP",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "A7847 – PNP power transistor, 140V, | Buy India",
+    "metaTitle": "A7847 – PNP power transistor, 140V | Buy India",
     "metaDescription": "Buy A7847 from Mirai Technologies Mumbai. PNP power transistor, 140V, 12A. ₹70/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "A7847 buy India",
     "lsiKeywords": "A7847 price India, A7847 datasheet, A7847 distributor Mumbai, buy a7847 online",
@@ -3323,7 +3323,7 @@ export const products = [
       "Energy": "40J",
       "Operating AC": "320V RMS max"
     },
-    "metaTitle": "20D511K – MOV varistor, 510V clamping, | Buy India",
+    "metaTitle": "20D511K – MOV varistor, 510V clamping | Buy India",
     "metaDescription": "Buy 20D511K from Mirai Technologies Mumbai. MOV varistor, 510V clamping, 20mm disc. ₹4/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "20D511K buy India",
     "lsiKeywords": "20D511K price India, 20D511K datasheet, 20D511K distributor Mumbai, buy 20d511k online",
@@ -3551,7 +3551,7 @@ export const products = [
       "Von": "1.2V typ",
       "Temp": "-40°C to +125°C"
     },
-    "metaTitle": "BT139 – TRIAC, 16A, 600V, sensitive | Buy India",
+    "metaTitle": "BT139 – TRIAC, 16A, 600V, sensitive gate | Buy India",
     "metaDescription": "Buy BT139 from Mirai Technologies Mumbai. TRIAC, 16A, 600V, sensitive gate. ₹7/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "BT139 buy India",
     "lsiKeywords": "BT139 price India, BT139 datasheet, BT139 distributor Mumbai, buy bt139 online",
@@ -3711,7 +3711,7 @@ export const products = [
       "Vce(sat)": "2.5V typ",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "FGL60N100 – N-ch IGBT, 1000V, 60A, TO-26 | Buy India",
+    "metaTitle": "FGL60N100 – N-ch IGBT, 1000V, 60A, TO-264 | Buy India",
     "metaDescription": "Buy FGL60N100 from Mirai Technologies Mumbai. N-ch IGBT, 1000V, 60A, TO-264. ₹350/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "FGL60N100 buy India",
     "lsiKeywords": "FGL60N100 price India, FGL60N100 datasheet, FGL60N100 distributor Mumbai, buy fgl60n100 online",
@@ -3868,7 +3868,7 @@ export const products = [
       "Max current (warm)": "4A",
       "Temp": "-40°C to +105°C"
     },
-    "metaTitle": "NTC10D11 – 10Ω NTC thermistor, 11mm dis | Buy India",
+    "metaTitle": "NTC10D11 – 10Ω NTC thermistor, 11mm disc | Buy India",
     "metaDescription": "Buy NTC10D11 from Mirai Technologies Mumbai. 10Ω NTC thermistor, 11mm disc, inrush. ₹1/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "NTC10D11 buy India",
     "lsiKeywords": "NTC10D11 price India, NTC10D11 datasheet, NTC10D11 distributor Mumbai, buy ntc10d11 online",
@@ -3942,7 +3942,7 @@ export const products = [
       "ft": "3MHz",
       "Temp": "-65°C to +150°C"
     },
-    "metaTitle": "MJE2955T – PNP power transistor, -60V, | Buy India",
+    "metaTitle": "MJE2955T – PNP power transistor, -60V | Buy India",
     "metaDescription": "Buy MJE2955T from Mirai Technologies Mumbai. PNP power transistor, -60V, -10A. ₹9/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "MJE2955T buy India",
     "lsiKeywords": "MJE2955T price India, MJE2955T datasheet, MJE2955T distributor Mumbai, buy mje2955t online",
@@ -4018,7 +4018,7 @@ export const products = [
       "Propagation": "125ns at 5V",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "HEF4081BP – Quad 2-input CMOS AND gate, | Buy India",
+    "metaTitle": "HEF4081BP – Quad 2-input CMOS AND gate | Buy India",
     "metaDescription": "Buy HEF4081BP from Mirai Technologies Mumbai. Quad 2-input CMOS AND gate, 3V–15V. ₹16/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "HEF4081BP buy India",
     "lsiKeywords": "HEF4081BP price India, HEF4081BP datasheet, HEF4081BP distributor Mumbai, buy hef4081bp online",
@@ -4092,7 +4092,7 @@ export const products = [
       "Id": "4A",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "F4N65 – N-ch MOSFET, 650V, 4A, low g | Buy India",
+    "metaTitle": "F4N65 – N-ch MOSFET, 650V, 4A, low gate charge | Buy India",
     "metaDescription": "Buy F4N65 from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 4A, low gate charge. ₹7.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "F4N65 buy India",
     "lsiKeywords": "F4N65 price India, F4N65 datasheet, F4N65 distributor Mumbai, buy f4n65 online",
@@ -4168,7 +4168,7 @@ export const products = [
       "Quiescent": "1µA max",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "CD4001BE – Quad 2-input CMOS NOR gate, | Buy India",
+    "metaTitle": "CD4001BE – Quad 2-input CMOS NOR gate | Buy India",
     "metaDescription": "Buy CD4001BE from Mirai Technologies Mumbai. Quad 2-input CMOS NOR gate, 3V–18V. ₹7/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "CD4001BE buy India",
     "lsiKeywords": "CD4001BE price India, CD4001BE datasheet, CD4001BE distributor Mumbai, buy cd4001be online",
@@ -4244,7 +4244,7 @@ export const products = [
       "Clamp diodes": "Built-in",
       "Temp": "0°C to +70°C"
     },
-    "metaTitle": "ULN2804A – 8-ch NPN Darlington, 5V CMOS | Buy India",
+    "metaTitle": "ULN2804A – 8-ch NPN Darlington, 5V CMOS optimised | Buy India",
     "metaDescription": "Buy ULN2804A from Mirai Technologies Mumbai. 8-ch NPN Darlington, 5V CMOS optimised. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ULN2804A buy India",
     "lsiKeywords": "ULN2804A price India, ULN2804A datasheet, ULN2804A distributor Mumbai, buy uln2804a online",
@@ -4324,7 +4324,7 @@ export const products = [
       "Ic": "-7A",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "A2031 – PNP power transistor, 60V, 7 | Buy India",
+    "metaTitle": "A2031 – PNP power transistor, 60V, 7A | Buy India",
     "metaDescription": "Buy A2031 from Mirai Technologies Mumbai. PNP power transistor, 60V, 7A, metal. ₹50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "A2031 buy India",
     "lsiKeywords": "A2031 price India, A2031 datasheet, A2031 distributor Mumbai, buy a2031 online",
@@ -4406,8 +4406,8 @@ export const products = [
       "Rise/Fall": "4µs/3µs",
       "Temp": "-55°C to +110°C"
     },
-    "metaTitle": "EL817C – SMD optocoupler PC817 equiva | Buy India",
-    "metaDescription": "Buy EL817C from Mirai Technologies Mumbai. SMD optocoupler PC817. ₹2/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "EL817C – SMD optocoupler PC817 equivalent | Buy India",
+    "metaDescription": "Buy EL817C from Mirai Technologies Mumbai. SMD optocoupler PC817 equivalent. ₹2/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "EL817C buy India",
     "lsiKeywords": "EL817C price India, EL817C datasheet, EL817C distributor Mumbai, buy el817c online",
     "h2Tags": "EL817C Specifications & Datasheet, EL817C Applications, Buy EL817C in India, Alternatives to EL817C, Why Mirai Technologies",
@@ -4478,7 +4478,7 @@ export const products = [
       "Frequency": "52kHz",
       "Efficiency": ">80%"
     },
-    "metaTitle": "LM2576ADJ – Adjustable 3A step-down buck | Buy India",
+    "metaTitle": "LM2576ADJ – Adjustable 3A step-down buck regulator | Buy India",
     "metaDescription": "Buy LM2576ADJ from Mirai Technologies Mumbai. Adjustable 3A step-down buck regulator. ₹25/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "LM2576ADJ buy India",
     "lsiKeywords": "LM2576ADJ price India, LM2576ADJ datasheet, LM2576ADJ distributor Mumbai, buy lm2576adj online",
@@ -4559,7 +4559,7 @@ export const products = [
       "Supply": "2.7V–5.5V",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "ATMEGA32A-AU – 8-bit AVR, 32KB Flash, 2KB S | Buy India",
+    "metaTitle": "ATMEGA32A-AU – 8-bit AVR, 32KB Flash, 2KB SRAM | Buy India",
     "metaDescription": "Buy ATMEGA32A-AU from Mirai Technologies Mumbai. 8-bit AVR, 32KB Flash, 2KB SRAM. ₹120/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ATMEGA32A-AU buy India",
     "lsiKeywords": "ATMEGA32A-AU price India, ATMEGA32A-AU datasheet, ATMEGA32A-AU distributor Mumbai, buy atmega32a-au online",
@@ -4637,7 +4637,7 @@ export const products = [
       "Supply": "2.4V–5.5V",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "MG82F6D17AE20 – Enhanced 8051, built-in Flas | Buy India",
+    "metaTitle": "MG82F6D17AE20 – Enhanced 8051, built-in Flash | Buy India",
     "metaDescription": "Buy MG82F6D17AE20 from Mirai Technologies Mumbai. Enhanced 8051, built-in Flash, 20MHz. ₹33/pc. Fast pan-India delivery.",
     "primaryKeyword": "MG82F6D17AE20 buy India",
     "lsiKeywords": "MG82F6D17AE20 price India, MG82F6D17AE20 datasheet, MG82F6D17AE20 distributor Mumbai, buy mg82f6d17ae20 online",
@@ -4715,7 +4715,7 @@ export const products = [
       "Supply": "2.95V–5.5V",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "STM8S003K3T6 – 8-bit STM8S, 16MHz, 8KB Flas | Buy India",
+    "metaTitle": "STM8S003K3T6 – 8-bit STM8S, 16MHz, 8KB Flash | Buy India",
     "metaDescription": "Buy STM8S003K3T6 from Mirai Technologies Mumbai. 8-bit STM8S, 16MHz, 8KB Flash, LQFP. ₹40/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "STM8S003K3T6 buy India",
     "lsiKeywords": "STM8S003K3T6 price India, STM8S003K3T6 datasheet, STM8S003K3T6 distributor Mumbai, buy stm8s003k3t6 online",
@@ -4797,7 +4797,7 @@ export const products = [
       "SRAM": "56 bytes NV",
       "Temp": "0°C to +70°C"
     },
-    "metaTitle": "IN1307DT – DS1307-compatible RTC, I2C, | Buy India",
+    "metaTitle": "IN1307DT – DS1307-compatible RTC, I2C | Buy India",
     "metaDescription": "Buy IN1307DT from Mirai Technologies Mumbai. DS1307-compatible RTC, I2C, battery. ₹12.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "IN1307DT buy India",
     "lsiKeywords": "IN1307DT price India, IN1307DT datasheet, IN1307DT distributor Mumbai, buy in1307dt online",
@@ -4878,7 +4878,7 @@ export const products = [
       "Supply": "1.8V–5.5V",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "PCF85163T – Ultra-precise RTC, built-in | Buy India",
+    "metaTitle": "PCF85163T – Ultra-precise RTC, built-in crystal | Buy India",
     "metaDescription": "Buy PCF85163T from Mirai Technologies Mumbai. Ultra-precise RTC, built-in crystal. ₹55/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "PCF85163T buy India",
     "lsiKeywords": "PCF85163T price India, PCF85163T datasheet, PCF85163T distributor Mumbai, buy pcf85163t online",
@@ -5031,7 +5031,7 @@ export const products = [
       "Crystal": "32.768kHz compatible",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "CD4060BL – 14-stage binary ripple count | Buy India",
+    "metaTitle": "CD4060BL – 14-stage binary ripple counter | Buy India",
     "metaDescription": "Buy CD4060BL from Mirai Technologies Mumbai. 14-stage binary ripple counter. ₹6/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "CD4060BL buy India",
     "lsiKeywords": "CD4060BL price India, CD4060BL datasheet, CD4060BL distributor Mumbai, buy cd4060bl online",
@@ -5108,7 +5108,7 @@ export const products = [
       "Propagation": "10ns at 5V",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "SN74HCT00N – HCT quad 2-input NAND, TTL-c | Buy India",
+    "metaTitle": "SN74HCT00N – HCT quad 2-input NAND, TTL-compatible | Buy India",
     "metaDescription": "Buy SN74HCT00N from Mirai Technologies Mumbai. HCT quad 2-input NAND, TTL-compatible. ₹12/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "SN74HCT00N buy India",
     "lsiKeywords": "SN74HCT00N price India, SN74HCT00N datasheet, SN74HCT00N distributor Mumbai, buy sn74hct00n online",
@@ -5185,7 +5185,7 @@ export const products = [
       "Astable": "f ≈ 1/(4.4×R×C)",
       "Monostable": "t = 2.48×R×C"
     },
-    "metaTitle": "CD4047BE – CMOS monostable/astable mult | Buy India",
+    "metaTitle": "CD4047BE – CMOS monostable/astable multivibrator | Buy India",
     "metaDescription": "Buy CD4047BE from Mirai Technologies Mumbai. CMOS monostable/astable multivibrator. ₹15/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "CD4047BE buy India",
     "lsiKeywords": "CD4047BE price India, CD4047BE datasheet, CD4047BE distributor Mumbai, buy cd4047be online",
@@ -5264,7 +5264,7 @@ export const products = [
       "Interfaces": "UART, SPI, I2C, JTAG",
       "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "ATMEGA16A-PU – 8-bit AVR, 16KB Flash, 1KB S | Buy India",
+    "metaTitle": "ATMEGA16A-PU – 8-bit AVR, 16KB Flash, 1KB SRAM | Buy India",
     "metaDescription": "Buy ATMEGA16A-PU from Mirai Technologies Mumbai. 8-bit AVR, 16KB Flash, 1KB SRAM. ₹135/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "ATMEGA16A-PU buy India",
     "lsiKeywords": "ATMEGA16A-PU price India, ATMEGA16A-PU datasheet, ATMEGA16A-PU distributor Mumbai, buy atmega16a-pu online",
@@ -5345,7 +5345,7 @@ export const products = [
       "Trr": "35ns",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "BYQ28E200 – Dual ultrafast rectifier, 20 | Buy India",
+    "metaTitle": "BYQ28E200 – Dual ultrafast rectifier, 200V | Buy India",
     "metaDescription": "Buy BYQ28E200 from Mirai Technologies Mumbai. Dual ultrafast rectifier, 200V, 10A. ₹12/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "BYQ28E200 buy India",
     "lsiKeywords": "BYQ28E200 price India, BYQ28E200 datasheet, BYQ28E200 distributor Mumbai, buy byq28e200 online",
@@ -5418,7 +5418,7 @@ export const products = [
       "Type": "Constant current LED driver",
       "Manufacturer": "onsemi"
     },
-    "metaTitle": "NSIP83086CD – Constant-current LED driver | Buy India",
+    "metaTitle": "NSIP83086CD – Constant-current LED driver IC | Buy India",
     "metaDescription": "Buy NSIP83086CD from Mirai Technologies Mumbai. Constant-current LED driver IC, DIP. ₹200/pc. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "NSIP83086CD buy India",
     "lsiKeywords": "NSIP83086CD price India, NSIP83086CD datasheet, NSIP83086CD distributor Mumbai, buy nsip83086cd online",
@@ -5489,8 +5489,8 @@ export const products = [
       "Latch": "Yes (LE input)",
       "Propagation": "27ns at 5V"
     },
-    "metaTitle": "CD74HC4514E – 4-to-16 line decoder/demulti | Buy India",
-    "metaDescription": "Buy CD74HC4514E from Mirai Technologies Mumbai. 4-to-16 line decoder/demultiplexer . ₹—/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaTitle": "CD74HC4514E – 4-to-16 line decoder/demultiplexer | Buy India",
+    "metaDescription": "Buy CD74HC4514E from Mirai Technologies Mumbai. 4-to-16 line decoder/demultiplexer. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "CD74HC4514E buy India",
     "lsiKeywords": "CD74HC4514E price India, CD74HC4514E datasheet, CD74HC4514E distributor Mumbai, buy cd74hc4514e online",
     "h2Tags": "CD74HC4514E Specifications & Datasheet, CD74HC4514E Applications, Buy CD74HC4514E in India, Alternatives to CD74HC4514E, Why Mirai Technologies",
@@ -5564,8 +5564,8 @@ export const products = [
       "Propagation": "100ns at 10V",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "HCF4075BEY – Triple 3-input CMOS OR gate, | Buy India",
-    "metaDescription": "Buy HCF4075BEY from Mirai Technologies Mumbai. Triple 3-input CMOS OR gate, 3V–15V. ₹—/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaTitle": "HCF4075BEY – Triple 3-input CMOS OR gate | Buy India",
+    "metaDescription": "Buy HCF4075BEY from Mirai Technologies Mumbai. Triple 3-input CMOS OR gate, 3V–15V. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "HCF4075BEY buy India",
     "lsiKeywords": "HCF4075BEY price India, HCF4075BEY datasheet, HCF4075BEY distributor Mumbai, buy hcf4075bey online",
     "h2Tags": "HCF4075BEY Specifications & Datasheet, HCF4075BEY Applications, Buy HCF4075BEY in India, Alternatives to HCF4075BEY, Why Mirai Technologies",
@@ -5639,8 +5639,8 @@ export const products = [
       "On resistance": "~80Ω at 10V",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "HCF4097BE – Differential 8-channel analo | Buy India",
-    "metaDescription": "Buy HCF4097BE from Mirai Technologies Mumbai. Differential 8-channel analog switching. ₹—/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaTitle": "HCF4097BE – Differential 8-channel analog multiplexer | Buy India",
+    "metaDescription": "Buy HCF4097BE from Mirai Technologies Mumbai. Differential 8-channel analog multiplexer. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "HCF4097BE buy India",
     "lsiKeywords": "HCF4097BE price India, HCF4097BE datasheet, HCF4097BE distributor Mumbai, buy hcf4097be online",
     "h2Tags": "HCF4097BE Specifications & Datasheet, HCF4097BE Applications, Buy HCF4097BE in India, Alternatives to HCF4097BE, Why Mirai Technologies",
@@ -5714,7 +5714,7 @@ export const products = [
       "Forward voltage": "1.1V",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "MB6S – SMD bridge rectifier, 600V, | Buy India",
+    "metaTitle": "MB6S – SMD bridge rectifier, 600V | Buy India",
     "metaDescription": "Buy MB6S from Mirai Technologies Mumbai. SMD bridge rectifier, 600V, 0.5A. ₹1/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "MB6S buy India",
     "lsiKeywords": "MB6S price India, MB6S datasheet, MB6S distributor Mumbai, buy mb6s online",
@@ -5789,7 +5789,7 @@ export const products = [
       "Gate charge": "Low",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "DOPF2N65C – N-ch MOSFET, 650V, 2A, low g | Buy India",
+    "metaTitle": "DOPF2N65C – N-ch MOSFET, 650V, 2A, low gate charge | Buy India",
     "metaDescription": "Buy DOPF2N65C from Mirai Technologies Mumbai. N-ch MOSFET, 650V, 2A, low gate charge. ₹8/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
     "primaryKeyword": "DOPF2N65C buy India",
     "lsiKeywords": "DOPF2N65C price India, DOPF2N65C datasheet, DOPF2N65C distributor Mumbai, buy dopf2n65c online",

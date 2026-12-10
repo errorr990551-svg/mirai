@@ -656,30 +656,38 @@ if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts
     return new RegExp(`(?:^|[^\\p{L}\\p{N}])${esc(t)}(?![\\p{L}\\p{N}])`, 'iu').test(text);
   };
   const DANGLING = /\s+(?:with|and|or|for|of|to|in|on|the|a|an)$/i;
-  const trimCutSpec = (desc, p) => {
-    // The brief cut every spec phrase longer than 35 characters at exactly 35, so only those
-    // are touched; shorter phrases are complete as written.
-    const m = desc.match(/^(.*?Mirai Technologies,? Mumbai\.\s+)(.+?)(\.\s*₹.*)$/);
-    if (!m || m[2].length !== 35) return desc;
+  // Cut phrases that cannot be finished from the product's own text, written out from the
+  // brief's own name for the part ("Differential 8-Ch Analog MUX").
+  const SPEC_PHRASE = {
+    HCF4097BE: 'Differential 8-channel analog multiplexer',
+  };
+  // A phrase that ends on a modifier ("56-byte NV", "dual 24-bit") gets the acronym that
+  // follows it in the product's own text ("NV SRAM", "24-bit ADCs").
+  const addAcronym = (spec, text) => {
+    const tail = spec.split(/\s+/).slice(-2).join(' ');
+    const next = text.match(new RegExp(`${esc(tail)}\\s+([A-Z]{2,}s?)(?![\\p{L}\\p{N}])`, 'u'));
+    return next && !new RegExp(`\\b${next[1]}\\b`).test(spec) ? `${spec} ${next[1]}` : spec;
+  };
+  const repairCutSpec = (raw, p) => {
     const text = sourceText(p);
-    let spec = m[2].trim();
+    let spec = raw.trim();
     const tokens = spec.split(/\s+/);
     const last = tokens[tokens.length - 1];
-    if (/\s$/.test(m[2])) {
+    if (/\s$/.test(raw)) {
       // Cut just after a whole word: add the word that follows it in the product's own text.
       const tail = tokens.slice(-2).join(' ');
       const next = text.match(new RegExp(`${esc(tail)}\\s+([\\p{L}\\p{N}µΩ%/-]+)`, 'iu'));
-      if (next) return `${m[1]}${spec} ${next[1]}${m[3]}`;
+      if (next) return `${spec} ${next[1]}`;
       const comma = spec.lastIndexOf(',');
-      return comma > 0 ? `${m[1]}${spec.slice(0, comma)}${m[3]}` : desc;
+      return comma > 0 ? spec.slice(0, comma) : spec;
     }
-    if (isWhole(last, text)) return DANGLING.test(spec) ? `${m[1]}${spec.replace(DANGLING, '')}${m[3]}` : desc;
+    if (isWhole(last, text)) return addAcronym(spec.replace(DANGLING, ''), text);
     // First try to finish the cut word from the same phrase in the product's own text,
     // keeping the brief's own wording and adding only the missing letters.
     for (let n = Math.min(4, tokens.length); n >= 2; n--) {
       const tail = tokens.slice(-n).join(' ');
       const hit = text.match(new RegExp(`${esc(tail)}[\\p{L}\\p{N}µΩ%/-]*`, 'iu'));
-      if (hit && hit[0].length > tail.length) return `${m[1]}${spec}${hit[0].slice(tail.length)}${m[3]}`;
+      if (hit && hit[0].length > tail.length) return addAcronym(spec + hit[0].slice(tail.length), text);
     }
     // Then from a single word of the text that starts with the cut letters (shortest such word).
     const frag = last.replace(/[.,;]+$/, '');
@@ -687,25 +695,72 @@ if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts
       const words = [...text.matchAll(new RegExp(`(?:^|[^\\p{L}\\p{N}])(${esc(frag)}[\\p{L}]+)`, 'giu'))].map(x => x[1]);
       if (words.length) {
         const best = words.sort((a, b) => a.length - b.length)[0];
-        return `${m[1]}${spec}${best.slice(frag.length)}${m[3]}`;
+        return spec + best.slice(frag.length);
       }
     }
-    // Otherwise drop the cut item (back to the last comma) or the cut word.
-    for (let i = 0; i < 4 && spec; i++) {
-      if (isWhole(spec.split(/\s+/).pop(), text)) break;
-      const comma = spec.lastIndexOf(',');
-      spec = (comma > 0 ? spec.slice(0, comma) : spec.split(/\s+/).slice(0, -1).join(' ')).replace(/[\s,;:–-]+$/, '');
-    }
-    spec = spec.replace(DANGLING, '');
+    // Otherwise drop the cut item (back to the last comma) or the cut word. Every word before
+    // the cut was followed by a space or comma in the brief, so it is whole.
+    const comma = spec.lastIndexOf(',');
+    spec = (comma > 0 ? spec.slice(0, comma) : tokens.slice(0, -1).join(' ')).replace(/[\s,;:–-]+$/, '');
+    return spec.replace(DANGLING, '');
+  };
+  const trimCutSpec = (desc, p) => {
+    // The brief cut every spec phrase longer than 35 characters at exactly 35, so only those
+    // are touched; shorter phrases are complete as written.
+    const m = desc.match(/^(.*?Mirai Technologies,? Mumbai\.\s+)(.+?)(\.\s*₹.*)$/);
+    if (!m || m[2].length !== 35) return desc;
+    const spec = SPEC_PHRASE[p.partNumber] || repairCutSpec(m[2], p);
     return spec ? `${m[1]}${spec}${m[3]}` : desc;
   };
-  let auth = 0, cut = 0, faqDropped = 0, faqAuth = 0;
+  // Titles of the form "PART – spec | Buy India": the brief cut the spec at 28 characters
+  // (27 once a trailing space is dropped). The repaired description phrase carries the same
+  // spec further, so the title is finished from it, to the end of the cut item; an item that
+  // does not fit in 65 characters is dropped back to the last comma, and a single item that
+  // does not fit keeps the phrase whole without the " | Buy India" suffix.
+  const fixCutTitle = (title, desc, p) => {
+    const m = String(title || '').match(/^(.+? – )(.+?)( \| Buy India)$/);
+    if (!m || m[2].length < 27) return title;
+    const dm = desc.match(/Mumbai\.\s+(.+?)\.\s*₹/);
+    const dspec = dm ? dm[1].trim() : '';
+    let spec = m[2].trim();
+    let suffix = m[3];
+    const fits = (s, suf = suffix) => (m[1] + s + suf).length <= 65;
+    if (dspec && dspec.startsWith(spec.replace(/,$/, ''))) {
+      if (spec.endsWith(',')) spec = spec.slice(0, -1);
+      else {
+        const comma = dspec.indexOf(',', spec.length);
+        const completed = dspec.slice(0, comma === -1 ? dspec.length : comma).trim();
+        if (fits(completed)) spec = completed;
+        else if (spec.lastIndexOf(',') > 0) spec = spec.slice(0, spec.lastIndexOf(','));
+        else { spec = completed; suffix = ''; }
+      }
+    } else {
+      // The description phrase is shorter (its last item was cut and dropped) or unrelated:
+      // keep the title's items while their last word is whole in the product's own text.
+      const text = sourceText(p) + ' \n ' + dspec;
+      for (let i = 0; i < 4 && spec; i++) {
+        if (!spec.endsWith(',') && isWhole(spec.split(/\s+/).pop(), text)) break;
+        const comma = spec.replace(/,$/, '').lastIndexOf(',');
+        spec = comma > 0 ? spec.slice(0, comma) : spec.replace(/,$/, '').split(/\s+/).slice(0, -1).join(' ');
+        spec = spec.replace(/[\s,;:–-]+$/, '');
+      }
+    }
+    spec = spec.replace(DANGLING, '').replace(/[\s,;:–-]+$/, '');
+    if (!spec) return title;
+    if (!suffix && fits(spec, m[3])) suffix = m[3];
+    return `${m[1]}${spec}${suffix}`;
+  };
+  let auth = 0, cut = 0, faqDropped = 0, faqAuth = 0, titles = 0;
   for (const p of products) {
     const authorized = isAuthorizedBrand(p.brand);
     let d = String(p.metaDescription || '');
     if (!authorized && /authori[sz]ed distributor/i.test(d)) { d = d.replace(/\s*Authori[sz]ed distributor\.?/gi, ''); auth++; }
     const trimmed = trimCutSpec(d, p);
     if (trimmed !== d) { d = trimmed; cut++; }
+    const t = fixCutTitle(p.metaTitle, d, p);
+    if (t !== p.metaTitle) { p.metaTitle = t; titles++; }
+    // "₹—/pc." is the brief's placeholder for a part without a price: it is dropped.
+    d = d.replace(/\s*₹\s*[—–-]+\s*\/\s*pc\.?/g, '');
     d = d.replace(/(Fast pan-India delivery\.)\s*Pan-India delivery\./i, '$1').replace(/\s+/g, ' ').trim();
     for (const filler of [' Low MOQ, GST invoice.', ' GST invoice.']) {
       if (d.length < 120 && !/GST invoice/i.test(d) && (d + filler).length <= 158) d += filler;
@@ -723,7 +778,7 @@ if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts
       }
     }
   }
-  console.log(`    Wording: ${auth} descriptions and ${faqAuth} FAQ answers lost an "authorized" claim for a brand not on the list; ${cut} cut spec phrases trimmed; ${faqDropped} FAQ answers without a value dropped`);
+  console.log(`    Wording: ${auth} descriptions and ${faqAuth} FAQ answers lost an "authorized" claim for a brand not on the list; ${cut} cut spec phrases trimmed; ${titles} cut titles finished; ${faqDropped} FAQ answers without a value dropped`);
 }
 
 // Variants that share a meta title (straight vs right-angle header, PCB vs socket relay,
