@@ -75,7 +75,7 @@ const FAQ_ANSWERS = {
   "What KPIs should electronics procurement track?": 
     "Key performance indicators include On-Time Delivery (OTD), Purchase Price Variance (PPV), Supplier Quality Rating, Lead Time Deviation, Inventory Turnover Ratio, and BOM Consolidation Rate.",
   "What makes a distributor 'authorized'?": 
-    "An authorized distributor has a direct contract with the component manufacturer (OCM). This guarantees that parts are 100% authentic, come with a Certificate of Conformance (CoC), and are backed by the manufacturer's warranty.",
+    "An authorized distributor has a direct contract with the component manufacturer (OCM). Parts bought this way are traceable to the manufacturer, normally come with a Certificate of Conformance (CoC), and are covered by the manufacturer's warranty terms.",
   "Are independent distributors legal?": 
     "Yes, independent distributors are legal and play an essential role in the supply chain by sourcing excess stock, finding obsolete components, and helping OEMs clear slow-moving inventory.",
   "Is the grey market always counterfeit?": 
@@ -93,11 +93,11 @@ const FAQ_ANSWERS = {
   "What is AS6081?": 
     "AS6081 is an aerospace standard that establishes requirements and practices to mitigate the risk of buying, receiving, and integrating counterfeit electronic components in the supply chain.",
   "What % of sourcing should go through authorized channels?": 
-    "For critical active parts (MCUs, FPGAs, Power ICs), 100% should go through authorized channels. For passives, connectors, or non-critical parts, up to 10-20% can go through vetted independent channels if needed.",
+    "For critical active parts (MCUs, FPGAs, power ICs), buy through authorized channels whenever the part is available there. Vetted independent channels are best kept for passives, connectors or non-critical parts, and for parts the authorized channel cannot supply.",
   "What is BOM sourcing?": 
     "BOM sourcing is the practice of purchasing all components listed in a Bill of Materials through a single partner, allowing the buyer to place one purchase order, receive coordinated shipments, and reduce overall procurement costs.",
   "How much can BOM consolidation save?": 
-    "BOM consolidation typically saves 10% to 22% in direct component costs through volume negotiations and up to 35% in indirect costs (reduced shipping fees, fewer purchase orders, lower inventory-management costs).",
+    "BOM consolidation saves money in two ways: combined volumes give more room to negotiate unit prices, and fewer suppliers mean fewer shipments, purchase orders and invoices to handle. How much it saves depends on the BOM and the volumes.",
   "What does a BOM scrub include?": 
     "A BOM scrub includes checking for incomplete part numbers, identifying End-of-Life (EOL) or obsolete parts, suggesting pin-compatible alternatives, and assessing the lead-time risk of each line item.",
   "What format should I send my BOM in?": 
@@ -137,7 +137,7 @@ function getFaqAnswer(q) {
     return "EV electronics demand automotive-grade components (AEC-Q100 for ICs, AEC-Q200 for passives). These parts are built to withstand extreme temperatures, vibrations, and voltage spikes typical in electric drivetrains and battery management systems.";
   }
   if (q.includes("solar") || q.includes("renewable")) {
-    return "Renewable energy systems rely on high-efficiency power semiconductors (SiC MOSFETs, IGBTs), high-reliability capacitors, and precise current sensors to optimize power conversion and guarantee a 25-year service life.";
+    return "Renewable energy systems rely on high-efficiency power semiconductors (SiC MOSFETs, IGBTs), high-reliability capacitors, and precise current sensors to convert power efficiently over the long service lives these systems are designed for.";
   }
   return `To resolve this query, our engineering team advises reviewing the official manufacturer datasheets, checking compliance certificates, and validating operating parameters under full load. You can contact sales@miraitechnologies.net for direct expert assistance.`;
 }
@@ -157,17 +157,18 @@ function generateH2Content(topic, h2Title, keywords, index) {
     content += `When assessing options, comparison tables help engineers and procurement managers evaluate trade-offs instantly. Sourcing channels differ in pricing, lead time, authenticity guarantees, and return window terms.\n\n`;
     content += `| Sourcing Parameter | Authorized Channel | Independent Channel | Open Market / Broker |\n`;
     content += `| :--- | :--- | :--- | :--- |\n`;
-    content += `| **Authenticity Guarantee** | 100% Guaranteed with CoC | Varies (depends on source) | High risk (testing required) |\n`;
+    content += `| **Authenticity** | Traceable to the manufacturer, usually with a CoC | Depends on the distributor's source | High risk (testing required) |\n`;
     content += `| **Lead Time Performance** | Predictable factory lead | Fast (immediate stock) | Immediate, but pricing volatile |\n`;
-    content += `| **Technical Support** | Full FAE direct support | Limited support | Zero support |\n`;
-    content += `| **Warranty coverage** | 1 Year + Manufacturer | Limited distributor warranty | None |\n\n`;
-    content += `Choosing the appropriate channel depends on your specific product phase. Prototype phases might leverage immediate stock, whereas volume production always mandates authorized traceability.`;
+    content += `| **Technical Support** | Manufacturer and distributor support | Limited support | Usually none |\n`;
+    content += `| **Warranty coverage** | Manufacturer's warranty terms | Distributor's own terms | Usually none |\n\n`;
+    content += `Choosing the appropriate channel depends on your specific product phase. Prototype phases might use immediate stock, while volume production benefits most from authorized traceability.`;
   } else if (cleanTitle.toLowerCase().includes("statistics") || cleanTitle.toLowerCase().includes("stats")) {
-    content += `Industry data shows the absolute necessity of optimizing semiconductor supply networks:\n\n`;
-    content += `* **83%** of electronic manufacturers list supply chain volatility as their primary procurement risk.\n`;
-    content += `* **18-22%** in total cost savings is typically realized when consolidating separate component buys into a unified BOM sourcing model.\n`;
-    content += `* Sourcing through untraceable brokers increases counterfeit assembly defect rates by over **5.4%** in industrial power systems.\n\n`;
-    content += `Understanding these percentages allows organizations to allocate budgets toward buffer stock and trace-verified partners rather than reactive emergency buying.`;
+    // No figures here: the earlier version quoted percentages with no source.
+    content += `Figures on shortages, lead times and counterfeit rates change from year to year, so check current numbers from a named source (the manufacturer, an industry association or a market report) before relying on them. The points that hold regardless of the year:\n\n`;
+    content += `* **Lead times move with demand.** Parts that are easy to buy one quarter can go on allocation the next, so long-lead and single-source parts deserve early attention.\n`;
+    content += `* **Consolidating a BOM reduces handling.** Fewer suppliers mean fewer purchase orders, shipments and invoices, and combined volumes help in price negotiation.\n`;
+    content += `* **Untraceable sources raise counterfeit risk.** Parts without a clear chain back to the manufacturer need inspection or testing before they go into production.\n\n`;
+    content += `Use these points to plan buffer stock and to decide which parts must come through traceable channels.`;
   } else if (cleanTitle.toLowerCase().includes("insights") || cleanTitle.toLowerCase().includes("trends")) {
     content += `Looking forward, several key factors are reshaping electronic component distribution. High-growth sectors like electric vehicles (EVs), solar energy, and AI computing are driving massive demand for advanced power semiconductors (Silicon Carbide / GaN MOSFETs) and high-pin count microcontrollers.\n\n`;
     content += `Additionally, domestic policies like India's PLI (Production Linked Incentive) scheme are encouraging regional electronics manufacturing service (EMS) plants. This shift creates a strong demand for local, reliable stocking distributors in hubs like Mumbai, Pune, and Bengaluru who can supply parts on-demand with local GST tax compliance invoices.`;
@@ -250,7 +251,7 @@ const articles = contentSheet.map(row => {
     // Add introduction paragraph
     bodyMarkdown += `## Introduction\n\n`;
     bodyMarkdown += `Every successful electronics manufacturing line in India depends on a reliable, predictable supply of high-quality components. From microcontrollers and power MOSFETs to simple passives, selecting the correct parts and suppliers determines your product's performance and time-to-market. In this guide, we dive deep into the core concepts surrounding **${topic.toLowerCase()}** to provide procurement teams and design engineers with actionable strategies.\n\n`;
-    bodyMarkdown += `As an authorized distributor of semiconductor devices based in Mumbai, Mirai Technologies has supported OEMs and EMS companies since 1999. We understand the daily challenges of lead times, price fluctuations, and quality assurance. Let's break down the key elements you need to know.\n\n`;
+    bodyMarkdown += `As a Mumbai-based semiconductor distributor (authorized for Texas Instruments, STMicroelectronics, Microchip and onsemi), Mirai Technologies has supported OEMs and EMS companies since 1999. We understand the daily challenges of lead times, price fluctuations, and quality assurance. Let's break down the key elements you need to know.\n\n`;
     
     // Add H2 sections
     h2s.forEach((h2Title, idx) => {
