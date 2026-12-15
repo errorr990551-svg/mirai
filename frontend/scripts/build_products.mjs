@@ -646,6 +646,17 @@ if (fs.existsSync(batch5Path)) {
   batch5Products = [...pinHeaders, ...jstConns, ...termBlocks, ...ffcConns, ...usbConns, ...switches, ...relays];
 }
 
+// ── 5.4 Products from the owner's product data sheet (content/catalog/ic-stock.json) ──────────
+// Logic and other ICs, regulators and IC sockets with the sheet's 1–9 pcs prices. Page text is
+// written from the makers' datasheets (named in each product's specCheck); the file is generated
+// by the stock-sheet generator, so fixes go there. Stock for parts that already have a page here
+// (an IC family page or a product page) is in familyStock / productStock instead of a new page.
+const stockSheetPath = path.join(ROOT, 'content', 'catalog', 'ic-stock.json');
+const stockSheet = fs.existsSync(stockSheetPath)
+  ? JSON.parse(fs.readFileSync(stockSheetPath, 'utf8'))
+  : { products: [], familyStock: {}, productStock: {} };
+const stockSheetProducts = stockSheet.products;
+
 // ── 6. Merge All Products ────────────────────────────────────────────────────
 
 const allProducts = [
@@ -656,7 +667,25 @@ const allProducts = [
   ...batch3Products,
   ...batch4Products,
   ...batch5Products,
+  ...stockSheetProducts,
 ];
+
+// Stock from the product data sheet for parts that already have a product page (usually a branded
+// part such as TI's CD4001BE). The sheet lists them without a maker, so they are shown as related
+// stock and never change the page's own price or Offer.
+{
+  let n = 0;
+  for (const [slug, entry] of Object.entries(stockSheet.productStock || {})) {
+    const p = allProducts.find(q => q.fullSlug === slug);
+    if (!p) throw new Error(`ic-stock.json: productStock names ${slug}, which is not a product page`);
+    p.relatedStock = entry.items;
+    p.relatedStockNote = entry.note;
+    n++;
+  }
+  if (n) console.log(`    Product data sheet: ${stockSheetProducts.length} new pages, related stock on ${n} existing pages`);
+}
+// IC family pages read their stock list from this small file (the full catalog stays out of the bundle).
+fs.writeFileSync(path.join(ROOT, 'src', 'data', 'icFamilyStock.json'), JSON.stringify(stockSheet.familyStock || {}), 'utf8');
 
 // Product pages folded into a published IC family page (301-redirected by build_ic.mjs) are dropped here,
 // so they are no longer prerendered, listed or put in the sitemap.
@@ -1383,6 +1412,37 @@ const passiveCategories = [
 ];
 
 const categories = [...baseCategories, ...passiveCategories];
+
+// Categories added with the product data sheet: logic ICs next to the other ICs, IC sockets with
+// the connectors. Only added when products use them, so an empty category never gets a page.
+{
+  const used = new Set(stockSheetProducts.map(p => p.category));
+  const add = (cat, afterId) => {
+    if (!used.has(cat.id) || categories.some(c => c.id === cat.id)) return;
+    const i = categories.findIndex(c => c.id === afterId);
+    categories.splice(i === -1 ? categories.length : i + 1, 0, cat);
+  };
+  add({
+    id: 'logic-ic',
+    name: 'Logic ICs',
+    slug: 'logic-ic',
+    metaTitle: 'Logic ICs India – 74LS, 74HC, 74F & CD4000 Series | Mirai',
+    metaDescription: 'Buy 74LS, 74HC, 74F and CD4000 logic ICs in India: gates, flip-flops, counters, decoders, multiplexers and shift registers, with prices and datasheet facts.',
+    h1: 'Logic ICs – 74LS, 74HC, 74F and CD4000 Series',
+    description: 'Standard logic ICs in stock: gates, inverters, flip-flops, latches, counters, decoders, multiplexers, shift registers and analog switches from the 74LS, 74HC, 74F and CD4000 families, each with its price and the datasheet its facts come from.',
+    priority: 'High',
+  }, 'integrated-circuit');
+  add({
+    id: 'ic-socket',
+    name: 'IC Sockets',
+    slug: 'ic-socket',
+    metaTitle: 'DIP IC Sockets India – 6 to 40 Pin | Mirai Technologies',
+    metaDescription: 'DIP IC sockets from 6 to 40 pins for through-hole PCBs, priced per piece. Fit ICs after soldering and swap them without desoldering. GST invoice.',
+    h1: 'DIP IC Sockets',
+    description: 'Through-hole DIP IC sockets in sizes from 6 to 40 pins, so an IC can be fitted after the board is soldered and replaced without desoldering.',
+    priority: 'Medium',
+  }, 'connectors');
+}
 
 // Fix MOSFET Category ID if present
 const MOSFET_CAT = categories.find(c => c.slug === 'mosfet-transistor');

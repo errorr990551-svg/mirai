@@ -1263,7 +1263,7 @@ const productsBody = `
   
   <h2>All Components</h2>
   <ul>
-    ${products.map(p => `<li><a href="/product/${p.fullSlug}">${p.partNumber}</a> - ${p.name} (${p.brand})</li>`).join('\n')}
+    ${products.map(p => `<li><a href="/product/${p.fullSlug}">${p.partNumber}</a> - ${p.name}${p.brand ? ` (${p.brand})` : ''}</li>`).join('\n')}
   </ul>
 `;
 prerenderPage('/products', {
@@ -1376,34 +1376,50 @@ products.forEach(product => {
     .map(faq => `<div><h3>${faq.q}</h3><p>${faq.a}</p></div>`)
     .join('\n');
 
+  const escH = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const rupees = (v) => `₹${Number.isInteger(v) ? v : Number(v).toFixed(2)}`;
+  const stockRows = (items) => items.map(it => `<tr><td>${escH(it.pn)}</td><td>${escH(it.package || 'Ask')}</td><td>${rupees(it.price)} + ${it.gst ? `${it.gst}% ` : ''}GST</td></tr>`).join('');
+  const stockTable = (items, title, note) => items?.length ? `
+    <h2>${title}</h2>
+    <table><thead><tr><th>Part number</th><th>Package</th><th>Price (1–9 pcs)</th></tr></thead><tbody>${stockRows(items)}</tbody></table>
+    <p>${note}</p>` : '';
+  const apps = String(product.applications || '').split(',').map(s => s.trim()).filter(Boolean);
+  const related = (product.relatedLinks || []).filter(l => l.toSlug);
   const prodBody = `
     <h1>${product.h1}</h1>
-    <p><strong>Category:</strong> <a href="/products/${product.category}">${product.categoryLabel}</a> | <strong>Manufacturer:</strong> ${product.brand} | <strong>Package:</strong> ${product.package}</p>
-    
-    <h2>Short Description</h2>
-    <p>${product.shortDescription}</p>
-    
+    <p><strong>Category:</strong> <a href="/products/${product.category}">${product.categoryLabel}</a>${product.brand ? ` | <strong>Manufacturer:</strong> ${product.brand}` : ''}${product.package ? ` | <strong>Package:</strong> ${product.package}` : ''}</p>
+
+    ${product.overview?.length
+      ? `<h2>${escH(product.partNumber)} overview</h2>\n    ${product.overview.map(p => `<p>${escH(p)}</p>`).join('\n    ')}`
+      : `<h2>Short Description</h2>\n    <p>${product.shortDescription}</p>`}
+
     <h2>Key Specifications</h2>
     <ul>
       ${specList}
     </ul>
     ${specCheckNote(product)}
-    
+    ${product.specNote ? `<p>${escH(product.specNote)}</p>` : ''}
+    ${stockTable(product.stockItems, `${escH(product.partNumber)} in stock`, 'Price per piece, excluding GST. Larger quantities are quoted on request.')}
+    ${stockTable(product.relatedStock, 'Also in stock', escH(product.relatedStockNote || 'Price per piece, excluding GST.'))}
+    ${apps.length ? `<h2>Typical applications</h2><ul>${apps.map(a => `<li>${escH(a)}</li>`).join('')}</ul>` : ''}
+
     <h2>Pricing & Sourcing Status</h2>
-    <p><strong>Landed Pricing:</strong> ${product.priceDisplay || 'Request pricing for large orders'}</p>
+    <p><strong>Price:</strong> ${product.priceDisplay ? `${product.priceDisplay}${product.stockItems?.length ? ' per piece (1–9 pcs)' : ''}` : 'Request pricing for large orders'}</p>
     <p><strong>Minimum Order Quantity (MOQ):</strong> ${product.moq} pcs</p>
     <p><strong>Stock Position:</strong> ${product.stockStatus}</p>
     <p><strong>GST Compliance:</strong> ${product.gstRate}</p>
-    
-    ${product.datasheetUrl ? `<h2>Datasheet Link</h2><p><a href="${product.datasheetUrl}" target="_blank">Download official ${product.partNumber} Datasheet (PDF)</a></p>` : ''}
-    
+
+    ${product.datasheetUrl ? `<h2>Datasheet Link</h2><p><a href="${product.datasheetUrl}" target="_blank" rel="noopener">Download official ${product.partNumber} Datasheet (PDF)</a></p>` : ''}
+    ${related.length ? `<h2>Related parts</h2><ul>${related.map(l => `<li><a href="/product/${l.toSlug}">${escH(l.anchorText)}</a></li>`).join('')}</ul>` : ''}
+
     ${faqList ? `<h2>Frequently Asked Questions</h2>${faqList}` : ''}
   `;
 
   const productSchema = {
     "@context": "https://schema.org/",
     "@type": "Product",
-    "name": `${product.partNumber} ${product.name}`,
+    // Product names usually start with the part number already; it is not repeated.
+    "name": String(product.name || '').startsWith(product.partNumber) ? product.name : `${product.partNumber} ${product.name}`,
     "image": [
       product.heroImage?.filename
         ? `https://miraitechnologies.net/images/${product.heroImage.filename}`
@@ -1412,10 +1428,8 @@ products.forEach(product => {
     "description": product.shortDescription,
     "sku": product.partNumber,
     "mpn": product.partNumber,
-    "brand": {
-      "@type": "Brand",
-      "name": product.brand
-    },
+    // A part sold without a named maker has no brand to report.
+    ...(product.brand ? { "brand": { "@type": "Brand", "name": product.brand } } : {}),
     // Prices are quoted on request, so an Offer is only emitted when a real price exists.
     // No aggregateRating: the site has no customer reviews to report.
     ...(Number(product.price) > 0 ? {
@@ -1461,7 +1475,7 @@ products.forEach(product => {
       {
         "@type": "ListItem",
         "position": 2,
-        "name": product.categoryLabel,
+        "name": (categories.find(c => c.slug === product.category) || {}).name || product.categoryLabel,
         "item": `https://miraitechnologies.net/products/${product.category}`
       },
       {

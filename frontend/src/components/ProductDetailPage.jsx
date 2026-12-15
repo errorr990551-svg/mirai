@@ -170,6 +170,45 @@ function SpecCheckNote({ check }) {
   );
 }
 
+// A part whose page has not yet been checked against a maker's datasheet says so.
+function SpecNote({ note }) {
+  if (!note) return null;
+  return <p className="text-xs text-amber-700 bg-amber-50 border border-amber-100 rounded-lg px-3 py-2 leading-relaxed mt-3">{note}</p>;
+}
+
+const rupees = (v) => `₹${Number.isInteger(v) ? v : Number(v).toFixed(2)}`;
+
+// Stocked part numbers with their 1–9 pcs prices, from the owner's product data sheet.
+function StockTable({ items, title, note }) {
+  if (!items?.length) return null;
+  return (
+    <div className="mt-6">
+      <h3 className="text-sm font-black text-slate-800 uppercase tracking-wider mb-2">{title}</h3>
+      <div className="overflow-x-auto">
+        <table className="w-full text-left border-collapse">
+          <thead>
+            <tr className="bg-slate-50 border-b border-slate-200">
+              <th className="px-3 py-2 text-[11px] font-bold text-slate-500 uppercase tracking-wider">Part number</th>
+              <th className="px-3 py-2 text-[11px] font-bold text-slate-500 uppercase tracking-wider">Package</th>
+              <th className="px-3 py-2 text-[11px] font-bold text-slate-500 uppercase tracking-wider">Price (1–9 pcs)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {items.map((it, i) => (
+              <tr key={`${it.pn}-${i}`} className="border-b border-slate-100">
+                <td className="px-3 py-2 text-xs font-mono font-bold text-slate-700">{it.pn}</td>
+                <td className="px-3 py-2 text-xs text-slate-600">{it.package || 'Ask'}</td>
+                <td className="px-3 py-2 text-xs text-slate-700">{rupees(it.price)} + {it.gst ? `${it.gst}% ` : ''}GST</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="text-[11px] text-slate-500 mt-2">{note || 'Price per piece, excluding GST. Larger quantities are quoted on request.'}</p>
+    </div>
+  );
+}
+
 const ProductDetailPage = () => {
   const params = useParams();
   // The wildcard route gives us params['*'] = 'integrated-circuit/lm358ld08t'
@@ -359,6 +398,9 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                     <span className="text-2xl font-heading font-black text-mirai-primary block">
                       {product.priceDisplay || 'On Request'}
                     </span>
+                    {product.stockItems?.length > 0 && (
+                      <span className="text-[11px] text-slate-500 block">per piece, 1–9 pcs, excl. GST</span>
+                    )}
                   </div>
                   <button
                     onClick={triggerRFQ}
@@ -456,10 +498,23 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
             {activeTab === 'description' && (
               <div className="space-y-4">
                 <h3 className="text-lg font-black text-slate-800 mb-2">Product Overview</h3>
-                <p className="text-sm text-slate-600 leading-relaxed font-sans">
-                  {product.shortDescription}
-                </p>
+                {product.overview?.length > 0 ? (
+                  product.overview.map((para, i) => (
+                    <p key={i} className="text-sm text-slate-600 leading-relaxed font-sans">{para}</p>
+                  ))
+                ) : (
+                  <p className="text-sm text-slate-600 leading-relaxed font-sans">
+                    {product.shortDescription}
+                  </p>
+                )}
                 <SpecCheckNote check={product.specCheck} />
+                <SpecNote note={product.specNote} />
+                <StockTable items={product.stockItems} title={`${product.partNumber} in stock`} />
+                <StockTable
+                  items={product.relatedStock}
+                  title="Also in stock"
+                  note={product.relatedStockNote}
+                />
                 {/* Only alternatives that have a page here are shown, so skip the box when none do. */}
                 {(product.altMatches?.length > 0 || product.alternativesLinks?.length > 0) && (
                   <div className="bg-slate-50 rounded-xl p-5 border border-slate-100 space-y-4">
@@ -601,21 +656,25 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                       <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Part Number</td>
                       <td className="px-4 py-2.5 text-xs text-slate-600 font-mono">{product.partNumber}</td>
                     </tr>
-                    <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                      <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Manufacturer / Brand</td>
-                      <td className="px-4 py-2.5 text-xs text-slate-600">{product.brand}</td>
-                    </tr>
-                    <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                      <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Package</td>
-                      <td className="px-4 py-2.5 text-xs text-slate-600">{product.package}</td>
-                    </tr>
-                    {product.pins && (
+                    {product.brand && (
+                      <tr className="border-b border-slate-100 hover:bg-slate-50/50">
+                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Manufacturer / Brand</td>
+                        <td className="px-4 py-2.5 text-xs text-slate-600">{product.brand}</td>
+                      </tr>
+                    )}
+                    {product.package && !product.specs?.['Package in stock'] && (
+                      <tr className="border-b border-slate-100 hover:bg-slate-50/50">
+                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Package</td>
+                        <td className="px-4 py-2.5 text-xs text-slate-600">{product.package}</td>
+                      </tr>
+                    )}
+                    {product.pins && !product.specs?.Pins && (
                       <tr className="border-b border-slate-100 hover:bg-slate-50/50">
                         <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Pin Count</td>
                         <td className="px-4 py-2.5 text-xs text-slate-600">{product.pins}</td>
                       </tr>
                     )}
-                    {product.supplyVoltage && product.supplyVoltage !== '—' && (
+                    {product.supplyVoltage && product.supplyVoltage !== '—' && !Object.keys(product.specs || {}).some(k => /^Supply voltage/i.test(k)) && (
                       <tr className="border-b border-slate-100 hover:bg-slate-50/50">
                         <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Supply Voltage</td>
                         <td className="px-4 py-2.5 text-xs text-slate-600">{product.supplyVoltage}</td>
@@ -636,6 +695,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                   </tbody>
                 </table>
                 <SpecCheckNote check={product.specCheck} />
+                <SpecNote note={product.specNote} />
               </div>
             )}
 

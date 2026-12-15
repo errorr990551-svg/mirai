@@ -209,7 +209,7 @@ export function injectProductSchema(product, categorySlug) {
   const productSchema = {
     "@context": "https://schema.org/",
     "@type": "Product",
-    "name": product.partNumber ? `${product.partNumber} ${product.name || ''}` : product.name,
+    "name": product.partNumber && !String(product.name || '').startsWith(product.partNumber) ? `${product.partNumber} ${product.name || ''}`.trim() : product.name,
     "image": [
       product.heroImage?.filename
         ? `https://miraitechnologies.net/images/${product.heroImage.filename}`
@@ -218,10 +218,8 @@ export function injectProductSchema(product, categorySlug) {
     "description": product.shortDescription || product.description,
     "sku": product.partNumber,
     "mpn": product.partNumber,
-    "brand": {
-      "@type": "Brand",
-      "name": product.brand || "Mirai Stock"
-    },
+    // A part sold without a named maker has no brand to report.
+    ...(product.brand ? { "brand": { "@type": "Brand", "name": product.brand } } : {}),
     // Prices are quoted on request: only emit an Offer when a real price exists (same rule as prerender.mjs)
     ...(Number(product.price) > 0 ? {
       "offers": {

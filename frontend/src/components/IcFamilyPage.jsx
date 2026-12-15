@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, FileText, ShieldCheck, Search, ArrowRight, Info } from 'lucide-react';
 import { icFamilies, AUTHORIZED_MAKERS } from '../data/icFamilies';
+import familyStock from '../data/icFamilyStock.json';
 import { updatePageSEO } from '../utils/seo';
 
 // One small JSON chunk per family, loaded on demand (files starting with "_" are data, not pages).
@@ -104,6 +105,17 @@ export default function IcFamilyPage({ id }) {
         </header>
 
         {!fam && <div className="h-96 rounded-xl bg-slate-50 animate-pulse" aria-hidden="true" />}
+
+        {(familyStock[id] || []).length > 0 && (
+          <section className="mb-10" aria-labelledby="in-stock">
+            <h2 id="in-stock" className="text-2xl font-black text-slate-900 mb-4">In stock at Mirai</h2>
+            <Table
+              columns={['Part number', 'Package', 'Price (1–9 pcs)']}
+              rows={familyStock[id].map(i => [i.pn, i.package || 'Ask', `₹${Number.isInteger(i.price) ? i.price : Number(i.price).toFixed(2)} + ${i.gst ? `${i.gst}% ` : ''}GST`])}
+            />
+            <p className="mt-3 text-sm text-slate-500">Price per piece, excluding GST. The maker of stocked parts is confirmed with your quote; larger quantities are quoted on request.</p>
+          </section>
+        )}
 
         {fam && (
           <>

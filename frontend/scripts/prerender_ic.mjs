@@ -27,8 +27,14 @@ function srcLine(ids, sources) {
   return `<p><small>Source: ${list.map(s => `<a href="${esc(s.url)}" rel="noopener">${esc(s.maker)} ${esc(s.docNumber || s.kind || 'datasheet')}</a>`).join('; ')}</small></p>`;
 }
 
+// Stock from the owner's product data sheet, written by build_products.mjs (part number, package, 1–9 pcs price).
+const familyStockPath = path.join(ROOT, 'src', 'data', 'icFamilyStock.json');
+const familyStock = fs.existsSync(familyStockPath) ? JSON.parse(fs.readFileSync(familyStockPath, 'utf8')) : {};
+const rupees = (v) => `₹${Number.isInteger(v) ? v : Number(v).toFixed(2)}`;
+
 export function renderIcFamily(meta) {
   const f = loadFamily(meta.id);
+  const stock = familyStock[meta.id] || [];
   const sources = f.sources;
   const authorized = meta.makers.filter(isAuthorized);
   const related = (f.related || []).map(r => icFamilies.find(x => x.id === r)).filter(Boolean);
@@ -39,6 +45,11 @@ export function renderIcFamily(meta) {
   parts.push(`<p><strong>Makers covered:</strong> ${meta.makers.map(m => esc(m) + (isAuthorized(m) ? ' (authorized)' : '')).join(', ')}.</p>`);
   if (authorized.length) parts.push(`<p>Mirai Technologies is an authorized distributor for ${esc(listJoin(authorized))}. Send the exact part number and quantity for price and delivery.</p>`);
   parts.push(`<p><a href="/contact?part=${encodeURIComponent(meta.name)}">Request a quote</a> · <a href="/ic-part-search">Search all IC part numbers</a></p>`);
+  if (stock.length) {
+    parts.push(`<h2>In stock at Mirai</h2>`);
+    parts.push(table(['Part number', 'Package', 'Price (1–9 pcs)'], stock.map(i => [i.pn, i.package || 'Ask', `${rupees(i.price)} + ${i.gst ? `${i.gst}% ` : ''}GST`])));
+    parts.push(`<p>Price per piece, excluding GST. The maker of stocked parts is confirmed with your quote; larger quantities are quoted on request.</p>`);
+  }
   if (f.keyFacts?.length) {
     parts.push(`<h2>Key facts</h2>`);
     parts.push(table(['Parameter', 'Value'], f.keyFacts.map(k => [k.label, k.value])));

@@ -13,6 +13,16 @@ export const categories = [
     "priority": "High"
   },
   {
+    "id": "logic-ic",
+    "name": "Logic ICs",
+    "slug": "logic-ic",
+    "metaTitle": "Logic ICs India – 74LS, 74HC, 74F & CD4000 Series | Mirai",
+    "metaDescription": "Buy 74LS, 74HC, 74F and CD4000 logic ICs in India: gates, flip-flops, counters, decoders, multiplexers and shift registers, with prices and datasheet facts.",
+    "h1": "Logic ICs – 74LS, 74HC, 74F and CD4000 Series",
+    "description": "Standard logic ICs in stock: gates, inverters, flip-flops, latches, counters, decoders, multiplexers, shift registers and analog switches from the 74LS, 74HC, 74F and CD4000 families, each with its price and the datasheet its facts come from.",
+    "priority": "High"
+  },
+  {
     "id": "mosfet-transistor",
     "name": "MOSFET Transistors",
     "slug": "mosfet-transistor",
@@ -481,6 +491,7 @@ export const categories = [
 
 export const categoryCounts = {
   "integrated-circuit": 36,
+  "logic-ic": 217,
   "mosfet-transistor": 23,
   "transistor": 4,
   "microcontroller": 3,
@@ -512,6 +523,6 @@ export const categoryCounts = {
   "electromechanical": 185
 };
 
-export const totalProducts = 3952;
+export const totalProducts = 4169;
 
 export const getCategoryById = (id) => categories.find(c => c.id === id || c.slug === id);
