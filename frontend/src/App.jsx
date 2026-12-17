@@ -40,7 +40,7 @@ import { citySlugs } from './data/citySlugs';
 import ApplicationsListPage from './components/ApplicationsListPage';
 import ApplicationPage from './components/ApplicationPage';
 const CategoryDistributorPage = lazyPage(() => import('./components/CategoryDistributorPage'));
-import AuthorizedBrandsPage from './components/AuthorizedBrandsPage';
+const AuthorizedBrandsPage = lazyPage(() => import('./components/AuthorizedBrandsPage'));
 import RedirectHandler from './components/RedirectHandler';
 import IcFamilyPage from './components/IcFamilyPage';
 import { icFamilies } from './data/icFamilies';

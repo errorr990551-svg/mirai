@@ -5,6 +5,8 @@ import { categories, products, getProductsByCategory } from '../src/data/product
 import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
 import { categoryDistributorData } from '../src/data/categoryDistributorData.js';
+import authorizedBrands from '../src/data/authorizedBrands.js';
+import homeFaqs from '../src/data/homeFaqs.js';
 import { icFamilies } from '../src/data/icFamilies.js';
 import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from './prerender_ic.mjs';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
@@ -164,64 +166,11 @@ const LOCAL_BUSINESS_SCHEMA = {
 const HOME_FAQ_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Are your components genuine?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We source directly from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you supply small quantities?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We offer flexible MOQs, so prototype buyers and production teams are both welcome."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Will I get a GST invoice?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Every B2B order comes with a complete GST invoice for Input Tax Credit."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which brands do you carry?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "ICs from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices, and MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help if my part is obsolete or out of stock?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our team supports expert cross-referencing to find a suitable alternative."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you deliver outside Mumbai?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. We deliver across India to all major industrial cities."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How fast will I get a quote?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Within 24 hours of receiving your BOM or part list."
-      }
-    }
-  ]
+  "mainEntity": homeFaqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
 };
 
 const ABOUT_FAQ_SCHEMA = {
@@ -779,34 +728,10 @@ const homeBody = `
 
   <section>
     <h2>Frequently Asked Questions</h2>
-    <div style="margin-top: 16px;">
-      <h3>Are your components genuine?</h3>
-      <p>Yes. We source directly from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance.</p>
-    </div>
-    <div style="margin-top: 16px;">
-      <h3>Do you supply small quantities?</h3>
-      <p>Yes. We offer flexible MOQs, so prototype buyers and production teams are both welcome.</p>
-    </div>
-    <div style="margin-top: 16px;">
-      <h3>Will I get a GST invoice?</h3>
-      <p>Yes. Every B2B order comes with a complete GST invoice for Input Tax Credit.</p>
-    </div>
-    <div style="margin-top: 16px;">
-      <h3>Which brands do you carry?</h3>
-      <p>ICs from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices, and MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay.</p>
-    </div>
-    <div style="margin-top: 16px;">
-      <h3>Can you help if my part is obsolete or out of stock?</h3>
-      <p>Yes. Our team supports expert cross-referencing to find a suitable alternative.</p>
-    </div>
-    <div style="margin-top: 16px;">
-      <h3>Do you deliver outside Mumbai?</h3>
-      <p>Yes. We deliver across India to all major industrial cities.</p>
-    </div>
-    <div style="margin-top: 16px;">
-      <h3>How fast will I get a quote?</h3>
-      <p>Within 24 hours of receiving your BOM or part list.</p>
-    </div>
+    ${homeFaqs.map(f => `<div style="margin-top: 16px;">
+      <h3>${escHtml(f.q)}</h3>
+      <p>${escHtml(f.a)}</p>
+    </div>`).join('\n    ')}
   </section>
 
   <hr style="margin: 40px 0; border: 0; border-top: 1px solid #e2e8f0;" />
@@ -1064,30 +989,8 @@ prerenderPage('/certificate', {
 console.log('✅ Prerendered: /certificate');
 
 // 4b. Authorized Distributor Brands Page
-const brandsBody = `
-  <h1>Our Authorized Distributor Brands</h1>
-  <p>Mirai Technologies is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi. Parts from these lines ship with factory date codes, a Certificate of Conformance (CoC) and a direct GST invoice.</p>
-  <h2>Authorized manufacturer lines</h2>
-  <ul>
-    <li><strong>Texas Instruments (TI):</strong> analog ICs, op-amps, timers, references and power management. See our <a href="/product/integrated-circuit/lm358">LM358</a>, <a href="/product/integrated-circuit/ne555">NE555</a>, <a href="/product/integrated-circuit/tl431">TL431</a> and <a href="/product/integrated-circuit/uln2003">ULN2003</a> guides.</li>
-    <li><strong>STMicroelectronics:</strong> power MOSFETs, STM32 and STM8 microcontrollers, <a href="/product/voltage-regulator/78xx">L78 series regulators</a> and analog ICs.</li>
-    <li><strong>Microchip Technology (incl. Atmel):</strong> PIC and AVR microcontrollers, serial EEPROMs and interface ICs.</li>
-    <li><strong>onsemi (incl. Fairchild):</strong> power MOSFETs, MC7800 series regulators, TL431 references, optocouplers and logic ICs.</li>
-  </ul>
-  <h2>Other brands we supply</h2>
-  <p>We also supply parts from Infineon Technologies (including International Rectifier), NXP Semiconductors, Vishay Intertechnology, Rohm Semiconductor and UTC (Unisonic Technologies). They are not among our authorized lines, so ask us about the source and documents for the specific parts you need when you request a quote.</p>
-`;
-prerenderPage('/authorized-distributor-brands', {
-  title: 'Authorized Brands: TI, ST, Microchip & onsemi | Mirai',
-  description: 'Mirai Technologies is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi in India, with CoC and GST invoice.'
-}, brandsBody, [ORG_SCHEMA]);
-console.log('✅ Prerendered: /authorized-distributor-brands');
-
-// 4c. Category Distributor Pillar Pages
-// Title, description and all body text come from src/data/categoryDistributorData.js, the same
-// object the app renders, so the static HTML and the hydrated page never disagree. Every string
-// from the data is HTML-escaped.
-const distributorPages = Object.values(categoryDistributorData);
+// All text comes from src/data/authorizedBrands.js, the object AuthorizedBrandsPage.jsx renders.
+// Only the four makers in authorizedBrands.brands may be called "authorized".
 const fmtDistDate = (iso) => {
   const d = new Date(`${iso}T00:00:00Z`);
   return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
@@ -1102,9 +1005,8 @@ const distTable = (t) => t ? `
         <tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${escHtml(c)}</td>`).join('')}</tr>`).join('\n')}</tbody>
       </table>` : '';
 
-distributorPages.forEach(data => {
-  const slug = data.slug;
-  const sectionsHtml = (data.sections || []).map(s => `
+// One content section (heading, paragraphs, bullets, table, links), as ContentSection.jsx renders it.
+const renderSectionsHtml = (sections) => (sections || []).map(s => `
     <section style="margin-top: 32px;">
       <h2>${escHtml(s.heading)}</h2>
       ${s.content ? `<p style="margin-top: 12px; line-height: 1.7; color: #334155;">${escHtml(s.content)}</p>` : ''}
@@ -1114,6 +1016,56 @@ distributorPages.forEach(data => {
       ${distLinks(s.links)}
     </section>
   `).join('\n');
+const faqPageSchema = (faqs) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
+});
+
+{
+  const b = authorizedBrands;
+  const brandsBody = `
+  <h1>${escHtml(b.h1)}</h1>
+  <p>${escHtml(b.intro)}</p>
+  <p style="margin-top: 8px; color: #475569;">By ${escHtml(b.author)} · Updated ${escHtml(fmtDistDate(b.updatedDate))}</p>
+  <h2>What Our Authorized Lines Give You</h2>
+  <p>Texas Instruments, STMicroelectronics, Microchip and onsemi parts bought through our authorized lines come from the manufacturer&#39;s own distribution channel, with factory date codes, a Certificate of Conformance (CoC) and the original reel, tube or tray packing.</p>
+  ${b.brands.map(br => `
+  <h2>${escHtml(br.name)}</h2>
+  <p><strong>${escHtml(br.category)}.</strong> ${escHtml(br.description)} <a href="${escHtml(br.href)}">${escHtml(br.linkLabel)}</a></p>`).join('\n')}
+  ${renderSectionsHtml(b.sections)}
+  <h2>Other Brands We Supply</h2>
+  <p>We also supply parts from the makers below. They are not among our authorized lines, so ask us about the source and documents for the specific parts you need when you request a quote.</p>
+  <ul>${b.otherBrands.map(o => `<li>${escHtml(o.name)}: <a href="${escHtml(o.href)}">${escHtml(o.category)}</a></li>`).join('')}</ul>
+  <h2>Frequently Asked Questions</h2>
+  ${b.faqs.map(f => `<div><h3>${escHtml(f.q)}</h3><p>${escHtml(f.a)}</p></div>`).join('\n')}
+  <h2>Related Pages</h2>
+  <ul>${b.related.map(r => `<li><a href="${escHtml(r.href)}">${escHtml(r.label)}</a></li>`).join('')}</ul>
+  <h2>Sources</h2>
+  <p>Part figures on this page are taken from these manufacturer documents:</p>
+  <ul>${b.sources.map(src => `<li>${escHtml(src)}</li>`).join('')}</ul>
+  <p>Send part numbers and quantities to <a href="/contact">our RFQ form</a>; we reply with pricing and availability within 24 hours.</p>
+`;
+  prerenderPage(`/${b.slug}`, {
+    title: b.metaTitle,
+    description: b.metaDescription,
+    canonical: `https://miraitechnologies.net/${b.slug}`
+  }, brandsBody, [ORG_SCHEMA, faqPageSchema(b.faqs)]);
+  console.log(`✅ Prerendered: /${b.slug}`);
+}
+
+// 4c. Category Distributor Pillar Pages
+// Title, description and all body text come from src/data/categoryDistributorData.js, the same
+// object the app renders, so the static HTML and the hydrated page never disagree. Every string
+// from the data is HTML-escaped.
+const distributorPages = Object.values(categoryDistributorData);
+distributorPages.forEach(data => {
+  const slug = data.slug;
+  const sectionsHtml = renderSectionsHtml(data.sections);
 
   const packageTableHtml = (data.packageTable || []).length > 0 ? `
     <section style="margin-top: 32px;">
@@ -1206,17 +1158,7 @@ distributorPages.forEach(data => {
   `;
 
   const schemas = [ORG_SCHEMA];
-  if (data.faqs && data.faqs.length > 0) {
-    schemas.push({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": data.faqs.map(f => ({
-        "@type": "Question",
-        "name": f.q,
-        "acceptedAnswer": { "@type": "Answer", "text": f.a }
-      }))
-    });
-  }
+  if (data.faqs && data.faqs.length > 0) schemas.push(faqPageSchema(data.faqs));
 
   prerenderPage(`/${slug}`, {
     title: data.metaTitle,

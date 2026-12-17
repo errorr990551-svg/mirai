@@ -1,38 +1,10 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
+import homeFaqs from '../data/homeFaqs';
 
 const FAQSection = () => {
-  const faqs = [
-    {
-      q: "Are your components genuine?",
-      a: "Yes. We source directly from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
-    },
-    {
-      q: "Do you supply small quantities?",
-      a: "Yes. We offer flexible MOQs, so prototype buyers and production teams are both welcome."
-    },
-    {
-      q: "Will I get a GST invoice?",
-      a: "Yes. Every B2B order comes with a complete GST invoice for Input Tax Credit."
-    },
-    {
-      q: "Which brands do you carry?",
-      a: "ICs from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices, and MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay."
-    },
-    {
-      q: "Can you help if my part is obsolete or out of stock?",
-      a: "Yes. Our team supports expert cross-referencing to find a suitable alternative."
-    },
-    {
-      q: "Do you deliver outside Mumbai?",
-      a: "Yes. We deliver across India to all major industrial cities."
-    },
-    {
-      q: "How fast will I get a quote?",
-      a: "Within 24 hours of receiving your BOM or part list."
-    }
-  ];
+  const faqs = homeFaqs;
 
   const [activeIndex, setActiveIndex] = useState(null);
 
@@ -65,6 +37,8 @@ const FAQSection = () => {
               >
                 {/* Question Row */}
                 <button
+                  type="button"
+                  aria-expanded={isOpen}
                   onClick={() => toggleFAQ(index)}
                   className="w-full flex items-center justify-between p-6 text-left focus:outline-none"
                 >

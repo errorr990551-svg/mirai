@@ -47,7 +47,7 @@ export default {
       heading: 'Industrial and Automotive Temperature Grades',
       content: 'Many classic ICs are sold under several numbers that share one die and pinout but are specified over different temperature ranges. For industrial equipment, check the range of the exact order code:',
       table: {
-        caption: 'Operating ambient ranges from the Texas Instruments datasheets.',
+        caption: 'Operating ambient ranges from the Texas Instruments datasheets. Other makers can differ: onsemi rates its LM2904 for −40 to 105 °C and its LM2904V for −40 to 125 °C.',
         columns: ['Commercial part', 'Wider-range version', 'Range of the wider version'],
         rows: [
           ['LM358 (0 to 70 °C)', 'LM2904', '−40 to 125 °C'],
