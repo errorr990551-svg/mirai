@@ -7,6 +7,7 @@ import {
   Cpu, Layers, Sparkles, Check, Phone, Mail
 } from 'lucide-react';
 import { updateMeta, updateSchemaScripts } from '../utils/seo';
+import { PAGE_META } from '../data/pageMeta';
 import { useContact } from '../context/ContactContext';
 
 const AboutUs = () => {
@@ -15,8 +16,8 @@ const AboutUs = () => {
 
   useEffect(() => {
     updateMeta(
-      'About Mirai Technologies | Authorized Electronic Components Distributor in Mumbai Since 1999',
-      'Mirai Technologies has supplied genuine, traceable active and passive electronic components from Mumbai since 1999. ISO 9001:2015 certified, ESD-safe handling, RoHS/REACH verified.',
+      PAGE_META['/about'].title,
+      PAGE_META['/about'].description,
       'about Mirai Technologies, electronic components distributor Mumbai, authorized semiconductor distributor India',
       'Mirai Technologies',
       'Mirai Technologies'

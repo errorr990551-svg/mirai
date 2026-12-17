@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { products, categories, getCategoryById, getProductsByCategory } from '../data/products';
 import { updateMeta, injectCategorySchema } from '../utils/seo';
+import { PAGE_META, categoryMeta } from '../data/pageMeta';
 
 const categoryIcons = {
   'integrated-circuit':    Cpu,
@@ -347,9 +348,10 @@ const ProductsPage = () => {
   useEffect(() => {
     if (categoryData) {
       const keywords = [categoryData.primaryKeyword, categoryData.lsiKeywords].filter(Boolean).join(', ');
+      const meta = categoryMeta(categoryData);
       updateMeta(
-        categoryData.metaTitle || `${categoryData.name} – Mirai Technologies`,
-        categoryData.metaDescription || '',
+        meta.title,
+        meta.description,
         keywords,
         'Mirai Technologies',
         'Mirai Technologies'
@@ -357,8 +359,8 @@ const ProductsPage = () => {
       injectCategorySchema(categoryData, poolProducts);
     } else {
       updateMeta(
-        'Electronic Components Catalog – Mirai Technologies Mumbai',
-        `Shop ${products.length}+ genuine electronic components – ICs, MOSFETs, resistors, capacitors, microcontrollers. Authorized distributor since 1999. Pan-India delivery. GST invoice.`,
+        PAGE_META['/products'].title,
+        PAGE_META['/products'].description,
         'electronic components catalog, buy ICs online, power MOSFETs India, SMD resistors, MLCC capacitors, microcontrollers Mumbai, electronic components store',
         'Mirai Technologies',
         'Mirai Technologies'
@@ -441,7 +443,7 @@ const ProductsPage = () => {
                   </div>
                 </div>
                 <span className="shrink-0 bg-mirai-primary/20 text-white text-sm font-black px-3 py-1.5 rounded-xl border border-mirai-primary/30">
-                  {filteredProducts.length} parts
+                  {filteredProducts.length} {filteredProducts.length === 1 ? 'part' : 'parts'}
                 </span>
               </div>
 
@@ -501,7 +503,7 @@ const ProductsPage = () => {
                   <span className="text-[10px] font-bold text-slate-600 group-hover:text-mirai-primary transition-colors text-center leading-tight">
                     {cat.name}
                   </span>
-                  <span className="text-[9px] text-slate-400 font-semibold">{count} parts</span>
+                  <span className="text-[9px] text-slate-400 font-semibold">{count} {count === 1 ? 'part' : 'parts'}</span>
                 </Link>
               );
             })}

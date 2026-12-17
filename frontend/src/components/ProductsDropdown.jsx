@@ -123,7 +123,7 @@ const ProductsDropdown = ({ closeMenu }) => {
               <Icon className="w-4 h-4 text-mirai-primary" />
             </div>
             <h4 className="text-base font-bold">{activeCat?.name}</h4>
-            <span className="ml-1 text-xs text-slate-400 font-medium">{count} parts</span>
+            <span className="ml-1 text-xs text-slate-400 font-medium">{count} {count === 1 ? 'part' : 'parts'}</span>
           </Link>
           <p className="text-xs text-slate-500 leading-relaxed pl-10">
             {activeCat?.description?.slice(0, 140)}…{' '}

@@ -5,14 +5,15 @@ import {
   Send
 } from 'lucide-react';
 import { updateMeta } from '../utils/seo';
+import { PAGE_META } from '../data/pageMeta';
 import { useContact } from '../context/ContactContext';
 
 const Contact = () => {
   const { isUnlocked, openModal } = useContact();
   useEffect(() => {
     updateMeta(
-      'Request a Quote | Mirai Technologies Electronic Components',
-      'Send your BOM for a same-day quotation. Authorized distributor of MOSFETs, ICs, microcontrollers & more. GST invoicing, pan-India delivery.',
+      PAGE_META['/contact'].title,
+      PAGE_META['/contact'].description,
       'request a quote, BOM quote, semiconductor distributor Mumbai, buy electronic components India, Mirai Technologies',
       'Mirai Technologies',
       'Mirai Technologies'
@@ -206,16 +207,7 @@ const Contact = () => {
                       <a href="https://miraitechnologies.net" target="_blank" rel="noopener noreferrer" className="font-medium text-lg hover:text-mirai-primary transition-colors">miraitechnologies.net</a>
                     </div>
                   </div>
-                  
-                  <div className="flex items-start gap-4">
-                    <div className="bg-white/10 p-3 rounded-xl shrink-0">
-                      <Building2 className="w-6 h-6 text-mirai-primary" />
-                    </div>
-                    <div>
-                      <div className="text-xs font-bold tracking-wider text-slate-400 uppercase mb-1">LinkedIn</div>
-                      <a href="#" className="font-medium text-lg hover:text-mirai-primary transition-colors">mirai-technologies-global</a>
-                    </div>
-                  </div>
+
                 </div>
               </motion.div>
 
@@ -337,7 +329,7 @@ const Contact = () => {
                     </button>
                   </div>
                   <p className="text-center text-xs text-slate-500 mt-4">
-                    By submitting, you agree our team will contact you regarding your inquiry. We never share your data.
+                    By submitting, you agree that our team may contact you about your inquiry. We never share your data.
                   </p>
                 </form>
               </motion.div>

@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { icFamilies, AUTHORIZED_MAKERS } from '../src/data/icFamilies.js';
+import { icSearchDescription } from '../src/data/pageMeta.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -135,7 +136,7 @@ export function renderPartSearch(stats) {
     }],
     seo: {
       title: 'IC Part Number Search | Mirai Technologies',
-      description: stats ? `Search ${fmt(stats.total)} IC part numbers from ${fmt(stats.makers)} manufacturers and request a quote. Mirai Technologies, Mumbai, India.` : 'Search IC part numbers and request a quote from Mirai Technologies, Mumbai, India.',
+      description: icSearchDescription(stats?.total, stats?.makers),
       keywords: ['IC part number search', 'integrated circuit search', 'IC distributor India', 'request IC quote'],
       canonical: url,
     },

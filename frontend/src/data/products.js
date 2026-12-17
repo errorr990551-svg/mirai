@@ -294318,7 +294318,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "4-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 4-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 4-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 4\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294387,7 +294387,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "4-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 4-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 4-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 4\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294456,7 +294456,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "6-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 6-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 6-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 6\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294525,7 +294525,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "6-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 6-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 6-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 6\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294594,7 +294594,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "8-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 8-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 8-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 8\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294663,7 +294663,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "8-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 8-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 8-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 8\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294732,7 +294732,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "10-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 10-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 10-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 10\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294801,7 +294801,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "10-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 10-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 10-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 10\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294870,7 +294870,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "12-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 12-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 12-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 12\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -294939,7 +294939,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "12-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 12-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 12-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 12\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295008,7 +295008,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "14-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 14-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 14-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 14\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295077,7 +295077,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "14-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 14-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 14-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 14\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295146,7 +295146,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "16-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 16-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 16-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 16\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295215,7 +295215,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "16-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 16-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 16-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 16\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295284,7 +295284,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "20-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 20-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 20-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 20\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295353,7 +295353,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "20-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 20-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 20-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 20\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295422,7 +295422,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "24-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 24-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 24-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 24\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295491,7 +295491,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "24-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 24-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 24-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 24\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295560,7 +295560,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "26-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 26-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 26-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 26\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295629,7 +295629,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "26-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 26-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 26-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 26\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295698,7 +295698,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "30-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 30-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 30-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 30\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295767,7 +295767,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "30-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 30-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 30-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 30\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295836,7 +295836,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "32-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 32-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 32-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 32\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295905,7 +295905,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "32-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 32-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 32-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 32\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -295974,7 +295974,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "40-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 40-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 40-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 40\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -296043,7 +296043,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "40-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 40-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 40-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 40\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -296112,7 +296112,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "50-pin 0.5mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 50-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 50-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 50\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -296181,7 +296181,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "50-pin 0.5mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 50-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 50-pin FFC/FPC connector uses 0.5mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 0.5mm\n• Pin Count: 50\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "0.5mm",
@@ -296250,7 +296250,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "4-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 4-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 4-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 4\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296319,7 +296319,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "4-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 4-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 4-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 4\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296388,7 +296388,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "6-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 6-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 6-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 6\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296457,7 +296457,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "6-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 6-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 6-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 6\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296526,7 +296526,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "8-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 8-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 8-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 8\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296595,7 +296595,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "8-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 8-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 8-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 8\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296664,7 +296664,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "10-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 10-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 10-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 10\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296733,7 +296733,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "10-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 10-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 10-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 10\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296802,7 +296802,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "12-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 12-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 12-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 12\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296871,7 +296871,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "12-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 12-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 12-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 12\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -296940,7 +296940,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "14-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 14-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 14-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 14\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297009,7 +297009,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "14-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 14-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 14-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 14\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297078,7 +297078,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "16-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 16-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 16-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 16\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297147,7 +297147,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "16-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 16-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 16-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 16\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297216,7 +297216,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "20-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 20-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 20-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 20\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297285,7 +297285,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "20-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 20-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 20-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 20\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297354,7 +297354,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "24-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 24-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 24-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 24\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297423,7 +297423,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "24-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 24-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 24-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 24\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297492,7 +297492,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "26-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 26-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 26-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 26\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297561,7 +297561,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "26-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 26-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 26-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 26\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297630,7 +297630,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "30-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 30-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 30-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 30\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297699,7 +297699,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "30-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 30-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 30-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 30\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297768,7 +297768,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "32-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 32-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 32-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 32\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297837,7 +297837,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "32-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 32-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 32-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 32\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297906,7 +297906,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "40-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 40-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 40-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 40\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -297975,7 +297975,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "40-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 40-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 40-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 40\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -298044,7 +298044,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "50-pin 1.0mm pitch FFC/FPC ZIF connector, top contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 50-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 50-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and top contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 50\n• Contact Orientation: Top Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -298113,7 +298113,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "50-pin 1.0mm pitch FFC/FPC ZIF connector, bottom contact, for flat flex cable connections on display and camera modules.",
-    "longDescription": "This 50-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This 50-pin FFC/FPC connector uses 1.0mm pitch with a zero-insertion-force (ZIF) latch and bottom contact orientation. It is used to connect flat flex cables (FFC) or flexible printed circuits (FPC) to a mainboard, commonly for display modules, camera modules, and touch panel ribbon connections in consumer electronics assembly. Mirai Technologies stocks this pin count and pitch combination for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Pitch: 1.0mm\n• Pin Count: 50\n• Contact Orientation: Bottom Contact",
     "specs": {
       "Pitch": "1.0mm",
@@ -314152,7 +314152,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the CD4034 IC?",
-        "a": "The CD4034 is a 8-stage static bidirectional parallel/serial input/output bus register from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4034BM."
+        "a": "The CD4034 is an 8-stage static bidirectional parallel/serial input/output bus register from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4034BM."
       },
       {
         "q": "What supply voltage does the CD4034 need?",
@@ -314198,7 +314198,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The CD4034 is a 8-stage static bidirectional parallel/serial input/output bus register in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4034BM, a 24-pin SOIC part rated for −55 °C to 125 °C.",
+      "The CD4034 is an 8-stage static bidirectional parallel/serial input/output bus register in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4034BM, a 24-pin SOIC part rated for −55 °C to 125 °C.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "CD4000B-series CMOS logic runs from 3 V to 18 V and draws very little supply current when idle, which suits battery-powered and 12 V circuits. Texas Instruments specifies its CD4000B parts from −55 °C to 125 °C. Outputs are weaker and slower than 74HC at 5 V, so they are best suited to low-speed control logic.",
       "Mirai stocks CD4034 (DIP-24) at ₹79 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD4034BM. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -314923,7 +314923,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F164 IC?",
-        "a": "The 74F164 is a 8-bit serial-in, parallel-out shift register from the 74F (FAST Schottky TTL) family."
+        "a": "The 74F164 is an 8-bit serial-in, parallel-out shift register from the 74F (FAST Schottky TTL) family."
       },
       {
         "q": "What is the 74F164 price in India?",
@@ -314957,7 +314957,7 @@ export const products = [
     "fbtLinks": [],
     "specCheck": null,
     "overview": [
-      "The 74F164 is a 8-bit serial-in, parallel-out shift register in the 74F (FAST Schottky TTL) logic family.",
+      "The 74F164 is an 8-bit serial-in, parallel-out shift register in the 74F (FAST Schottky TTL) logic family.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F164 (DIP-14) at ₹19 + 18% GST per piece for 1–9 pieces. Ask for the maker and date code with your quote, and check the electrical limits in that maker's datasheet before you design the part in."
@@ -315205,7 +315205,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F240 IC?",
-        "a": "The 74F240 is a octal inverting buffer/line driver with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F240N."
+        "a": "The 74F240 is an octal inverting buffer/line driver with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F240N."
       },
       {
         "q": "What supply voltage does the 74F240 need?",
@@ -315264,7 +315264,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74F240 is a octal inverting buffer/line driver with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F240N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74F240 is an octal inverting buffer/line driver with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F240N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F240 (DIP-20) at ₹17 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74F240N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -315327,7 +315327,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F244 IC?",
-        "a": "The 74F244 is a octal buffer/line driver with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F244N."
+        "a": "The 74F244 is an octal buffer/line driver with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F244N."
       },
       {
         "q": "What supply voltage does the 74F244 need?",
@@ -315386,7 +315386,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74F244 is a octal buffer/line driver with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F244N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74F244 is an octal buffer/line driver with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F244N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F244 (DIP-20) at ₹19 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74F244N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -315771,7 +315771,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F521 IC?",
-        "a": "The 74F521 is a 8-bit identity comparator from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F521N."
+        "a": "The 74F521 is an 8-bit identity comparator from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F521N."
       },
       {
         "q": "What supply voltage does the 74F521 need?",
@@ -315817,7 +315817,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74F521 is a 8-bit identity comparator in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F521N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74F521 is an 8-bit identity comparator in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F521N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "A digital comparator checks two binary words and reports whether they are equal; magnitude comparators also report which word is larger. Uses include address matching and threshold detection.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F521 (DIP-20) at ₹39 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74F521N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -315877,7 +315877,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F533 IC?",
-        "a": "The 74F533 is a octal transparent latch with 3-state inverting outputs from the 74F (FAST Schottky TTL) family."
+        "a": "The 74F533 is an octal transparent latch with 3-state inverting outputs from the 74F (FAST Schottky TTL) family."
       },
       {
         "q": "What is the 74F533 price in India?",
@@ -315904,7 +315904,7 @@ export const products = [
     "fbtLinks": [],
     "specCheck": null,
     "overview": [
-      "The 74F533 is a octal transparent latch with 3-state inverting outputs in the 74F (FAST Schottky TTL) logic family.",
+      "The 74F533 is an octal transparent latch with 3-state inverting outputs in the 74F (FAST Schottky TTL) logic family.",
       "A transparent latch passes its input through while enabled and holds the last value when the enable is removed. Latches capture data from multiplexed buses and hold outputs steady for displays and peripherals.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F533 (DIP-20) at ₹39 + 18% GST per piece for 1–9 pieces. Ask for the maker and date code with your quote, and check the electrical limits in that maker's datasheet before you design the part in."
@@ -315967,7 +315967,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F541 IC?",
-        "a": "The 74F541 is a octal buffer/line driver with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F541N."
+        "a": "The 74F541 is an octal buffer/line driver with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F541N."
       },
       {
         "q": "What supply voltage does the 74F541 need?",
@@ -316013,7 +316013,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74F541 is a octal buffer/line driver with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F541N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74F541 is an octal buffer/line driver with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F541N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F541 (DIP-20) at ₹18 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74F541N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -316076,7 +316076,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F574 IC?",
-        "a": "The 74F574 is a octal edge-triggered D-type flip-flop with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F574N."
+        "a": "The 74F574 is an octal edge-triggered D-type flip-flop with 3-state outputs from the 74F (FAST Schottky TTL) family. Texas Instruments sells it as the SN74F574N."
       },
       {
         "q": "What supply voltage does the 74F574 need?",
@@ -316129,7 +316129,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74F574 is a octal edge-triggered D-type flip-flop with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F574N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74F574 is an octal edge-triggered D-type flip-flop with 3-state outputs in the 74F (FAST Schottky TTL) logic family. Texas Instruments makes it as the SN74F574N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "D-type registers capture a group of bits on one clock edge, so a whole data word is sampled at the same instant. Typical uses are bus registers, pipeline stages and output ports.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F574 (DIP-20) at ₹19 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74F574N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -316275,7 +316275,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74F640 IC?",
-        "a": "The 74F640 is a octal inverting bus transceiver with 3-state outputs from the 74F (FAST Schottky TTL) family."
+        "a": "The 74F640 is an octal inverting bus transceiver with 3-state outputs from the 74F (FAST Schottky TTL) family."
       },
       {
         "q": "What is the 74F640 price in India?",
@@ -316302,7 +316302,7 @@ export const products = [
     "fbtLinks": [],
     "specCheck": null,
     "overview": [
-      "The 74F640 is a octal inverting bus transceiver with 3-state outputs in the 74F (FAST Schottky TTL) logic family.",
+      "The 74F640 is an octal inverting bus transceiver with 3-state outputs in the 74F (FAST Schottky TTL) logic family.",
       "A bus transceiver passes data in either direction between two buses. A direction input chooses the flow, and an enable input isolates the buses when neither side should drive.",
       "74F (FAST) is a high-speed Schottky TTL family for 5 V systems where 74LS is too slow. Texas Instruments specifies its SN74F parts for a 4.5 V to 5.5 V supply and 0 °C to 70 °C operation.",
       "Mirai stocks 74F640 (DIP-20) at ₹39 + 18% GST per piece for 1–9 pieces. Ask for the maker and date code with your quote, and check the electrical limits in that maker's datasheet before you design the part in."
@@ -317411,7 +317411,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC241 IC?",
-        "a": "The 74HC241 is a octal buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC241N."
+        "a": "The 74HC241 is an octal buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC241N."
       },
       {
         "q": "What supply voltage does the 74HC241 need?",
@@ -317457,7 +317457,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC241 is a octal buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC241N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC241 is an octal buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC241N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC241 (DIP-20) at ₹25 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC241N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -317520,7 +317520,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC244 IC?",
-        "a": "The 74HC244 is a octal buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC244N."
+        "a": "The 74HC244 is an octal buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC244N."
       },
       {
         "q": "What supply voltage does the 74HC244 need?",
@@ -317583,7 +317583,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC244 is a octal buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC244N, a 20-pin PDIP part rated for −40 °C to 125 °C.",
+      "The 74HC244 is an octal buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC244N, a 20-pin PDIP part rated for −40 °C to 125 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC244 (DIP-20) at ₹23 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC244N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -318433,7 +318433,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC40103 IC?",
-        "a": "The 74HC40103 is a 8-stage presettable synchronous down counter from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC40103E."
+        "a": "The 74HC40103 is an 8-stage presettable synchronous down counter from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC40103E."
       },
       {
         "q": "What supply voltage does the 74HC40103 need?",
@@ -318479,7 +318479,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC40103 is a 8-stage presettable synchronous down counter in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC40103E, a 16-pin PDIP part rated for −55 °C to 125 °C.",
+      "The 74HC40103 is an 8-stage presettable synchronous down counter in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC40103E, a 16-pin PDIP part rated for −55 °C to 125 °C.",
       "Counters advance on each clock pulse and are used for frequency division, event counting, timing and sequencing.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC40103 (DIP-16) at ₹69 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD74HC40103E. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -319411,7 +319411,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC4351 IC?",
-        "a": "The 74HC4351 is a 8-channel analog multiplexer/demultiplexer with address latches from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC4351E."
+        "a": "The 74HC4351 is an 8-channel analog multiplexer/demultiplexer with address latches from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC4351E."
       },
       {
         "q": "What supply voltage does the 74HC4351 need?",
@@ -319457,7 +319457,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC4351 is a 8-channel analog multiplexer/demultiplexer with address latches in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC4351E, a 20-pin PDIP part rated for −55 °C to 125 °C.",
+      "The 74HC4351 is an 8-channel analog multiplexer/demultiplexer with address latches in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC4351E, a 20-pin PDIP part rated for −55 °C to 125 °C.",
       "An analog multiplexer connects one of several channels to a common terminal under digital control. Signals can pass in either direction, so the same part works as a demultiplexer. A typical use is scanning several sensors into one ADC input.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC4351 (DIP-20) at ₹49 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD74HC4351E. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -319750,7 +319750,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC590 IC?",
-        "a": "The 74HC590 is a 8-bit binary counter with output register and 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC590AN."
+        "a": "The 74HC590 is an 8-bit binary counter with output register and 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC590AN."
       },
       {
         "q": "What supply voltage does the 74HC590 need?",
@@ -319796,7 +319796,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC590 is a 8-bit binary counter with output register and 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC590AN, a 16-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC590 is an 8-bit binary counter with output register and 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC590AN, a 16-pin PDIP part rated for −40 °C to 85 °C.",
       "Counters advance on each clock pulse and are used for frequency division, event counting, timing and sequencing.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC590 (DIP-16) at ₹35 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC590AN. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -319859,7 +319859,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC646 IC?",
-        "a": "The 74HC646 is a octal bus transceiver and register with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC646DWR."
+        "a": "The 74HC646 is an octal bus transceiver and register with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC646DWR."
       },
       {
         "q": "What supply voltage does the 74HC646 need?",
@@ -319905,7 +319905,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC646 is a octal bus transceiver and register with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC646DWR, a 24-pin SOIC part rated for −40 °C to 85 °C.",
+      "The 74HC646 is an octal bus transceiver and register with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC646DWR, a 24-pin SOIC part rated for −40 °C to 85 °C.",
       "A bus transceiver passes data in either direction between two buses. A direction input chooses the flow, and an enable input isolates the buses when neither side should drive.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC646 (DIP-24) at ₹45 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC646DWR. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -321442,7 +321442,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS240 IC?",
-        "a": "The 74LS240 is a octal inverting buffer/line driver with 3-state outputs from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS240N."
+        "a": "The 74LS240 is an octal inverting buffer/line driver with 3-state outputs from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS240N."
       },
       {
         "q": "What supply voltage does the 74LS240 need?",
@@ -321501,7 +321501,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74LS240 is a octal inverting buffer/line driver with 3-state outputs in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS240N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74LS240 is an octal inverting buffer/line driver with 3-state outputs in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS240N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS240 (DIP-20) at ₹29 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74LS240N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -322916,7 +322916,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS273 IC?",
-        "a": "The 74LS273 is a octal D-type flip-flop with clear from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS273N."
+        "a": "The 74LS273 is an octal D-type flip-flop with clear from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS273N."
       },
       {
         "q": "What supply voltage does the 74LS273 need?",
@@ -322969,7 +322969,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74LS273 is a octal D-type flip-flop with clear in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS273N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74LS273 is an octal D-type flip-flop with clear in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS273N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "D-type registers capture a group of bits on one clock edge, so a whole data word is sampled at the same instant. Typical uses are bus registers, pipeline stages and output ports.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS273 (SMD) at ₹29 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74LS273N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -323324,7 +323324,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS299 IC?",
-        "a": "The 74LS299 is a 8-bit universal shift/storage register with 3-state I/O from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS299N."
+        "a": "The 74LS299 is an 8-bit universal shift/storage register with 3-state I/O from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS299N."
       },
       {
         "q": "What supply voltage does the 74LS299 need?",
@@ -323370,7 +323370,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74LS299 is a 8-bit universal shift/storage register with 3-state I/O in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS299N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74LS299 is an 8-bit universal shift/storage register with 3-state I/O in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS299N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS299 (DIP-20) at ₹35 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74LS299N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -323538,7 +323538,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS323 IC?",
-        "a": "The 74LS323 is a 8-bit universal shift/storage register with synchronous clear and 3-state I/O from the 74LS (low-power Schottky TTL) family."
+        "a": "The 74LS323 is an 8-bit universal shift/storage register with synchronous clear and 3-state I/O from the 74LS (low-power Schottky TTL) family."
       },
       {
         "q": "What is the 74LS323 price in India?",
@@ -323565,7 +323565,7 @@ export const products = [
     "fbtLinks": [],
     "specCheck": null,
     "overview": [
-      "The 74LS323 is a 8-bit universal shift/storage register with synchronous clear and 3-state I/O in the 74LS (low-power Schottky TTL) logic family.",
+      "The 74LS323 is an 8-bit universal shift/storage register with synchronous clear and 3-state I/O in the 74LS (low-power Schottky TTL) logic family.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS323 (DIP-20) at ₹35 + 18% GST per piece for 1–9 pieces. Ask for the maker and date code with your quote, and check the electrical limits in that maker's datasheet before you design the part in."
@@ -324520,7 +324520,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS51 IC?",
-        "a": "The 74LS51 is a AND-OR-invert gate from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS51N."
+        "a": "The 74LS51 is an AND-OR-invert gate from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS51N."
       },
       {
         "q": "What supply voltage does the 74LS51 need?",
@@ -324566,7 +324566,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74LS51 is a AND-OR-invert gate in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS51N, a 14-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74LS51 is an AND-OR-invert gate in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS51N, a 14-pin PDIP part rated for 0 °C to 70 °C.",
       "Logic gates like this are the glue between larger chips: they combine enable, chip-select and handshake signals, and spare gates are often used to invert or gate a stray signal.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS51 (DIP-14) at ₹29 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74LS51N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -324711,7 +324711,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS573 IC?",
-        "a": "The 74LS573 is a octal transparent D-type latch with 3-state outputs from the 74LS (low-power Schottky TTL) family."
+        "a": "The 74LS573 is an octal transparent D-type latch with 3-state outputs from the 74LS (low-power Schottky TTL) family."
       },
       {
         "q": "What is the 74LS573 price in India?",
@@ -324745,7 +324745,7 @@ export const products = [
     "fbtLinks": [],
     "specCheck": null,
     "overview": [
-      "The 74LS573 is a octal transparent D-type latch with 3-state outputs in the 74LS (low-power Schottky TTL) logic family.",
+      "The 74LS573 is an octal transparent D-type latch with 3-state outputs in the 74LS (low-power Schottky TTL) logic family.",
       "A transparent latch passes its input through while enabled and holds the last value when the enable is removed. Latches capture data from multiplexed buses and hold outputs steady for displays and peripherals.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS573 (DIP-20) at ₹39 + 18% GST per piece for 1–9 pieces. Ask for the maker and date code with your quote, and check the electrical limits in that maker's datasheet before you design the part in."
@@ -324807,7 +324807,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS598 IC?",
-        "a": "The 74LS598 is a 8-bit shift register with input latches from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS598N."
+        "a": "The 74LS598 is an 8-bit shift register with input latches from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS598N."
       },
       {
         "q": "What supply voltage does the 74LS598 need?",
@@ -324853,7 +324853,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74LS598 is a 8-bit shift register with input latches in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS598N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74LS598 is an 8-bit shift register with input latches in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS598N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS598 (DIP-20) at ₹55 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74LS598N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -325225,7 +325225,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC354 IC?",
-        "a": "The 74HC354 is a 8-input multiplexer with input latches and 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC354E."
+        "a": "The 74HC354 is an 8-input multiplexer with input latches and 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC354E."
       },
       {
         "q": "What supply voltage does the 74HC354 need?",
@@ -325271,7 +325271,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC354 is a 8-input multiplexer with input latches and 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC354E, a 20-pin PDIP part rated for −55 °C to 125 °C.",
+      "The 74HC354 is an 8-input multiplexer with input latches and 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC354E, a 20-pin PDIP part rated for −55 °C to 125 °C.",
       "A data selector (multiplexer) routes one of several digital inputs to its output under control of select lines. Uses include sharing a bus between sources, parallel-to-serial conversion and generating logic functions.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks CD74HC354 (DIP-20) at ₹39 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD74HC354E. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -326288,7 +326288,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC148 IC?",
-        "a": "The 74HC148 is a 8-line to 3-line priority encoder from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC148N."
+        "a": "The 74HC148 is an 8-line to 3-line priority encoder from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC148N."
       },
       {
         "q": "What supply voltage does the 74HC148 need?",
@@ -326334,7 +326334,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC148 is a 8-line to 3-line priority encoder in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC148N, a 16-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC148 is an 8-line to 3-line priority encoder in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC148N, a 16-pin PDIP part rated for −40 °C to 85 °C.",
       "A priority encoder reports, as a binary code, the highest-priority input that is active. Typical uses are keypad and interrupt encoding.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC148 (DIP-16) at ₹28 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC148N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -326396,7 +326396,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC151 IC?",
-        "a": "The 74HC151 is a 8-line to 1-line data selector/multiplexer from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC151N."
+        "a": "The 74HC151 is an 8-line to 1-line data selector/multiplexer from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC151N."
       },
       {
         "q": "What supply voltage does the 74HC151 need?",
@@ -326453,7 +326453,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC151 is a 8-line to 1-line data selector/multiplexer in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC151N, a 16-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC151 is an 8-line to 1-line data selector/multiplexer in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC151N, a 16-pin PDIP part rated for −40 °C to 85 °C.",
       "A data selector (multiplexer) routes one of several digital inputs to its output under control of select lines. Uses include sharing a bus between sources, parallel-to-serial conversion and generating logic functions.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC151 (DIP-16) at ₹21 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC151N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -326838,7 +326838,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC164 IC?",
-        "a": "The 74HC164 is a 8-bit serial-in, parallel-out shift register from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC164N."
+        "a": "The 74HC164 is an 8-bit serial-in, parallel-out shift register from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC164N."
       },
       {
         "q": "What supply voltage does the 74HC164 need?",
@@ -326891,7 +326891,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC164 is a 8-bit serial-in, parallel-out shift register in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC164N, a 14-pin PDIP part rated for −40 °C to 125 °C.",
+      "The 74HC164 is an 8-bit serial-in, parallel-out shift register in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC164N, a 14-pin PDIP part rated for −40 °C to 125 °C.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC164 (DIP-14) at ₹15 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC164N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -326953,7 +326953,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC165 IC?",
-        "a": "The 74HC165 is a 8-bit parallel-load shift register from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC165N."
+        "a": "The 74HC165 is an 8-bit parallel-load shift register from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC165N."
       },
       {
         "q": "What supply voltage does the 74HC165 need?",
@@ -326999,7 +326999,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC165 is a 8-bit parallel-load shift register in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC165N, a 16-pin PDIP part rated for −40 °C to 125 °C.",
+      "The 74HC165 is an 8-bit parallel-load shift register in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC165N, a 16-pin PDIP part rated for −40 °C to 125 °C.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC165 (DIP-16) at ₹24 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC165N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -327397,7 +327397,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC240 IC?",
-        "a": "The 74HC240 is a octal inverting buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC240N."
+        "a": "The 74HC240 is an octal inverting buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC240N."
       },
       {
         "q": "What supply voltage does the 74HC240 need?",
@@ -327460,7 +327460,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC240 is a octal inverting buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC240N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC240 is an octal inverting buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC240N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC240 (DIP-20) at ₹15 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC240N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -327642,7 +327642,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC273 IC?",
-        "a": "The 74HC273 is a octal D-type flip-flop with clear from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC273N."
+        "a": "The 74HC273 is an octal D-type flip-flop with clear from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC273N."
       },
       {
         "q": "What supply voltage does the 74HC273 need?",
@@ -327699,7 +327699,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC273 is a octal D-type flip-flop with clear in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC273N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC273 is an octal D-type flip-flop with clear in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC273N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
       "D-type registers capture a group of bits on one clock edge, so a whole data word is sampled at the same instant. Typical uses are bus registers, pipeline stages and output ports.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC273 (SMD) at ₹38 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC273N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -327989,7 +327989,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC373 IC?",
-        "a": "The 74HC373 is a octal transparent D-type latch with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC373N."
+        "a": "The 74HC373 is an octal transparent D-type latch with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC373N."
       },
       {
         "q": "What supply voltage does the 74HC373 need?",
@@ -328035,7 +328035,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC373 is a octal transparent D-type latch with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC373N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC373 is an octal transparent D-type latch with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC373N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
       "A transparent latch passes its input through while enabled and holds the last value when the enable is removed. Latches capture data from multiplexed buses and hold outputs steady for displays and peripherals.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC373 (SMD) at ₹23 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC373N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -328098,7 +328098,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC374 IC?",
-        "a": "The 74HC374 is a octal edge-triggered D-type flip-flop with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC374N."
+        "a": "The 74HC374 is an octal edge-triggered D-type flip-flop with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC374N."
       },
       {
         "q": "What supply voltage does the 74HC374 need?",
@@ -328144,7 +328144,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC374 is a octal edge-triggered D-type flip-flop with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC374N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC374 is an octal edge-triggered D-type flip-flop with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC374N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
       "D-type registers capture a group of bits on one clock edge, so a whole data word is sampled at the same instant. Typical uses are bus registers, pipeline stages and output ports.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC374 (DIP-20) at ₹18 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC374N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -328768,7 +328768,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC540 IC?",
-        "a": "The 74HC540 is a octal inverting buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC540N."
+        "a": "The 74HC540 is an octal inverting buffer/line driver with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC540N."
       },
       {
         "q": "What supply voltage does the 74HC540 need?",
@@ -328814,7 +328814,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC540 is a octal inverting buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC540N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC540 is an octal inverting buffer/line driver with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC540N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC540 (SMD) at ₹35 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC540N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -328877,7 +328877,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC573 IC?",
-        "a": "The 74HC573 is a octal transparent D-type latch with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC573E."
+        "a": "The 74HC573 is an octal transparent D-type latch with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the CD74HC573E."
       },
       {
         "q": "What supply voltage does the 74HC573 need?",
@@ -328934,7 +328934,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC573 is a octal transparent D-type latch with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC573E, a 20-pin PDIP part rated for −55 °C to 125 °C.",
+      "The 74HC573 is an octal transparent D-type latch with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the CD74HC573E, a 20-pin PDIP part rated for −55 °C to 125 °C.",
       "A transparent latch passes its input through while enabled and holds the last value when the enable is removed. Latches capture data from multiplexed buses and hold outputs steady for displays and peripherals.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC573 (SMD) at ₹29 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD74HC573E. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -328997,7 +328997,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74HC574 IC?",
-        "a": "The 74HC574 is a octal edge-triggered D-type flip-flop with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC574N."
+        "a": "The 74HC574 is an octal edge-triggered D-type flip-flop with 3-state outputs from the 74HC (high-speed CMOS) family. Texas Instruments sells it as the SN74HC574N."
       },
       {
         "q": "What supply voltage does the 74HC574 need?",
@@ -329050,7 +329050,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74HC574 is a octal edge-triggered D-type flip-flop with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC574N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
+      "The 74HC574 is an octal edge-triggered D-type flip-flop with 3-state outputs in the 74HC (high-speed CMOS) logic family. Texas Instruments makes it as the SN74HC574N, a 20-pin PDIP part rated for −40 °C to 85 °C.",
       "D-type registers capture a group of bits on one clock edge, so a whole data word is sampled at the same instant. Typical uses are bus registers, pipeline stages and output ports.",
       "74HC is high-speed CMOS logic that runs from 2 V to 6 V and draws very little current when it is not switching. Its inputs use CMOS thresholds: at a 4.5 V supply the minimum high-level input voltage is 3.15 V, above what a 74LS output is guaranteed to give, so 74HC parts driven by TTL outputs may not switch reliably. The 74HCT version of a part has TTL-compatible inputs.",
       "Mirai stocks 74HC574 (SMD) at ₹29 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74HC574N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -331678,7 +331678,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS244 IC?",
-        "a": "The 74LS244 is a octal buffer/line driver with 3-state outputs from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS244N."
+        "a": "The 74LS244 is an octal buffer/line driver with 3-state outputs from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS244N."
       },
       {
         "q": "What supply voltage does the 74LS244 need?",
@@ -331737,7 +331737,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74LS244 is a octal buffer/line driver with 3-state outputs in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS244N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74LS244 is an octal buffer/line driver with 3-state outputs in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS244N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "Buffers and line drivers repeat a logic signal with more drive than an ordinary gate output, so one source can feed a heavily loaded bus or a long PCB trace. Parts with 3-state outputs can disconnect from the bus when their enable input is inactive.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS244 (SMD) at ₹37 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74LS244N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -331800,7 +331800,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the 74LS245 IC?",
-        "a": "The 74LS245 is a octal bus transceiver with 3-state outputs from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS245N."
+        "a": "The 74LS245 is an octal bus transceiver with 3-state outputs from the 74LS (low-power Schottky TTL) family. Texas Instruments sells it as the SN74LS245N."
       },
       {
         "q": "What supply voltage does the 74LS245 need?",
@@ -331846,7 +331846,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The 74LS245 is a octal bus transceiver with 3-state outputs in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS245N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
+      "The 74LS245 is an octal bus transceiver with 3-state outputs in the 74LS (low-power Schottky TTL) logic family. Texas Instruments makes it as the SN74LS245N, a 20-pin PDIP part rated for 0 °C to 70 °C.",
       "A bus transceiver passes data in either direction between two buses. A direction input chooses the flow, and an enable input isolates the buses when neither side should drive.",
       "The 74LS family is low-power Schottky TTL. Texas Instruments specifies its SN74LS parts for a 4.75 V to 5.25 V supply (5 V nominal) and 0 °C to 70 °C operation. Inputs treat 2 V or more as a high level and 0.8 V or less as a low level, the standard TTL thresholds most 5 V logic is designed around.",
       "Mirai stocks 74LS245 (DIP-20) at ₹38 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the SN74LS245N. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -333509,7 +333509,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the CD4068 IC?",
-        "a": "The CD4068 is a 8-input NAND/AND gate from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4068BE."
+        "a": "The CD4068 is an 8-input NAND/AND gate from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4068BE."
       },
       {
         "q": "What supply voltage does the CD4068 need?",
@@ -333555,7 +333555,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The CD4068 is a 8-input NAND/AND gate in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4068BE, a 14-pin PDIP part rated for −55 °C to 125 °C.",
+      "The CD4068 is an 8-input NAND/AND gate in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4068BE, a 14-pin PDIP part rated for −55 °C to 125 °C.",
       "Logic gates like this are the glue between larger chips: they combine enable, chip-select and handshake signals, and spare gates are often used to invert or gate a stray signal.",
       "CD4000B-series CMOS logic runs from 3 V to 18 V and draws very little supply current when idle, which suits battery-powered and 12 V circuits. Texas Instruments specifies its CD4000B parts from −55 °C to 125 °C. Outputs are weaker and slower than 74HC at 5 V, so they are best suited to low-speed control logic.",
       "Mirai stocks CD4068 (DIP-14) at ₹23 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD4068BE. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -334278,7 +334278,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the CD4078 IC?",
-        "a": "The CD4078 is a 8-input NOR/OR gate from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4078BE."
+        "a": "The CD4078 is an 8-input NOR/OR gate from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4078BE."
       },
       {
         "q": "What supply voltage does the CD4078 need?",
@@ -334324,7 +334324,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The CD4078 is a 8-input NOR/OR gate in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4078BE, a 14-pin PDIP part rated for −55 °C to 125 °C.",
+      "The CD4078 is an 8-input NOR/OR gate in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4078BE, a 14-pin PDIP part rated for −55 °C to 125 °C.",
       "Logic gates like this are the glue between larger chips: they combine enable, chip-select and handshake signals, and spare gates are often used to invert or gate a stray signal.",
       "CD4000B-series CMOS logic runs from 3 V to 18 V and draws very little supply current when idle, which suits battery-powered and 12 V circuits. Texas Instruments specifies its CD4000B parts from −55 °C to 125 °C. Outputs are weaker and slower than 74HC at 5 V, so they are best suited to low-speed control logic.",
       "Mirai stocks CD4078 (DIP-14) at ₹26 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD4078BE. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -334603,7 +334603,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the CD4094 IC?",
-        "a": "The CD4094 is a 8-stage shift-and-store bus register with 3-state outputs from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4094BE."
+        "a": "The CD4094 is an 8-stage shift-and-store bus register with 3-state outputs from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4094BE."
       },
       {
         "q": "What supply voltage does the CD4094 need?",
@@ -334649,7 +334649,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The CD4094 is a 8-stage shift-and-store bus register with 3-state outputs in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4094BE, a 16-pin PDIP part rated for −55 °C to 125 °C.",
+      "The CD4094 is an 8-stage shift-and-store bus register with 3-state outputs in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4094BE, a 16-pin PDIP part rated for −55 °C to 125 °C.",
       "Shift registers move data one position per clock pulse, converting between serial and parallel form. Common uses are adding outputs or inputs to a microcontroller, reading banks of switches and building digital delay lines.",
       "CD4000B-series CMOS logic runs from 3 V to 18 V and draws very little supply current when idle, which suits battery-powered and 12 V circuits. Texas Instruments specifies its CD4000B parts from −55 °C to 125 °C. Outputs are weaker and slower than 74HC at 5 V, so they are best suited to low-speed control logic.",
       "Mirai stocks CD4094 (DIP-16) at ₹20 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD4094BE. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -334711,7 +334711,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the CD4099 IC?",
-        "a": "The CD4099 is a 8-bit addressable latch from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4099BE."
+        "a": "The CD4099 is an 8-bit addressable latch from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4099BE."
       },
       {
         "q": "What supply voltage does the CD4099 need?",
@@ -334757,7 +334757,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The CD4099 is a 8-bit addressable latch in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4099BE, a 16-pin PDIP part rated for −55 °C to 125 °C.",
+      "The CD4099 is an 8-bit addressable latch in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4099BE, a 16-pin PDIP part rated for −55 °C to 125 °C.",
       "A transparent latch passes its input through while enabled and holds the last value when the enable is removed. Latches capture data from multiplexed buses and hold outputs steady for displays and peripherals.",
       "CD4000B-series CMOS logic runs from 3 V to 18 V and draws very little supply current when idle, which suits battery-powered and 12 V circuits. Texas Instruments specifies its CD4000B parts from −55 °C to 125 °C. Outputs are weaker and slower than 74HC at 5 V, so they are best suited to low-speed control logic.",
       "Mirai stocks CD4099 (DIP-16) at ₹21 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD4099BE. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."
@@ -335350,7 +335350,7 @@ export const products = [
     "faqs": [
       {
         "q": "What is the CD4532 IC?",
-        "a": "The CD4532 is a 8-bit priority encoder from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4532BE."
+        "a": "The CD4532 is an 8-bit priority encoder from the CD4000B-series CMOS family. Texas Instruments sells it as the CD4532BE."
       },
       {
         "q": "What supply voltage does the CD4532 need?",
@@ -335396,7 +335396,7 @@ export const products = [
       ]
     },
     "overview": [
-      "The CD4532 is a 8-bit priority encoder in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4532BE, a 16-pin PDIP part rated for −55 °C to 125 °C.",
+      "The CD4532 is an 8-bit priority encoder in the CD4000B-series CMOS logic family. Texas Instruments makes it as the CD4532BE, a 16-pin PDIP part rated for −55 °C to 125 °C.",
       "A priority encoder reports, as a binary code, the highest-priority input that is active. Typical uses are keypad and interrupt encoding.",
       "CD4000B-series CMOS logic runs from 3 V to 18 V and draws very little supply current when idle, which suits battery-powered and 12 V circuits. Texas Instruments specifies its CD4000B parts from −55 °C to 125 °C. Outputs are weaker and slower than 74HC at 5 V, so they are best suited to low-speed control logic.",
       "Mirai stocks CD4532 (DIP-16) at ₹34 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the CD4532BE. The parts in stock may come from another maker of the same industry-standard device, so ask for the brand and date code with your quote if your design calls for a specific maker."

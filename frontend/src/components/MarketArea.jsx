@@ -4,16 +4,17 @@ import { motion } from 'framer-motion';
 import { MapPin, ChevronRight } from 'lucide-react';
 import cityPages from '../data/cityPages.json';
 import { updatePageSEO } from '../utils/seo';
+import { PAGE_META } from '../data/pageMeta';
 
 const MarketArea = () => {
   useEffect(() => {
     updatePageSEO(
-      'Industrial Delivery Hubs & Regional Supply | Mirai Technologies',
-      'Mirai Technologies independent B2B stockist delivers electronic components to 25 primary industrial hubs and manufacturing clusters across India.',
+      PAGE_META['/market-area'].title,
+      PAGE_META['/market-area'].description,
       'https://miraitechnologies.net/market-area',
       'index, follow',
-      'Industrial Delivery Hubs & Regional Supply | Mirai Technologies',
-      'Mirai Technologies independent B2B stockist delivers electronic components to 25 primary industrial hubs and manufacturing clusters across India.',
+      PAGE_META['/market-area'].title,
+      PAGE_META['/market-area'].description,
       'market area, cities we serve, electronics distributor india, semiconductor delivery cities, Mirai Technologies market area',
       'Mirai Technologies',
       'Mirai Technologies'
@@ -70,7 +71,7 @@ const MarketArea = () => {
         {/* Title */}
         <div className="mb-12">
           <h1 className="text-3xl sm:text-4xl font-heading font-black text-slate-900 tracking-tight">
-            India Cities : We Serve
+            Cities We Serve in India
           </h1>
           <div className="w-24 h-1.5 bg-mirai-primary mt-3 rounded-full" />
         </div>

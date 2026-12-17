@@ -35,7 +35,7 @@ const Footer = () => {
             </p>
             <div className="flex flex-wrap gap-2">
               <span className="text-xs font-semibold bg-white/5 border border-white/10 px-3 py-1.5 rounded text-slate-300">ISO 9001:2015</span>
-              <span className="text-xs font-semibold bg-white/5 border border-white/10 px-3 py-1.5 rounded text-slate-300">GSTIN Aware</span>
+              <span className="text-xs font-semibold bg-white/5 border border-white/10 px-3 py-1.5 rounded text-slate-300">GST Registered</span>
               <span className="text-xs font-semibold bg-white/5 border border-white/10 px-3 py-1.5 rounded text-slate-300">DUNS Registered</span>
             </div>
           </div>

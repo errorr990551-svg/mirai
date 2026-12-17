@@ -210,11 +210,9 @@ export function injectProductSchema(product, categorySlug) {
     "@context": "https://schema.org/",
     "@type": "Product",
     "name": product.partNumber && !String(product.name || '').startsWith(product.partNumber) ? `${product.partNumber} ${product.name || ''}`.trim() : product.name,
-    "image": [
-      product.heroImage?.filename
-        ? `https://miraitechnologies.net/images/${product.heroImage.filename}`
-        : "https://miraitechnologies.net/images/default.webp"
-    ],
+    // Product photos are served from the site root; a part without a photo has no image
+    // (the old /images/ paths and default.webp do not exist).
+    ...(product.heroImage?.filename ? { "image": [`https://miraitechnologies.net/${product.heroImage.filename}`] } : {}),
     "description": product.shortDescription || product.description,
     "sku": product.partNumber,
     "mpn": product.partNumber,

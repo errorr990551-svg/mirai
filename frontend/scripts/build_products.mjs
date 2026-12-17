@@ -561,8 +561,9 @@ function mapGenericProduct(r, defaultPrefix, categoryId, categoryGroup, defaultM
     applications: r['Key Applications'] || '',
     datasheetUrl: '',
     priority: 'Medium',
-    shortDescription: r['Short Description'] || '',
-    longDescription: r['Long Description (SEO/GEO)'] || r['Short Description'] || '',
+    // The FFC/FPC sheet repeats a word ("top contact contact orientation").
+    shortDescription: (r['Short Description'] || '').replace(/\bcontact contact\b/g, 'contact'),
+    longDescription: (r['Long Description (SEO/GEO)'] || r['Short Description'] || '').replace(/\bcontact contact\b/g, 'contact'),
     keySpecsRaw: keySpecsLines,
     specs: specs,
     metaTitle: r['Meta Title (SEO)'] || `${r['Product Name']} | Mirai Technologies`,

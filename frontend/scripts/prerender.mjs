@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { categories, products, getProductsByCategory } from '../src/data/products.js';
 import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
+import { PAGE_META, categoryMeta } from '../src/data/pageMeta.js';
 import { categoryDistributorData } from '../src/data/categoryDistributorData.js';
 import authorizedBrands from '../src/data/authorizedBrands.js';
 import homeFaqs from '../src/data/homeFaqs.js';
@@ -38,7 +39,7 @@ fs.writeFileSync(path.join(DIST, '404.html'), baseTemplate
   .replace(/<title>[\s\S]*?<\/title>/i, '<title>Page Not Found | Mirai Technologies</title>')
   .replace(/<meta\s+name="(robots|keywords)"\s+content="[^"]*"\s*\/?>\s*/gi, '')
   .replace(/<meta\s+(property|name)="(og:[a-z_]+|twitter:[a-z_]+)"\s+content="[^"]*"\s*\/?>\s*/gi, '')
-  .replace(/<\/head>/i, '  <meta name="robots" content="noindex, follow" />\n</head>'), 'utf8');
+  .replace(/<\/head>/i, '  <meta name="description" content="The page you are looking for does not exist or has moved." />\n  <meta name="robots" content="noindex, follow" />\n</head>'), 'utf8');
 
 // Everything Vite writes to /assets has a content hash in its file name, so browsers may keep
 // it for a year; a new build produces new names instead of changing these files.
@@ -46,52 +47,53 @@ fs.writeFileSync(path.join(DIST, 'assets', '.htaccess'),
   '<IfModule mod_headers.c>\n  Header set Cache-Control "public, max-age=31536000, immutable"\n</IfModule>\n', 'utf8');
 
 // Helper to convert basic Markdown to simple HTML
+// Markdown in blog bodies -> HTML for the pre-rendered page: headings, bold, italics, links,
+// bullet and numbered lists, tables and rules (the React page renders the same features).
+function mdInline(text) {
+  return text
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, t, u) => `<a href="${u}">${t}</a>`)
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*\w])\*(?!\s)([^*]+?)(?<!\s)\*(?!\w)/g, '$1<em>$2</em>');
+}
+
 function mdToHtml(md) {
   if (!md) return '';
-  let html = md.replace(/\r\n/g, '\n');
-
-  // Headers
-  html = html.replace(/^# (.*?)$/gm, '<h1>$1</h1>');
-  html = html.replace(/^## (.*?)$/gm, '<h2>$1</h2>');
-  html = html.replace(/^### (.*?)$/gm, '<h3>$1</h3>');
-
-  // Bullet lists
-  let inList = false;
-  const lines = html.split('\n');
-  const processedLines = lines.map(line => {
-    const listMatch = line.match(/^[-*]\s+(.*?)$/);
-    if (listMatch) {
-      let prefix = '';
-      if (!inList) {
-        inList = true;
-        prefix = '<ul>\n';
-      }
-      return prefix + `  <li>${listMatch[1]}</li>`;
-    } else {
-      let suffix = '';
-      if (inList) {
-        inList = false;
-        suffix = '</ul>\n';
-      }
-      return suffix + line;
+  const esc = (v) => v.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const lines = esc(md.replace(/\r\n/g, '\n')).split('\n');
+  const out = [];
+  let para = [];
+  const flush = () => { if (para.length) { out.push(`<p>${mdInline(para.join(' '))}</p>`); para = []; } };
+  const cells = (row) => row.replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+  for (let i = 0; i < lines.length; i++) {
+    const t = lines[i].trim();
+    if (!t) { flush(); continue; }
+    const h = /^(#{1,4})\s+(.*)$/.exec(t);
+    if (h) { flush(); out.push(`<h${h[1].length}>${mdInline(h[2])}</h${h[1].length}>`); continue; }
+    if (/^(-{3,}|\*{3,})$/.test(t)) { flush(); out.push('<hr>'); continue; }
+    if (t.startsWith('|')) {
+      flush();
+      const rows = [];
+      while (i < lines.length && lines[i].trim().startsWith('|')) rows.push(lines[i++].trim());
+      i--;
+      const [head, ...rest] = rows.filter(r => !/^\|[\s:|-]+\|$/.test(r));
+      out.push(`<table><thead><tr>${cells(head).map(c => `<th>${mdInline(c)}</th>`).join('')}</tr></thead><tbody>${rest.map(r => `<tr>${cells(r).map(c => `<td>${mdInline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`);
+      continue;
     }
-  });
-  if (inList) {
-    processedLines.push('</ul>');
+    const ordered = /^\d+\.\s+/.test(t);
+    if (ordered || /^[-*]\s+/.test(t)) {
+      flush();
+      const re = ordered ? /^\d+\.\s+(.*)$/ : /^[-*]\s+(.*)$/;
+      const items = [];
+      while (i < lines.length && re.test(lines[i].trim())) items.push(re.exec(lines[i++].trim())[1]);
+      i--;
+      const tag = ordered ? 'ol' : 'ul';
+      out.push(`<${tag}>${items.map(it => `<li>${mdInline(it)}</li>`).join('')}</${tag}>`);
+      continue;
+    }
+    para.push(t);
   }
-  html = processedLines.join('\n');
-
-  // Paragraphs
-  html = html.split('\n\n').map(p => {
-    p = p.trim();
-    if (!p) return '';
-    if (p.startsWith('<h') || p.startsWith('<ul') || p.startsWith('<li') || p.startsWith('</ul') || p.startsWith('|')) {
-      return p;
-    }
-    return `<p>${p}</p>`;
-  }).filter(Boolean).join('\n');
-
-  return html;
+  flush();
+  return out.join('\n');
 }
 
 // Global schemas
@@ -949,8 +951,7 @@ const aboutBody = `
 `;
 
 prerenderPage('/about', {
-  title: 'About Us | Electronic Components Distributor Since 1999',
-  description: 'Mirai Technologies supplies genuine, factory-traceable electronic components from Mumbai since 1999. ISO 9001:2015 certified with pan-India delivery.'
+  ...PAGE_META['/about']
 }, aboutBody, [ORG_SCHEMA, ABOUT_FAQ_SCHEMA]);
 console.log('✅ Prerendered: /about');
 
@@ -968,8 +969,7 @@ const contactBody = `
   <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
 `;
 prerenderPage('/contact', {
-  title: 'Contact Mirai Technologies | RFQ & Sourcing',
-  description: 'Contact Mirai Technologies Mumbai. Call +91 93213 98188 or send your BOM for fast RFQ pricing on genuine active and passive electronic components.'
+  ...PAGE_META['/contact']
 }, contactBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /contact');
 
@@ -983,8 +983,7 @@ const certBody = `
   <p>We handle and pack all semiconductor chips in full compliance with ANSI/ESD S20.20 standards to prevent static damage during storage and transit.</p>
 `;
 prerenderPage('/certificate', {
-  title: 'Quality Certificates & Compliance | Mirai Tech',
-  description: 'ISO 9001:2015 certified, ANSI/ESD S20.20 compliant & RoHS/REACH verified. Mirai Technologies guarantees 100% genuine and traceable components.'
+  ...PAGE_META['/certificate']
 }, certBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /certificate');
 
@@ -1224,8 +1223,7 @@ const productsBody = `
   </ul>
 `;
 prerenderPage('/products', {
-  title: 'Electronic Components Catalog India | Mirai Tech',
-  description: 'Shop genuine electronic components – ICs, MOSFETs, microcontrollers, capacitors, resistors. Authorized distributor since 1999. Pan-India delivery & GST invoice.'
+  ...PAGE_META['/products']
 }, productsBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /products');
 
@@ -1294,17 +1292,7 @@ categories.forEach(category => {
     ]
   };
 
-  const catTitle = fitTitle(category.metaTitle || `${category.name} Distributor India | Mirai Tech`);
-  
-  let catDesc = category.metaDescription || `Buy genuine ${category.name} online from Mirai Technologies India. Factory original parts, low MOQ, GST billing and pan-India shipping.`;
-  if (catDesc.length > 160) {
-    catDesc = fitDescription(catDesc);
-  } else if (catDesc.length < 140) {
-    const suffix = ' Pan-India delivery.';
-    if (catDesc.length + suffix.length <= 160) {
-      catDesc = catDesc + suffix;
-    }
-  }
+  const { title: catTitle, description: catDesc } = categoryMeta(category);
 
   prerenderPage(`/products/${category.slug}`, {
     title: catTitle,
@@ -1389,11 +1377,9 @@ products.forEach(product => {
     "@type": "Product",
     // Product names usually start with the part number already; it is not repeated.
     "name": String(product.name || '').startsWith(product.partNumber) ? product.name : `${product.partNumber} ${product.name}`,
-    "image": [
-      product.heroImage?.filename
-        ? `https://miraitechnologies.net/images/${product.heroImage.filename}`
-        : "https://miraitechnologies.net/images/default.webp"
-    ],
+    // Product photos are served from the site root; a part without a photo has no image
+    // (the old /images/ paths and default.webp do not exist).
+    ...(product.heroImage?.filename ? { "image": [`https://miraitechnologies.net/${product.heroImage.filename}`] } : {}),
     "description": product.shortDescription,
     "sku": product.partNumber,
     "mpn": product.partNumber,
@@ -1497,8 +1483,7 @@ const blogIndexBody = `
   </div>
 `;
 prerenderPage('/blog', {
-  title: 'Semiconductor Sourcing & Quality Blog | Mirai Tech',
-  description: 'Read expert guides on electronic component sourcing, semiconductor lead times, counterfeit mitigation, and importing in India from the Mirai Technologies team.'
+  ...PAGE_META['/blog']
 }, blogIndexBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /blog');
 
@@ -1984,8 +1969,7 @@ const marketBody = `
   `).join('\n')}
 `;
 prerenderPage('/market-area', {
-  title: 'Electronics Manufacturing & Distribution Hubs India | Mirai',
-  description: 'Explore the major electronics manufacturing clusters we serve across India including Mumbai, Pune, Noida, Bengaluru, Chennai, Hyderabad, and Ahmedabad.'
+  ...PAGE_META['/market-area']
 }, marketBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /market-area');
 

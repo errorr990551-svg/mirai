@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { Search, Calendar, Clock, BookOpen, ArrowRight, Cpu } from 'lucide-react';
 import { blogPosts } from '../data/blog';
 import { updateMeta } from '../utils/seo';
+import { PAGE_META } from '../data/pageMeta';
 
 // Category style mapping for consistent premium tags & accent borders
 const categoryStyles = {
@@ -44,8 +45,8 @@ const BlogPage = () => {
 
   useEffect(() => {
     updateMeta(
-      'Sourcing Guides & Industry Insights | Mirai Technologies Blog',
-      'Read professional semiconductor sourcing articles, electronic procurement guides, EV components analysis, and supply chain best practices from Mirai Technologies Mumbai.',
+      PAGE_META['/blog'].title,
+      PAGE_META['/blog'].description,
       'semiconductor blog, electronic components sourcing, procurement guides, manufacturing supply chain, EV component analysis, Mirai Technologies blog'
     );
     window.scrollTo(0, 0);

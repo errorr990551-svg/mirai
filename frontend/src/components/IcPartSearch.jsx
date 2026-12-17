@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { Search, ArrowRight, BookOpen } from 'lucide-react';
 import { icFamilies } from '../data/icFamilies';
 import { updatePageSEO } from '../utils/seo';
+import { icSearchDescription } from '../data/pageMeta';
 
 const norm = (s) => String(s || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 const core = (n) => { const m = n.match(/^[A-Z]+(\d[A-Z0-9]{2,})$/); return m ? m[1] : null; };
@@ -24,12 +25,16 @@ export default function IcPartSearch() {
   const timer = useRef(null);
 
   useEffect(() => {
-    updatePageSEO('IC Part Number Search | Mirai Technologies',
-      'Search lakhs of IC part numbers from hundreds of manufacturers and request a quote. Mirai Technologies, Mumbai, India.',
-      'https://miraitechnologies.net/ic-part-search', 'index, follow', null, null,
-      ['IC part number search', 'integrated circuit search', 'IC distributor India', 'request IC quote']);
     getJson('/parts-data/index.json').then(setManifest).catch(() => setState(s => ({ ...s, status: 'error', note: 'The part list could not be loaded. Please try again or send us your part numbers.' })));
   }, []);
+
+  // Same title and description as the pre-rendered page once the part counts are known.
+  useEffect(() => {
+    updatePageSEO('IC Part Number Search | Mirai Technologies',
+      icSearchDescription(manifest?.total, manifest?.makers?.length),
+      'https://miraitechnologies.net/ic-part-search', 'index, follow', null, null,
+      ['IC part number search', 'integrated circuit search', 'IC distributor India', 'request IC quote']);
+  }, [manifest]);
 
   const q = norm(params.get('q') || '');
 

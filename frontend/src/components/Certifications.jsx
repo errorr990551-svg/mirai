@@ -4,12 +4,13 @@ import {
   Award, ShieldCheck, CheckCircle2, FileCheck, Clock, Globe, Users
 } from 'lucide-react';
 import { updateMeta } from '../utils/seo';
+import { PAGE_META } from '../data/pageMeta';
 
 const Certifications = () => {
   useEffect(() => {
     updateMeta(
-      'ISO Certifications & Quality Assurance | Mirai Technologies',
-      'Mirai Technologies is an ISO 9001:2015 certified electronic components distributor in Mumbai. Read about our quality inspection standards, counterfeit detection, and industry certifications.',
+      PAGE_META['/certificate'].title,
+      PAGE_META['/certificate'].description,
       'iso 9001 2015 distributor, quality electronics components, semiconductor certifications, counterfeit components detection, electronic components testing',
       'Mirai Technologies',
       'Mirai Technologies'
