@@ -1,10 +1,9 @@
-import React, { useState, useEffect } from 'react';
+import { Fragment, useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
 import {
-  ChevronRight, Cpu, BadgeCheck, FileText,
-  Download, ArrowLeft, ArrowRight, ShieldCheck, Award,
-  HeartHandshake, ChevronDown, ChevronUp,
+  ChevronRight, Cpu, FileText,
+  Download, ArrowLeft, ArrowRight, ShieldCheck,
+  ChevronDown, ChevronUp,
   Zap, Package, Hash, Layers, Activity
 } from 'lucide-react';
 import { getCategoryById } from '../data/productCategories';
@@ -14,10 +13,14 @@ import { isAuthorizedBrand } from '../utils/brandAuth';
 // ── FAQ Accordion Item ────────────────────────────────────────────────────────
 function FaqItem({ q, a, idx }) {
   const [open, setOpen] = useState(idx === 0);
+  const answerId = `product-faq-${idx}`;
   return (
     <div className="border-b border-slate-100 last:border-0">
       <button
+        type="button"
         onClick={() => setOpen(!open)}
+        aria-expanded={open}
+        aria-controls={answerId}
         className="w-full text-left flex items-center justify-between gap-3 py-4 px-1 hover:text-mirai-primary transition-colors"
       >
         <span className="text-sm font-bold text-slate-800 leading-snug">{q}</span>
@@ -26,19 +29,10 @@ function FaqItem({ q, a, idx }) {
           : <ChevronDown className="w-4 h-4 text-slate-400 shrink-0" />
         }
       </button>
-      <AnimatePresence initial={false}>
-        {open && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="overflow-hidden"
-          >
-            <p className="text-sm text-slate-600 leading-relaxed pb-4 px-1">{a}</p>
-          </motion.div>
-        )}
-      </AnimatePresence>
+      {/* The answer stays in the page when closed, so crawlers and screen readers still get it. */}
+      <div id={answerId} hidden={!open}>
+        <p className="text-sm text-slate-600 leading-relaxed pb-4 px-1">{a}</p>
+      </div>
     </div>
   );
 }
@@ -61,13 +55,13 @@ function ImagePanel({ product }) {
     { key: 'appCircuit', label: 'App Circuit', img: product.appCircuitImage },
   ].filter(i => i.img?.filename && !failedKeys.includes(i.key));
 
-  useEffect(() => {
-    if (activeImg !== 'hero' && !images.some(i => i.key === activeImg)) {
-      setActiveImg('hero');
-    }
-  }, [failedKeys, activeImg, images]);
-
-  const current = images.find(i => i.key === activeImg) || images[0];
+  // A picture that failed to load drops out of the list, so fall back to the first one left.
+  const shownKey = images.some(i => i.key === activeImg) ? activeImg : images[0]?.key;
+  const current = images.find(i => i.key === shownKey);
+  // Alt text says what the picture shows (it used to repeat the file name).
+  const altFor = (key) => key === 'pinout' ? `${product.partNumber} pinout diagram`
+    : key === 'appCircuit' ? `${product.partNumber} application circuit`
+    : product.name || product.partNumber;
 
   return (
     <div className="space-y-3">
@@ -77,7 +71,7 @@ function ImagePanel({ product }) {
         {current?.img?.filename ? (
           <img
             src={`/${current.img.filename}`}
-            alt={current.img.filename}
+            alt={altFor(current.key)}
             title={current.img.title || product.name}
             className="w-full h-full object-contain p-6 transition-transform duration-500 ease-out group-hover:scale-105 relative z-10"
             onError={() => handleImageError(current.key)}
@@ -104,19 +98,19 @@ function ImagePanel({ product }) {
               key={img.key}
               onClick={() => setActiveImg(img.key)}
               className={`flex-1 aspect-square rounded-xl border-2 overflow-hidden relative transition-all duration-200 flex flex-col items-center justify-center bg-white ${
-                activeImg === img.key
+                shownKey === img.key
                   ? 'border-mirai-primary bg-mirai-primary/5 shadow-sm'
                   : 'border-slate-200 hover:border-slate-400 hover:shadow-sm'
               }`}
             >
               <img
                 src={`/${img.img.filename}`}
-                alt={img.label}
+                alt={altFor(img.key)}
                 className="w-full h-full object-contain p-1.5 transition-transform duration-300 hover:scale-105"
                 onError={() => handleImageError(img.key)}
               />
               <div className={`absolute bottom-0 inset-x-0 text-[8px] font-bold uppercase tracking-wider py-0.5 text-center transition-colors duration-200 ${
-                activeImg === img.key
+                shownKey === img.key
                   ? 'bg-mirai-primary text-white'
                   : 'bg-slate-900/60 backdrop-blur-[1px] text-white'
               }`}>
@@ -174,6 +168,60 @@ function SpecCheckNote({ check }) {
 function SpecNote({ note }) {
   if (!note) return null;
   return <p className="text-xs text-amber-700 bg-amber-50 border border-amber-100 rounded-lg px-3 py-2 leading-relaxed mt-3">{note}</p>;
+}
+
+// Reference sections written from makers' datasheets (see scripts/product_guides.mjs and
+// content/product-fixes.json); each guide names its sources.
+function ProductGuide({ guide }) {
+  if (!guide?.sections?.length) return null;
+  return (
+    <div className="space-y-6 pt-2">
+      {guide.sections.map((sec) => (
+        <section key={sec.heading} className="space-y-3">
+          <h3 className="text-base font-black text-slate-800">{sec.heading}</h3>
+          {(sec.paras || []).map((para, i) => (
+            <p key={i} className="text-sm text-slate-600 leading-relaxed font-sans">{para}</p>
+          ))}
+          {sec.rows?.length > 0 && (
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border border-slate-100 rounded-xl overflow-hidden">
+                <tbody>
+                  {sec.rows.map(([k, v]) => (
+                    <tr key={k} className="border-b border-slate-100 last:border-0">
+                      <th scope="row" className="px-4 py-2.5 text-xs font-bold text-slate-700 bg-slate-50/60 align-top w-2/5">{k}</th>
+                      <td className="px-4 py-2.5 text-xs text-slate-600">{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          {sec.note && <p className="text-xs text-slate-500 leading-relaxed">{sec.note}</p>}
+          {sec.links?.length > 0 && (
+            <ul className="flex flex-wrap gap-2">
+              {sec.links.map((l) => (
+                <li key={l.href}>
+                  <Link to={l.href} className="inline-block text-xs font-bold text-mirai-primary border border-mirai-primary/30 rounded-full px-3 py-1 hover:bg-mirai-primary/5">{l.label}</Link>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
+      ))}
+      {guide.sources?.length > 0 && (
+        <p className="text-xs text-slate-500 leading-relaxed">
+          Sources:{' '}
+          {guide.sources.map((src, i) => (
+            <span key={src.url}>
+              {i > 0 && '; '}
+              <a href={src.url} target="_blank" rel="noopener noreferrer" className="underline hover:text-mirai-primary">{src.maker}, {src.title}</a>
+              {' '}({[src.docNumber, src.revision].filter(Boolean).join(', ')})
+            </span>
+          ))}.
+        </p>
+      )}
+    </div>
+  );
 }
 
 const rupees = (v) => `₹${Number.isInteger(v) ? v : Number(v).toFixed(2)}`;
@@ -437,7 +485,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                 
                 {/* FBT Products */}
                 {product.fbtLinks.map((link, idx) => (
-                  <React.Fragment key={idx}>
+                  <Fragment key={idx}>
                     {idx > 0 && <span className="text-xl font-bold text-white/40">+</span>}
                     <Link
                       to={`/product/${link.toSlug}`}
@@ -451,7 +499,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                         <span className="text-[10px] text-white/60 block">View Part</span>
                       </div>
                     </Link>
-                  </React.Fragment>
+                  </Fragment>
                 ))}
               </div>
               
@@ -472,12 +520,17 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
         <div className="bg-white border border-slate-200/60 rounded-3xl shadow-sm mb-12 overflow-hidden">
 
           {/* Tab headers */}
-          <div className="flex flex-wrap border-b border-slate-200 bg-slate-50/50 px-4 pt-2 overflow-x-auto">
+          <div role="tablist" aria-label="Product details" className="flex flex-wrap border-b border-slate-200 bg-slate-50/50 px-4 pt-2 overflow-x-auto">
             {tabs.map(tab => {
               const isActive = activeTab === tab.id;
               return (
                 <button
                   key={tab.id}
+                  type="button"
+                  role="tab"
+                  id={`product-tab-${tab.id}`}
+                  aria-selected={isActive}
+                  aria-controls={`product-panel-${tab.id}`}
                   onClick={() => setActiveTab(tab.id)}
                   className={`px-5 py-3.5 text-xs font-black uppercase tracking-wider transition-all relative border-b-2 whitespace-nowrap ${
                     isActive
@@ -495,8 +548,8 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
           <div className="p-6 sm:p-8 min-h-[240px]">
 
             {/* Overview */}
-            {activeTab === 'description' && (
-              <div className="space-y-4">
+            {(
+              <div id="product-panel-description" role="tabpanel" aria-labelledby="product-tab-description" hidden={activeTab !== 'description'} className="space-y-4">
                 <h3 className="text-lg font-black text-slate-800 mb-2">Product Overview</h3>
                 {product.overview?.length > 0 ? (
                   product.overview.map((para, i) => (
@@ -509,6 +562,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                 )}
                 <SpecCheckNote check={product.specCheck} />
                 <SpecNote note={product.specNote} />
+                <ProductGuide guide={product.guide} />
                 <StockTable items={product.stockItems} title={`${product.partNumber} in stock`} />
                 <StockTable
                   items={product.relatedStock}
@@ -641,8 +695,8 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
             )}
 
             {/* Technical Specifications */}
-            {activeTab === 'technical' && (
-              <div className="overflow-x-auto">
+            {(
+              <div id="product-panel-technical" role="tabpanel" aria-labelledby="product-tab-technical" hidden={activeTab !== 'technical'} className="overflow-x-auto">
                 <h3 className="text-lg font-black text-slate-800 mb-4">Technical Specifications</h3>
                 <table className="w-full text-left border-collapse">
                   <thead>
@@ -700,8 +754,8 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
             )}
 
             {/* Applications */}
-            {activeTab === 'applications' && (
-              <div>
+            {(
+              <div id="product-panel-applications" role="tabpanel" aria-labelledby="product-tab-applications" hidden={activeTab !== 'applications'}>
                 <h3 className="text-lg font-black text-slate-800 mb-4">Typical Applications</h3>
                 {product.applications ? (
                   <div className="grid sm:grid-cols-2 gap-3">
@@ -724,7 +778,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                       <div className="w-full aspect-[4/3] bg-white border border-slate-200/80 rounded-xl flex items-center justify-center p-2 relative overflow-hidden group shadow-sm mb-3">
                         <img
                           src={`/${product.pinoutImage.filename}`}
-                          alt={product.pinoutImage.filename}
+                          alt={`${product.partNumber} pinout diagram`}
                           className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                           onError={(e) => {
                             e.target.style.display = 'none';
@@ -746,7 +800,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                       <div className="w-full aspect-[4/3] bg-white border border-slate-200/80 rounded-xl flex items-center justify-center p-2 relative overflow-hidden group shadow-sm mb-3">
                         <img
                           src={`/${product.appCircuitImage.filename}`}
-                          alt={product.appCircuitImage.filename}
+                          alt={`${product.partNumber} application circuit`}
                           className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                           onError={(e) => {
                             e.target.style.display = 'none';
@@ -767,8 +821,8 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
             )}
 
             {/* FAQ */}
-            {activeTab === 'faq' && (
-              <div>
+            {(
+              <div id="product-panel-faq" role="tabpanel" aria-labelledby="product-tab-faq" hidden={activeTab !== 'faq'}>
                 <h3 className="text-lg font-black text-slate-800 mb-4">
                   Frequently Asked Questions – {product.partNumber}
                 </h3>
@@ -785,8 +839,8 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
             )}
 
             {/* Downloads */}
-            {activeTab === 'downloads' && (
-              <div className="space-y-4">
+            {(
+              <div id="product-panel-downloads" role="tabpanel" aria-labelledby="product-tab-downloads" hidden={activeTab !== 'downloads'} className="space-y-4">
                 <h3 className="text-lg font-black text-slate-800 mb-2">Documentation & Datasheets</h3>
                 <p className="text-sm text-slate-500 mb-4">
                   Download technical datasheets and application notes for {product.partNumber}.
@@ -844,7 +898,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                       {rp.heroImage?.filename ? (
                         <img
                           src={`/${rp.heroImage.filename}`}
-                          alt={rp.heroImage.filename}
+                          alt={rp.name || rp.partNumber}
                           title={rp.heroImage.title || rp.name}
                           className="w-full h-full object-contain p-4 transition-transform duration-500 ease-out group-hover:scale-105 relative z-10"
                         />

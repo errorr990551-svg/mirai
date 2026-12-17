@@ -1342,6 +1342,17 @@ products.forEach(product => {
     <p>${note}</p>` : '';
   const apps = String(product.applications || '').split(',').map(s => s.trim()).filter(Boolean);
   const related = (product.relatedLinks || []).filter(l => l.toSlug);
+  // Reference sections written from makers' datasheets (product.guide), as on the live page.
+  const g = product.guide;
+  const guideHtml = g?.sections?.length ? g.sections.map(sec => [
+    `<h2>${escH(sec.heading)}</h2>`,
+    ...(sec.paras || []).map(p => `<p>${escH(p)}</p>`),
+    sec.rows?.length ? `<table><tbody>${sec.rows.map(([k, v]) => `<tr><th scope="row">${escH(k)}</th><td>${escH(v)}</td></tr>`).join('')}</tbody></table>` : '',
+    sec.note ? `<p>${escH(sec.note)}</p>` : '',
+    sec.links?.length ? `<ul>${sec.links.map(l => `<li><a href="${escH(l.href)}">${escH(l.label)}</a></li>`).join('')}</ul>` : '',
+  ].join('')).join('\n    ') + (g.sources?.length
+    ? `<p>Sources: ${g.sources.map(src => `<a href="${escH(src.url)}" target="_blank" rel="noopener">${escH(src.maker)}, ${escH(src.title)}</a> (${escH([src.docNumber, src.revision].filter(Boolean).join(', '))})`).join('; ')}.</p>`
+    : '') : '';
   const prodBody = `
     <h1>${product.h1}</h1>
     <p><strong>Category:</strong> <a href="/products/${product.category}">${product.categoryLabel}</a>${product.brand ? ` | <strong>Manufacturer:</strong> ${product.brand}` : ''}${product.package ? ` | <strong>Package:</strong> ${product.package}` : ''}</p>
@@ -1356,6 +1367,7 @@ products.forEach(product => {
     </ul>
     ${specCheckNote(product)}
     ${product.specNote ? `<p>${escH(product.specNote)}</p>` : ''}
+    ${guideHtml}
     ${stockTable(product.stockItems, `${escH(product.partNumber)} in stock`, 'Price per piece, excluding GST. Larger quantities are quoted on request.')}
     ${stockTable(product.relatedStock, 'Also in stock', escH(product.relatedStockNote || 'Price per piece, excluding GST.'))}
     ${apps.length ? `<h2>Typical applications</h2><ul>${apps.map(a => `<li>${escH(a)}</li>`).join('')}</ul>` : ''}

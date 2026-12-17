@@ -12,6 +12,7 @@ import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import { isAuthorizedBrand } from '../src/utils/brandAuth.js';
+import { addTvsGuides, addElectrolyticGuides } from './product_guides.mjs';
 import XLSX from 'xlsx';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -314,6 +315,8 @@ const masterProducts = masterData.map(raw => {
       { q: raw['FAQ Q1'] || '', a: (raw['FAQ A1'] || '').replace(/Contact via WhatsApp \+?\d+ or fill our enquiry form\./gi, 'Submit an RFQ online or contact our sales desk.').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
       { q: raw['FAQ Q2'] || '', a: (raw['FAQ A2'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
       { q: raw['FAQ Q3'] || '', a: (raw['FAQ A3'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
+      // Extra questions written from the datasheet in content/product-fixes.json.
+      ...(raw.__fix?.verified ? raw.__fix.moreFaqs || [] : []),
     ].filter(faq => faq.q),
     heroImage: {
       filename: raw['Hero Image Filename'] || '',
@@ -335,6 +338,8 @@ const masterProducts = masterData.map(raw => {
     fbtLinks,
     // "source" is one datasheet or a list (a part made by two of the listed makers).
     specCheck: raw.__fix?.verified && raw.__fix.source ? { checked: raw.__fix.checked, sources: [].concat(raw.__fix.source) } : null,
+    // Reference sections written from the same datasheet (content/product-fixes.json "guide").
+    guide: raw.__fix?.verified && raw.__fix.guide?.length ? { sections: raw.__fix.guide, sources: [].concat(raw.__fix.source) } : undefined,
     titleSet: Boolean(raw.__fix?.set?.['Meta Title (≤60 chars)']),
     descSet: Boolean(raw.__fix?.set?.['Meta Description (≤160 chars)']),
   };
@@ -692,6 +697,13 @@ fs.writeFileSync(path.join(ROOT, 'src', 'data', 'icFamilyStock.json'), JSON.stri
 const icReplacedPath = path.join(ROOT, 'scripts', 'data', 'ic_replaced_slugs.json');
 const icReplaced = new Set(fs.existsSync(icReplacedPath) ? JSON.parse(fs.readFileSync(icReplacedPath, 'utf8')) : []);
 const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
+
+// Reference sections from makers' datasheets on generic TVS pages (scripts/product_guides.mjs).
+{
+  const tvsRef = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'tvs-reference.json'), 'utf8'));
+  console.log(`    TVS reference sections: ${addTvsGuides(products, tvsRef)} pages`);
+  console.log(`    Electrolytic capacitor sections: ${addElectrolyticGuides(products)} pages`);
+}
 if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts.length - products.length} product pages`);
 
 // Product-level wording fixes on the content-brief text:

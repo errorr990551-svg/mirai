@@ -1,7 +1,7 @@
 {
  "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json).",
  "SN74LS06N": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "verified": true,
   "source": {
    "maker": "Texas Instruments",
@@ -14,10 +14,102 @@
    "Key Specifications": "• Package: DIP-14\n• Channels: 6 inverting\n• Output: Open-collector 30V/40mA\n• Supply: 4.5V–5.5V\n• Delay: 15ns max low-to-high, 20ns max high-to-low\n• Temp: 0°C to +70°C",
    "Supply Voltage": "4.5V–5.5V",
    "FAQ A2": "The SN74LS06N has 4.5V–5.5V supply voltage. See the official SN74LS06N datasheet for complete electrical specifications."
-  }
+  },
+  "guide": [
+   {
+    "heading": "SN74LS06N at a glance",
+    "paras": [
+     "Texas Instruments' datasheet (SDLS020F) gives these limits for the SN74LS06 over its recommended operating conditions:"
+    ],
+    "rows": [
+     [
+      "Function",
+      "Six inverting buffers/drivers with open-collector outputs"
+     ],
+     [
+      "Package",
+      "PDIP-14 (N), 19.30 mm × 6.35 mm body"
+     ],
+     [
+      "Supply voltage (VCC)",
+      "4.5 V to 5.5 V"
+     ],
+     [
+      "Output voltage, off state",
+      "Up to 30 V"
+     ],
+     [
+      "Output sink current (IOL)",
+      "40 mA max per output"
+     ],
+     [
+      "Output low voltage (VOL)",
+      "0.4 V max at 16 mA; 0.7 V max at 40 mA"
+     ],
+     [
+      "Output leakage, off state (IOH)",
+      "0.25 mA max at 30 V"
+     ],
+     [
+      "Input thresholds",
+      "High 2 V min, low 0.8 V max"
+     ],
+     [
+      "Propagation delay",
+      "15 ns max low-to-high, 20 ns max high-to-low (RL 110 Ω, CL 15 pF)"
+     ],
+     [
+      "Supply current at VCC 5.5 V",
+      "18 mA max with outputs high, 60 mA max with outputs low"
+     ],
+     [
+      "Operating temperature",
+      "0 °C to 70 °C"
+     ]
+    ]
+   },
+   {
+    "heading": "Driving relays, lamps and LEDs",
+    "paras": [
+     "Each output is an open-collector transistor. When the input is high, the output pulls its load to ground; when the input is low, the output switches off. The load needs its own supply, which can be up to 30 V, and the current through each output must stay at or below 40 mA.",
+     "Check a relay coil with I = V ÷ R: for example, a 12 V coil of 400 Ω draws 30 mA, which is within the limit. A coil that draws more than 40 mA needs a transistor or a higher-current driver such as the ULN2003. As with any transistor switching an inductive load, fit a flyback diode across each relay coil so the turn-off spike cannot push the output above its 30 V rating.",
+     "For an LED, size the series resistor from the load supply: R = (supply − LED forward voltage − VOL) ÷ current. For example, an LED with a 2 V forward voltage on a 12 V supply at 20 mA needs (12 − 2 − 0.7) ÷ 0.02 ≈ 465 Ω, so a 470 Ω resistor."
+    ],
+    "links": [
+     {
+      "href": "/product/integrated-circuit/uln2003",
+      "label": "ULN2003 Darlington driver array"
+     }
+    ]
+   },
+   {
+    "heading": "Level shifting 5 V logic to 12 V or 24 V",
+    "paras": [
+     "With a pull-up resistor to a higher supply, each output gives an inverted logic signal that swings from VOL up to the pull-up voltage, up to 30 V. TI's typical application shows 1 kΩ pull-ups. The inputs accept standard TTL levels from 5 V logic, tolerate up to 5.5 V at any valid VCC, and must not float: TI asks for unused inputs to be tied to VCC or GND.",
+     "TI also recommends a 0.1 µF bypass capacitor close to the VCC pin."
+    ]
+   },
+   {
+    "heading": "Pinout and package options",
+    "paras": [
+     "Inputs 1A, 2A and 3A are on pins 1, 3 and 5, with their outputs 1Y, 2Y and 3Y on pins 2, 4 and 6. Inputs 4A, 5A and 6A are on pins 9, 11 and 13, with outputs 4Y, 5Y and 6Y on pins 8, 10 and 12. GND is pin 7 and VCC is pin 14.",
+     "SN74LS06N is the 14-pin PDIP version. TI lists the same device as SN74LS06D (SOIC-14), SN74LS06DB (SSOP-14) and SN74LS06NS (SOP-14). SN54LS06 is the military-temperature version, rated −55 °C to 125 °C with a 30 mA sink limit."
+    ]
+   }
+  ],
+  "moreFaqs": [
+   {
+    "q": "What is the maximum output voltage of SN74LS06N?",
+    "a": "30 V with the output off. TI rates the SN74LS06 open-collector outputs for up to 30 V, with up to 40 mA sink current per output."
+   },
+   {
+    "q": "Does SN74LS06N need a pull-up resistor?",
+    "a": "Yes, for a logic output. The outputs are open-collector, so they need a pull-up resistor to the supply you want, up to 30 V; TI's typical application uses 1 kΩ. When the output drives a relay coil, lamp or LED with its own resistor, that load takes the place of the pull-up."
+   }
+  ]
  },
  "UA741CP": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-17",
   "verified": true,
   "source": {
    "maker": "Texas Instruments",
@@ -33,7 +125,99 @@
    "FAQ A2": "The UA741CP has ±5V to ±15V supply voltage. See the official UA741CP datasheet for complete electrical specifications.",
    "Meta Title (≤60 chars)": "UA741CP – Classic 741 op-amp, ±15V supply | Buy India",
    "Meta Description (≤160 chars)": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 0.5V/µs slew rate, ±15V supply. ₹3.75/pc. Authorized distributor. Fast pan-India delivery."
-  }
+  },
+  "guide": [
+   {
+    "heading": "UA741CP at a glance",
+    "paras": [
+     "Texas Instruments' datasheet (SLOS094H, revised February 2026) gives these values for the µA741C at ±15 V and 25 °C unless noted:"
+    ],
+    "rows": [
+     [
+      "Package",
+      "PDIP-8 (P), 9.81 mm × 6.35 mm body"
+     ],
+     [
+      "Supply voltage",
+      "±5 V to ±15 V recommended; ±18 V absolute maximum"
+     ],
+     [
+      "Input offset voltage",
+      "0.3 mV typ, 6 mV max (7.5 mV max over 0 °C to 70 °C)"
+     ],
+     [
+      "Input bias current",
+      "500 nA max (800 nA max over 0 °C to 70 °C)"
+     ],
+     [
+      "Input offset current",
+      "200 nA max"
+     ],
+     [
+      "Common-mode input range",
+      "±12 V min"
+     ],
+     [
+      "Output swing",
+      "±12 V min into 10 kΩ; ±10 V min into 2 kΩ"
+     ],
+     [
+      "Open-loop gain (AVD)",
+      "20 V/mV min, 200 V/mV typ (RL ≥ 2 kΩ)"
+     ],
+     [
+      "Common-mode rejection",
+      "70 dB min, 90 dB typ"
+     ],
+     [
+      "Slew rate",
+      "0.5 V/µs typ at unity gain"
+     ],
+     [
+      "Supply current",
+      "2.8 mA max (3.3 mA max over 0 °C to 70 °C)"
+     ],
+     [
+      "Output short circuit",
+      "±80 mA typ; may be shorted to ground or either supply"
+     ],
+     [
+      "Operating temperature",
+      "0 °C to 70 °C"
+     ]
+    ]
+   },
+   {
+    "heading": "Pins 1 and 5: no offset null on current TI parts",
+    "paras": [
+     "Classic 741 circuits trim the input offset with a potentiometer between pins 1 and 5 (OFFSET N1 and OFFSET N2). In TI's current revision of the datasheet (SLOS094H), pins 1 and 5 of the D (SOIC) and P (PDIP) packages are listed as no internal connection, and the offset-null feature has been removed. UA741CP is the P package, so a trim pot on pins 1 and 5 has no effect on current TI parts. Only the PS (SO-8) package still shows OFFSET N1 and N2.",
+     "The same revision changed many typical values: input bias current is now 0.01 nA typical (was 80 nA), supply current 0.13 mA typical (was 1.7 mA) and short-circuit current ±80 mA typical (was ±25 mA). The maximum limits used for design, such as 6 mV offset, 500 nA bias current and 2.8 mA supply current, are unchanged. If an older design depends on the offset trim, check it on samples of current parts before a production run."
+    ]
+   },
+   {
+    "heading": "Where the 741 still fits",
+    "paras": [
+     "The µA741C is a split-supply amplifier: TI specifies it from ±5 V to ±15 V, and at ±15 V it guarantees a common-mode input range of ±12 V and an output swing of ±12 V into 10 kΩ. It is not specified as a rail-to-rail or single 5 V part.",
+     "The 0.5 V/µs slew rate limits large signals: a 10 V-peak sine wave can be reproduced without slew limiting only up to about 0.5 V/µs ÷ (2π × 10 V) ≈ 8 kHz. That suits teaching labs, DC and low-frequency circuits, integrators, summing amplifiers and slow comparators. For a single 5 V supply, a part whose input range includes ground, such as the LM358, is the usual choice."
+    ],
+    "links": [
+     {
+      "href": "/product/integrated-circuit/lm358",
+      "label": "LM358 / LM2904 dual op-amp"
+     }
+    ]
+   }
+  ],
+  "moreFaqs": [
+   {
+    "q": "Can I null the offset of UA741CP with pins 1 and 5?",
+    "a": "Not on current TI parts. TI's 2026 datasheet revision (SLOS094H) lists pins 1 and 5 of the PDIP (P) and SOIC (D) packages as no internal connection; only the SO (PS) package keeps OFFSET N1 and N2."
+   },
+   {
+    "q": "What is the maximum supply voltage of UA741CP?",
+    "a": "±18 V absolute maximum. TI recommends operating it from ±5 V to ±15 V."
+   }
+  ]
  },
  "SN74HC541DWR": {
   "checked": "2026-12-10",
