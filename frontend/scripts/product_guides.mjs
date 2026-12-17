@@ -7,6 +7,8 @@
 // The page's own product is not claimed to be that maker's part: the values are reference
 // limits, and the text asks the buyer to name the make they need.
 
+import { icFamilies } from '../src/data/icFamilies.js';
+
 const num = (v) => String(Number(v));
 // "Diodes Incorporated's", "STMicroelectronics'"
 const poss = (name) => (/s$/.test(name) ? `${name}'` : `${name}'s`);
@@ -235,6 +237,10 @@ export function addElectrolyticGuides(products) {
   return n;
 }
 
+// IC family pages (content/ic) are not in the product list, so links to them are checked here.
+const FAMILY_URLS = new Set(icFamilies.map(f => f.url));
+const pageExists = (slugs, slug) => slugs.has(slug) || FAMILY_URLS.has(`/product/${slug}`);
+
 // Switches and relays: the catalog pages list only the configuration and rating, so these
 // sections explain what those mean and how to apply them. They state nothing about a specific
 // maker's part beyond the page's own listed rating, and point buyers to the maker's datasheet
@@ -380,7 +386,7 @@ export function addSwitchGuides(products) {
 
 export function addRelayGuides(products) {
   const bySlug = new Set(products.map(p => p.fullSlug));
-  const uln = bySlug.has('integrated-circuit/uln2003') ? { href: '/product/integrated-circuit/uln2003', label: 'ULN2003 relay driver' } : null;
+  const uln = pageExists(bySlug, 'integrated-circuit/uln2003') ? { href: '/product/integrated-circuit/uln2003', label: 'ULN2003 relay driver' } : null;
   let n = 0;
   for (const p of products) {
     if (p.category !== 'relay') continue;
@@ -418,6 +424,148 @@ export function addRelayGuides(products) {
       { q: 'Do I need a diode across the relay coil?', a: 'Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver\'s COM pin to the relay supply.' },
       { q: `Can this relay switch ${MAINS_V}V mains?`, a: `Yes, for loads up to ${amps} A at ${MAINS_V} V AC: its contacts are rated ${amps} A at ${volts} V AC. Allow a margin for motors, lamps and other loads with a switch-on surge.` },
     ];
+    n++;
+  }
+  return n;
+}
+
+// Zener diodes: the catalog lists each Zener by voltage, package and power. DO-41 (1 W) pages get
+// the JEDEC 1N4728A-1N4764A limits from Microchip's datasheet and SOD-123 (500 mW) pages get
+// onsemi's MMSZ52xxB limits, both from content/zener-reference.json; SOD-323 (0.3 W) pages have
+// no matching reference series there and get the general sections only.
+const E24 = [1.0, 1.1, 1.2, 1.3, 1.5, 1.6, 1.8, 2.0, 2.2, 2.4, 2.7, 3.0, 3.3, 3.6, 3.9, 4.3, 4.7, 5.1, 5.6, 6.2, 6.8, 7.5, 8.2, 9.1];
+// Largest E24 value at or below x (so the current is at least the design value).
+const e24Below = (x) => {
+  const dec = 10 ** Math.floor(Math.log10(x));
+  const m = x / dec;
+  const v = [...E24].reverse().find(e => e <= m + 1e-9) || 1.0;
+  return Number((v * dec).toPrecision(2));
+};
+const fmtW = (w) => (w >= 1 ? `${num(w)} W` : `${Math.round(w * 1000)} mW`);
+const fmtP = (w) => `${Number(w.toFixed(w < 0.1 ? 3 : 2))} W`;
+const fmtR = (r) => (r >= 1000 ? `${num(r / 1000)} kΩ` : `${num(r)} Ω`);
+const ZENER_PKG = { 'do-41': 'DO-41', 'sod-123': 'SOD-123', 'sod-323': 'SOD-323' };
+const ZENER_POWER = { 'do-41': 1, 'sod-123': 0.5, 'sod-323': 0.3 };
+const zSlug = (v) => String(v).replace('.', 'p');
+
+// Worked resistor example: 10 mA load plus 5 mA left in the Zener, from the smallest common
+// supply with enough headroom. Shown only when the no-load dissipation stays within half the rating.
+function zenerExample(V, P) {
+  const vin = [5, 9, 12, 15, 24, 36, 48].find(s => s >= V + 1.5 && s >= 1.3 * V);
+  if (!vin) return null;
+  const R = e24Below((vin - V) / 0.015);
+  const iz = (vin - V) / R; // no-load Zener current, A
+  const pz = V * iz;
+  if (pz > 0.5 * P) return null;
+  const pr = (vin - V) * iz;
+  const rw = [0.25, 0.5, 1, 2].find(w => w >= 2 * pr);
+  return { vin, R, izmA: Number((iz * 1000).toFixed(1)), pz, pr, rw };
+}
+
+export function addZenerGuides(products, ref) {
+  const slugs = new Set(products.map(p => p.fullSlug));
+  let n = 0;
+  for (const p of products) {
+    if (p.category !== 'zener-diode') continue;
+    const m = /^zener-(\d+(?:p\d+)?)v-(do-41|sod-123|sod-323)-diode$/.exec(p.id || '');
+    if (!m) continue;
+    const V = Number(m[1].replace('p', '.'));
+    const pkgKey = m[2];
+    const PKG = ZENER_PKG[pkgKey];
+    const P = parseFloat(p.specs?.['Power Rating']) || ZENER_POWER[pkgKey];
+    const Pw = fmtW(P);
+    const sections = [];
+    const faqs = [];
+    const sources = [];
+
+    const others = Object.keys(ZENER_PKG).filter(k => k !== pkgKey)
+      .map(k => ({ slug: `diode/zener-${zSlug(V)}v-${k}-diode`, k }))
+      .filter(o => slugs.has(o.slug))
+      .map(o => ({ href: `/product/${o.slug}`, label: `${num(V)}V Zener, ${ZENER_PKG[o.k]} (${fmtW(ZENER_POWER[o.k])})` }));
+    sections.push({
+      heading: `What the ${num(V)} V and ${Pw} ratings mean`,
+      paras: [
+        `${num(V)} V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). ${Pw} is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.`,
+        'A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode.',
+      ],
+      links: others,
+    });
+
+    const series = ref.series[pkgKey];
+    const r = series?.rows[num(V)];
+    if (r) {
+      const src = ref.sources[series.source];
+      sources.push(src);
+      if (pkgKey === 'do-41') {
+        const [part, vz, izt, zzt, ir, vr, izm, zzk, izk, is] = r;
+        const lo = Number((vz * 0.95).toFixed(2)), hi = Number((vz * 1.05).toFixed(2));
+        sections.push({
+          heading: `${part} reference values (DO-41, 1 W)`,
+          paras: [`The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The ${num(V)} V part is the ${part}. Its limits from Microchip's datasheet:`],
+          rows: [
+            ['Zener voltage, VZ', `${num(vz)} V ±5% (about ${lo} to ${hi} V) at IZT`],
+            ['Test current, IZT', `${num(izt)} mA`],
+            ['Dynamic impedance, ZZT at IZT', `${num(zzt)} Ω max`],
+            ['Knee impedance, ZZK', `${num(zzk)} Ω max at ${num(izk)} mA`],
+            ['Reverse leakage, IR', `${num(ir)} µA max at ${num(vr)} V`],
+            ['Maximum regulator current, IZM', `${num(izm)} mA at 50 °C ambient`],
+            ['Surge current, IS', `${num(is)} mA, 1/120 s pulse`],
+            ['Forward voltage, VF', ref.notes['do-41'].vf],
+            ['Power', ref.notes['do-41'].power],
+          ],
+          note: `In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our ${num(V)} V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote.`,
+        });
+        faqs.push({ q: `What is the tolerance of a ${num(V)}V zener diode?`, a: `The common 1 W part, the ${part}, is ±5%: about ${lo} to ${hi} V at its ${num(izt)} mA test current. ±2% and ±1% versions are made too; ask for them by suffix.` });
+      } else {
+        const [part, vmin, vz, vmax, izt, zzt, zzk, izk, ir, vr] = r;
+        sections.push({
+          heading: `${part} reference values (SOD-123, 500 mW)`,
+          paras: [`onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the ${num(V)} V part is the ${part}. Its limits from onsemi's datasheet:`],
+          rows: [
+            ['Zener voltage, VZ', `${num(vmin)} to ${num(vmax)} V (${num(vz)} V nominal, ±5%) at IZT`],
+            ['Test current, IZT', `${num(izt)} mA`],
+            ['Dynamic impedance, ZZT at IZT', `${num(zzt)} Ω max`],
+            ['Knee impedance, ZZK', `${num(zzk)} Ω max at ${num(izk)} mA`],
+            ['Reverse leakage, IR', `${num(ir)} µA max at ${num(vr)} V`],
+            ['Forward voltage, VF', ref.notes['sod-123'].vf],
+            ['Power', ref.notes['sod-123'].power],
+          ],
+          note: `The B suffix means ±5%. These are reference limits for onsemi's part: our ${num(V)} V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote.`,
+        });
+        faqs.push({ q: `What is the tolerance of a ${num(V)}V zener diode?`, a: `The common 500 mW SOD-123 part, onsemi's ${part}, is ±5%: ${num(vmin)} to ${num(vmax)} V at its ${num(izt)} mA test current.` });
+      }
+    }
+
+    const ex = zenerExample(V, P);
+    const resistorParas = [
+      'A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.',
+      'Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.',
+    ];
+    if (ex) {
+      resistorParas.push(`Example: from a ${ex.vin} V supply with a 10 mA load and 5 mA left in the Zener, R = (${ex.vin} − ${num(V)}) V ÷ 15 mA ≈ ${num(Number((((ex.vin - V) / 0.015)).toFixed(0)))} Ω, so use ${fmtR(ex.R)}. With no load the Zener carries about ${num(ex.izmA)} mA and dissipates ${fmtP(ex.pz)}, inside its ${Pw} rating. The resistor dissipates ${fmtP(ex.pr)}, so a ${num(ex.rw)} W resistor is enough.`);
+    } else {
+      const p10 = V * 0.01;
+      resistorParas.push(`At ${num(V)} V, every 10 mA through the Zener dissipates ${fmtP(p10)}${p10 >= P ? `, more than its ${Pw} rating` : `, ${Math.round(100 * p10 / P)}% of its ${Pw} rating`}, so keep the current low or choose a higher-power package.`);
+    }
+    sections.push({ heading: `Choosing the series resistor for a ${num(V)} V Zener`, paras: resistorParas });
+    faqs.push({
+      q: `What resistor do I need with a ${num(V)}V zener diode?`,
+      a: ex
+        ? `R = (VIN − VZ) ÷ (load current + Zener current). For example, from ${ex.vin} V with a 10 mA load and 5 mA left in the Zener, use ${fmtR(ex.R)}; with no load the Zener then dissipates ${fmtP(ex.pz)}.`
+        : `R = (VIN − VZ) ÷ (load current + Zener current). At ${num(V)} V, check the no-load dissipation, VZ times the resistor current, against the ${Pw} rating.`,
+    });
+
+    sections.push({
+      heading: 'Zener voltage, current and temperature',
+      paras: [
+        'The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.',
+        'For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener.',
+      ],
+      links: pageExists(slugs, 'integrated-circuit/tl431') ? [{ href: '/product/integrated-circuit/tl431', label: 'TL431 shunt reference' }] : [],
+    });
+
+    p.guide = { sections, sources };
+    p.faqs = [...(p.faqs || []), ...faqs];
     n++;
   }
   return n;

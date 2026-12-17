@@ -204991,6 +204991,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 3.3V zener diode?",
+        "a": "The common 1 W part, the 1N4728A, is ±5%: about 3.13 to 3.46 V at its 76 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 3.3V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 5 V with a 10 mA load and 5 mA left in the Zener, use 110 Ω; with no load the Zener then dissipates 0.051 W."
       }
     ],
     "heroImage": {
@@ -205010,7 +205018,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.3 V and 1 W ratings mean",
+          "paras": [
+            "3.3 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p3v-sod-123-diode",
+              "label": "3.3V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-3p3v-sod-323-diode",
+              "label": "3.3V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4728A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 3.3 V part is the 1N4728A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "3.3 V ±5% (about 3.13 to 3.46 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "76 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "10 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "400 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "100 µA max at 1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "276 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "1380 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 3.3 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.3 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 5 V supply with a 10 mA load and 5 mA left in the Zener, R = (5 − 3.3) V ÷ 15 mA ≈ 113 Ω, so use 110 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.051 W, inside its 1 W rating. The resistor dissipates 0.026 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-3p3v-sod-123-diode",
@@ -205061,6 +205165,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 3.3V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5226B, is ±5%: 3.14 to 3.47 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 3.3V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 5 V with a 10 mA load and 5 mA left in the Zener, use 110 Ω; with no load the Zener then dissipates 0.051 W."
       }
     ],
     "heroImage": {
@@ -205080,7 +205192,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.3 V and 500 mW ratings mean",
+          "paras": [
+            "3.3 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p3v-do-41-diode",
+              "label": "3.3V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-3p3v-sod-323-diode",
+              "label": "3.3V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5226B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 3.3 V part is the MMSZ5226B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "3.14 to 3.47 V (3.3 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "28 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "25 µA max at 1 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 3.3 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.3 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 5 V supply with a 10 mA load and 5 mA left in the Zener, R = (5 − 3.3) V ÷ 15 mA ≈ 113 Ω, so use 110 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.051 W, inside its 500 mW rating. The resistor dissipates 0.026 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-3p3v-sod-323-diode",
@@ -205131,6 +205331,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 3.3V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 5 V with a 10 mA load and 5 mA left in the Zener, use 110 Ω; with no load the Zener then dissipates 0.051 W."
       }
     ],
     "heroImage": {
@@ -205150,7 +205354,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.3 V and 300 mW ratings mean",
+          "paras": [
+            "3.3 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p3v-do-41-diode",
+              "label": "3.3V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-3p3v-sod-123-diode",
+              "label": "3.3V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.3 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 5 V supply with a 10 mA load and 5 mA left in the Zener, R = (5 − 3.3) V ÷ 15 mA ≈ 113 Ω, so use 110 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.051 W, inside its 300 mW rating. The resistor dissipates 0.026 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-3p6v-do-41-diode",
@@ -205201,6 +205448,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 3.6V zener diode?",
+        "a": "The common 1 W part, the 1N4729A, is ±5%: about 3.42 to 3.78 V at its 69 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 3.6V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 360 Ω; with no load the Zener then dissipates 0.054 W."
       }
     ],
     "heroImage": {
@@ -205220,7 +205475,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.6 V and 1 W ratings mean",
+          "paras": [
+            "3.6 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p6v-sod-123-diode",
+              "label": "3.6V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-3p6v-sod-323-diode",
+              "label": "3.6V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4729A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 3.6 V part is the 1N4729A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "3.6 V ±5% (about 3.42 to 3.78 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "69 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "10 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "400 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "100 µA max at 1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "252 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "1260 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 3.6 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.6 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 3.6) V ÷ 15 mA ≈ 360 Ω, so use 360 Ω. With no load the Zener carries about 15 mA and dissipates 0.054 W, inside its 1 W rating. The resistor dissipates 0.081 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-3p6v-sod-123-diode",
@@ -205271,6 +205622,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 3.6V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5227B, is ±5%: 3.42 to 3.78 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 3.6V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 360 Ω; with no load the Zener then dissipates 0.054 W."
       }
     ],
     "heroImage": {
@@ -205290,7 +205649,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.6 V and 500 mW ratings mean",
+          "paras": [
+            "3.6 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p6v-do-41-diode",
+              "label": "3.6V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-3p6v-sod-323-diode",
+              "label": "3.6V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5227B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 3.6 V part is the MMSZ5227B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "3.42 to 3.78 V (3.6 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "24 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "15 µA max at 1 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 3.6 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.6 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 3.6) V ÷ 15 mA ≈ 360 Ω, so use 360 Ω. With no load the Zener carries about 15 mA and dissipates 0.054 W, inside its 500 mW rating. The resistor dissipates 0.081 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-3p6v-sod-323-diode",
@@ -205341,6 +205788,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 3.6V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 360 Ω; with no load the Zener then dissipates 0.054 W."
       }
     ],
     "heroImage": {
@@ -205360,7 +205811,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.6 V and 300 mW ratings mean",
+          "paras": [
+            "3.6 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p6v-do-41-diode",
+              "label": "3.6V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-3p6v-sod-123-diode",
+              "label": "3.6V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.6 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 3.6) V ÷ 15 mA ≈ 360 Ω, so use 360 Ω. With no load the Zener carries about 15 mA and dissipates 0.054 W, inside its 300 mW rating. The resistor dissipates 0.081 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-3p9v-do-41-diode",
@@ -205411,6 +205905,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 3.9V zener diode?",
+        "a": "The common 1 W part, the 1N4730A, is ±5%: about 3.7 to 4.09 V at its 64 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 3.9V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 330 Ω; with no load the Zener then dissipates 0.06 W."
       }
     ],
     "heroImage": {
@@ -205430,7 +205932,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.9 V and 1 W ratings mean",
+          "paras": [
+            "3.9 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p9v-sod-123-diode",
+              "label": "3.9V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-3p9v-sod-323-diode",
+              "label": "3.9V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4730A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 3.9 V part is the 1N4730A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "3.9 V ±5% (about 3.7 to 4.09 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "64 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "9 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "400 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "50 µA max at 1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "234 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "1190 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 3.9 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.9 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 3.9) V ÷ 15 mA ≈ 340 Ω, so use 330 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.06 W, inside its 1 W rating. The resistor dissipates 0.079 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-3p9v-sod-123-diode",
@@ -205481,6 +206079,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 3.9V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5228B, is ±5%: 3.71 to 4.1 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 3.9V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 330 Ω; with no load the Zener then dissipates 0.06 W."
       }
     ],
     "heroImage": {
@@ -205500,7 +206106,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.9 V and 500 mW ratings mean",
+          "paras": [
+            "3.9 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p9v-do-41-diode",
+              "label": "3.9V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-3p9v-sod-323-diode",
+              "label": "3.9V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5228B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 3.9 V part is the MMSZ5228B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "3.71 to 4.1 V (3.9 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "23 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1900 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 1 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 3.9 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.9 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 3.9) V ÷ 15 mA ≈ 340 Ω, so use 330 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.06 W, inside its 500 mW rating. The resistor dissipates 0.079 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-3p9v-sod-323-diode",
@@ -205551,6 +206245,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 3.9V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 330 Ω; with no load the Zener then dissipates 0.06 W."
       }
     ],
     "heroImage": {
@@ -205570,7 +206268,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 3.9 V and 300 mW ratings mean",
+          "paras": [
+            "3.9 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-3p9v-do-41-diode",
+              "label": "3.9V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-3p9v-sod-123-diode",
+              "label": "3.9V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 3.9 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 3.9) V ÷ 15 mA ≈ 340 Ω, so use 330 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.06 W, inside its 300 mW rating. The resistor dissipates 0.079 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-4p3v-do-41-diode",
@@ -205621,6 +206362,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 4.3V zener diode?",
+        "a": "The common 1 W part, the 1N4731A, is ±5%: about 4.08 to 4.51 V at its 58 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 4.3V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 300 Ω; with no load the Zener then dissipates 0.067 W."
       }
     ],
     "heroImage": {
@@ -205640,7 +206389,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 4.3 V and 1 W ratings mean",
+          "paras": [
+            "4.3 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-4p3v-sod-123-diode",
+              "label": "4.3V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-4p3v-sod-323-diode",
+              "label": "4.3V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4731A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 4.3 V part is the 1N4731A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "4.3 V ±5% (about 4.08 to 4.51 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "58 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "9 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "400 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "217 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "1070 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 4.3 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 4.3 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 4.3) V ÷ 15 mA ≈ 313 Ω, so use 300 Ω. With no load the Zener carries about 15.7 mA and dissipates 0.067 W, inside its 1 W rating. The resistor dissipates 0.074 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-4p3v-sod-123-diode",
@@ -205691,6 +206536,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 4.3V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5229B, is ±5%: 4.09 to 4.52 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 4.3V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 300 Ω; with no load the Zener then dissipates 0.067 W."
       }
     ],
     "heroImage": {
@@ -205710,7 +206563,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 4.3 V and 500 mW ratings mean",
+          "paras": [
+            "4.3 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-4p3v-do-41-diode",
+              "label": "4.3V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-4p3v-sod-323-diode",
+              "label": "4.3V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5229B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 4.3 V part is the MMSZ5229B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "4.09 to 4.52 V (4.3 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "22 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "2000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 1 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 4.3 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 4.3 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 4.3) V ÷ 15 mA ≈ 313 Ω, so use 300 Ω. With no load the Zener carries about 15.7 mA and dissipates 0.067 W, inside its 500 mW rating. The resistor dissipates 0.074 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-4p3v-sod-323-diode",
@@ -205761,6 +206702,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 4.3V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 300 Ω; with no load the Zener then dissipates 0.067 W."
       }
     ],
     "heroImage": {
@@ -205780,7 +206725,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 4.3 V and 300 mW ratings mean",
+          "paras": [
+            "4.3 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-4p3v-do-41-diode",
+              "label": "4.3V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-4p3v-sod-123-diode",
+              "label": "4.3V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 4.3 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 4.3) V ÷ 15 mA ≈ 313 Ω, so use 300 Ω. With no load the Zener carries about 15.7 mA and dissipates 0.067 W, inside its 300 mW rating. The resistor dissipates 0.074 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-4p7v-do-41-diode",
@@ -205831,6 +206819,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 4.7V zener diode?",
+        "a": "The common 1 W part, the 1N4732A, is ±5%: about 4.46 to 4.94 V at its 53 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 4.7V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 270 Ω; with no load the Zener then dissipates 0.075 W."
       }
     ],
     "heroImage": {
@@ -205850,7 +206846,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 4.7 V and 1 W ratings mean",
+          "paras": [
+            "4.7 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-4p7v-sod-123-diode",
+              "label": "4.7V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-4p7v-sod-323-diode",
+              "label": "4.7V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4732A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 4.7 V part is the 1N4732A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "4.7 V ±5% (about 4.46 to 4.94 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "53 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "8 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "500 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "193 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "970 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 4.7 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 4.7 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 4.7) V ÷ 15 mA ≈ 287 Ω, so use 270 Ω. With no load the Zener carries about 15.9 mA and dissipates 0.075 W, inside its 1 W rating. The resistor dissipates 0.068 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-4p7v-sod-123-diode",
@@ -205901,6 +206993,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 4.7V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5230B, is ±5%: 4.47 to 4.94 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 4.7V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 270 Ω; with no load the Zener then dissipates 0.075 W."
       }
     ],
     "heroImage": {
@@ -205920,7 +207020,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 4.7 V and 500 mW ratings mean",
+          "paras": [
+            "4.7 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-4p7v-do-41-diode",
+              "label": "4.7V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-4p7v-sod-323-diode",
+              "label": "4.7V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5230B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 4.7 V part is the MMSZ5230B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "4.47 to 4.94 V (4.7 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "19 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1900 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 2 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 4.7 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 4.7 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 4.7) V ÷ 15 mA ≈ 287 Ω, so use 270 Ω. With no load the Zener carries about 15.9 mA and dissipates 0.075 W, inside its 500 mW rating. The resistor dissipates 0.068 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-4p7v-sod-323-diode",
@@ -205971,6 +207159,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 4.7V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 270 Ω; with no load the Zener then dissipates 0.075 W."
       }
     ],
     "heroImage": {
@@ -205990,7 +207182,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 4.7 V and 300 mW ratings mean",
+          "paras": [
+            "4.7 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-4p7v-do-41-diode",
+              "label": "4.7V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-4p7v-sod-123-diode",
+              "label": "4.7V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 4.7 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 4.7) V ÷ 15 mA ≈ 287 Ω, so use 270 Ω. With no load the Zener carries about 15.9 mA and dissipates 0.075 W, inside its 300 mW rating. The resistor dissipates 0.068 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-5p1v-do-41-diode",
@@ -206041,6 +207276,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 5.1V zener diode?",
+        "a": "The common 1 W part, the 1N4733A, is ±5%: about 4.84 to 5.35 V at its 49 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 5.1V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.083 W."
       }
     ],
     "heroImage": {
@@ -206060,7 +207303,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 5.1 V and 1 W ratings mean",
+          "paras": [
+            "5.1 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-5p1v-sod-123-diode",
+              "label": "5.1V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-5p1v-sod-323-diode",
+              "label": "5.1V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4733A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 5.1 V part is the 1N4733A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "5.1 V ±5% (about 4.84 to 5.35 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "49 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "7 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "550 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "178 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "890 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 5.1 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 5.1 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 5.1) V ÷ 15 mA ≈ 260 Ω, so use 240 Ω. With no load the Zener carries about 16.3 mA and dissipates 0.083 W, inside its 1 W rating. The resistor dissipates 0.063 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-5p1v-sod-123-diode",
@@ -206111,6 +207450,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 5.1V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5231B, is ±5%: 4.85 to 5.36 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 5.1V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.083 W."
       }
     ],
     "heroImage": {
@@ -206130,7 +207477,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 5.1 V and 500 mW ratings mean",
+          "paras": [
+            "5.1 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-5p1v-do-41-diode",
+              "label": "5.1V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-5p1v-sod-323-diode",
+              "label": "5.1V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5231B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 5.1 V part is the MMSZ5231B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "4.85 to 5.36 V (5.1 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "17 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 2 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 5.1 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 5.1 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 5.1) V ÷ 15 mA ≈ 260 Ω, so use 240 Ω. With no load the Zener carries about 16.3 mA and dissipates 0.083 W, inside its 500 mW rating. The resistor dissipates 0.063 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-5p1v-sod-323-diode",
@@ -206181,6 +207616,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 5.1V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.083 W."
       }
     ],
     "heroImage": {
@@ -206200,7 +207639,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 5.1 V and 300 mW ratings mean",
+          "paras": [
+            "5.1 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-5p1v-do-41-diode",
+              "label": "5.1V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-5p1v-sod-123-diode",
+              "label": "5.1V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 5.1 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 5.1) V ÷ 15 mA ≈ 260 Ω, so use 240 Ω. With no load the Zener carries about 16.3 mA and dissipates 0.083 W, inside its 300 mW rating. The resistor dissipates 0.063 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-5p6v-do-41-diode",
@@ -206251,6 +207733,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 5.6V zener diode?",
+        "a": "The common 1 W part, the 1N4734A, is ±5%: about 5.32 to 5.88 V at its 45 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 5.6V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 220 Ω; with no load the Zener then dissipates 0.087 W."
       }
     ],
     "heroImage": {
@@ -206270,7 +207760,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 5.6 V and 1 W ratings mean",
+          "paras": [
+            "5.6 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-5p6v-sod-123-diode",
+              "label": "5.6V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-5p6v-sod-323-diode",
+              "label": "5.6V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4734A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 5.6 V part is the 1N4734A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "5.6 V ±5% (about 5.32 to 5.88 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "45 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "5 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 2 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "162 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "810 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 5.6 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 5.6 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 5.6) V ÷ 15 mA ≈ 227 Ω, so use 220 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.087 W, inside its 1 W rating. The resistor dissipates 0.053 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-5p6v-sod-123-diode",
@@ -206321,6 +207907,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 5.6V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5232B, is ±5%: 5.32 to 5.88 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 5.6V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 220 Ω; with no load the Zener then dissipates 0.087 W."
       }
     ],
     "heroImage": {
@@ -206340,7 +207934,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 5.6 V and 500 mW ratings mean",
+          "paras": [
+            "5.6 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-5p6v-do-41-diode",
+              "label": "5.6V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-5p6v-sod-323-diode",
+              "label": "5.6V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5232B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 5.6 V part is the MMSZ5232B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "5.32 to 5.88 V (5.6 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "11 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 3 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 5.6 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 5.6 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 5.6) V ÷ 15 mA ≈ 227 Ω, so use 220 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.087 W, inside its 500 mW rating. The resistor dissipates 0.053 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-5p6v-sod-323-diode",
@@ -206391,6 +208073,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 5.6V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 220 Ω; with no load the Zener then dissipates 0.087 W."
       }
     ],
     "heroImage": {
@@ -206410,7 +208096,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 5.6 V and 300 mW ratings mean",
+          "paras": [
+            "5.6 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-5p6v-do-41-diode",
+              "label": "5.6V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-5p6v-sod-123-diode",
+              "label": "5.6V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 5.6 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 5.6) V ÷ 15 mA ≈ 227 Ω, so use 220 Ω. With no load the Zener carries about 15.5 mA and dissipates 0.087 W, inside its 300 mW rating. The resistor dissipates 0.053 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-6p2v-do-41-diode",
@@ -206461,6 +208190,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 6.2V zener diode?",
+        "a": "The common 1 W part, the 1N4735A, is ±5%: about 5.89 to 6.51 V at its 41 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 6.2V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 180 Ω; with no load the Zener then dissipates 0.096 W."
       }
     ],
     "heroImage": {
@@ -206480,7 +208217,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 6.2 V and 1 W ratings mean",
+          "paras": [
+            "6.2 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-6p2v-sod-123-diode",
+              "label": "6.2V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-6p2v-sod-323-diode",
+              "label": "6.2V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4735A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 6.2 V part is the 1N4735A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "6.2 V ±5% (about 5.89 to 6.51 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "41 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "2 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 3 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "146 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "730 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 6.2 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 6.2 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 6.2) V ÷ 15 mA ≈ 187 Ω, so use 180 Ω. With no load the Zener carries about 15.6 mA and dissipates 0.096 W, inside its 1 W rating. The resistor dissipates 0.044 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-6p2v-sod-123-diode",
@@ -206531,6 +208364,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 6.2V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5234B, is ±5%: 5.89 to 6.51 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 6.2V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 180 Ω; with no load the Zener then dissipates 0.096 W."
       }
     ],
     "heroImage": {
@@ -206550,7 +208391,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 6.2 V and 500 mW ratings mean",
+          "paras": [
+            "6.2 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-6p2v-do-41-diode",
+              "label": "6.2V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-6p2v-sod-323-diode",
+              "label": "6.2V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5234B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 6.2 V part is the MMSZ5234B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "5.89 to 6.51 V (6.2 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "7 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 4 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 6.2 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 6.2 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 6.2) V ÷ 15 mA ≈ 187 Ω, so use 180 Ω. With no load the Zener carries about 15.6 mA and dissipates 0.096 W, inside its 500 mW rating. The resistor dissipates 0.044 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-6p2v-sod-323-diode",
@@ -206601,6 +208530,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 6.2V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 180 Ω; with no load the Zener then dissipates 0.096 W."
       }
     ],
     "heroImage": {
@@ -206620,7 +208553,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 6.2 V and 300 mW ratings mean",
+          "paras": [
+            "6.2 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-6p2v-do-41-diode",
+              "label": "6.2V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-6p2v-sod-123-diode",
+              "label": "6.2V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 6.2 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 6.2) V ÷ 15 mA ≈ 187 Ω, so use 180 Ω. With no load the Zener carries about 15.6 mA and dissipates 0.096 W, inside its 300 mW rating. The resistor dissipates 0.044 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-6p8v-do-41-diode",
@@ -206671,6 +208647,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 6.8V zener diode?",
+        "a": "The common 1 W part, the 1N4736A, is ±5%: about 6.46 to 7.14 V at its 37 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 6.8V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 130 Ω; with no load the Zener then dissipates 0.12 W."
       }
     ],
     "heroImage": {
@@ -206690,7 +208674,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 6.8 V and 1 W ratings mean",
+          "paras": [
+            "6.8 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-6p8v-sod-123-diode",
+              "label": "6.8V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-6p8v-sod-323-diode",
+              "label": "6.8V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4736A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 6.8 V part is the 1N4736A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "6.8 V ±5% (about 6.46 to 7.14 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "37 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "3.5 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 1 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 4 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "133 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "660 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 6.8 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 6.8 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 6.8) V ÷ 15 mA ≈ 147 Ω, so use 130 Ω. With no load the Zener carries about 16.9 mA and dissipates 0.12 W, inside its 1 W rating. The resistor dissipates 0.037 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-6p8v-sod-123-diode",
@@ -206741,6 +208821,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 6.8V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5235B, is ±5%: 6.46 to 7.14 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 6.8V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 130 Ω; with no load the Zener then dissipates 0.12 W."
       }
     ],
     "heroImage": {
@@ -206760,7 +208848,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 6.8 V and 500 mW ratings mean",
+          "paras": [
+            "6.8 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-6p8v-do-41-diode",
+              "label": "6.8V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-6p8v-sod-323-diode",
+              "label": "6.8V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5235B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 6.8 V part is the MMSZ5235B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "6.46 to 7.14 V (6.8 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "5 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "750 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "3 µA max at 5 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 6.8 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 6.8 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 6.8) V ÷ 15 mA ≈ 147 Ω, so use 130 Ω. With no load the Zener carries about 16.9 mA and dissipates 0.12 W, inside its 500 mW rating. The resistor dissipates 0.037 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-6p8v-sod-323-diode",
@@ -206811,6 +208987,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 6.8V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 9 V with a 10 mA load and 5 mA left in the Zener, use 130 Ω; with no load the Zener then dissipates 0.12 W."
       }
     ],
     "heroImage": {
@@ -206830,7 +209010,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 6.8 V and 300 mW ratings mean",
+          "paras": [
+            "6.8 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-6p8v-do-41-diode",
+              "label": "6.8V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-6p8v-sod-123-diode",
+              "label": "6.8V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 6.8 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 9 V supply with a 10 mA load and 5 mA left in the Zener, R = (9 − 6.8) V ÷ 15 mA ≈ 147 Ω, so use 130 Ω. With no load the Zener carries about 16.9 mA and dissipates 0.12 W, inside its 300 mW rating. The resistor dissipates 0.037 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-7p5v-do-41-diode",
@@ -206881,6 +209104,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 7.5V zener diode?",
+        "a": "The common 1 W part, the 1N4737A, is ±5%: about 7.13 to 7.88 V at its 34 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 7.5V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 300 Ω; with no load the Zener then dissipates 0.11 W."
       }
     ],
     "heroImage": {
@@ -206900,7 +209131,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 7.5 V and 1 W ratings mean",
+          "paras": [
+            "7.5 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-7p5v-sod-123-diode",
+              "label": "7.5V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-7p5v-sod-323-diode",
+              "label": "7.5V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4737A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 7.5 V part is the 1N4737A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "7.5 V ±5% (about 7.13 to 7.88 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "34 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "4 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.5 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 5 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "121 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "605 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 7.5 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 7.5 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 7.5) V ÷ 15 mA ≈ 300 Ω, so use 300 Ω. With no load the Zener carries about 15 mA and dissipates 0.11 W, inside its 1 W rating. The resistor dissipates 0.068 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-7p5v-sod-123-diode",
@@ -206951,6 +209278,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 7.5V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5236B, is ±5%: 7.13 to 7.88 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 7.5V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 300 Ω; with no load the Zener then dissipates 0.11 W."
       }
     ],
     "heroImage": {
@@ -206970,7 +209305,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 7.5 V and 500 mW ratings mean",
+          "paras": [
+            "7.5 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-7p5v-do-41-diode",
+              "label": "7.5V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-7p5v-sod-323-diode",
+              "label": "7.5V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5236B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 7.5 V part is the MMSZ5236B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "7.13 to 7.88 V (7.5 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "6 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "500 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "3 µA max at 6 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 7.5 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 7.5 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 7.5) V ÷ 15 mA ≈ 300 Ω, so use 300 Ω. With no load the Zener carries about 15 mA and dissipates 0.11 W, inside its 500 mW rating. The resistor dissipates 0.068 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-7p5v-sod-323-diode",
@@ -207021,6 +209444,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 7.5V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 300 Ω; with no load the Zener then dissipates 0.11 W."
       }
     ],
     "heroImage": {
@@ -207040,7 +209467,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 7.5 V and 300 mW ratings mean",
+          "paras": [
+            "7.5 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-7p5v-do-41-diode",
+              "label": "7.5V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-7p5v-sod-123-diode",
+              "label": "7.5V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 7.5 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 7.5) V ÷ 15 mA ≈ 300 Ω, so use 300 Ω. With no load the Zener carries about 15 mA and dissipates 0.11 W, inside its 300 mW rating. The resistor dissipates 0.068 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-8p2v-do-41-diode",
@@ -207091,6 +209561,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 8.2V zener diode?",
+        "a": "The common 1 W part, the 1N4738A, is ±5%: about 7.79 to 8.61 V at its 31 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 8.2V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.13 W."
       }
     ],
     "heroImage": {
@@ -207110,7 +209588,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 8.2 V and 1 W ratings mean",
+          "paras": [
+            "8.2 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-8p2v-sod-123-diode",
+              "label": "8.2V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-8p2v-sod-323-diode",
+              "label": "8.2V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4738A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 8.2 V part is the 1N4738A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "8.2 V ±5% (about 7.79 to 8.61 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "31 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "4.5 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.5 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 6 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "110 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "550 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 8.2 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 8.2 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 8.2) V ÷ 15 mA ≈ 253 Ω, so use 240 Ω. With no load the Zener carries about 15.8 mA and dissipates 0.13 W, inside its 1 W rating. The resistor dissipates 0.06 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-8p2v-sod-123-diode",
@@ -207161,6 +209735,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 8.2V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5237B, is ±5%: 7.79 to 8.61 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 8.2V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.13 W."
       }
     ],
     "heroImage": {
@@ -207180,7 +209762,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 8.2 V and 500 mW ratings mean",
+          "paras": [
+            "8.2 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-8p2v-do-41-diode",
+              "label": "8.2V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-8p2v-sod-323-diode",
+              "label": "8.2V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5237B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 8.2 V part is the MMSZ5237B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "7.79 to 8.61 V (8.2 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "8 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "500 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "3 µA max at 6.5 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 8.2 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 8.2 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 8.2) V ÷ 15 mA ≈ 253 Ω, so use 240 Ω. With no load the Zener carries about 15.8 mA and dissipates 0.13 W, inside its 500 mW rating. The resistor dissipates 0.06 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-8p2v-sod-323-diode",
@@ -207231,6 +209901,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 8.2V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.13 W."
       }
     ],
     "heroImage": {
@@ -207250,7 +209924,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 8.2 V and 300 mW ratings mean",
+          "paras": [
+            "8.2 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-8p2v-do-41-diode",
+              "label": "8.2V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-8p2v-sod-123-diode",
+              "label": "8.2V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 8.2 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 8.2) V ÷ 15 mA ≈ 253 Ω, so use 240 Ω. With no load the Zener carries about 15.8 mA and dissipates 0.13 W, inside its 300 mW rating. The resistor dissipates 0.06 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-9p1v-do-41-diode",
@@ -207301,6 +210018,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 9.1V zener diode?",
+        "a": "The common 1 W part, the 1N4739A, is ±5%: about 8.64 to 9.55 V at its 28 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 9.1V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 180 Ω; with no load the Zener then dissipates 0.15 W."
       }
     ],
     "heroImage": {
@@ -207320,7 +210045,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 9.1 V and 1 W ratings mean",
+          "paras": [
+            "9.1 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-9p1v-sod-123-diode",
+              "label": "9.1V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-9p1v-sod-323-diode",
+              "label": "9.1V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4739A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 9.1 V part is the 1N4739A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "9.1 V ±5% (about 8.64 to 9.55 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "28 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "5 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.5 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 7 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "100 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "500 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 9.1 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 9.1 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 9.1) V ÷ 15 mA ≈ 193 Ω, so use 180 Ω. With no load the Zener carries about 16.1 mA and dissipates 0.15 W, inside its 1 W rating. The resistor dissipates 0.047 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-9p1v-sod-123-diode",
@@ -207371,6 +210192,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 9.1V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5239B, is ±5%: 8.65 to 9.56 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 9.1V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 180 Ω; with no load the Zener then dissipates 0.15 W."
       }
     ],
     "heroImage": {
@@ -207390,7 +210219,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 9.1 V and 500 mW ratings mean",
+          "paras": [
+            "9.1 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-9p1v-do-41-diode",
+              "label": "9.1V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-9p1v-sod-323-diode",
+              "label": "9.1V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5239B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 9.1 V part is the MMSZ5239B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "8.65 to 9.56 V (9.1 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "10 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "3 µA max at 7 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 9.1 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 9.1 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 9.1) V ÷ 15 mA ≈ 193 Ω, so use 180 Ω. With no load the Zener carries about 16.1 mA and dissipates 0.15 W, inside its 500 mW rating. The resistor dissipates 0.047 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-9p1v-sod-323-diode",
@@ -207441,6 +210358,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 9.1V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 12 V with a 10 mA load and 5 mA left in the Zener, use 180 Ω; with no load the Zener then dissipates 0.15 W."
       }
     ],
     "heroImage": {
@@ -207460,7 +210381,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 9.1 V and 300 mW ratings mean",
+          "paras": [
+            "9.1 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-9p1v-do-41-diode",
+              "label": "9.1V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-9p1v-sod-123-diode",
+              "label": "9.1V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 9.1 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 12 V supply with a 10 mA load and 5 mA left in the Zener, R = (12 − 9.1) V ÷ 15 mA ≈ 193 Ω, so use 180 Ω. With no load the Zener carries about 16.1 mA and dissipates 0.15 W, inside its 300 mW rating. The resistor dissipates 0.047 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-10v-do-41-diode",
@@ -207511,6 +210475,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 10V zener diode?",
+        "a": "The common 1 W part, the 1N4740A, is ±5%: about 9.5 to 10.5 V at its 25 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 10V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 15 V with a 10 mA load and 5 mA left in the Zener, use 330 Ω; with no load the Zener then dissipates 0.15 W."
       }
     ],
     "heroImage": {
@@ -207530,7 +210502,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 10 V and 1 W ratings mean",
+          "paras": [
+            "10 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-10v-sod-123-diode",
+              "label": "10V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-10v-sod-323-diode",
+              "label": "10V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4740A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 10 V part is the 1N4740A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "10 V ±5% (about 9.5 to 10.5 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "25 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "7 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "10 µA max at 7.6 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "91 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "454 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 10 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 10 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 15 V supply with a 10 mA load and 5 mA left in the Zener, R = (15 − 10) V ÷ 15 mA ≈ 333 Ω, so use 330 Ω. With no load the Zener carries about 15.2 mA and dissipates 0.15 W, inside its 1 W rating. The resistor dissipates 0.076 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-10v-sod-123-diode",
@@ -207581,6 +210649,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 10V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5240B, is ±5%: 9.5 to 10.5 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 10V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 15 V with a 10 mA load and 5 mA left in the Zener, use 330 Ω; with no load the Zener then dissipates 0.15 W."
       }
     ],
     "heroImage": {
@@ -207600,7 +210676,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 10 V and 500 mW ratings mean",
+          "paras": [
+            "10 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-10v-do-41-diode",
+              "label": "10V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-10v-sod-323-diode",
+              "label": "10V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5240B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 10 V part is the MMSZ5240B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "9.5 to 10.5 V (10 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "17 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "3 µA max at 8 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 10 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 10 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 15 V supply with a 10 mA load and 5 mA left in the Zener, R = (15 − 10) V ÷ 15 mA ≈ 333 Ω, so use 330 Ω. With no load the Zener carries about 15.2 mA and dissipates 0.15 W, inside its 500 mW rating. The resistor dissipates 0.076 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-10v-sod-323-diode",
@@ -207651,6 +210815,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 10V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 10 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -207670,7 +210838,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 10 V and 300 mW ratings mean",
+          "paras": [
+            "10 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-10v-do-41-diode",
+              "label": "10V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-10v-sod-123-diode",
+              "label": "10V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 10 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 10 V, every 10 mA through the Zener dissipates 0.1 W, 33% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-11v-do-41-diode",
@@ -207721,6 +210932,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 11V zener diode?",
+        "a": "The common 1 W part, the 1N4741A, is ±5%: about 10.45 to 11.55 V at its 23 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 11V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 15 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.18 W."
       }
     ],
     "heroImage": {
@@ -207740,7 +210959,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 11 V and 1 W ratings mean",
+          "paras": [
+            "11 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-11v-sod-123-diode",
+              "label": "11V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-11v-sod-323-diode",
+              "label": "11V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4741A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 11 V part is the 1N4741A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "11 V ±5% (about 10.45 to 11.55 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "23 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "8 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 8.4 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "83 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "414 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 11 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 11 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 15 V supply with a 10 mA load and 5 mA left in the Zener, R = (15 − 11) V ÷ 15 mA ≈ 267 Ω, so use 240 Ω. With no load the Zener carries about 16.7 mA and dissipates 0.18 W, inside its 1 W rating. The resistor dissipates 0.067 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-11v-sod-123-diode",
@@ -207791,6 +211106,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 11V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5241B, is ±5%: 10.45 to 11.55 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 11V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 15 V with a 10 mA load and 5 mA left in the Zener, use 240 Ω; with no load the Zener then dissipates 0.18 W."
       }
     ],
     "heroImage": {
@@ -207810,7 +211133,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 11 V and 500 mW ratings mean",
+          "paras": [
+            "11 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-11v-do-41-diode",
+              "label": "11V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-11v-sod-323-diode",
+              "label": "11V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5241B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 11 V part is the MMSZ5241B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "10.45 to 11.55 V (11 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "22 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "2 µA max at 8.4 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 11 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 11 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 15 V supply with a 10 mA load and 5 mA left in the Zener, R = (15 − 11) V ÷ 15 mA ≈ 267 Ω, so use 240 Ω. With no load the Zener carries about 16.7 mA and dissipates 0.18 W, inside its 500 mW rating. The resistor dissipates 0.067 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-11v-sod-323-diode",
@@ -207861,6 +211272,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 11V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 11 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -207880,7 +211295,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 11 V and 300 mW ratings mean",
+          "paras": [
+            "11 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-11v-do-41-diode",
+              "label": "11V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-11v-sod-123-diode",
+              "label": "11V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 11 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 11 V, every 10 mA through the Zener dissipates 0.11 W, 37% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-12v-do-41-diode",
@@ -207931,6 +211389,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 12V zener diode?",
+        "a": "The common 1 W part, the 1N4742A, is ±5%: about 11.4 to 12.6 V at its 21 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 12V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 750 Ω; with no load the Zener then dissipates 0.19 W."
       }
     ],
     "heroImage": {
@@ -207950,7 +211416,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 12 V and 1 W ratings mean",
+          "paras": [
+            "12 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-12v-sod-123-diode",
+              "label": "12V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-12v-sod-323-diode",
+              "label": "12V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4742A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 12 V part is the 1N4742A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "12 V ±5% (about 11.4 to 12.6 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "21 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "9 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 9.1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "76 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "380 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 12 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 12 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 12) V ÷ 15 mA ≈ 800 Ω, so use 750 Ω. With no load the Zener carries about 16 mA and dissipates 0.19 W, inside its 1 W rating. The resistor dissipates 0.19 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-12v-sod-123-diode",
@@ -208001,6 +211563,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 12V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5242B, is ±5%: 11.4 to 12.6 V at its 20 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 12V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 750 Ω; with no load the Zener then dissipates 0.19 W."
       }
     ],
     "heroImage": {
@@ -208020,7 +211590,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 12 V and 500 mW ratings mean",
+          "paras": [
+            "12 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-12v-do-41-diode",
+              "label": "12V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-12v-sod-323-diode",
+              "label": "12V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5242B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 12 V part is the MMSZ5242B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "11.4 to 12.6 V (12 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "20 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "30 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "1 µA max at 9.1 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 12 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 12 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 12) V ÷ 15 mA ≈ 800 Ω, so use 750 Ω. With no load the Zener carries about 16 mA and dissipates 0.19 W, inside its 500 mW rating. The resistor dissipates 0.19 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-12v-sod-323-diode",
@@ -208071,6 +211729,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 12V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 12 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -208090,7 +211752,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 12 V and 300 mW ratings mean",
+          "paras": [
+            "12 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-12v-do-41-diode",
+              "label": "12V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-12v-sod-123-diode",
+              "label": "12V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 12 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 12 V, every 10 mA through the Zener dissipates 0.12 W, 40% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-13v-do-41-diode",
@@ -208141,6 +211846,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 13V zener diode?",
+        "a": "The common 1 W part, the 1N4743A, is ±5%: about 12.35 to 13.65 V at its 19 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 13V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 680 Ω; with no load the Zener then dissipates 0.21 W."
       }
     ],
     "heroImage": {
@@ -208160,7 +211873,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 13 V and 1 W ratings mean",
+          "paras": [
+            "13 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-13v-sod-123-diode",
+              "label": "13V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-13v-sod-323-diode",
+              "label": "13V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4743A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 13 V part is the 1N4743A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "13 V ±5% (about 12.35 to 13.65 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "19 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "10 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 9.9 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "69 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "344 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 13 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 13 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 13) V ÷ 15 mA ≈ 733 Ω, so use 680 Ω. With no load the Zener carries about 16.2 mA and dissipates 0.21 W, inside its 1 W rating. The resistor dissipates 0.18 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-13v-sod-123-diode",
@@ -208211,6 +212020,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 13V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5243B, is ±5%: 12.35 to 13.65 V at its 9.5 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 13V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 680 Ω; with no load the Zener then dissipates 0.21 W."
       }
     ],
     "heroImage": {
@@ -208230,7 +212047,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 13 V and 500 mW ratings mean",
+          "paras": [
+            "13 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-13v-do-41-diode",
+              "label": "13V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-13v-sod-323-diode",
+              "label": "13V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5243B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 13 V part is the MMSZ5243B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "12.35 to 13.65 V (13 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "9.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "13 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.5 µA max at 9.9 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 13 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 13 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 13) V ÷ 15 mA ≈ 733 Ω, so use 680 Ω. With no load the Zener carries about 16.2 mA and dissipates 0.21 W, inside its 500 mW rating. The resistor dissipates 0.18 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-13v-sod-323-diode",
@@ -208281,6 +212186,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 13V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 13 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -208300,7 +212209,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 13 V and 300 mW ratings mean",
+          "paras": [
+            "13 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-13v-do-41-diode",
+              "label": "13V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-13v-sod-123-diode",
+              "label": "13V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 13 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 13 V, every 10 mA through the Zener dissipates 0.13 W, 43% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-15v-do-41-diode",
@@ -208351,6 +212303,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 15V zener diode?",
+        "a": "The common 1 W part, the 1N4744A, is ±5%: about 14.25 to 15.75 V at its 17 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 15V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 560 Ω; with no load the Zener then dissipates 0.24 W."
       }
     ],
     "heroImage": {
@@ -208370,7 +212330,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 15 V and 1 W ratings mean",
+          "paras": [
+            "15 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-15v-sod-123-diode",
+              "label": "15V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-15v-sod-323-diode",
+              "label": "15V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4744A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 15 V part is the 1N4744A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "15 V ±5% (about 14.25 to 15.75 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "17 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "14 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 11.4 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "61 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "304 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 15 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 15 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 15) V ÷ 15 mA ≈ 600 Ω, so use 560 Ω. With no load the Zener carries about 16.1 mA and dissipates 0.24 W, inside its 1 W rating. The resistor dissipates 0.14 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-15v-sod-123-diode",
@@ -208421,6 +212477,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 15V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5245B, is ±5%: 14.25 to 15.75 V at its 8.5 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 15V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 560 Ω; with no load the Zener then dissipates 0.24 W."
       }
     ],
     "heroImage": {
@@ -208440,7 +212504,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 15 V and 500 mW ratings mean",
+          "paras": [
+            "15 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-15v-do-41-diode",
+              "label": "15V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-15v-sod-323-diode",
+              "label": "15V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5245B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 15 V part is the MMSZ5245B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "14.25 to 15.75 V (15 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "8.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "16 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 11 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 15 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 15 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 15) V ÷ 15 mA ≈ 600 Ω, so use 560 Ω. With no load the Zener carries about 16.1 mA and dissipates 0.24 W, inside its 500 mW rating. The resistor dissipates 0.14 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-15v-sod-323-diode",
@@ -208491,6 +212643,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 15V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 15 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -208510,7 +212666,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 15 V and 300 mW ratings mean",
+          "paras": [
+            "15 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-15v-do-41-diode",
+              "label": "15V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-15v-sod-123-diode",
+              "label": "15V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 15 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 15 V, every 10 mA through the Zener dissipates 0.15 W, 50% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-16v-do-41-diode",
@@ -208561,6 +212760,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 16V zener diode?",
+        "a": "The common 1 W part, the 1N4745A, is ±5%: about 15.2 to 16.8 V at its 15.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 16V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 510 Ω; with no load the Zener then dissipates 0.25 W."
       }
     ],
     "heroImage": {
@@ -208580,7 +212787,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 16 V and 1 W ratings mean",
+          "paras": [
+            "16 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-16v-sod-123-diode",
+              "label": "16V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-16v-sod-323-diode",
+              "label": "16V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4745A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 16 V part is the 1N4745A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "16 V ±5% (about 15.2 to 16.8 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "15.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "16 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 12.2 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "57 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "285 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 16 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 16 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 16) V ÷ 15 mA ≈ 533 Ω, so use 510 Ω. With no load the Zener carries about 15.7 mA and dissipates 0.25 W, inside its 1 W rating. The resistor dissipates 0.13 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-16v-sod-123-diode",
@@ -208631,6 +212934,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 16V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5246B, is ±5%: 15.2 to 16.8 V at its 7.8 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 16V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 16 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -208650,7 +212961,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 16 V and 500 mW ratings mean",
+          "paras": [
+            "16 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-16v-do-41-diode",
+              "label": "16V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-16v-sod-323-diode",
+              "label": "16V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5246B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 16 V part is the MMSZ5246B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "15.2 to 16.8 V (16 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "7.8 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "17 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 12 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 16 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 16 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 16 V, every 10 mA through the Zener dissipates 0.16 W, 32% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-16v-sod-323-diode",
@@ -208701,6 +213100,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 16V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 16 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -208720,7 +213123,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 16 V and 300 mW ratings mean",
+          "paras": [
+            "16 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-16v-do-41-diode",
+              "label": "16V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-16v-sod-123-diode",
+              "label": "16V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 16 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 16 V, every 10 mA through the Zener dissipates 0.16 W, 53% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-18v-do-41-diode",
@@ -208771,6 +213217,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 18V zener diode?",
+        "a": "The common 1 W part, the 1N4746A, is ±5%: about 17.1 to 18.9 V at its 14 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 18V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 24 V with a 10 mA load and 5 mA left in the Zener, use 390 Ω; with no load the Zener then dissipates 0.28 W."
       }
     ],
     "heroImage": {
@@ -208790,7 +213244,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 18 V and 1 W ratings mean",
+          "paras": [
+            "18 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-18v-sod-123-diode",
+              "label": "18V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-18v-sod-323-diode",
+              "label": "18V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4746A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 18 V part is the 1N4746A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "18 V ±5% (about 17.1 to 18.9 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "14 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "20 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "750 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 13.7 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "50 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "250 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 18 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 18 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 24 V supply with a 10 mA load and 5 mA left in the Zener, R = (24 − 18) V ÷ 15 mA ≈ 400 Ω, so use 390 Ω. With no load the Zener carries about 15.4 mA and dissipates 0.28 W, inside its 1 W rating. The resistor dissipates 0.092 W, so a 0.25 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-18v-sod-123-diode",
@@ -208841,6 +213391,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 18V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5248B, is ±5%: 17.1 to 18.9 V at its 7 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 18V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 18 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -208860,7 +213418,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 18 V and 500 mW ratings mean",
+          "paras": [
+            "18 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-18v-do-41-diode",
+              "label": "18V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-18v-sod-323-diode",
+              "label": "18V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5248B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 18 V part is the MMSZ5248B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "17.1 to 18.9 V (18 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "7 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "21 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 14 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 18 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 18 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 18 V, every 10 mA through the Zener dissipates 0.18 W, 36% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-18v-sod-323-diode",
@@ -208911,6 +213557,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 18V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 18 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -208930,7 +213580,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 18 V and 300 mW ratings mean",
+          "paras": [
+            "18 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-18v-do-41-diode",
+              "label": "18V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-18v-sod-123-diode",
+              "label": "18V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 18 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 18 V, every 10 mA through the Zener dissipates 0.18 W, 60% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-20v-do-41-diode",
@@ -208981,6 +213674,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 20V zener diode?",
+        "a": "The common 1 W part, the 1N4747A, is ±5%: about 19 to 21 V at its 12.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 20V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 36 V with a 10 mA load and 5 mA left in the Zener, use 1 kΩ; with no load the Zener then dissipates 0.32 W."
       }
     ],
     "heroImage": {
@@ -209000,7 +213701,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 20 V and 1 W ratings mean",
+          "paras": [
+            "20 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-20v-sod-123-diode",
+              "label": "20V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-20v-sod-323-diode",
+              "label": "20V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4747A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 20 V part is the 1N4747A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "20 V ±5% (about 19 to 21 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "12.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "22 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "750 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 15.2 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "45 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "225 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 20 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 20 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 36 V supply with a 10 mA load and 5 mA left in the Zener, R = (36 − 20) V ÷ 15 mA ≈ 1067 Ω, so use 1 kΩ. With no load the Zener carries about 16 mA and dissipates 0.32 W, inside its 1 W rating. The resistor dissipates 0.26 W, so a 1 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-20v-sod-123-diode",
@@ -209051,6 +213848,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 20V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5250B, is ±5%: 19 to 21 V at its 6.2 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 20V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 20 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -209070,7 +213875,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 20 V and 500 mW ratings mean",
+          "paras": [
+            "20 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-20v-do-41-diode",
+              "label": "20V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-20v-sod-323-diode",
+              "label": "20V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5250B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 20 V part is the MMSZ5250B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "19 to 21 V (20 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "6.2 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "25 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 15 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 20 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 20 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 20 V, every 10 mA through the Zener dissipates 0.2 W, 40% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-20v-sod-323-diode",
@@ -209121,6 +214014,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 20V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 20 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -209140,7 +214037,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 20 V and 300 mW ratings mean",
+          "paras": [
+            "20 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-20v-do-41-diode",
+              "label": "20V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-20v-sod-123-diode",
+              "label": "20V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 20 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 20 V, every 10 mA through the Zener dissipates 0.2 W, 67% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-22v-do-41-diode",
@@ -209191,6 +214131,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 22V zener diode?",
+        "a": "The common 1 W part, the 1N4748A, is ±5%: about 20.9 to 23.1 V at its 11.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 22V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 36 V with a 10 mA load and 5 mA left in the Zener, use 910 Ω; with no load the Zener then dissipates 0.34 W."
       }
     ],
     "heroImage": {
@@ -209210,7 +214158,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 22 V and 1 W ratings mean",
+          "paras": [
+            "22 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-22v-sod-123-diode",
+              "label": "22V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-22v-sod-323-diode",
+              "label": "22V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4748A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 22 V part is the 1N4748A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "22 V ±5% (about 20.9 to 23.1 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "11.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "23 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "750 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 16.7 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "41 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "205 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 22 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 22 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 36 V supply with a 10 mA load and 5 mA left in the Zener, R = (36 − 22) V ÷ 15 mA ≈ 933 Ω, so use 910 Ω. With no load the Zener carries about 15.4 mA and dissipates 0.34 W, inside its 1 W rating. The resistor dissipates 0.22 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-22v-sod-123-diode",
@@ -209261,6 +214305,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 22V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5251B, is ±5%: 20.9 to 23.1 V at its 5.6 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 22V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 22 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -209280,7 +214332,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 22 V and 500 mW ratings mean",
+          "paras": [
+            "22 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-22v-do-41-diode",
+              "label": "22V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-22v-sod-323-diode",
+              "label": "22V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5251B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 22 V part is the MMSZ5251B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "20.9 to 23.1 V (22 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "5.6 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "29 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 17 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 22 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 22 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 22 V, every 10 mA through the Zener dissipates 0.22 W, 44% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-22v-sod-323-diode",
@@ -209331,6 +214471,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 22V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 22 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -209350,7 +214494,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 22 V and 300 mW ratings mean",
+          "paras": [
+            "22 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-22v-do-41-diode",
+              "label": "22V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-22v-sod-123-diode",
+              "label": "22V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 22 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 22 V, every 10 mA through the Zener dissipates 0.22 W, 73% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-24v-do-41-diode",
@@ -209401,6 +214588,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 24V zener diode?",
+        "a": "The common 1 W part, the 1N4749A, is ±5%: about 22.8 to 25.2 V at its 10.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 24V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 36 V with a 10 mA load and 5 mA left in the Zener, use 750 Ω; with no load the Zener then dissipates 0.38 W."
       }
     ],
     "heroImage": {
@@ -209420,7 +214615,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 24 V and 1 W ratings mean",
+          "paras": [
+            "24 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-24v-sod-123-diode",
+              "label": "24V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-24v-sod-323-diode",
+              "label": "24V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4749A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 24 V part is the 1N4749A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "24 V ±5% (about 22.8 to 25.2 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "10.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "25 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "750 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 18.2 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "38 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "190 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 24 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 24 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 36 V supply with a 10 mA load and 5 mA left in the Zener, R = (36 − 24) V ÷ 15 mA ≈ 800 Ω, so use 750 Ω. With no load the Zener carries about 16 mA and dissipates 0.38 W, inside its 1 W rating. The resistor dissipates 0.19 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-24v-sod-123-diode",
@@ -209471,6 +214762,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 24V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5252B, is ±5%: 22.8 to 25.2 V at its 5.2 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 24V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 24 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -209490,7 +214789,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 24 V and 500 mW ratings mean",
+          "paras": [
+            "24 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-24v-do-41-diode",
+              "label": "24V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-24v-sod-323-diode",
+              "label": "24V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5252B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 24 V part is the MMSZ5252B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "22.8 to 25.2 V (24 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "5.2 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "33 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 18 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 24 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 24 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 24 V, every 10 mA through the Zener dissipates 0.24 W, 48% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-24v-sod-323-diode",
@@ -209541,6 +214928,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 24V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 24 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -209560,7 +214951,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 24 V and 300 mW ratings mean",
+          "paras": [
+            "24 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-24v-do-41-diode",
+              "label": "24V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-24v-sod-123-diode",
+              "label": "24V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 24 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 24 V, every 10 mA through the Zener dissipates 0.24 W, 80% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-27v-do-41-diode",
@@ -209611,6 +215045,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 27V zener diode?",
+        "a": "The common 1 W part, the 1N4750A, is ±5%: about 25.65 to 28.35 V at its 9.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 27V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 36 V with a 10 mA load and 5 mA left in the Zener, use 560 Ω; with no load the Zener then dissipates 0.43 W."
       }
     ],
     "heroImage": {
@@ -209630,7 +215072,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 27 V and 1 W ratings mean",
+          "paras": [
+            "27 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-27v-sod-123-diode",
+              "label": "27V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-27v-sod-323-diode",
+              "label": "27V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4750A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 27 V part is the 1N4750A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "27 V ±5% (about 25.65 to 28.35 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "9.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "35 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "750 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 20.6 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "34 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "170 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 27 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 27 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 36 V supply with a 10 mA load and 5 mA left in the Zener, R = (36 − 27) V ÷ 15 mA ≈ 600 Ω, so use 560 Ω. With no load the Zener carries about 16.1 mA and dissipates 0.43 W, inside its 1 W rating. The resistor dissipates 0.14 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-27v-sod-123-diode",
@@ -209681,6 +215219,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 27V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5254B, is ±5%: 25.65 to 28.35 V at its 4.6 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 27V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 27 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -209700,7 +215246,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 27 V and 500 mW ratings mean",
+          "paras": [
+            "27 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-27v-do-41-diode",
+              "label": "27V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-27v-sod-323-diode",
+              "label": "27V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5254B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 27 V part is the MMSZ5254B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "25.65 to 28.35 V (27 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "4.6 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "41 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 21 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 27 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 27 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 27 V, every 10 mA through the Zener dissipates 0.27 W, 54% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-27v-sod-323-diode",
@@ -209751,6 +215385,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 27V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 27 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -209770,7 +215408,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 27 V and 300 mW ratings mean",
+          "paras": [
+            "27 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-27v-do-41-diode",
+              "label": "27V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-27v-sod-123-diode",
+              "label": "27V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 27 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 27 V, every 10 mA through the Zener dissipates 0.27 W, 90% of its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-30v-do-41-diode",
@@ -209821,6 +215502,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 30V zener diode?",
+        "a": "The common 1 W part, the 1N4751A, is ±5%: about 28.5 to 31.5 V at its 8.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 30V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 48 V with a 10 mA load and 5 mA left in the Zener, use 1.2 kΩ; with no load the Zener then dissipates 0.45 W."
       }
     ],
     "heroImage": {
@@ -209840,7 +215529,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 30 V and 1 W ratings mean",
+          "paras": [
+            "30 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-30v-sod-123-diode",
+              "label": "30V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-30v-sod-323-diode",
+              "label": "30V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4751A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 30 V part is the 1N4751A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "30 V ±5% (about 28.5 to 31.5 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "8.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "40 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 22.8 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "30 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "150 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 30 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 30 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 48 V supply with a 10 mA load and 5 mA left in the Zener, R = (48 − 30) V ÷ 15 mA ≈ 1200 Ω, so use 1.2 kΩ. With no load the Zener carries about 15 mA and dissipates 0.45 W, inside its 1 W rating. The resistor dissipates 0.27 W, so a 1 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-30v-sod-123-diode",
@@ -209891,6 +215676,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 30V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5256B, is ±5%: 28.5 to 31.5 V at its 4.2 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 30V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 30 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -209910,7 +215703,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 30 V and 500 mW ratings mean",
+          "paras": [
+            "30 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-30v-do-41-diode",
+              "label": "30V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-30v-sod-323-diode",
+              "label": "30V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5256B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 30 V part is the MMSZ5256B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "28.5 to 31.5 V (30 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "4.2 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "49 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 23 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 30 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 30 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 30 V, every 10 mA through the Zener dissipates 0.3 W, 60% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-30v-sod-323-diode",
@@ -209961,6 +215842,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 30V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 30 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -209980,7 +215865,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 30 V and 300 mW ratings mean",
+          "paras": [
+            "30 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-30v-do-41-diode",
+              "label": "30V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-30v-sod-123-diode",
+              "label": "30V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 30 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 30 V, every 10 mA through the Zener dissipates 0.3 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-33v-do-41-diode",
@@ -210031,6 +215959,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 33V zener diode?",
+        "a": "The common 1 W part, the 1N4752A, is ±5%: about 31.35 to 34.65 V at its 7.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 33V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). For example, from 48 V with a 10 mA load and 5 mA left in the Zener, use 1 kΩ; with no load the Zener then dissipates 0.49 W."
       }
     ],
     "heroImage": {
@@ -210050,7 +215986,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 33 V and 1 W ratings mean",
+          "paras": [
+            "33 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-33v-sod-123-diode",
+              "label": "33V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-33v-sod-323-diode",
+              "label": "33V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4752A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 33 V part is the 1N4752A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "33 V ±5% (about 31.35 to 34.65 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "7.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "45 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 25.1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "27 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "135 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 33 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 33 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "Example: from a 48 V supply with a 10 mA load and 5 mA left in the Zener, R = (48 − 33) V ÷ 15 mA ≈ 1000 Ω, so use 1 kΩ. With no load the Zener carries about 15 mA and dissipates 0.49 W, inside its 1 W rating. The resistor dissipates 0.22 W, so a 0.5 W resistor is enough."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-33v-sod-123-diode",
@@ -210101,6 +216133,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 33V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5257B, is ±5%: 31.35 to 34.65 V at its 3.8 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 33V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 33 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -210120,7 +216160,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 33 V and 500 mW ratings mean",
+          "paras": [
+            "33 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-33v-do-41-diode",
+              "label": "33V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-33v-sod-323-diode",
+              "label": "33V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5257B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 33 V part is the MMSZ5257B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "31.35 to 34.65 V (33 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "3.8 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "58 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 25 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 33 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 33 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 33 V, every 10 mA through the Zener dissipates 0.33 W, 66% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-33v-sod-323-diode",
@@ -210171,6 +216299,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 33V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 33 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -210190,7 +216322,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 33 V and 300 mW ratings mean",
+          "paras": [
+            "33 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-33v-do-41-diode",
+              "label": "33V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-33v-sod-123-diode",
+              "label": "33V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 33 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 33 V, every 10 mA through the Zener dissipates 0.33 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-36v-do-41-diode",
@@ -210241,6 +216416,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 36V zener diode?",
+        "a": "The common 1 W part, the 1N4753A, is ±5%: about 34.2 to 37.8 V at its 7 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 36V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 36 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -210260,7 +216443,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 36 V and 1 W ratings mean",
+          "paras": [
+            "36 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-36v-sod-123-diode",
+              "label": "36V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-36v-sod-323-diode",
+              "label": "36V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4753A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 36 V part is the 1N4753A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "36 V ±5% (about 34.2 to 37.8 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "7 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "50 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 27.4 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "25 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "125 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 36 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 36 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 36 V, every 10 mA through the Zener dissipates 0.36 W, 36% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-36v-sod-123-diode",
@@ -210311,6 +216590,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 36V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5258B, is ±5%: 34.2 to 37.8 V at its 3.4 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 36V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 36 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -210330,7 +216617,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 36 V and 500 mW ratings mean",
+          "paras": [
+            "36 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-36v-do-41-diode",
+              "label": "36V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-36v-sod-323-diode",
+              "label": "36V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5258B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 36 V part is the MMSZ5258B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "34.2 to 37.8 V (36 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "3.4 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "70 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 27 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 36 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 36 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 36 V, every 10 mA through the Zener dissipates 0.36 W, 72% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-36v-sod-323-diode",
@@ -210381,6 +216756,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 36V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 36 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -210400,7 +216779,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 36 V and 300 mW ratings mean",
+          "paras": [
+            "36 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-36v-do-41-diode",
+              "label": "36V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-36v-sod-123-diode",
+              "label": "36V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 36 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 36 V, every 10 mA through the Zener dissipates 0.36 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-39v-do-41-diode",
@@ -210451,6 +216873,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 39V zener diode?",
+        "a": "The common 1 W part, the 1N4754A, is ±5%: about 37.05 to 40.95 V at its 6.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 39V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 39 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -210470,7 +216900,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 39 V and 1 W ratings mean",
+          "paras": [
+            "39 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-39v-sod-123-diode",
+              "label": "39V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-39v-sod-323-diode",
+              "label": "39V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4754A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 39 V part is the 1N4754A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "39 V ±5% (about 37.05 to 40.95 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "6.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "60 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 29.7 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "23 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "115 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 39 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 39 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 39 V, every 10 mA through the Zener dissipates 0.39 W, 39% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-39v-sod-123-diode",
@@ -210521,6 +217047,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 39V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5259B, is ±5%: 37.05 to 40.95 V at its 3.2 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 39V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 39 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -210540,7 +217074,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 39 V and 500 mW ratings mean",
+          "paras": [
+            "39 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-39v-do-41-diode",
+              "label": "39V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-39v-sod-323-diode",
+              "label": "39V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5259B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 39 V part is the MMSZ5259B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "37.05 to 40.95 V (39 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "3.2 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "80 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "800 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 30 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 39 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 39 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 39 V, every 10 mA through the Zener dissipates 0.39 W, 78% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-39v-sod-323-diode",
@@ -210591,6 +217213,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 39V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 39 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -210610,7 +217236,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 39 V and 300 mW ratings mean",
+          "paras": [
+            "39 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-39v-do-41-diode",
+              "label": "39V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-39v-sod-123-diode",
+              "label": "39V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 39 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 39 V, every 10 mA through the Zener dissipates 0.39 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-43v-do-41-diode",
@@ -210661,6 +217330,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 43V zener diode?",
+        "a": "The common 1 W part, the 1N4755A, is ±5%: about 40.85 to 45.15 V at its 6 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 43V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 43 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -210680,7 +217357,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 43 V and 1 W ratings mean",
+          "paras": [
+            "43 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-43v-sod-123-diode",
+              "label": "43V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-43v-sod-323-diode",
+              "label": "43V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4755A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 43 V part is the 1N4755A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "43 V ±5% (about 40.85 to 45.15 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "6 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "70 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1500 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 32.7 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "22 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "110 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 43 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 43 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 43 V, every 10 mA through the Zener dissipates 0.43 W, 43% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-43v-sod-123-diode",
@@ -210731,6 +217504,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 43V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5260B, is ±5%: 40.85 to 45.15 V at its 3 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 43V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 43 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -210750,7 +217531,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 43 V and 500 mW ratings mean",
+          "paras": [
+            "43 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-43v-do-41-diode",
+              "label": "43V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-43v-sod-323-diode",
+              "label": "43V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5260B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 43 V part is the MMSZ5260B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "40.85 to 45.15 V (43 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "3 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "93 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "900 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 33 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 43 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 43 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 43 V, every 10 mA through the Zener dissipates 0.43 W, 86% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-43v-sod-323-diode",
@@ -210801,6 +217670,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 43V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 43 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -210820,7 +217693,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 43 V and 300 mW ratings mean",
+          "paras": [
+            "43 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-43v-do-41-diode",
+              "label": "43V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-43v-sod-123-diode",
+              "label": "43V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 43 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 43 V, every 10 mA through the Zener dissipates 0.43 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-47v-do-41-diode",
@@ -210871,6 +217787,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 47V zener diode?",
+        "a": "The common 1 W part, the 1N4756A, is ±5%: about 44.65 to 49.35 V at its 5.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 47V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 47 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -210890,7 +217814,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 47 V and 1 W ratings mean",
+          "paras": [
+            "47 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-47v-sod-123-diode",
+              "label": "47V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-47v-sod-323-diode",
+              "label": "47V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4756A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 47 V part is the 1N4756A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "47 V ±5% (about 44.65 to 49.35 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "5.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "80 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1500 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 35.8 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "19 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "95 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 47 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 47 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 47 V, every 10 mA through the Zener dissipates 0.47 W, 47% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-47v-sod-123-diode",
@@ -210941,6 +217961,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 47V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5261B, is ±5%: 44.65 to 49.35 V at its 2.7 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 47V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 47 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -210960,7 +217988,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 47 V and 500 mW ratings mean",
+          "paras": [
+            "47 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-47v-do-41-diode",
+              "label": "47V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-47v-sod-323-diode",
+              "label": "47V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5261B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 47 V part is the MMSZ5261B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "44.65 to 49.35 V (47 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "2.7 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "105 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 36 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 47 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 47 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 47 V, every 10 mA through the Zener dissipates 0.47 W, 94% of its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-47v-sod-323-diode",
@@ -211011,6 +218127,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 47V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 47 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -211030,7 +218150,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 47 V and 300 mW ratings mean",
+          "paras": [
+            "47 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-47v-do-41-diode",
+              "label": "47V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-47v-sod-123-diode",
+              "label": "47V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 47 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 47 V, every 10 mA through the Zener dissipates 0.47 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-51v-do-41-diode",
@@ -211081,6 +218244,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 51V zener diode?",
+        "a": "The common 1 W part, the 1N4757A, is ±5%: about 48.45 to 53.55 V at its 5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 51V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 51 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -211100,7 +218271,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 51 V and 1 W ratings mean",
+          "paras": [
+            "51 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-51v-sod-123-diode",
+              "label": "51V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-51v-sod-323-diode",
+              "label": "51V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4757A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 51 V part is the 1N4757A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "51 V ±5% (about 48.45 to 53.55 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "95 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1500 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 38.8 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "18 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "90 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 51 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 51 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 51 V, every 10 mA through the Zener dissipates 0.51 W, 51% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-51v-sod-123-diode",
@@ -211151,6 +218418,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 51V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5262B, is ±5%: 48.45 to 53.55 V at its 2.5 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 51V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 51 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -211170,7 +218445,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 51 V and 500 mW ratings mean",
+          "paras": [
+            "51 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-51v-do-41-diode",
+              "label": "51V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-51v-sod-323-diode",
+              "label": "51V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5262B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 51 V part is the MMSZ5262B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "48.45 to 53.55 V (51 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "2.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "125 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1100 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 39 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 51 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 51 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 51 V, every 10 mA through the Zener dissipates 0.51 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-51v-sod-323-diode",
@@ -211221,6 +218584,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 51V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 51 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -211240,7 +218607,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 51 V and 300 mW ratings mean",
+          "paras": [
+            "51 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-51v-do-41-diode",
+              "label": "51V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-51v-sod-123-diode",
+              "label": "51V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 51 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 51 V, every 10 mA through the Zener dissipates 0.51 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-56v-do-41-diode",
@@ -211291,6 +218701,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 56V zener diode?",
+        "a": "The common 1 W part, the 1N4758A, is ±5%: about 53.2 to 58.8 V at its 4.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 56V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 56 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -211310,7 +218728,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 56 V and 1 W ratings mean",
+          "paras": [
+            "56 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-56v-sod-123-diode",
+              "label": "56V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-56v-sod-323-diode",
+              "label": "56V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4758A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 56 V part is the 1N4758A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "56 V ±5% (about 53.2 to 58.8 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "4.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "110 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "2000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 42.6 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "16 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "80 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 56 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 56 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 56 V, every 10 mA through the Zener dissipates 0.56 W, 56% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-56v-sod-123-diode",
@@ -211361,6 +218875,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 56V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5263B, is ±5%: 53.2 to 58.8 V at its 2.2 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 56V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 56 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -211380,7 +218902,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 56 V and 500 mW ratings mean",
+          "paras": [
+            "56 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-56v-do-41-diode",
+              "label": "56V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-56v-sod-323-diode",
+              "label": "56V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5263B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 56 V part is the MMSZ5263B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "53.2 to 58.8 V (56 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "2.2 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "150 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1300 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 43 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 56 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 56 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 56 V, every 10 mA through the Zener dissipates 0.56 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-56v-sod-323-diode",
@@ -211431,6 +219041,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 56V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 56 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -211450,7 +219064,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 56 V and 300 mW ratings mean",
+          "paras": [
+            "56 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-56v-do-41-diode",
+              "label": "56V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-56v-sod-123-diode",
+              "label": "56V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 56 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 56 V, every 10 mA through the Zener dissipates 0.56 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-62v-do-41-diode",
@@ -211501,6 +219158,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 62V zener diode?",
+        "a": "The common 1 W part, the 1N4759A, is ±5%: about 58.9 to 65.1 V at its 4 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 62V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 62 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -211520,7 +219185,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 62 V and 1 W ratings mean",
+          "paras": [
+            "62 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-62v-sod-123-diode",
+              "label": "62V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-62v-sod-323-diode",
+              "label": "62V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4759A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 62 V part is the 1N4759A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "62 V ±5% (about 58.9 to 65.1 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "4 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "125 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "2000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 47.1 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "14 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "70 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 62 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 62 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 62 V, every 10 mA through the Zener dissipates 0.62 W, 62% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-62v-sod-123-diode",
@@ -211571,6 +219332,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 62V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5265B, is ±5%: 58.9 to 65.1 V at its 2 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 62V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 62 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -211590,7 +219359,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 62 V and 500 mW ratings mean",
+          "paras": [
+            "62 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-62v-do-41-diode",
+              "label": "62V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-62v-sod-323-diode",
+              "label": "62V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5265B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 62 V part is the MMSZ5265B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "58.9 to 65.1 V (62 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "2 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "185 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1400 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 47 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 62 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 62 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 62 V, every 10 mA through the Zener dissipates 0.62 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-62v-sod-323-diode",
@@ -211641,6 +219498,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 62V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 62 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -211660,7 +219521,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 62 V and 300 mW ratings mean",
+          "paras": [
+            "62 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-62v-do-41-diode",
+              "label": "62V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-62v-sod-123-diode",
+              "label": "62V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 62 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 62 V, every 10 mA through the Zener dissipates 0.62 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-68v-do-41-diode",
@@ -211711,6 +219615,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 68V zener diode?",
+        "a": "The common 1 W part, the 1N4760A, is ±5%: about 64.6 to 71.4 V at its 3.7 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 68V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 68 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -211730,7 +219642,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 68 V and 1 W ratings mean",
+          "paras": [
+            "68 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-68v-sod-123-diode",
+              "label": "68V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-68v-sod-323-diode",
+              "label": "68V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4760A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 68 V part is the 1N4760A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "68 V ±5% (about 64.6 to 71.4 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "3.7 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "150 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "2000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 51.7 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "13 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "65 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 68 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 68 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 68 V, every 10 mA through the Zener dissipates 0.68 W, 68% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-68v-sod-123-diode",
@@ -211781,6 +219789,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 68V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5266B, is ±5%: 64.6 to 71.4 V at its 1.8 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 68V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 68 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -211800,7 +219816,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 68 V and 500 mW ratings mean",
+          "paras": [
+            "68 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-68v-do-41-diode",
+              "label": "68V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-68v-sod-323-diode",
+              "label": "68V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5266B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 68 V part is the MMSZ5266B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "64.6 to 71.4 V (68 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "1.8 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "230 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1600 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 52 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 68 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 68 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 68 V, every 10 mA through the Zener dissipates 0.68 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-68v-sod-323-diode",
@@ -211851,6 +219955,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 68V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 68 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -211870,7 +219978,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 68 V and 300 mW ratings mean",
+          "paras": [
+            "68 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-68v-do-41-diode",
+              "label": "68V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-68v-sod-123-diode",
+              "label": "68V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 68 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 68 V, every 10 mA through the Zener dissipates 0.68 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-75v-do-41-diode",
@@ -211921,6 +220072,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 75V zener diode?",
+        "a": "The common 1 W part, the 1N4761A, is ±5%: about 71.25 to 78.75 V at its 3.3 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 75V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 75 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -211940,7 +220099,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 75 V and 1 W ratings mean",
+          "paras": [
+            "75 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-75v-sod-123-diode",
+              "label": "75V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-75v-sod-323-diode",
+              "label": "75V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4761A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 75 V part is the 1N4761A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "75 V ±5% (about 71.25 to 78.75 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "3.3 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "175 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "2000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 56 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "12 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "60 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 75 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 75 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 75 V, every 10 mA through the Zener dissipates 0.75 W, 75% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-75v-sod-123-diode",
@@ -211991,6 +220246,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 75V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5267B, is ±5%: 71.25 to 78.75 V at its 1.7 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 75V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 75 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -212010,7 +220273,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 75 V and 500 mW ratings mean",
+          "paras": [
+            "75 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-75v-do-41-diode",
+              "label": "75V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-75v-sod-323-diode",
+              "label": "75V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5267B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 75 V part is the MMSZ5267B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "71.25 to 78.75 V (75 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "1.7 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "270 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "1700 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 56 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 75 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 75 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 75 V, every 10 mA through the Zener dissipates 0.75 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-75v-sod-323-diode",
@@ -212061,6 +220412,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 75V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 75 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -212080,7 +220435,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 75 V and 300 mW ratings mean",
+          "paras": [
+            "75 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-75v-do-41-diode",
+              "label": "75V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-75v-sod-123-diode",
+              "label": "75V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 75 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 75 V, every 10 mA through the Zener dissipates 0.75 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-82v-do-41-diode",
@@ -212131,6 +220529,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 82V zener diode?",
+        "a": "The common 1 W part, the 1N4762A, is ±5%: about 77.9 to 86.1 V at its 3 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 82V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 82 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -212150,7 +220556,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 82 V and 1 W ratings mean",
+          "paras": [
+            "82 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-82v-sod-123-diode",
+              "label": "82V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-82v-sod-323-diode",
+              "label": "82V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4762A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 82 V part is the 1N4762A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "82 V ±5% (about 77.9 to 86.1 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "3 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "200 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "3000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 62.2 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "11 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "55 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 82 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 82 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 82 V, every 10 mA through the Zener dissipates 0.82 W, 82% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-82v-sod-123-diode",
@@ -212201,6 +220703,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 82V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5268B, is ±5%: 77.9 to 86.1 V at its 1.5 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 82V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 82 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -212220,7 +220730,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 82 V and 500 mW ratings mean",
+          "paras": [
+            "82 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-82v-do-41-diode",
+              "label": "82V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-82v-sod-323-diode",
+              "label": "82V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5268B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 82 V part is the MMSZ5268B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "77.9 to 86.1 V (82 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "1.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "330 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "2000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 62 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 82 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 82 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 82 V, every 10 mA through the Zener dissipates 0.82 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-82v-sod-323-diode",
@@ -212271,6 +220869,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 82V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 82 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -212290,7 +220892,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 82 V and 300 mW ratings mean",
+          "paras": [
+            "82 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-82v-do-41-diode",
+              "label": "82V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-82v-sod-123-diode",
+              "label": "82V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 82 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 82 V, every 10 mA through the Zener dissipates 0.82 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-91v-do-41-diode",
@@ -212341,6 +220986,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 91V zener diode?",
+        "a": "The common 1 W part, the 1N4763A, is ±5%: about 86.45 to 95.55 V at its 2.8 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 91V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 91 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -212360,7 +221013,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 91 V and 1 W ratings mean",
+          "paras": [
+            "91 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-91v-sod-123-diode",
+              "label": "91V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-91v-sod-323-diode",
+              "label": "91V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4763A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 91 V part is the 1N4763A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "91 V ±5% (about 86.45 to 95.55 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "2.8 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "250 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "3000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 69.2 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "10 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "50 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 91 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 91 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 91 V, every 10 mA through the Zener dissipates 0.91 W, 91% of its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-91v-sod-123-diode",
@@ -212411,6 +221160,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 91V zener diode?",
+        "a": "The common 500 mW SOD-123 part, onsemi's MMSZ5270B, is ±5%: 86.45 to 95.55 V at its 1.4 mA test current."
+      },
+      {
+        "q": "What resistor do I need with a 91V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 91 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -212430,7 +221187,95 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 91 V and 500 mW ratings mean",
+          "paras": [
+            "91 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-91v-do-41-diode",
+              "label": "91V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-91v-sod-323-diode",
+              "label": "91V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "MMSZ5270B reference values (SOD-123, 500 mW)",
+          "paras": [
+            "onsemi's MMSZ52xxB series is a common 500 mW SOD-123 Zener range; the 91 V part is the MMSZ5270B. Its limits from onsemi's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "86.45 to 95.55 V (91 V nominal, ±5%) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "1.4 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "400 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "2300 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "0.1 µA max at 69 V"
+            ],
+            [
+              "Forward voltage, VF",
+              "0.9 V max at 10 mA"
+            ],
+            [
+              "Power",
+              "500 mW on an FR-5 board at lead temperature 75 °C, derated 6.7 mW/°C above 75 °C"
+            ]
+          ],
+          "note": "The B suffix means ±5%. These are reference limits for onsemi's part: our 91 V SOD-123 Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 91 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 91 V, every 10 mA through the Zener dissipates 0.91 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "Zener Voltage Regulators, 500 mW SOD-123 Surface Mount (MMSZ52xxxT1G Series)",
+          "docNumber": "MMSZ5221BT1/D",
+          "revision": "Rev. 17, March 2024",
+          "url": "https://www.onsemi.com/download/data-sheet/pdf/mmsz5221bt1-d.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-91v-sod-323-diode",
@@ -212481,6 +221326,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 91V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 91 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -212500,7 +221349,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 91 V and 300 mW ratings mean",
+          "paras": [
+            "91 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-91v-do-41-diode",
+              "label": "91V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-91v-sod-123-diode",
+              "label": "91V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 91 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 91 V, every 10 mA through the Zener dissipates 0.91 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-100v-do-41-diode",
@@ -212551,6 +221443,14 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What is the tolerance of a 100V zener diode?",
+        "a": "The common 1 W part, the 1N4764A, is ±5%: about 95 to 105 V at its 2.5 mA test current. ±2% and ±1% versions are made too; ask for them by suffix."
+      },
+      {
+        "q": "What resistor do I need with a 100V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 100 V, check the no-load dissipation, VZ times the resistor current, against the 1 W rating."
       }
     ],
     "heroImage": {
@@ -212570,7 +221470,103 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 100 V and 1 W ratings mean",
+          "paras": [
+            "100 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 1 W is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-100v-sod-123-diode",
+              "label": "100V Zener, SOD-123 (500 mW)"
+            },
+            {
+              "href": "/product/diode/zener-100v-sod-323-diode",
+              "label": "100V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "1N4764A reference values (DO-41, 1 W)",
+          "paras": [
+            "The 1N4728A to 1N4764A series is JEDEC registered, so several makers build it to the same limits. The 100 V part is the 1N4764A. Its limits from Microchip's datasheet:"
+          ],
+          "rows": [
+            [
+              "Zener voltage, VZ",
+              "100 V ±5% (about 95 to 105 V) at IZT"
+            ],
+            [
+              "Test current, IZT",
+              "2.5 mA"
+            ],
+            [
+              "Dynamic impedance, ZZT at IZT",
+              "350 Ω max"
+            ],
+            [
+              "Knee impedance, ZZK",
+              "3000 Ω max at 0.25 mA"
+            ],
+            [
+              "Reverse leakage, IR",
+              "5 µA max at 76 V"
+            ],
+            [
+              "Maximum regulator current, IZM",
+              "9 mA at 50 °C ambient"
+            ],
+            [
+              "Surge current, IS",
+              "45 mA, 1/120 s pulse"
+            ],
+            [
+              "Forward voltage, VF",
+              "1.2 V max at 200 mA"
+            ],
+            [
+              "Power",
+              "1.0 W at lead temperature below 95 °C, 10 mm (3/8 in) from the body, or at ambient below 35 °C on an FR-4 board with 4 mm² copper pads"
+            ]
+          ],
+          "note": "In Microchip's numbering, the A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. These are reference limits for the registered part: our 100 V 1 W Zener is listed by voltage, so tell us the make and tolerance you need when you ask for a quote."
+        },
+        {
+          "heading": "Choosing the series resistor for a 100 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 100 V, every 10 mA through the Zener dissipates 1 W, more than its 1 W rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "maker": "Microchip Technology (Microsemi)",
+          "title": "1N4728AG thru 1N4764AG, e3 (Glass): Silicon 1 Watt Zener Diodes",
+          "docNumber": "1N4728AG_1N4764AG_e3",
+          "revision": "Rev C, 18 October 2005",
+          "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/HRDS/ProductDocuments/DataSheets/1N4728AG_1N4764AG_e3.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "zener-100v-sod-123-diode",
@@ -212621,6 +221617,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 100V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 100 V, check the no-load dissipation, VZ times the resistor current, against the 500 mW rating."
       }
     ],
     "heroImage": {
@@ -212640,7 +221640,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 100 V and 500 mW ratings mean",
+          "paras": [
+            "100 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 500 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-100v-do-41-diode",
+              "label": "100V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-100v-sod-323-diode",
+              "label": "100V Zener, SOD-323 (300 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 100 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 100 V, every 10 mA through the Zener dissipates 1 W, more than its 500 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "zener-100v-sod-323-diode",
@@ -212691,6 +221734,10 @@ export const products = [
       {
         "q": "What is this diode commonly used for?",
         "a": "Voltage regulation, reference circuits, and overvoltage protection."
+      },
+      {
+        "q": "What resistor do I need with a 100V zener diode?",
+        "a": "R = (VIN − VZ) ÷ (load current + Zener current). At 100 V, check the no-load dissipation, VZ times the resistor current, against the 300 mW rating."
       }
     ],
     "heroImage": {
@@ -212710,7 +221757,50 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What the 100 V and 300 mW ratings mean",
+          "paras": [
+            "100 V is the nominal Zener voltage (VZ): the voltage the diode holds across itself when reverse current flows through it, measured at a stated test current (IZT). 300 mW is the most power it may dissipate, VZ multiplied by the Zener current, under the board and temperature conditions its datasheet states.",
+            "A Zener works in reverse: connect the cathode, marked by the band, to the positive side. In the forward direction it conducts like an ordinary diode."
+          ],
+          "links": [
+            {
+              "href": "/product/diode/zener-100v-do-41-diode",
+              "label": "100V Zener, DO-41 (1 W)"
+            },
+            {
+              "href": "/product/diode/zener-100v-sod-123-diode",
+              "label": "100V Zener, SOD-123 (500 mW)"
+            }
+          ]
+        },
+        {
+          "heading": "Choosing the series resistor for a 100 V Zener",
+          "paras": [
+            "A Zener needs a resistor between the supply and the diode to set its current. Size it for the lowest supply voltage and the highest load current: R = (VIN − VZ) ÷ (IL + IZ), where IZ is the least current you want left in the Zener, a few milliamps and well above its knee current.",
+            "Then check the worst case. With the load disconnected and the supply at its highest, all the current flows through the Zener, which dissipates VZ times that current. Keep it well inside the power rating, which applies only under the conditions the datasheet gives.",
+            "At 100 V, every 10 mA through the Zener dissipates 1 W, more than its 300 mW rating, so keep the current low or choose a higher-power package."
+          ]
+        },
+        {
+          "heading": "Zener voltage, current and temperature",
+          "paras": [
+            "The voltage is specified at the test current. At lower currents it is a little lower, and close to the knee the voltage becomes soft and noisy. It also drifts with temperature: Zeners below about 5 V fall in voltage as they warm up, those above about 6 V rise, and those between drift least.",
+            "For a precise or stable reference, an adjustable shunt reference such as the TL431 holds its voltage far better than a Zener."
+          ],
+          "links": [
+            {
+              "href": "/product/integrated-circuit/tl431",
+              "label": "TL431 shunt reference"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rectifier-1a-50v-do-41-diode",
@@ -305786,7 +314876,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -305908,7 +315003,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306030,7 +315130,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306152,7 +315257,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306274,7 +315384,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306396,7 +315511,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306518,7 +315638,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306640,7 +315765,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306762,7 +315892,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -306884,7 +316019,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307006,7 +316146,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307128,7 +316273,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307250,7 +316400,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307372,7 +316527,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307494,7 +316654,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307616,7 +316781,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307738,7 +316908,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307860,7 +317035,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -307982,7 +317162,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308104,7 +317289,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308226,7 +317416,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308348,7 +317543,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308470,7 +317670,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308592,7 +317797,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308714,7 +317924,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308836,7 +318051,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -308958,7 +318178,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309080,7 +318305,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309202,7 +318432,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309324,7 +318559,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309446,7 +318686,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309568,7 +318813,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309690,7 +318940,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309812,7 +319067,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -309934,7 +319194,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310056,7 +319321,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310178,7 +319448,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310300,7 +319575,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310422,7 +319702,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310544,7 +319829,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310666,7 +319956,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310788,7 +320083,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -310910,7 +320210,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311032,7 +320337,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311154,7 +320464,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311276,7 +320591,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311398,7 +320718,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311520,7 +320845,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311642,7 +320972,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311764,7 +321099,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -311886,7 +321226,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312008,7 +321353,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312130,7 +321480,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312252,7 +321607,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312374,7 +321734,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312496,7 +321861,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312618,7 +321988,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312740,7 +322115,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312862,7 +322242,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -312984,7 +322369,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313106,7 +322496,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313228,7 +322623,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313350,7 +322750,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313472,7 +322877,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313594,7 +323004,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313716,7 +323131,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313838,7 +323258,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -313960,7 +323385,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314082,7 +323512,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314204,7 +323639,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314326,7 +323766,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314448,7 +323893,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314570,7 +324020,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314692,7 +324147,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314814,7 +324274,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -314936,7 +324401,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315058,7 +324528,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315180,7 +324655,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315302,7 +324782,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315424,7 +324909,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315546,7 +325036,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315668,7 +325163,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315790,7 +325290,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -315912,7 +325417,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316034,7 +325544,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316156,7 +325671,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316278,7 +325798,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316400,7 +325925,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316522,7 +326052,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316644,7 +326179,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316766,7 +326306,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -316888,7 +326433,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317010,7 +326560,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317132,7 +326687,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317254,7 +326814,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317376,7 +326941,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317498,7 +327068,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317620,7 +327195,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317742,7 +327322,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317864,7 +327449,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -317986,7 +327576,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318108,7 +327703,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318230,7 +327830,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318352,7 +327957,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318474,7 +328084,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318596,7 +328211,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318718,7 +328338,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318840,7 +328465,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -318962,7 +328592,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -319084,7 +328719,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -319206,7 +328846,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
@@ -319328,7 +328973,12 @@ export const products = [
             "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
             "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
           ],
-          "links": []
+          "links": [
+            {
+              "href": "/product/integrated-circuit/uln2003",
+              "label": "ULN2003 relay driver"
+            }
+          ]
         },
         {
           "heading": "Loads that need a margin",
