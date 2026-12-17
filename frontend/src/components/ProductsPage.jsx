@@ -9,6 +9,8 @@ import {
 import { products, categories, getCategoryById, getProductsByCategory } from '../data/products';
 import { updateMeta, injectCategorySchema } from '../utils/seo';
 import { PAGE_META, categoryMeta } from '../data/pageMeta';
+import { categoryGuides } from '../data/categoryGuides';
+import CategoryGuide from './CategoryGuide';
 
 const categoryIcons = {
   'integrated-circuit':    Cpu,
@@ -356,7 +358,7 @@ const ProductsPage = () => {
         'Mirai Technologies',
         'Mirai Technologies'
       );
-      injectCategorySchema(categoryData, poolProducts);
+      injectCategorySchema(categoryData, poolProducts, categoryGuides[categoryData.id]?.faqs);
     } else {
       updateMeta(
         PAGE_META['/products'].title,
@@ -438,7 +440,7 @@ const ProductsPage = () => {
                       Product Category
                     </p>
                     <h1 className="text-xl sm:text-2xl font-heading font-extrabold text-white leading-tight">
-                      {categoryData.name}
+                      {categoryData.h1 || categoryData.name}
                     </h1>
                   </div>
                 </div>
@@ -724,6 +726,8 @@ const ProductsPage = () => {
             )}
           </div>
         </div>
+
+        {categoryData && <CategoryGuide guide={categoryGuides[categoryData.id]} />}
 
       </div>
     </div>

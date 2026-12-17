@@ -62,7 +62,7 @@ const HomeProductSections = () => {
                   BJT Transistors
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  General-purpose and power transistors for motor control, switching and signal processing.
+                  PNP power transistors in TO-220, TO-3P and TO-3 packages for amplifier output stages, regulators and switching.
                 </p>
               </div>
               <Link to="/products/transistor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -79,7 +79,7 @@ const HomeProductSections = () => {
                   Microcontrollers (MCU)
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  High-performance MCUs for industrial automation, IoT and embedded designs.
+                  8-bit AVR, STM8 and 8051 microcontrollers for industrial control and embedded designs.
                 </p>
               </div>
               <Link to="/products/microcontroller" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -96,7 +96,7 @@ const HomeProductSections = () => {
                   Voltage Regulators
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  Buck converters, boost regulators and low-dropout (LDO) linear regulators for stable power rails.
+                  LM2576 and LM2596 buck regulators, 78xx and LM317 linear regulators and 1117 LDOs for stable power rails.
                 </p>
               </div>
               <Link to="/products/voltage-regulator" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -127,7 +127,7 @@ const HomeProductSections = () => {
                   SMD Chip Resistors
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  1% precision thick-film resistors in 0402, 0603, 0805, 1206 and 1210 packages. Rated for -55°C to +155°C, suited to dense SMT assembly and automotive electronics.
+                  1% chip resistors in 0402, 0603, 0805, 1206 and 1210 packages, from 1 Ohm to 2.2M Ohm, rated -55°C to +155°C, for dense SMT assembly.
                 </p>
               </div>
               <Link to="/products/smd-resistor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -141,7 +141,7 @@ const HomeProductSections = () => {
                   Through-Hole Resistors
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  Carbon film and metal film axial resistors, 1/4W to 1W, in E24 values from 1 Ohm to 10M Ohm. Used for prototyping, power supplies, educational kits and PCB repair. Our full resistor catalog lists 1,300+ SKUs.
+                  Carbon film and metal film axial resistors, 1/4W to 1W, in E24 values from 1 Ohm to 2.2M Ohm. Used for prototyping, power supplies, educational kits and PCB repair. Our full resistor catalog lists 1,300+ SKUs.
                 </p>
               </div>
               <Link to="/products/through-hole-resistor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -155,7 +155,7 @@ const HomeProductSections = () => {
                   SMD Ceramic Capacitors (MLCC)
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  384+ MLCC SKUs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 50V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.
+                  384+ MLCC SKUs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 100V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.
                 </p>
               </div>
               <Link to="/products/smd-ceramic-capacitor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -169,7 +169,7 @@ const HomeProductSections = () => {
                   Radial Electrolytic Capacitors
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  Reliable aluminium electrolytics for power supply filtering, bulk decoupling and audio coupling.
+                  Aluminium electrolytics from 1uF to 10,000uF, rated 6.3V to 100V, for power supply filtering, bulk decoupling and audio coupling.
                 </p>
               </div>
               <Link to="/products/electrolytic-capacitor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -183,7 +183,7 @@ const HomeProductSections = () => {
                   SMD Tantalum Capacitors
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  EIA case sizes A, B, C and D for compact, high-reliability designs.
+                  EIA case sizes A, B, C and D, from 0.1uF to 220uF and 4V to 35V, for compact decoupling and filtering.
                 </p>
               </div>
               <Link to="/products/tantalum-capacitor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -197,7 +197,7 @@ const HomeProductSections = () => {
                   SMD Power Inductors
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  390+ shielded ferrite-core inductors for low EMI in DC-DC converters and switching regulators. See the full inductor catalog.
+                  390+ SMD inductors from 1nH to 220uH in 0402 to 1812, for DC-DC converters, filtering and RF circuits. See the full inductor catalog.
                 </p>
               </div>
               <Link to="/products/smd-power-inductor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -231,7 +231,7 @@ const HomeProductSections = () => {
             <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">Zener Diodes</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                SOD-123 and SOT-23 surface-mount plus DO-35 and DO-41 axial packages, for voltage regulation and clamping.
+                3.3V to 100V in DO-41 axial (1W) and SOD-123 and SOD-323 surface-mount packages, for voltage regulation and clamping.
               </p>
               <Link to="/products/zener-diode" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View Zener Diodes <ArrowRight className="w-3.5 h-3.5" />
@@ -241,7 +241,7 @@ const HomeProductSections = () => {
             <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">Rectifier &amp; Schottky Diodes</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                20V to 1000V and 0.5A to 10A, for AC-DC rectification, reverse polarity protection and freewheeling.
+                20V to 1000V and 0.5A to 35A, including bridge rectifiers, for AC-DC rectification, reverse polarity protection and freewheeling.
               </p>
               <Link to="/products/rectifier-schottky-diode" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View Rectifiers &amp; Schottky <ArrowRight className="w-3.5 h-3.5" />
@@ -251,7 +251,7 @@ const HomeProductSections = () => {
             <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">TVS Diodes</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                SMA, SMB, SMC and axial packages that absorb ESD spikes and surges before they reach your sensitive circuits. Our diode catalog lists 485+ SKUs.
+                5V to 200V standoff in SMB, SMC and DO-15 axial packages, to absorb ESD spikes and surges before they reach your sensitive circuits. Our diode catalog lists 485+ SKUs.
               </p>
               <Link to="/products/tvs-diode" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View TVS Diodes <ArrowRight className="w-3.5 h-3.5" />
@@ -261,7 +261,7 @@ const HomeProductSections = () => {
             <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">LEDs &amp; Optoelectronics</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Single-colour, bi-colour and RGB LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD.
+                Single-colour LEDs in 3mm/5mm through-hole and 0805, 1206, 3528 and 5050 SMD, including warm and cool white, UV and infrared.
               </p>
               <Link to="/products/led" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View LEDs &amp; Opto <ArrowRight className="w-3.5 h-3.5" />
@@ -271,7 +271,7 @@ const HomeProductSections = () => {
             <div className="bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">Crystals &amp; Crystal Oscillators</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Stable quartz resonators and oscillators for MCU timing, RTC circuits and wireless communication.
+                Quartz crystals and 3.3V or 5V oscillators from 32.768kHz to 48MHz for MCU timing, RTC circuits and communication interfaces.
               </p>
               <Link to="/products/crystal-oscillator" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View Crystals &amp; Oscillators <ArrowRight className="w-3.5 h-3.5" />
@@ -298,7 +298,7 @@ const HomeProductSections = () => {
             <div className="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">Pin Headers</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                2.54mm, 2.0mm and 1.27mm pitch, single or double row, straight or right-angle.
+                Male and female, 2.54mm, 2.0mm and 1.27mm pitch, single or double row, straight, right-angle or SMD.
               </p>
               <Link to="/products/pin-header" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View Pin Headers <ArrowRight className="w-3.5 h-3.5" />
@@ -308,7 +308,7 @@ const HomeProductSections = () => {
             <div className="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">JST &amp; Wire-to-Board Connectors</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                JST-XH and JST-PH, pre-crimped assemblies, wafers, housings and terminals.
+                XH, PH and SM type wire-to-board connectors and 2.54mm Dupont connectors, 2 to 10 pins.
               </p>
               <Link to="/products/jst-wire-connector" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View JST Connectors <ArrowRight className="w-3.5 h-3.5" />
@@ -318,7 +318,7 @@ const HomeProductSections = () => {
             <div className="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">Terminal Blocks &amp; Screw Terminals</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                2.54mm to 5.08mm pitch, for high-current inputs, relay outputs and automation wiring.
+                2.54mm to 7.5mm pitch, 2 to 12 pins, for power inputs, relay outputs and control wiring.
               </p>
               <Link to="/products/terminal-block" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View Terminal Blocks <ArrowRight className="w-3.5 h-3.5" />
@@ -328,7 +328,7 @@ const HomeProductSections = () => {
             <div className="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">FFC / FPC Connectors</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                ZIF and Non-ZIF, 0.5mm and 1.0mm pitch, for displays and camera modules.
+                0.5mm and 1.0mm pitch, 4 to 50 positions, top or bottom contact, for displays and camera modules.
               </p>
               <Link to="/products/ffc-fpc-connector" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View FFC/FPC Connectors <ArrowRight className="w-3.5 h-3.5" />
@@ -338,7 +338,7 @@ const HomeProductSections = () => {
             <div className="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">USB &amp; DC Power Connectors</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                USB-C, USB-A, Micro-USB and DC barrel jacks. See all connectors.
+                USB-A, USB-B, USB-C, Micro-USB and Mini-USB connectors and DC barrel jacks. See all connectors.
               </p>
               <Link to="/products/usb-power-connector" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View USB &amp; DC Connectors <ArrowRight className="w-3.5 h-3.5" />

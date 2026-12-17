@@ -114,7 +114,9 @@ const schemaTypes = (obj) => {
   return out;
 };
 
-export function updateSchemaScripts(schemas) {
+// alsoDrop: schema types to remove from the prerendered HTML even when this page injects none
+// (a category page without FAQs must not keep another page's FAQPage block).
+export function updateSchemaScripts(schemas, alsoDrop = []) {
   // Clear any existing dynamic schema script tags
   const existing = document.querySelectorAll('script[data-dynamic-schema]');
   existing.forEach(el => el.remove());
@@ -122,7 +124,7 @@ export function updateSchemaScripts(schemas) {
   // Prerendered pages already carry JSON-LD in the HTML. Drop those blocks when this page injects
   // the same types, so the rendered page has one block per type (duplicate FAQPage/Product
   // blocks are reported as errors by Google's rich results checks).
-  const incoming = new Set();
+  const incoming = new Set(alsoDrop);
   schemas.forEach(s => schemaTypes(s).forEach(t => incoming.add(t)));
   document.querySelectorAll('script[type="application/ld+json"]:not([data-dynamic-schema])').forEach(el => {
     try {
@@ -286,7 +288,7 @@ export function injectProductSchema(product, categorySlug) {
   updateSchemaScripts(schemas);
 }
 
-export function injectCategorySchema(category, categoryProducts = []) {
+export function injectCategorySchema(category, categoryProducts = [], faqs = []) {
   const itemListSchema = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -323,7 +325,19 @@ export function injectCategorySchema(category, categoryProducts = []) {
     ]
   };
 
-  updateSchemaScripts([itemListSchema, breadcrumbSchema]);
+  const schemas = [itemListSchema, breadcrumbSchema];
+  if (faqs?.length) {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(faq => ({
+        "@type": "Question",
+        "name": faq.q,
+        "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+      }))
+    });
+  }
+  updateSchemaScripts(schemas, ['FAQPage']);
 }
 
 export function injectApplicationSchema(application) {

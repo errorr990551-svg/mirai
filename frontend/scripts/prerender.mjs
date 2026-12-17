@@ -9,6 +9,7 @@ import { categoryDistributorData } from '../src/data/categoryDistributorData.js'
 import authorizedBrands from '../src/data/authorizedBrands.js';
 import homeFaqs from '../src/data/homeFaqs.js';
 import homeSemiconductor from '../src/data/homeSemiconductor.js';
+import { categoryGuides } from '../src/data/categoryGuides.js';
 import { icFamilies } from '../src/data/icFamilies.js';
 import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from './prerender_ic.mjs';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
@@ -570,15 +571,15 @@ const homeBody = `
     </div>
     <div style="margin-top: 16px;">
       <h3>BJT Transistors</h3>
-      <p>General-purpose and power transistors for motor control, switching and signal processing.</p>
+      <p>PNP power transistors in TO-220, TO-3P and TO-3 packages for amplifier output stages, regulators and switching.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Microcontrollers (MCU)</h3>
-      <p>High-performance MCUs for industrial automation, IoT and embedded designs.</p>
+      <p>8-bit AVR, STM8 and 8051 microcontrollers for industrial control and embedded designs.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Voltage Regulators</h3>
-      <p>Buck converters, boost regulators and low-dropout (LDO) linear regulators for stable power rails.</p>
+      <p>LM2576 and LM2596 buck regulators, 78xx and LM317 linear regulators and 1117 LDOs for stable power rails.</p>
     </div>
   </section>
 
@@ -589,27 +590,27 @@ const homeBody = `
     <p>Passives are small, but a missing one can stop a whole production run. We keep over 1,700 passive component SKUs ready for industrial, automotive and consumer electronics manufacturing.</p>
     <div style="margin-top: 16px;">
       <h3>SMD Chip Resistors</h3>
-      <p>1% precision thick-film resistors in 0402, 0603, 0805, 1206 and 1210 packages. Rated for -55°C to +155°C, suited to dense SMT assembly and automotive electronics.</p>
+      <p>1% chip resistors in 0402, 0603, 0805, 1206 and 1210 packages, from 1 Ohm to 2.2M Ohm, rated -55°C to +155°C, for dense SMT assembly.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Through-Hole Resistors</h3>
-      <p>Carbon film and metal film axial resistors, 1/4W to 1W, in E24 values from 1 Ohm to 10M Ohm. Used for prototyping, power supplies, educational kits and PCB repair. Our full resistor catalog lists 1,300+ SKUs.</p>
+      <p>Carbon film and metal film axial resistors, 1/4W to 1W, in E24 values from 1 Ohm to 2.2M Ohm. Used for prototyping, power supplies, educational kits and PCB repair. Our full resistor catalog lists 1,300+ SKUs.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>SMD Ceramic Capacitors (MLCC)</h3>
-      <p>384+ MLCC SKUs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 50V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.</p>
+      <p>384+ MLCC SKUs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 100V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Radial Electrolytic Capacitors</h3>
-      <p>Reliable aluminium electrolytics for power supply filtering, bulk decoupling and audio coupling.</p>
+      <p>Aluminium electrolytics from 1uF to 10,000uF, rated 6.3V to 100V, for power supply filtering, bulk decoupling and audio coupling.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>SMD Tantalum Capacitors</h3>
-      <p>EIA case sizes A, B, C and D for compact, high-reliability designs.</p>
+      <p>EIA case sizes A, B, C and D, from 0.1uF to 220uF and 4V to 35V, for compact decoupling and filtering.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>SMD Power Inductors</h3>
-      <p>390+ shielded ferrite-core inductors for low EMI in DC-DC converters and switching regulators. See the full inductor catalog.</p>
+      <p>390+ SMD inductors from 1nH to 220uH in 0402 to 1812, for DC-DC converters, filtering and RF circuits. See the full inductor catalog.</p>
     </div>
     <p style="margin-top: 16px;"><a href="/products" style="color: #2563eb; font-weight: bold;">View all passive components &rarr;</a></p>
   </section>
@@ -620,23 +621,23 @@ const homeBody = `
     <h2>Diodes, LEDs & Crystals for Protection, Rectification and Timing</h2>
     <div style="margin-top: 16px;">
       <h3>Zener Diodes</h3>
-      <p>SOD-123 and SOT-23 surface-mount plus DO-35 and DO-41 axial packages, for voltage regulation and clamping.</p>
+      <p>3.3V to 100V in DO-41 axial (1W) and SOD-123 and SOD-323 surface-mount packages, for voltage regulation and clamping.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Rectifier & Schottky Diodes</h3>
-      <p>20V to 1000V and 0.5A to 10A, for AC-DC rectification, reverse polarity protection and freewheeling.</p>
+      <p>20V to 1000V and 0.5A to 35A, including bridge rectifiers, for AC-DC rectification, reverse polarity protection and freewheeling.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>TVS Diodes</h3>
-      <p>SMA, SMB, SMC and axial packages that absorb ESD spikes and surges before they reach your sensitive circuits. Our diode catalog lists 485+ SKUs.</p>
+      <p>5V to 200V standoff in SMB, SMC and DO-15 axial packages, to absorb ESD spikes and surges before they reach your sensitive circuits. Our diode catalog lists 485+ SKUs.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>LEDs & Optoelectronics</h3>
-      <p>Single-colour, bi-colour and RGB LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD.</p>
+      <p>Single-colour LEDs in 3mm/5mm through-hole and 0805, 1206, 3528 and 5050 SMD, including warm and cool white, UV and infrared.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Crystals & Crystal Oscillators</h3>
-      <p>Stable quartz resonators and oscillators for MCU timing, RTC circuits and wireless communication.</p>
+      <p>Quartz crystals and 3.3V or 5V oscillators from 32.768kHz to 48MHz for MCU timing, RTC circuits and communication interfaces.</p>
     </div>
   </section>
 
@@ -647,23 +648,23 @@ const homeBody = `
     <p>340+ connector SKUs and 185+ electromechanical parts, so your board connects to the rest of the product without trouble.</p>
     <div style="margin-top: 16px;">
       <h3>Pin Headers</h3>
-      <p>2.54mm, 2.0mm and 1.27mm pitch, single or double row, straight or right-angle.</p>
+      <p>Male and female, 2.54mm, 2.0mm and 1.27mm pitch, single or double row, straight, right-angle or SMD.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>JST & Wire-to-Board Connectors</h3>
-      <p>JST-XH and JST-PH, pre-crimped assemblies, wafers, housings and terminals.</p>
+      <p>XH, PH and SM type wire-to-board connectors and 2.54mm Dupont connectors, 2 to 10 pins.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Terminal Blocks & Screw Terminals</h3>
-      <p>2.54mm to 5.08mm pitch, for high-current inputs, relay outputs and automation wiring.</p>
+      <p>2.54mm to 7.5mm pitch, 2 to 12 pins, for power inputs, relay outputs and control wiring.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>FFC / FPC Connectors</h3>
-      <p>ZIF and Non-ZIF, 0.5mm and 1.0mm pitch, for displays and camera modules.</p>
+      <p>0.5mm and 1.0mm pitch, 4 to 50 positions, top or bottom contact, for displays and camera modules.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>USB & DC Power Connectors</h3>
-      <p>USB-C, USB-A, Micro-USB and DC barrel jacks. See all connectors.</p>
+      <p>USB-A, USB-B, USB-C, Micro-USB and Mini-USB connectors and DC barrel jacks. See all connectors.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Switches</h3>
@@ -1257,12 +1258,43 @@ prerenderPage('/products', {
 console.log('✅ Prerendered: /products');
 
 // 6. Category Pages
+// Buying guide under the product list (src/data/categoryGuides.js; the app renders the same
+// guide with src/components/CategoryGuide.jsx). Table cells are strings or { text, href }.
+const guideCell = (c) => (c && typeof c === 'object' ? `<a href="${escHtml(c.href)}">${escHtml(c.text)}</a>` : escHtml(c ?? ''));
+function categoryGuideHtml(g) {
+  if (!g?.sections?.length) return '';
+  const sections = g.sections.map(sec => `
+    <h3>${escHtml(sec.heading)}</h3>
+    ${(sec.paras || []).map(t => `<p>${escHtml(t)}</p>`).join('\n    ')}
+    ${sec.table ? `<table border="1" cellpadding="6" style="border-collapse: collapse; text-align: left; border-color: #e2e8f0;">
+      <thead><tr>${sec.table.head.map(h => `<th scope="col">${escHtml(h)}</th>`).join('')}</tr></thead>
+      <tbody>${sec.table.rows.map(r => `<tr>${r.map(c => `<td>${guideCell(c)}</td>`).join('')}</tr>`).join('\n')}</tbody>
+    </table>` : ''}
+    ${sec.bullets?.length ? `<ul>${sec.bullets.map(b => `<li>${escHtml(b)}</li>`).join('')}</ul>` : ''}
+    ${sec.note ? `<p><small>${escHtml(sec.note)}</small></p>` : ''}
+    ${sec.links?.length ? `<p>${sec.links.map(l => `<a href="${escHtml(l.href)}">${escHtml(l.label)}</a>`).join(' | ')}</p>` : ''}`).join('\n');
+  const faqs = g.faqs?.length ? `
+    <h3>Frequently asked questions</h3>
+    ${g.faqs.map(f => `<h4>${escHtml(f.q)}</h4>\n    <p>${escHtml(f.a)}</p>`).join('\n    ')}` : '';
+  const sources = g.sources?.length ? `
+    <p><small>Sources: ${g.sources.map(src => `<a href="${escHtml(src.url)}" rel="noopener noreferrer">${escHtml(src.maker)}, ${escHtml(src.title)}</a> (${escHtml([src.docNumber, src.revision].filter(Boolean).join(', '))})`).join('; ')}.</small></p>` : '';
+  return `
+    <section>
+    <h2>${escHtml(g.heading)}</h2>
+    ${g.intro ? `<p>${escHtml(g.intro)}</p>` : ''}
+    ${sections}
+    ${faqs}
+    ${sources}
+    </section>`;
+}
+
 categories.forEach(category => {
   const catProducts = getProductsByCategory(category.slug);
   if (catProducts.length === 0) return;
+  const guide = categoryGuides[category.id];
   const catBody = `
-    <h1>${category.h1 || category.name}</h1>
-    <p>${category.description || ''}</p>
+    <h1>${escHtml(category.h1 || category.name)}</h1>
+    <p>${escHtml(category.description || '')}</p>
     
     <h2>Products in ${category.name}</h2>
     <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #e2e8f0;">
@@ -1288,6 +1320,7 @@ categories.forEach(category => {
       </tbody>
     </table>
     ${familyLinks(category.slug)}
+    ${categoryGuideHtml(guide)}
   `;
 
   const itemListSchema = {
@@ -1315,11 +1348,27 @@ categories.forEach(category => {
       {
         "@type": "ListItem",
         "position": 2,
+        "name": "Products",
+        "item": "https://miraitechnologies.net/products"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
         "name": category.name,
         "item": `https://miraitechnologies.net/products/${category.slug}`
       }
     ]
   };
+
+  const faqSchema = guide?.faqs?.length ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": guide.faqs.map(f => ({
+      "@type": "Question",
+      "name": f.q,
+      "acceptedAnswer": { "@type": "Answer", "text": f.a }
+    }))
+  } : null;
 
   const { title: catTitle, description: catDesc } = categoryMeta(category);
 
@@ -1327,7 +1376,7 @@ categories.forEach(category => {
     title: catTitle,
     description: catDesc,
     canonical: `https://miraitechnologies.net/products/${category.slug}`
-  }, catBody, [itemListSchema, breadcrumbSchema]);
+  }, catBody, [itemListSchema, breadcrumbSchema, faqSchema].filter(Boolean));
 });
 console.log(`✅ Prerendered: ${categories.length} category listing pages`);
 

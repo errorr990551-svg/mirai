@@ -80,7 +80,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -88,9 +88,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -617,7 +617,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -625,9 +625,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -1158,7 +1158,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -1166,9 +1166,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -1704,7 +1704,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -1712,16 +1712,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD, plus crystal oscillators"
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD, plus crystal oscillators"
           ]
         },
         "connectors": {
@@ -2236,7 +2236,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -2244,9 +2244,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -2772,7 +2772,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -2780,9 +2780,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -3311,7 +3311,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -3319,9 +3319,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -3856,7 +3856,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -3864,9 +3864,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -4392,7 +4392,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -4400,9 +4400,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -4940,7 +4940,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -4948,16 +4948,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD, plus crystal oscillators"
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD, plus crystal oscillators"
           ]
         },
         "connectors": {
@@ -5483,7 +5483,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -5491,9 +5491,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -6022,7 +6022,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -6030,9 +6030,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -6559,7 +6559,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -6567,9 +6567,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -7107,7 +7107,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -7115,9 +7115,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -7640,7 +7640,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -7648,9 +7648,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -8181,7 +8181,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -8189,9 +8189,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -8717,7 +8717,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -8725,9 +8725,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -9259,7 +9259,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -9267,9 +9267,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -9802,7 +9802,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -9810,9 +9810,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -10343,7 +10343,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -10351,9 +10351,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -10883,7 +10883,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -10891,9 +10891,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -11420,7 +11420,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -11428,9 +11428,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -11965,7 +11965,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -11973,9 +11973,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -12511,7 +12511,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -12519,9 +12519,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -13047,7 +13047,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -13055,9 +13055,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -13588,7 +13588,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -13596,9 +13596,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -14126,7 +14126,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -14134,9 +14134,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -14674,7 +14674,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -14682,9 +14682,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -15218,7 +15218,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -15226,9 +15226,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -15753,7 +15753,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -15761,16 +15761,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD, plus crystal oscillators"
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD, plus crystal oscillators"
           ]
         },
         "connectors": {
@@ -16308,7 +16308,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -16316,16 +16316,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD",
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD",
             "Crystal oscillators"
           ]
         },
@@ -16840,7 +16840,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -16848,9 +16848,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -17373,14 +17373,14 @@
         "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
         "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
         "Microcontrollers for industrial automation, IoT and embedded electronics",
-        "Voltage regulators: buck, boost and LDO"
+        "Voltage regulators: buck, linear and LDO"
       ],
       "passiveComponents": [
         "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
         "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-        "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+        "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
         "Radial electrolytic and SMD tantalum capacitors",
-        "SMD power inductors, 390+ SKUs, shielded ferrite"
+        "SMD power inductors, 390+ SKUs, 1nH to 220uH"
       ],
       "diodesAndTiming": [
         "Zener, Schottky, rectifier and TVS diodes",
@@ -17891,7 +17891,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -17899,9 +17899,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -18421,7 +18421,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -18429,9 +18429,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -18950,7 +18950,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -18958,9 +18958,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -19479,7 +19479,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -19487,9 +19487,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -20013,7 +20013,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -20021,9 +20021,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -20547,7 +20547,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -20555,9 +20555,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -21087,7 +21087,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -21095,9 +21095,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -21614,7 +21614,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -21622,9 +21622,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -21650,7 +21650,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -21658,9 +21658,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -22217,7 +22217,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -22225,9 +22225,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -22253,7 +22253,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -22261,9 +22261,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -22814,7 +22814,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -22822,9 +22822,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -22850,7 +22850,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -22858,9 +22858,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -23414,7 +23414,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -23422,9 +23422,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -23450,7 +23450,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -23458,9 +23458,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -24014,7 +24014,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -24022,9 +24022,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -24050,7 +24050,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -24058,9 +24058,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -24620,7 +24620,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -24628,9 +24628,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -24656,7 +24656,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -24664,9 +24664,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -25226,7 +25226,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -25234,9 +25234,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -25262,7 +25262,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -25270,9 +25270,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -25834,7 +25834,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -25842,9 +25842,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -25870,7 +25870,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -25878,9 +25878,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -26438,7 +26438,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -26446,9 +26446,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -26474,7 +26474,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -26482,9 +26482,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -27045,7 +27045,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -27053,9 +27053,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -27081,7 +27081,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -27089,9 +27089,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -27627,24 +27627,24 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors for motor control, switching and signal processing",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
           "title": "Passive Components (1,700+ SKUs)",
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values from 1 Ohm to 10M Ohm, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "Through-hole resistors, E24 values from 1 Ohm to 2.2M Ohm, 1/4W to 1W (1,300+ resistor SKUs in total)",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic capacitors and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD",
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD",
             "Crystals and crystal oscillators"
           ]
         },
@@ -27653,7 +27653,7 @@
           "items": [
             "Pin headers, JST connectors, terminal blocks, FFC/FPC connectors, USB and DC power connectors",
             "Tactile, slide, DIP, toggle, rocker and limit switches",
-            "Electromechanical and reed relays, 3V to 24V DC coils, contacts up to 10A"
+            "Electromechanical relays with 3V to 48V coils and contacts up to 20A 250VAC, plus reed relays"
           ]
         }
       ]
@@ -28088,7 +28088,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -28096,9 +28096,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -28124,7 +28124,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -28132,9 +28132,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -28499,7 +28499,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -28507,9 +28507,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -28535,7 +28535,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -28543,9 +28543,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -28634,7 +28634,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -28642,9 +28642,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -28670,7 +28670,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -28678,9 +28678,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -29045,7 +29045,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -29053,9 +29053,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -29081,7 +29081,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -29089,9 +29089,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -29180,7 +29180,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -29188,9 +29188,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -29216,7 +29216,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -29224,9 +29224,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -29592,7 +29592,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -29600,9 +29600,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -29628,7 +29628,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -29636,9 +29636,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -29727,7 +29727,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -29735,9 +29735,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -29763,7 +29763,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -29771,9 +29771,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -30140,7 +30140,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -30148,9 +30148,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -30176,7 +30176,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -30184,9 +30184,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -30271,7 +30271,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -30279,9 +30279,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -30307,7 +30307,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -30315,9 +30315,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -30684,7 +30684,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -30692,9 +30692,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -30720,7 +30720,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -30728,9 +30728,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -30823,7 +30823,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -30831,9 +30831,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -30859,7 +30859,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -30867,9 +30867,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -31237,7 +31237,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -31245,9 +31245,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -31273,7 +31273,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -31281,9 +31281,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -31376,7 +31376,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -31384,9 +31384,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -31412,7 +31412,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -31420,9 +31420,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -31789,7 +31789,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -31797,9 +31797,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -31825,7 +31825,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -31833,9 +31833,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -31928,7 +31928,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -31936,9 +31936,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -31964,7 +31964,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -31972,9 +31972,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -32341,7 +32341,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -32349,9 +32349,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -32377,7 +32377,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -32385,9 +32385,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -32484,7 +32484,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -32492,9 +32492,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -32520,7 +32520,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -32528,9 +32528,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -32899,7 +32899,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -32907,9 +32907,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -32935,7 +32935,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -32943,9 +32943,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -33019,7 +33019,7 @@
         "items": [
           {
             "h3": "SMD chip resistors",
-            "content": "1% thick-film in 0402, 0603, 0805, 1206 and 1210, rated -55°C to +155°C. A wide temperature range matters in engine bays and enclosed modules."
+            "content": "1% chip resistors in 0402, 0603, 0805, 1206 and 1210, rated -55°C to +155°C. A wide temperature range matters in enclosed modules and hot equipment."
           },
           {
             "h3": "TVS diodes",
@@ -33031,7 +33031,7 @@
           },
           {
             "h3": "Schottky and rectifier diodes",
-            "content": "20V to 1000V and 0.5A to 10A for reverse-polarity protection and freewheeling."
+            "content": "20V to 1000V and 0.5A to 35A, for rectification, reverse-polarity protection and freewheeling."
           }
         ],
         "outro": "Your design team decides which parts suit your qualification. We supply them genuine, with a CoC."
@@ -33045,7 +33045,7 @@
           },
           {
             "h3": "Voltage regulators",
-            "content": "buck, boost and LDO for clean power rails."
+            "content": "buck, linear and LDO for clean power rails."
           },
           {
             "h3": "USB-C and DC power connectors",
@@ -33057,7 +33057,7 @@
           },
           {
             "h3": "Power inductors",
-            "content": "390+ shielded ferrite SKUs for DC-DC converters."
+            "content": "390+ SKUs, 1nH to 220uH, for DC-DC converters."
           }
         ]
       },
@@ -33376,7 +33376,7 @@
         "items": [
           {
             "h3": "Relays",
-            "content": "electromechanical and reed relays with 3V, 5V, 12V and 24V DC coils and up to 10A contact ratings."
+            "content": "electromechanical relays with 3V to 48V coils and contacts rated up to 20A 250VAC, plus reed relays."
           },
           {
             "h3": "Switches",
@@ -33384,7 +33384,7 @@
           },
           {
             "h3": "Terminal blocks",
-            "content": "PCB screw and pluggable terminals in 2.54mm to 5.08mm pitch for high-current inputs and relay outputs."
+            "content": "PCB screw terminals in 2.54mm to 7.5mm pitch for power inputs and relay outputs."
           },
           {
             "h3": "Electromechanical catalog",
@@ -33397,7 +33397,7 @@
         "items": [
           {
             "h3": "Rectifier and Schottky diodes",
-            "content": "20V to 1000V, 0.5A to 10A."
+            "content": "20V to 1000V, 0.5A to 35A."
           },
           {
             "h3": "MOSFETs and BJTs",
@@ -33426,7 +33426,7 @@
           },
           {
             "h3": "Repairs",
-            "content": "through-hole resistors (E24, 1 Ohm to 10M Ohm, 1/4W to 1W) and common diodes and capacitors. A service engineer repairing a controller needs the right part this week, not next month."
+            "content": "through-hole resistors (E24, 1 Ohm to 2.2M Ohm, 1/4W to 1W) and common diodes and capacitors. A service engineer repairing a controller needs the right part this week, not next month."
           }
         ]
       }
@@ -33450,7 +33450,7 @@
         {
           "col1": "Textile machine panels",
           "col2": "Terminal blocks, switches",
-          "col3": "2.54–5.08mm pitch",
+          "col3": "2.54–7.5mm pitch",
           "browseText": "Terminals",
           "browseLink": "/products/terminal-block"
         },
@@ -33747,7 +33747,7 @@
           },
           {
             "h3": "Voltage regulators",
-            "content": "buck, boost and LDO."
+            "content": "buck, linear and LDO."
           }
         ]
       },
@@ -33756,11 +33756,11 @@
         "items": [
           {
             "h3": "FFC/FPC connectors",
-            "content": "ZIF and Non-ZIF, 0.5mm and 1.0mm pitch, for displays and modules."
+            "content": "0.5mm and 1.0mm pitch, 4 to 50 positions, top or bottom contact, for displays and modules."
           },
           {
             "h3": "JST wire-to-board connectors",
-            "content": "JST-XH and JST-PH, pre-crimped assemblies, wafers, housings and crimp terminals."
+            "content": "XH, PH and SM type wire-to-board connectors and 2.54mm Dupont connectors, 2 to 10 pins."
           },
           {
             "h3": "Terminal blocks",
@@ -34075,11 +34075,11 @@
         "items": [
           {
             "h3": "SMD chip resistors",
-            "content": "1% thick-film, 0402 to 1210, -55°C to +155°C."
+            "content": "1%, 0402 to 1210, -55°C to +155°C."
           },
           {
             "h3": "MLCC capacitors",
-            "content": "384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V."
+            "content": "384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V."
           },
           {
             "h3": "Tantalum capacitors",
@@ -34140,7 +34140,7 @@
         {
           "col1": "DC-DC stages",
           "col2": "Power inductors",
-          "col3": "Shielded ferrite",
+          "col3": "SMD, 0402 to 1812",
           "browseText": "Inductors",
           "browseLink": "/products/smd-power-inductor"
         },
@@ -34443,11 +34443,11 @@
         "items": [
           {
             "h3": "Relays",
-            "content": "12V and 24V DC coils, up to 10A contacts."
+            "content": "3V to 48V coils, contacts up to 20A 250VAC, plus reed relays."
           },
           {
             "h3": "Terminal blocks",
-            "content": "2.54mm to 5.08mm pitch."
+            "content": "2.54mm to 7.5mm pitch."
           },
           {
             "h3": "TVS and Zener diodes",
@@ -34460,7 +34460,7 @@
         "items": [
           {
             "h3": "Through-hole resistors",
-            "content": "E24, 1 Ohm to 10M Ohm."
+            "content": "E24, 1 Ohm to 2.2M Ohm."
           },
           {
             "h3": "Electrolytic capacitors",
@@ -34496,14 +34496,14 @@
         {
           "col1": "ETP/ZLD panels",
           "col2": "Relays, terminals",
-          "col3": "Coils 3–24V; up to 10A",
+          "col3": "Coils 3–48V; up to 20A",
           "browseText": "Relays",
           "browseLink": "/products/relay"
         },
         {
           "col1": "Surge protection",
           "col2": "TVS, Zener",
-          "col3": "SMA/SMB/SMC; DO-35/DO-41",
+          "col3": "SMB/SMC/DO-15; DO-41/SOD-123/SOD-323",
           "browseText": "TVS",
           "browseLink": "/products/tvs-diode"
         },
@@ -34779,7 +34779,7 @@
           },
           {
             "h3": "Voltage regulators",
-            "content": "buck, boost and LDO."
+            "content": "buck, linear and LDO."
           }
         ],
         "outro": "A small manufacturer can often buy most of its BOM in one order."
@@ -34793,15 +34793,15 @@
           },
           {
             "h3": "Rectifier and Schottky diodes",
-            "content": "20V to 1000V, 0.5A to 10A."
+            "content": "20V to 1000V, 0.5A to 35A."
           },
           {
             "h3": "Relays",
-            "content": "coils from 3V to 24V DC, contacts up to 10A."
+            "content": "coils from 3V to 48V, contacts up to 20A."
           },
           {
             "h3": "Through-hole resistors",
-            "content": "E24 values, 1 Ohm to 10M Ohm."
+            "content": "E24 values, 1 Ohm to 2.2M Ohm."
           }
         ],
         "outro": "Keeping these on your shelf saves a second trip to a customer's site."
@@ -34811,7 +34811,7 @@
         "items": [
           {
             "h3": "LEDs",
-            "content": "single-colour, bi-colour and RGB in 3mm/5mm through-hole and 0603 to 1206 SMD."
+            "content": "single-colour in 3mm/5mm through-hole and 0805, 1206, 3528 and 5050 SMD, including white, UV and infrared."
           },
           {
             "h3": "MCUs",
@@ -34922,7 +34922,7 @@
       },
       {
         "q": "Do you stock LEDs for signage?",
-        "a": "Yes, single-colour, bi-colour and RGB."
+        "a": "Yes: single-colour LEDs in 3mm and 5mm through-hole and SMD packages up to 5050, in red, green, blue, yellow, orange and warm or cool white."
       }
     ],
     "internalLinks": [
@@ -35053,7 +35053,7 @@
               "name": "Do you stock LEDs for signage?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, single-colour, bi-colour and RGB."
+                "text": "Yes: single-colour LEDs in 3mm and 5mm through-hole and SMD packages up to 5050, in red, green, blue, yellow, orange and warm or cool white."
               }
             }
           ]
@@ -35127,11 +35127,11 @@
           },
           {
             "h3": "MLCC capacitors",
-            "content": "C0G/NP0 and X7R, 0402 to 1812, 16V to 50V."
+            "content": "C0G/NP0 and X7R, 0402 to 1812, 16V to 100V."
           },
           {
             "h3": "Inductors",
-            "content": "shielded ferrite power inductors."
+            "content": "SMD power inductors."
           }
         ]
       },
@@ -35457,7 +35457,7 @@
         "items": [
           {
             "h3": "Rectifier and Schottky diodes",
-            "content": "20V to 1000V, 0.5A to 10A."
+            "content": "20V to 1000V, 0.5A to 35A."
           },
           {
             "h3": "MOSFETs",
@@ -35486,7 +35486,7 @@
           },
           {
             "h3": "Voltage regulators",
-            "content": "buck, boost and LDO."
+            "content": "buck, linear and LDO."
           },
           {
             "h3": "TVS and Zener diodes",
@@ -35507,7 +35507,7 @@
           },
           {
             "h3": "Terminal blocks",
-            "content": "2.54mm to 5.08mm pitch."
+            "content": "2.54mm to 7.5mm pitch."
           },
           {
             "h3": "MCUs",
@@ -35528,7 +35528,7 @@
         {
           "col1": "Welding and chargers",
           "col2": "Rectifiers, MOSFETs",
-          "col3": "SMA/SMB/SMC; DO-35/DO-41",
+          "col3": "DO-41/DO-15/SMA-SMC; TO-220/TO-247",
           "browseText": "Diodes",
           "browseLink": "/products/diode"
         },
@@ -35542,7 +35542,7 @@
         {
           "col1": "Machine panels",
           "col2": "Relays, terminals",
-          "col3": "Coils 3–24V; 10A",
+          "col3": "Coils 3–48V; up to 20A",
           "browseText": "Relays",
           "browseLink": "/products/relay"
         },
@@ -35815,7 +35815,7 @@
         "items": [
           {
             "h3": "Relays",
-            "content": "coils 3V to 24V DC, contacts up to 10A."
+            "content": "coils 3V to 48V, contacts up to 20A."
           },
           {
             "h3": "Electrolytic capacitors",
@@ -35840,7 +35840,7 @@
         "items": [
           {
             "h3": "Through-hole resistors",
-            "content": "E24, 1 Ohm to 10M Ohm, easier for beginners to solder."
+            "content": "E24, 1 Ohm to 2.2M Ohm, easier for beginners to solder."
           },
           {
             "h3": "LEDs",
@@ -36164,7 +36164,7 @@
           },
           {
             "h3": "Voltage regulators",
-            "content": "buck, boost and LDO."
+            "content": "buck, linear and LDO."
           },
           {
             "h3": "Crystals and oscillators",
@@ -36224,7 +36224,7 @@
         {
           "col1": "Leather-belt plants",
           "col2": "Relays, terminals",
-          "col3": "Coils 3–24V",
+          "col3": "Coils 3–48V",
           "browseText": "Relays",
           "browseLink": "/products/relay"
         },
@@ -36515,7 +36515,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -36523,16 +36523,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD, plus crystal oscillators"
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD, plus crystal oscillators"
           ]
         },
         "connectors": {
@@ -36551,7 +36551,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -36559,16 +36559,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD, plus crystal oscillators"
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD, plus crystal oscillators"
           ]
         },
         {
@@ -37029,7 +37029,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -37037,9 +37037,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -37065,7 +37065,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -37073,9 +37073,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -37551,7 +37551,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -37559,9 +37559,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -37587,7 +37587,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -37595,9 +37595,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -38070,7 +38070,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -38078,9 +38078,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -38106,7 +38106,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -38114,9 +38114,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -38589,7 +38589,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -38597,9 +38597,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -38625,7 +38625,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -38633,9 +38633,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -39125,7 +39125,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -39133,9 +39133,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -39161,7 +39161,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -39169,9 +39169,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -39643,7 +39643,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -39651,9 +39651,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -39679,7 +39679,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -39687,9 +39687,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -40162,7 +40162,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -40170,9 +40170,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -40198,7 +40198,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -40206,9 +40206,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -40673,7 +40673,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -40681,9 +40681,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -40709,7 +40709,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -40717,9 +40717,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -41187,7 +41187,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -41195,9 +41195,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -41223,7 +41223,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         {
@@ -41231,9 +41231,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         {
@@ -41706,7 +41706,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -41714,16 +41714,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD",
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD",
             "Crystals and crystal oscillators"
           ]
         },
@@ -42144,7 +42144,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -42152,9 +42152,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -42585,7 +42585,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -42593,9 +42593,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -43023,7 +43023,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -43031,9 +43031,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -43456,7 +43456,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -43464,16 +43464,16 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
           "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
           "items": [
             "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0603 to 1206 SMD, plus crystal oscillators"
+            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD, plus crystal oscillators"
           ]
         },
         "connectors": {
@@ -43886,7 +43886,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -43894,9 +43894,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -44319,7 +44319,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -44327,9 +44327,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -44748,7 +44748,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -44756,9 +44756,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -45186,7 +45186,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -45194,9 +45194,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {
@@ -45616,7 +45616,7 @@
             "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
             "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
             "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, boost and LDO"
+            "Voltage regulators: buck, linear and LDO"
           ]
         },
         "passives": {
@@ -45624,9 +45624,9 @@
           "items": [
             "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
             "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 50V",
+            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
             "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, shielded ferrite"
+            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
           ]
         },
         "diodes": {

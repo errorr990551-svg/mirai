@@ -636,3 +636,278 @@ export function addTerminalBlockGuides(products) {
   }
   return n;
 }
+
+// ── Category buying guides ──────────────────────────────────────────────────────────────────
+// Shown under the product grid on /products/terminal-block, /products/zener-diode and
+// /products/relay (ProductsPage.jsx and scripts/prerender.mjs read the generated
+// src/data/categoryGuides.js). Ranges are worked out from the catalog, so the text follows the
+// listings; part numbers, test currents and marking codes come from the datasheets in
+// content/zener-reference.json. Table cells are strings or { text, href }.
+const listJoin = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+const sortNum = (xs) => [...xs].sort((a, b) => Number(a) - Number(b));
+
+const TB_INCH = { '2.54': '0.1 inch', '3.81': '0.15 inch', '5.08': '0.2 inch', '7.62': '0.3 inch' };
+
+function terminalBlockGuide(list, slugs) {
+  const re = /^terminal-block-(\d+)pin-(\d+)p(\d+)mm-(straight|right-angle)$/;
+  const byPitch = new Map();
+  for (const p of list) {
+    const m = re.exec(p.id || '');
+    if (!m) continue;
+    const key = `${m[2]}.${m[3]}`;
+    if (!byPitch.has(key)) byPitch.set(key, { pins: new Set(), or: new Set(), slugPitch: `${m[2]}p${m[3]}` });
+    byPitch.get(key).pins.add(Number(m[1]));
+    byPitch.get(key).or.add(m[4]);
+  }
+  if (!byPitch.size) return null;
+  const pitches = sortNum([...byPitch.keys()]);
+  const rows = pitches.map((pitch) => {
+    const e = byPitch.get(pitch);
+    const nb = TB_NEIGHBOUR[num(pitch)];
+    const pins = sortNum([...e.pins]);
+    const first = `connector/terminal-block-${pins[0]}pin-${e.slugPitch}mm-straight`;
+    return [
+      slugs.has(first) ? { text: `${pitch} mm`, href: `/product/${first}` } : `${pitch} mm`,
+      `${pins[0]} to ${pins[pins.length - 1]} (${pins.join(', ')})`,
+      [...e.or].sort().reverse().map(o => (o === 'straight' ? 'straight' : 'right-angle')).join(', ').replace(/^./, c => c.toUpperCase()),
+      nb ? `${nb.other === 5 ? '5.0' : mm(nb.other)} mm (${TB_INCH[mm(nb.other)] || 'metric'})` : '',
+    ];
+  });
+  const pitchWords = listJoin(pitches.map(p => `${p} mm`));
+  return {
+    heading: 'Terminal Block Supplier: Range, Pitch and Ordering',
+    intro: `We supply PCB screw terminal blocks in ${pitchWords} pitch, in straight and right-angle versions: ${list.length} listings, each with its own page. Pick the pitch your PCB footprint was drawn for, then the number of pins.`,
+    sections: [
+      {
+        heading: 'Screw terminal blocks in stock',
+        table: { head: ['Pitch', 'Pins', 'Versions', 'Not interchangeable with'], rows },
+        note: 'Each pitch is listed in every pin count shown, in both versions. The last column is the near-identical pitch that is easiest to order by mistake.',
+      },
+      {
+        heading: 'Choosing a terminal block',
+        bullets: [
+          'Pitch: measure from the centre of the first pin to the centre of the last and divide by the number of gaps (pins minus one). Measuring across the whole row shows small differences: on a 12-pin block, 5.0 mm pitch gives 55.0 mm and 5.08 mm gives 55.88 mm.',
+          'Pins: count the wires the block must take, including spares. A block with too few positions cannot be extended unless the maker designs that series to interlock.',
+          'Wire entry: straight and right-angle blocks take the wire from different directions, and makers name the versions differently. Check the drawing against your enclosure and the screwdriver access you need.',
+          'Ratings: the current, voltage and wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire; 2.54 mm blocks are made for low-voltage, low-current wiring. For mains, also check the creepage and clearance your safety standard requires.',
+        ],
+      },
+      {
+        heading: 'Ordering terminal blocks in volume',
+        bullets: [
+          'Send the pitch, the number of pins, straight or right-angle, the wire size, and the current and voltage on each pin.',
+          'Name the make or series if your drawing calls for one, so the footprint and ratings match your design exactly.',
+          'Give the quantity per build and the expected annual volume. We quote by quantity, deliver across India and invoice with GST.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do you supply terminal blocks in bulk?', a: 'Yes. We supply small quantities for prototypes and repair as well as production volumes. Send the pitch, pin count, straight or right-angle version and quantity for a quote; every order is invoiced with GST and delivered across India.' },
+      { q: 'How do I find the pitch of a terminal block?', a: 'Measure from the centre of the first pin to the centre of the last and divide by the number of gaps, which is the number of pins minus one. On a 12-pin block, 5.0 mm pitch gives 55.0 mm and 5.08 mm gives 55.88 mm.' },
+      { q: 'Is a 5.0 mm terminal block the same as 5.08 mm?', a: 'No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. The 0.08 mm difference adds up along the row, to 0.88 mm across a 12-pin block, so order the pitch your PCB was drawn for.' },
+      { q: 'Do you stock pluggable terminal blocks?', a: 'The listings on this page are PCB screw terminal blocks. For two-piece pluggable blocks, send the pitch, pin count and wire entry direction and we will quote.' },
+    ],
+    sources: [],
+  };
+}
+
+function zenerGuide(list, slugs, ref) {
+  const re = /^zener-(\d+(?:p\d+)?)v-(do-41|sod-123|sod-323)-diode$/;
+  const volts = new Set();
+  const pkgs = new Set();
+  for (const p of list) {
+    const m = re.exec(p.id || '');
+    if (!m) continue;
+    volts.add(Number(m[1].replace('p', '.')));
+    pkgs.add(m[2]);
+  }
+  if (!volts.size || !ref) return null;
+  const V = sortNum([...volts]);
+  const do41 = ref.series['do-41'];
+  const sod = ref.series['sod-123'];
+  const link = (v, pkg, text) => {
+    const slug = `diode/zener-${zSlug(v)}v-${pkg}-diode`;
+    return slugs.has(slug) ? { text, href: `/product/${slug}` } : text;
+  };
+  const rows = V.map((v) => {
+    const a = do41.rows[num(v)];
+    const b = sod.rows[num(v)];
+    return [
+      `${num(v)} V`,
+      a ? link(v, 'do-41', a[0]) : '—',
+      b ? link(v, 'sod-123', b[0]) : '—',
+      (sod.marking && sod.marking[num(v)]) || '—',
+    ];
+  });
+  const z51a = do41.rows['5.1'];
+  const z51b = sod.rows['5.1'];
+  const mk = sod.marking || {};
+  const pkgCount = [...pkgs].length;
+  return {
+    heading: 'Zener Diode Distributor: Voltages, Packages and Part Numbers',
+    intro: `We stock Zener diodes in ${V.length} standard voltages from ${num(V[0])} V to ${num(V[V.length - 1])} V, each in ${pkgCount === 3 ? 'three packages' : `${pkgCount} packages`}: DO-41 axial (1 W), SOD-123 (500 mW) and SOD-323 (300 mW). That is ${list.length} listings, each with its own page and datasheet reference values.`,
+    sections: [
+      {
+        heading: 'Packages and power ratings',
+        table: {
+          head: ['Package', 'Mounting', 'Power', 'Reference series'],
+          rows: [
+            ['DO-41', 'Through-hole, axial leads', '1 W', `${do41.family} (JEDEC registered)`],
+            ['SOD-123', 'Surface mount', '500 mW', 'MMSZ52xxB (onsemi)'],
+            ['SOD-323', 'Surface mount', '300 mW', '—'],
+          ],
+        },
+        paras: [
+          `A power rating holds only under the conditions its datasheet gives. Microchip rates the 1N47xxA series at ${ref.notes['do-41'].power}. onsemi rates the MMSZ52xxB series at ${ref.notes['sod-123'].power}.`,
+        ],
+      },
+      {
+        heading: 'Zener voltage to part number',
+        paras: [
+          'Use this table to match a BOM line to a listing. It gives the registered 1 W part (DO-41) and onsemi\'s 500 mW part (SOD-123) for each voltage, with onsemi\'s two-character marking code: SOD-123 parts are too small for a part number, so this code is what is printed on them. Our listings are by voltage and package, so tell us the make and tolerance you need when you ask for a quote.',
+        ],
+        table: { head: ['Zener voltage', '1 W, DO-41', '500 mW, SOD-123', 'SOD-123 marking (onsemi)'], rows },
+        note: `onsemi lists no 100 V part in the MMSZ52xxB series. Other makers may use different marking codes, so check the code against the maker's datasheet.`,
+      },
+      {
+        heading: 'Tolerance, test current and suffixes',
+        bullets: [
+          'The suffix sets the tolerance. In Microchip\'s 1N47xx series an A suffix means ±5%, no suffix ±10%, C ±2% and D ±1%. In onsemi\'s MMSZ52xx series B means ±5%, and C means ±2% for selected voltages.',
+          `Zener voltage is specified at a test current (IZT), which differs between series: the ${z51a[0]} (5.1 V, 1 W) is tested at ${num(z51a[2])} mA and the ${z51b[0]} (5.1 V, 500 mW) at ${num(z51b[4])} mA. At lower currents the voltage is a little lower, so compare parts at your own operating current.`,
+          'Microchip also makes the 1N4728A to 1N4764A as surface-mount equivalents (SMAJ4728A to SMAJ4764A and MLL4728A to MLL4764A) and in a plastic DO-41 body with a P suffix. An "e3" suffix marks the RoHS-compliant version, and a "TR" suffix orders tape and reel.',
+        ],
+      },
+      {
+        heading: 'Automotive and high-reliability Zeners',
+        paras: [
+          'onsemi\'s SZ-prefixed parts, such as the SZMMSZ5231BT1G, are AEC-Q101 qualified and PPAP capable, for automotive and other applications that need site and change control. Order the SZ part number: the standard MMSZ part is not covered by that qualification.',
+          'For military and aerospace programmes, Microchip offers the 1N4728A to 1N4764A screened to MIL-PRF-19500 at JAN, JANTX, JANTXV and JANS levels, ordered with an MQ, MX, MV or MSP prefix.',
+          'Microchip and onsemi are both authorized lines for Mirai. Send the full part number, with its prefix and suffix, and we will quote it.',
+        ],
+        links: [{ href: '/diode-rectifier-distributor', label: 'Diode and rectifier distributor' }],
+      },
+      {
+        heading: 'Ordering Zener diodes in volume',
+        bullets: [
+          'Send the Zener voltage, tolerance, power and package, or the full part number from your BOM.',
+          'For automatic assembly, ask for tape and reel: onsemi ships the MMSZ52xxB on 3,000-piece (T1G) and 10,000-piece (T3G) reels, and Microchip\'s DO-41 parts are available on tape and reel with the TR suffix.',
+          'Give the quantity per build and the expected annual volume. We quote by quantity, deliver across India and invoice with GST.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Can I buy Zener diodes online from Mirai?', a: 'Yes. Choose the voltage and package on this page and send a quote request or WhatsApp message with the quantity. We reply with the price and dispatch date, deliver across India and invoice with GST.' },
+      { q: `What is the difference between ${z51a[0]} and ${z51b[0]}?`, a: `Both are 5.1 V, ±5% Zener diodes. The ${z51a[0]} is a 1 W axial part in DO-41, tested at ${num(z51a[2])} mA; the ${z51b[0]} is a 500 mW surface-mount part in SOD-123, tested at ${num(z51b[4])} mA.` },
+      { q: 'Can I replace a 1 W Zener with a 0.5 W one?', a: 'Only if the worst-case dissipation stays well inside 0.5 W on your board. Work it out as the Zener voltage times the highest Zener current, which is normally with the load disconnected and the supply at its highest. If it does not, keep the 1 W part or reduce the current.' },
+      { q: 'What does the code printed on an SMD Zener mean?', a: `SOD-123 Zeners are too small for a part number, so makers print a short code. On onsemi's MMSZ52xxB series, ${mk['3.3']} is the 3.3 V ${sod.rows['3.3'][0]}, ${mk['5.1']} the 5.1 V ${sod.rows['5.1'][0]} and ${mk['12']} the 12 V ${sod.rows['12'][0]}. Codes vary between makers, so check them against the maker's datasheet.` },
+    ],
+    sources: [...ref.sources],
+  };
+}
+
+function relayGuide(list, slugs) {
+  const re = /^relay-(spdt|dpdt)-(\d+)v-(\d+)a-(\d+)vac-(thtpcb|pluginsocket)$/;
+  const forms = new Map();
+  const reed = { coils: new Set(), amps: new Set(), volts: new Set() };
+  for (const p of list) {
+    const m = re.exec(p.id || '');
+    if (m) {
+      if (!forms.has(m[1])) forms.set(m[1], { coils: new Set(), amps: new Set(), volts: new Set(), mounts: new Set(), n: 0 });
+      const f = forms.get(m[1]);
+      f.coils.add(Number(m[2])); f.amps.add(Number(m[3])); f.volts.add(Number(m[4])); f.mounts.add(m[5]); f.n++;
+      continue;
+    }
+    const r = /^reed-relay-(\d+)v-([\d.]+)a-(\d+)vdc$/.exec(p.id || '');
+    if (r) { reed.coils.add(Number(r[1])); reed.amps.add(Number(r[2])); reed.volts.add(Number(r[3])); }
+  }
+  if (!forms.size) return null;
+  const MOUNT = { thtpcb: 'PCB (through-hole)', pluginsocket: 'plug-in socket' };
+  const rows = ['spdt', 'dpdt'].filter(t => forms.has(t)).map((t) => {
+    const f = forms.get(t);
+    const full = f.coils.size * f.amps.size * f.mounts.size === f.n;
+    return [
+      t.toUpperCase(),
+      `${sortNum([...f.coils]).join(', ')} V`,
+      `${sortNum([...f.amps]).join(', ')} A at ${sortNum([...f.volts]).join('/')} V AC`,
+      [...f.mounts].sort().reverse().map(x => MOUNT[x]).join(' or '),
+      full,
+    ];
+  });
+  const everyCombo = rows.every(r => r[4]);
+  const tableRows = rows.map(r => r.slice(0, 4));
+  if (reed.coils.size) tableRows.push(['SPST reed', `${sortNum([...reed.coils]).join(', ')} V`, `${sortNum([...reed.amps]).map(num).join(' or ')} A at ${sortNum([...reed.volts]).join('/')} V DC`, 'Through-hole']);
+  const allCoils = sortNum([...new Set([...forms.values()].flatMap(f => [...f.coils]))]);
+  const allAmps = sortNum([...new Set([...forms.values()].flatMap(f => [...f.amps]))]);
+  const rl = (slug, label) => (slugs.has(slug) ? { href: `/product/${slug}`, label } : null);
+  const uln = pageExists(slugs, 'integrated-circuit/uln2003') ? { href: '/product/integrated-circuit/uln2003', label: 'ULN2003 relay driver' } : null;
+  const dpdt12 = forms.has('dpdt') && forms.get('dpdt').coils.has(12) ? forms.get('dpdt') : null;
+  return {
+    heading: 'Power Relay Distributor: SPDT, DPDT and Reed Relays',
+    intro: `We supply ${list.length} relays: SPDT and DPDT electromechanical relays with coils from ${allCoils[0]} V to ${allCoils[allCoils.length - 1]} V and contacts rated ${allAmps[0]} A to ${allAmps[allAmps.length - 1]} A at 250 V AC, for PCB or plug-in socket mounting${reed.coils.size ? ', and SPST reed relays for signals and light loads' : ''}.`,
+    sections: [
+      {
+        heading: 'Relays in stock',
+        table: { head: ['Type', 'Coil voltages', 'Contact ratings', 'Mounting'], rows: tableRows },
+        note: everyCombo ? 'Every combination of coil voltage, contact rating and mounting shown for SPDT and DPDT is listed.' : undefined,
+        links: [
+          rl('relay/relay-dpdt-12v-10a-250vac-thtpcb', '12V DPDT relay, 10A'),
+          rl('relay/relay-spdt-12v-10a-250vac-thtpcb', '12V SPDT relay, 10A'),
+          rl('relay/relay-spdt-5v-10a-250vac-thtpcb', '5V SPDT relay, 10A'),
+          rl('relay/relay-dpdt-24v-20a-250vac-pluginsocket', '24V DPDT relay, 20A, plug-in'),
+        ].filter(Boolean),
+      },
+      {
+        heading: 'SPDT or DPDT?',
+        paras: [
+          'An SPDT (single pole, double throw) relay has one changeover contact: the common terminal (COM) connects to the normally closed terminal (NC) while the coil is off, and to the normally open terminal (NO) when the coil is energised. A DPDT (double pole, double throw) relay has two such contacts, electrically separate but operated together by one coil.',
+          'Use a DPDT relay to switch both wires of a supply at once, to switch two separate circuits from one signal, or to reverse a DC motor. For reversing, connect the motor between the two COM terminals, wire NC of one pole and NO of the other to the positive supply, and the remaining NO and NC to ground: energising the coil then swaps the polarity. This circuit has no off position, so stop the motor with a second switch or relay, and let it come to rest before reversing it to avoid a large current surge.',
+        ],
+      },
+      {
+        heading: 'Matching the contact rating to the load',
+        bullets: [
+          'The listed ratings are for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc as the contacts open, so choose a rating well above their running current.',
+          'A 250 V AC rating does not cover 250 V DC. DC is harder to break because it never passes through zero, so DC ratings are usually much lower: check the maker\'s DC rating before switching a DC load.',
+          'India\'s 230 V mains is within a 250 V AC contact rating.',
+          'Reed relays are for signals and light loads. Check the maker\'s switching power, in watts, as well as the current and voltage limits.',
+        ],
+      },
+      {
+        heading: 'Driving the coil',
+        paras: [
+          'Choose the coil voltage to match the supply that drives the coil, not the voltage the contacts switch: a 12 V coil relay can switch 230 V mains on its contacts.',
+          'A microcontroller pin usually cannot supply a relay coil\'s current. Drive the coil with an NPN transistor, a logic-level MOSFET or a driver IC such as the ULN2003, and fit a diode across the coil, cathode to the positive supply, to absorb the turn-off spike. The ULN2003 has these diodes built in; connect its COM pin to the relay supply.',
+        ],
+        links: uln ? [uln] : [],
+      },
+      {
+        heading: 'Ordering relays in volume',
+        bullets: [
+          'Send the coil voltage, contact form (SPDT or DPDT), contact rating, the type of load and its current, and PCB or plug-in socket mounting.',
+          'Pin layouts are not the same across every relay family. Compare the maker\'s footprint drawing with your PCB before you change maker or series, and for plug-in relays check that the socket matches the relay.',
+          'Give the quantity per build and the expected annual volume. We quote by quantity, deliver across India and invoice with GST.',
+        ],
+      },
+    ],
+    faqs: [
+      dpdt12 && { q: 'Do you supply 12V DPDT relays?', a: `Yes. We list 12 V coil DPDT relays with contacts rated ${listJoin(sortNum([...dpdt12.amps]).map(a => `${a} A`))} at 250 V AC, for PCB or plug-in socket mounting.` },
+      { q: 'What do SPDT and DPDT mean?', a: 'Single pole, double throw and double pole, double throw. An SPDT relay has one changeover contact with COM, NO and NC terminals; a DPDT relay has two, operated together by one coil.' },
+      { q: 'Can a relay rated 250VAC switch DC?', a: 'Not at the same rating. DC is harder to break than AC because it never passes through zero, so DC ratings are usually much lower. Check the DC rating in the maker\'s datasheet for your load.' },
+      { q: 'Do you sell relays in bulk?', a: 'Yes. We supply small quantities for prototypes and repair as well as production volumes. Send the coil voltage, contact form, contact rating, mounting and quantity for a quote with a GST invoice.' },
+    ].filter(Boolean),
+    sources: [],
+  };
+}
+
+export function buildCategoryGuides(products, zenerRef) {
+  const slugs = new Set(products.map(p => p.fullSlug));
+  const inCat = (cat) => products.filter(p => p.category === cat);
+  const out = {};
+  const tb = terminalBlockGuide(inCat('terminal-block'), slugs);
+  if (tb) out['terminal-block'] = tb;
+  const z = zenerGuide(inCat('zener-diode'), slugs, zenerRef);
+  if (z) out['zener-diode'] = z;
+  const r = relayGuide(inCat('relay'), slugs);
+  if (r) out.relay = r;
+  return out;
+}
