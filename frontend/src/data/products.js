@@ -299993,6 +299993,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does SPDT mean on a slide switch?",
+        "a": "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths."
       }
     ],
     "heroImage": {
@@ -300012,7 +300016,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPDT means on a slide switch",
+          "paras": [
+            "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The through-hole version is anchored more strongly in the board than an SMD switch, which helps where the switch is operated often. SMD versions suit fully surface-mount assemblies."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-spdt-smd",
+              "label": "SPDT slide switch (SMD)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "slide-switch-spdt-smd",
@@ -300062,6 +300108,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does SPDT mean on a slide switch?",
+        "a": "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths."
       }
     ],
     "heroImage": {
@@ -300081,7 +300131,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPDT means on a slide switch",
+          "paras": [
+            "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The SMD version is placed and reflow-soldered with the rest of an SMT assembly. Through-hole versions are anchored more strongly, which helps where the switch is operated often."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-spdt-tht",
+              "label": "SPDT slide switch (THT)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "slide-switch-spst-tht",
@@ -300131,6 +300223,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does SPST mean on a slide switch?",
+        "a": "SPST stands for single pole, single throw: it switches one circuit on or off."
       }
     ],
     "heroImage": {
@@ -300150,7 +300246,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPST means on a slide switch",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The through-hole version is anchored more strongly in the board than an SMD switch, which helps where the switch is operated often. SMD versions suit fully surface-mount assemblies."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-spst-smd",
+              "label": "SPST slide switch (SMD)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "slide-switch-spst-smd",
@@ -300200,6 +300338,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does SPST mean on a slide switch?",
+        "a": "SPST stands for single pole, single throw: it switches one circuit on or off."
       }
     ],
     "heroImage": {
@@ -300219,7 +300361,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPST means on a slide switch",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The SMD version is placed and reflow-soldered with the rest of an SMT assembly. Through-hole versions are anchored more strongly, which helps where the switch is operated often."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-spst-tht",
+              "label": "SPST slide switch (THT)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "slide-switch-dpdt-tht",
@@ -300269,6 +300453,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does DPDT mean on a slide switch?",
+        "a": "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator."
       }
     ],
     "heroImage": {
@@ -300288,7 +300476,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPDT means on a slide switch",
+          "paras": [
+            "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The through-hole version is anchored more strongly in the board than an SMD switch, which helps where the switch is operated often. SMD versions suit fully surface-mount assemblies."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-dpdt-smd",
+              "label": "DPDT slide switch (SMD)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "slide-switch-dpdt-smd",
@@ -300338,6 +300568,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does DPDT mean on a slide switch?",
+        "a": "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator."
       }
     ],
     "heroImage": {
@@ -300357,7 +300591,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPDT means on a slide switch",
+          "paras": [
+            "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The SMD version is placed and reflow-soldered with the rest of an SMT assembly. Through-hole versions are anchored more strongly, which helps where the switch is operated often."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-dpdt-tht",
+              "label": "DPDT slide switch (THT)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "slide-switch-dp3t-tht",
@@ -300407,6 +300683,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does DP3T mean on a slide switch?",
+        "a": "DP3T stands for double pole, triple throw: two separate circuits, each connected to one of three terminals depending on the switch position."
       }
     ],
     "heroImage": {
@@ -300426,7 +300706,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DP3T means on a slide switch",
+          "paras": [
+            "DP3T stands for double pole, triple throw: two separate circuits, each connected to one of three terminals depending on the switch position."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The through-hole version is anchored more strongly in the board than an SMD switch, which helps where the switch is operated often. SMD versions suit fully surface-mount assemblies."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-dp3t-smd",
+              "label": "DP3T slide switch (SMD)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "slide-switch-dp3t-smd",
@@ -300476,6 +300798,10 @@ export const products = [
       {
         "q": "Is it a momentary or latching switch?",
         "a": "Latching (stays in the selected position)."
+      },
+      {
+        "q": "What does DP3T mean on a slide switch?",
+        "a": "DP3T stands for double pole, triple throw: two separate circuits, each connected to one of three terminals depending on the switch position."
       }
     ],
     "heroImage": {
@@ -300495,7 +300821,49 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DP3T means on a slide switch",
+          "paras": [
+            "DP3T stands for double pole, triple throw: two separate circuits, each connected to one of three terminals depending on the switch position."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ],
+            [
+              "DP3T: double pole, triple throw",
+              "Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Where a slide switch fits",
+          "paras": [
+            "Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.",
+            "The SMD version is placed and reflow-soldered with the rest of an SMT assembly. Through-hole versions are anchored more strongly, which helps where the switch is operated often."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/slide-switch-dp3t-tht",
+              "label": "DP3T slide switch (THT)"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-spst-3a-250vac",
@@ -300513,7 +300881,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "SPST panel-mount toggle switch rated 3A 250VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This SPST toggle switch is panel-mount rated for 3A 250VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This SPST toggle switch is panel-mount rated for 3A 250VAC and latches in each position, so the lever shows the switch state at a glance. It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: SPST, 3A 250VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -300543,8 +300911,12 @@ export const products = [
         "a": "3A 250VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "Yes. It is rated 3 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 3 A."
+      },
+      {
+        "q": "What does SPST mean on a toggle switch?",
+        "a": "SPST stands for single pole, single throw: it switches one circuit on or off."
       }
     ],
     "heroImage": {
@@ -300564,7 +300936,46 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPST means on a toggle switch",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off. The table shows the four common configurations."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": "An SPST switch breaks one wire only: on mains, wire it in the line (phase) conductor, not the neutral."
+        },
+        {
+          "heading": "Reading the 3A 250VAC rating",
+          "paras": [
+            "3 A 250 V AC is the contact rating: the switch can make and break 3 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": []
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-spst-6a-125vac",
@@ -300578,11 +300989,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "SPST panel-mount toggle switch rated 6A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This SPST toggle switch is panel-mount rated for 6A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "SPST panel-mount toggle switch rated 6A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This SPST toggle switch is panel-mount rated for 6A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: SPST, 6A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -300612,8 +301023,12 @@ export const products = [
         "a": "6A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 6 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does SPST mean on a toggle switch?",
+        "a": "SPST stands for single pole, single throw: it switches one circuit on or off."
       }
     ],
     "heroImage": {
@@ -300633,7 +301048,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPST means on a toggle switch",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off. The table shows the four common configurations."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": "An SPST switch breaks one wire only: on mains, wire it in the line (phase) conductor, not the neutral."
+        },
+        {
+          "heading": "Reading the 6A 125VAC rating",
+          "paras": [
+            "6 A 125 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-spst-3a-250vac",
+              "label": "SPST toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-spst-10a-125vac",
@@ -300647,11 +301106,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "SPST panel-mount toggle switch rated 10A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This SPST toggle switch is panel-mount rated for 10A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "SPST panel-mount toggle switch rated 10A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This SPST toggle switch is panel-mount rated for 10A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: SPST, 10A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -300681,8 +301140,12 @@ export const products = [
         "a": "10A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 10 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does SPST mean on a toggle switch?",
+        "a": "SPST stands for single pole, single throw: it switches one circuit on or off."
       }
     ],
     "heroImage": {
@@ -300702,7 +301165,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPST means on a toggle switch",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off. The table shows the four common configurations."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": "An SPST switch breaks one wire only: on mains, wire it in the line (phase) conductor, not the neutral."
+        },
+        {
+          "heading": "Reading the 10A 125VAC rating",
+          "paras": [
+            "10 A 125 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-spst-3a-250vac",
+              "label": "SPST toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-spdt-3a-250vac",
@@ -300720,7 +301227,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "SPDT panel-mount toggle switch rated 3A 250VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This SPDT toggle switch is panel-mount rated for 3A 250VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This SPDT toggle switch is panel-mount rated for 3A 250VAC and latches in each position, so the lever shows the switch state at a glance. It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: SPDT, 3A 250VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -300750,8 +301257,12 @@ export const products = [
         "a": "3A 250VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "Yes. It is rated 3 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 3 A."
+      },
+      {
+        "q": "What does SPDT mean on a toggle switch?",
+        "a": "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths."
       }
     ],
     "heroImage": {
@@ -300771,7 +301282,47 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPDT means on a toggle switch",
+          "paras": [
+            "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths. The table shows the four common configurations.",
+            "SPDT toggle switches are made as ON-ON (two positions) or ON-OFF-ON (with a centre off position). Say which one you need when you order."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "heading": "Reading the 3A 250VAC rating",
+          "paras": [
+            "3 A 250 V AC is the contact rating: the switch can make and break 3 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": []
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-spdt-6a-125vac",
@@ -300785,11 +301336,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "SPDT panel-mount toggle switch rated 6A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This SPDT toggle switch is panel-mount rated for 6A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "SPDT panel-mount toggle switch rated 6A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This SPDT toggle switch is panel-mount rated for 6A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: SPDT, 6A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -300819,8 +301370,12 @@ export const products = [
         "a": "6A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 6 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does SPDT mean on a toggle switch?",
+        "a": "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths."
       }
     ],
     "heroImage": {
@@ -300840,7 +301395,52 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPDT means on a toggle switch",
+          "paras": [
+            "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths. The table shows the four common configurations.",
+            "SPDT toggle switches are made as ON-ON (two positions) or ON-OFF-ON (with a centre off position). Say which one you need when you order."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "heading": "Reading the 6A 125VAC rating",
+          "paras": [
+            "6 A 125 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-spdt-3a-250vac",
+              "label": "SPDT toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-spdt-10a-125vac",
@@ -300854,11 +301454,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "SPDT panel-mount toggle switch rated 10A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This SPDT toggle switch is panel-mount rated for 10A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "SPDT panel-mount toggle switch rated 10A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This SPDT toggle switch is panel-mount rated for 10A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: SPDT, 10A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -300888,8 +301488,12 @@ export const products = [
         "a": "10A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 10 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does SPDT mean on a toggle switch?",
+        "a": "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths."
       }
     ],
     "heroImage": {
@@ -300909,7 +301513,52 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What SPDT means on a toggle switch",
+          "paras": [
+            "SPDT stands for single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths. The table shows the four common configurations.",
+            "SPDT toggle switches are made as ON-ON (two positions) or ON-OFF-ON (with a centre off position). Say which one you need when you order."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "heading": "Reading the 10A 125VAC rating",
+          "paras": [
+            "10 A 125 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-spdt-3a-250vac",
+              "label": "SPDT toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-dpdt-3a-250vac",
@@ -300927,7 +301576,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "DPDT panel-mount toggle switch rated 3A 250VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This DPDT toggle switch is panel-mount rated for 3A 250VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This DPDT toggle switch is panel-mount rated for 3A 250VAC and latches in each position, so the lever shows the switch state at a glance. It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: DPDT, 3A 250VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -300957,8 +301606,12 @@ export const products = [
         "a": "3A 250VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "Yes. It is rated 3 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 3 A."
+      },
+      {
+        "q": "What does DPDT mean on a toggle switch?",
+        "a": "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator."
       }
     ],
     "heroImage": {
@@ -300978,7 +301631,47 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPDT means on a toggle switch",
+          "paras": [
+            "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator. The table shows the four common configurations.",
+            "DPDT toggle switches are made as ON-ON (two positions) or ON-OFF-ON (with a centre off position). Say which one you need when you order."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "heading": "Reading the 3A 250VAC rating",
+          "paras": [
+            "3 A 250 V AC is the contact rating: the switch can make and break 3 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": []
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-dpdt-6a-125vac",
@@ -300992,11 +301685,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "DPDT panel-mount toggle switch rated 6A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This DPDT toggle switch is panel-mount rated for 6A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "DPDT panel-mount toggle switch rated 6A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This DPDT toggle switch is panel-mount rated for 6A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: DPDT, 6A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -301026,8 +301719,12 @@ export const products = [
         "a": "6A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 6 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does DPDT mean on a toggle switch?",
+        "a": "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator."
       }
     ],
     "heroImage": {
@@ -301047,7 +301744,52 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPDT means on a toggle switch",
+          "paras": [
+            "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator. The table shows the four common configurations.",
+            "DPDT toggle switches are made as ON-ON (two positions) or ON-OFF-ON (with a centre off position). Say which one you need when you order."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "heading": "Reading the 6A 125VAC rating",
+          "paras": [
+            "6 A 125 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-dpdt-3a-250vac",
+              "label": "DPDT toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-dpdt-10a-125vac",
@@ -301061,11 +301803,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "DPDT panel-mount toggle switch rated 10A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This DPDT toggle switch is panel-mount rated for 10A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "DPDT panel-mount toggle switch rated 10A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This DPDT toggle switch is panel-mount rated for 10A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: DPDT, 10A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -301095,8 +301837,12 @@ export const products = [
         "a": "10A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 10 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does DPDT mean on a toggle switch?",
+        "a": "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator."
       }
     ],
     "heroImage": {
@@ -301116,7 +301862,52 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPDT means on a toggle switch",
+          "paras": [
+            "DPDT stands for double pole, double throw: two separate changeover circuits operated by the same actuator. The table shows the four common configurations.",
+            "DPDT toggle switches are made as ON-ON (two positions) or ON-OFF-ON (with a centre off position). Say which one you need when you order."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": ""
+        },
+        {
+          "heading": "Reading the 10A 125VAC rating",
+          "paras": [
+            "10 A 125 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-dpdt-3a-250vac",
+              "label": "DPDT toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-dpst-3a-250vac",
@@ -301134,7 +301925,7 @@ export const products = [
     "datasheetUrl": "",
     "priority": "Medium",
     "shortDescription": "DPST panel-mount toggle switch rated 3A 250VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This DPST toggle switch is panel-mount rated for 3A 250VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "longDescription": "This DPST toggle switch is panel-mount rated for 3A 250VAC and latches in each position, so the lever shows the switch state at a glance. It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: DPST, 3A 250VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -301164,8 +301955,12 @@ export const products = [
         "a": "3A 250VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "Yes. It is rated 3 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 3 A."
+      },
+      {
+        "q": "What does DPST mean on a toggle switch?",
+        "a": "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply."
       }
     ],
     "heroImage": {
@@ -301185,7 +301980,46 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPST means on a toggle switch",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply. The table shows the four common configurations."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": "A DPST switch breaks both supply wires at once, so it suits a main on/off switch that must isolate both line and neutral."
+        },
+        {
+          "heading": "Reading the 3A 250VAC rating",
+          "paras": [
+            "3 A 250 V AC is the contact rating: the switch can make and break 3 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": []
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-dpst-6a-125vac",
@@ -301199,11 +302033,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "DPST panel-mount toggle switch rated 6A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This DPST toggle switch is panel-mount rated for 6A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "DPST panel-mount toggle switch rated 6A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This DPST toggle switch is panel-mount rated for 6A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: DPST, 6A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -301233,8 +302067,12 @@ export const products = [
         "a": "6A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 6 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does DPST mean on a toggle switch?",
+        "a": "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply."
       }
     ],
     "heroImage": {
@@ -301254,7 +302092,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPST means on a toggle switch",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply. The table shows the four common configurations."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": "A DPST switch breaks both supply wires at once, so it suits a main on/off switch that must isolate both line and neutral."
+        },
+        {
+          "heading": "Reading the 6A 125VAC rating",
+          "paras": [
+            "6 A 125 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-dpst-3a-250vac",
+              "label": "DPST toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "toggle-switch-dpst-10a-125vac",
@@ -301268,11 +302150,11 @@ export const products = [
     "brand": "Mirai Technologies",
     "package": "",
     "packageSize": "",
-    "applications": "Mains power switching, equipment control panels, machine enclosures",
+    "applications": "Equipment control panels and machine enclosures, on circuits up to 125 V AC",
     "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "DPST panel-mount toggle switch rated 10A 125VAC, for mains power switching and equipment control panels.",
-    "longDescription": "This DPST toggle switch is panel-mount rated for 10A 125VAC and provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants). It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
+    "shortDescription": "DPST panel-mount toggle switch rated 10A 125VAC, for equipment control panels and circuits up to 125 V AC.",
+    "longDescription": "This DPST toggle switch is panel-mount rated for 10A 125VAC and latches in each position, so the lever shows the switch state at a glance. It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to 125 V AC. Mirai Technologies stocks this configuration for OEM, EMS, and prototyping orders, with GST invoicing and pan-India delivery.",
     "keySpecsRaw": "• Footprint: Panel-Mount\n• Actuator Height: N/A\n• Switch Type: DPST, 10A 125VAC",
     "specs": {
       "Footprint": "Panel-Mount",
@@ -301302,8 +302184,12 @@ export const products = [
         "a": "10A 125VAC."
       },
       {
-        "q": "Is this switch suitable for mains power switching?",
-        "a": "Yes, it is rated for mains-level voltage as specified."
+        "q": "Is this switch suitable for 230 V mains?",
+        "a": "No. It is rated 10 A at 125 V AC, below India's 230 V mains. For mains switching choose a toggle switch rated 250 V AC."
+      },
+      {
+        "q": "What does DPST mean on a toggle switch?",
+        "a": "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply."
       }
     ],
     "heroImage": {
@@ -301323,7 +302209,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What DPST means on a toggle switch",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply. The table shows the four common configurations."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "SPDT: single pole, double throw",
+              "One common terminal connected to either of two others: a changeover. Usually 3 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ],
+            [
+              "DPDT: double pole, double throw",
+              "Two separate changeover circuits operated together. Usually 6 terminals."
+            ]
+          ],
+          "note": "A DPST switch breaks both supply wires at once, so it suits a main on/off switch that must isolate both line and neutral."
+        },
+        {
+          "heading": "Reading the 10A 125VAC rating",
+          "paras": [
+            "10 A 125 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 125 V AC. India's mains supply is 230 V AC, above this rating, so do not use it to switch 230 V mains. For mains, choose a switch rated 250 V AC.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ],
+          "links": [
+            {
+              "href": "/product/switch/toggle-switch-dpst-3a-250vac",
+              "label": "DPST toggle switch, 3A 250VAC"
+            }
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "dip-switch-1position-slide",
@@ -302475,7 +303405,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302495,7 +303429,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a pin plunger actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-short-lever-5a-250vac",
+              "label": "Short lever limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-long-lever-5a-250vac",
+              "label": "Long lever limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-roller-lever-5a-250vac",
+              "label": "Roller lever limit switch, 5A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 5A 250VAC rating",
+          "paras": [
+            "5 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "limit-switch-pin-plunger-10a-250vac",
@@ -302543,7 +303535,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302563,7 +303559,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a pin plunger actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-short-lever-10a-250vac",
+              "label": "Short lever limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-long-lever-10a-250vac",
+              "label": "Long lever limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-roller-lever-10a-250vac",
+              "label": "Roller lever limit switch, 10A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "limit-switch-short-lever-5a-250vac",
@@ -302611,7 +303665,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302631,7 +303689,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a short lever actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-pin-plunger-5a-250vac",
+              "label": "Pin plunger limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-long-lever-5a-250vac",
+              "label": "Long lever limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-roller-lever-5a-250vac",
+              "label": "Roller lever limit switch, 5A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 5A 250VAC rating",
+          "paras": [
+            "5 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "limit-switch-short-lever-10a-250vac",
@@ -302679,7 +303795,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302699,7 +303819,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a short lever actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-pin-plunger-10a-250vac",
+              "label": "Pin plunger limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-long-lever-10a-250vac",
+              "label": "Long lever limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-roller-lever-10a-250vac",
+              "label": "Roller lever limit switch, 10A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "limit-switch-long-lever-5a-250vac",
@@ -302747,7 +303925,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302767,7 +303949,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a long lever actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-pin-plunger-5a-250vac",
+              "label": "Pin plunger limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-short-lever-5a-250vac",
+              "label": "Short lever limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-roller-lever-5a-250vac",
+              "label": "Roller lever limit switch, 5A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 5A 250VAC rating",
+          "paras": [
+            "5 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "limit-switch-long-lever-10a-250vac",
@@ -302815,7 +304055,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302835,7 +304079,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a long lever actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-pin-plunger-10a-250vac",
+              "label": "Pin plunger limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-short-lever-10a-250vac",
+              "label": "Short lever limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-roller-lever-10a-250vac",
+              "label": "Roller lever limit switch, 10A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "limit-switch-roller-lever-5a-250vac",
@@ -302883,7 +304185,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302903,7 +304209,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a roller lever actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-pin-plunger-5a-250vac",
+              "label": "Pin plunger limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-short-lever-5a-250vac",
+              "label": "Short lever limit switch, 5A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-long-lever-5a-250vac",
+              "label": "Long lever limit switch, 5A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 5A 250VAC rating",
+          "paras": [
+            "5 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "limit-switch-roller-lever-10a-250vac",
@@ -302951,7 +304315,11 @@ export const products = [
       },
       {
         "q": "What is this switch commonly used for?",
-        "a": "End-stop detection, position sensing, and safety interlocks."
+        "a": "End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead."
+      },
+      {
+        "q": "What do NO and NC mean on a limit switch?",
+        "a": "NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed."
       }
     ],
     "heroImage": {
@@ -302971,7 +304339,65 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "Choosing the actuator",
+          "paras": [
+            "This switch has a roller lever actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates."
+          ],
+          "rows": [
+            [
+              "Pin plunger",
+              "Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin."
+            ],
+            [
+              "Short lever",
+              "Less force and more travel than the pin plunger."
+            ],
+            [
+              "Long lever",
+              "The least force and the most travel; the least precise operating position."
+            ],
+            [
+              "Roller lever",
+              "For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever."
+            ]
+          ],
+          "links": [
+            {
+              "href": "/product/switch/limit-switch-pin-plunger-10a-250vac",
+              "label": "Pin plunger limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-short-lever-10a-250vac",
+              "label": "Short lever limit switch, 10A 250VAC"
+            },
+            {
+              "href": "/product/switch/limit-switch-long-lever-10a-250vac",
+              "label": "Long lever limit switch, 10A 250VAC"
+            }
+          ]
+        },
+        {
+          "heading": "Setting it up: travel figures and terminals",
+          "paras": [
+            "Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.",
+            "The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.",
+            "A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts."
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating for resistive loads, and India's 230 V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.",
+            "When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-spst-6a-250vac-non-illuminated",
@@ -303020,6 +304446,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Non-Illuminated."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 6 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 6 A."
       }
     ],
     "heroImage": {
@@ -303039,7 +304473,37 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "SPST rocker switch: what it switches",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off.",
+            "An SPST rocker breaks one wire only. On mains, wire it in the line (phase) conductor, not the neutral, so the equipment is not live when switched off."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 6A 250VAC rating",
+          "paras": [
+            "6 A 250 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-spst-6a-250vac-illuminated",
@@ -303088,6 +304552,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Illuminated (Red)."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 6 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 6 A."
       }
     ],
     "heroImage": {
@@ -303107,7 +304579,38 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "SPST rocker switch: what it switches",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off.",
+            "An SPST rocker breaks one wire only. On mains, wire it in the line (phase) conductor, not the neutral, so the equipment is not live when switched off.",
+            "An illuminated rocker has a lamp that lights when the switch is on. Illuminated versions can have an extra terminal for the lamp, and the lamp is made for one supply voltage, so check the wiring diagram before connecting."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 6A 250VAC rating",
+          "paras": [
+            "6 A 250 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-spst-10a-250vac-non-illuminated",
@@ -303156,6 +304659,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Non-Illuminated."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 10 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 10 A."
       }
     ],
     "heroImage": {
@@ -303175,7 +304686,37 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "SPST rocker switch: what it switches",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off.",
+            "An SPST rocker breaks one wire only. On mains, wire it in the line (phase) conductor, not the neutral, so the equipment is not live when switched off."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-spst-10a-250vac-illuminated",
@@ -303224,6 +304765,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Illuminated (Red)."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 10 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 10 A."
       }
     ],
     "heroImage": {
@@ -303243,7 +304792,38 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "SPST rocker switch: what it switches",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off.",
+            "An SPST rocker breaks one wire only. On mains, wire it in the line (phase) conductor, not the neutral, so the equipment is not live when switched off.",
+            "An illuminated rocker has a lamp that lights when the switch is on. Illuminated versions can have an extra terminal for the lamp, and the lamp is made for one supply voltage, so check the wiring diagram before connecting."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-spst-15a-250vac-non-illuminated",
@@ -303292,6 +304872,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Non-Illuminated."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 15 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 15 A."
       }
     ],
     "heroImage": {
@@ -303311,7 +304899,37 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "SPST rocker switch: what it switches",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off.",
+            "An SPST rocker breaks one wire only. On mains, wire it in the line (phase) conductor, not the neutral, so the equipment is not live when switched off."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 15A 250VAC rating",
+          "paras": [
+            "15 A 250 V AC is the contact rating: the switch can make and break 15 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-spst-15a-250vac-illuminated",
@@ -303360,6 +304978,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Illuminated (Red)."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 15 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 15 A."
       }
     ],
     "heroImage": {
@@ -303379,7 +305005,38 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "SPST rocker switch: what it switches",
+          "paras": [
+            "SPST stands for single pole, single throw: it switches one circuit on or off.",
+            "An SPST rocker breaks one wire only. On mains, wire it in the line (phase) conductor, not the neutral, so the equipment is not live when switched off.",
+            "An illuminated rocker has a lamp that lights when the switch is on. Illuminated versions can have an extra terminal for the lamp, and the lamp is made for one supply voltage, so check the wiring diagram before connecting."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 15A 250VAC rating",
+          "paras": [
+            "15 A 250 V AC is the contact rating: the switch can make and break 15 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-dpst-6a-250vac-non-illuminated",
@@ -303428,6 +305085,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Non-Illuminated."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 6 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 6 A."
       }
     ],
     "heroImage": {
@@ -303447,7 +305112,37 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "DPST rocker switch: what it switches",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply.",
+            "Because it breaks both supply wires at once, a DPST rocker suits the main on/off switch of mains equipment, where both line and neutral should be disconnected."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 6A 250VAC rating",
+          "paras": [
+            "6 A 250 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-dpst-6a-250vac-illuminated",
@@ -303496,6 +305191,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Illuminated (Red)."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 6 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 6 A."
       }
     ],
     "heroImage": {
@@ -303515,7 +305218,38 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "DPST rocker switch: what it switches",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply.",
+            "Because it breaks both supply wires at once, a DPST rocker suits the main on/off switch of mains equipment, where both line and neutral should be disconnected.",
+            "An illuminated rocker has a lamp that lights when the switch is on. Illuminated versions can have an extra terminal for the lamp, and the lamp is made for one supply voltage, so check the wiring diagram before connecting."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 6A 250VAC rating",
+          "paras": [
+            "6 A 250 V AC is the contact rating: the switch can make and break 6 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-dpst-10a-250vac-non-illuminated",
@@ -303564,6 +305298,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Non-Illuminated."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 10 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 10 A."
       }
     ],
     "heroImage": {
@@ -303583,7 +305325,37 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "DPST rocker switch: what it switches",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply.",
+            "Because it breaks both supply wires at once, a DPST rocker suits the main on/off switch of mains equipment, where both line and neutral should be disconnected."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-dpst-10a-250vac-illuminated",
@@ -303632,6 +305404,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Illuminated (Red)."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 10 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 10 A."
       }
     ],
     "heroImage": {
@@ -303651,7 +305431,38 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "DPST rocker switch: what it switches",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply.",
+            "Because it breaks both supply wires at once, a DPST rocker suits the main on/off switch of mains equipment, where both line and neutral should be disconnected.",
+            "An illuminated rocker has a lamp that lights when the switch is on. Illuminated versions can have an extra terminal for the lamp, and the lamp is made for one supply voltage, so check the wiring diagram before connecting."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 10A 250VAC rating",
+          "paras": [
+            "10 A 250 V AC is the contact rating: the switch can make and break 10 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-dpst-15a-250vac-non-illuminated",
@@ -303700,6 +305511,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Non-Illuminated."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 15 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 15 A."
       }
     ],
     "heroImage": {
@@ -303719,7 +305538,37 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "DPST rocker switch: what it switches",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply.",
+            "Because it breaks both supply wires at once, a DPST rocker suits the main on/off switch of mains equipment, where both line and neutral should be disconnected."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 15A 250VAC rating",
+          "paras": [
+            "15 A 250 V AC is the contact rating: the switch can make and break 15 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "rocker-switch-dpst-15a-250vac-illuminated",
@@ -303768,6 +305617,14 @@ export const products = [
       {
         "q": "Is this switch illuminated?",
         "a": "Illuminated (Red)."
+      },
+      {
+        "q": "What is the difference between SPST and DPST rocker switches?",
+        "a": "An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply."
+      },
+      {
+        "q": "Can I use this rocker switch on 230V mains?",
+        "a": "Yes. It is rated 15 A at 250 V AC, which covers India's 230 V mains, as long as the load current, including any switch-on surge, stays within 15 A."
       }
     ],
     "heroImage": {
@@ -303787,7 +305644,38 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "DPST rocker switch: what it switches",
+          "paras": [
+            "DPST stands for double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply.",
+            "Because it breaks both supply wires at once, a DPST rocker suits the main on/off switch of mains equipment, where both line and neutral should be disconnected.",
+            "An illuminated rocker has a lamp that lights when the switch is on. Illuminated versions can have an extra terminal for the lamp, and the lamp is made for one supply voltage, so check the wiring diagram before connecting."
+          ],
+          "rows": [
+            [
+              "SPST: single pole, single throw",
+              "One circuit, switched on or off. Usually 2 terminals."
+            ],
+            [
+              "DPST: double pole, single throw",
+              "Two separate circuits switched on or off together. Usually 4 terminals."
+            ]
+          ]
+        },
+        {
+          "heading": "Reading the 15A 250VAC rating",
+          "paras": [
+            "15 A 250 V AC is the contact rating: the switch can make and break 15 A in a circuit of up to 250 V AC. India's 230 V AC mains is within it.",
+            "The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.",
+            "An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-5a-250vac-thtpcb",
@@ -303838,6 +305726,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -303857,7 +305753,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-5a-250vac-pluginsocket",
@@ -303908,6 +305848,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -303927,7 +305875,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-10a-250vac-thtpcb",
@@ -303978,6 +305970,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -303997,7 +305997,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-10a-250vac-pluginsocket",
@@ -304048,6 +306092,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304067,7 +306119,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-15a-250vac-thtpcb",
@@ -304118,6 +306214,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304137,7 +306241,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-15a-250vac-pluginsocket",
@@ -304188,6 +306336,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304207,7 +306363,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-20a-250vac-thtpcb",
@@ -304258,6 +306458,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304277,7 +306485,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-3v-20a-250vac-pluginsocket",
@@ -304328,6 +306580,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304347,7 +306607,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-5a-250vac-thtpcb",
@@ -304398,6 +306702,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304417,7 +306729,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-5a-250vac-pluginsocket",
@@ -304468,6 +306824,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304487,7 +306851,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-10a-250vac-thtpcb",
@@ -304538,6 +306946,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304557,7 +306973,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-10a-250vac-pluginsocket",
@@ -304608,6 +307068,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304627,7 +307095,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-15a-250vac-thtpcb",
@@ -304678,6 +307190,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304697,7 +307217,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-15a-250vac-pluginsocket",
@@ -304748,6 +307312,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304767,7 +307339,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-20a-250vac-thtpcb",
@@ -304818,6 +307434,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304837,7 +307461,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-5v-20a-250vac-pluginsocket",
@@ -304888,6 +307556,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304907,7 +307583,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-5a-250vac-thtpcb",
@@ -304958,6 +307678,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -304977,7 +307705,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-5a-250vac-pluginsocket",
@@ -305028,6 +307800,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305047,7 +307827,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-10a-250vac-thtpcb",
@@ -305098,6 +307922,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305117,7 +307949,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-10a-250vac-pluginsocket",
@@ -305168,6 +308044,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305187,7 +308071,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-15a-250vac-thtpcb",
@@ -305238,6 +308166,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305257,7 +308193,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-15a-250vac-pluginsocket",
@@ -305308,6 +308288,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305327,7 +308315,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-20a-250vac-thtpcb",
@@ -305378,6 +308410,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305397,7 +308437,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-6v-20a-250vac-pluginsocket",
@@ -305448,6 +308532,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305467,7 +308559,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-5a-250vac-thtpcb",
@@ -305518,6 +308654,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305537,7 +308681,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-5a-250vac-pluginsocket",
@@ -305588,6 +308776,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305607,7 +308803,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-10a-250vac-thtpcb",
@@ -305658,6 +308898,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305677,7 +308925,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-10a-250vac-pluginsocket",
@@ -305728,6 +309020,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305747,7 +309047,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-15a-250vac-thtpcb",
@@ -305798,6 +309142,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305817,7 +309169,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-15a-250vac-pluginsocket",
@@ -305868,6 +309264,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305887,7 +309291,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-20a-250vac-thtpcb",
@@ -305938,6 +309386,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -305957,7 +309413,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-9v-20a-250vac-pluginsocket",
@@ -306008,6 +309508,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306027,7 +309535,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-5a-250vac-thtpcb",
@@ -306078,6 +309630,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306097,7 +309657,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-5a-250vac-pluginsocket",
@@ -306148,6 +309752,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306167,7 +309779,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-10a-250vac-thtpcb",
@@ -306218,6 +309874,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306237,7 +309901,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-10a-250vac-pluginsocket",
@@ -306288,6 +309996,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306307,7 +310023,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-15a-250vac-thtpcb",
@@ -306358,6 +310118,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306377,7 +310145,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-15a-250vac-pluginsocket",
@@ -306428,6 +310240,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306447,7 +310267,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-20a-250vac-thtpcb",
@@ -306498,6 +310362,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306517,7 +310389,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-12v-20a-250vac-pluginsocket",
@@ -306568,6 +310484,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306587,7 +310511,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-5a-250vac-thtpcb",
@@ -306638,6 +310606,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306657,7 +310633,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-5a-250vac-pluginsocket",
@@ -306708,6 +310728,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306727,7 +310755,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-10a-250vac-thtpcb",
@@ -306778,6 +310850,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306797,7 +310877,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-10a-250vac-pluginsocket",
@@ -306848,6 +310972,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306867,7 +310999,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-15a-250vac-thtpcb",
@@ -306918,6 +311094,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -306937,7 +311121,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-15a-250vac-pluginsocket",
@@ -306988,6 +311216,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307007,7 +311243,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-20a-250vac-thtpcb",
@@ -307058,6 +311338,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307077,7 +311365,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-24v-20a-250vac-pluginsocket",
@@ -307128,6 +311460,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307147,7 +311487,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-5a-250vac-thtpcb",
@@ -307198,6 +311582,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307217,7 +311609,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-5a-250vac-pluginsocket",
@@ -307268,6 +311704,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307287,7 +311731,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-10a-250vac-thtpcb",
@@ -307338,6 +311826,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307357,7 +311853,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-10a-250vac-pluginsocket",
@@ -307408,6 +311948,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307427,7 +311975,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-15a-250vac-thtpcb",
@@ -307478,6 +312070,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307497,7 +312097,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-15a-250vac-pluginsocket",
@@ -307548,6 +312192,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307567,7 +312219,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-20a-250vac-thtpcb",
@@ -307618,6 +312314,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307637,7 +312341,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-spdt-48v-20a-250vac-pluginsocket",
@@ -307688,6 +312436,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "SPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307707,7 +312463,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: SPDT",
+              "One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-5a-250vac-thtpcb",
@@ -307758,6 +312558,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307777,7 +312585,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-5a-250vac-pluginsocket",
@@ -307828,6 +312680,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307847,7 +312707,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-10a-250vac-thtpcb",
@@ -307898,6 +312802,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307917,7 +312829,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-10a-250vac-pluginsocket",
@@ -307968,6 +312924,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -307987,7 +312951,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-15a-250vac-thtpcb",
@@ -308038,6 +313046,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308057,7 +313073,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-15a-250vac-pluginsocket",
@@ -308108,6 +313168,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308127,7 +313195,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-20a-250vac-thtpcb",
@@ -308178,6 +313290,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308197,7 +313317,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-3v-20a-250vac-pluginsocket",
@@ -308248,6 +313412,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308267,7 +313439,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 3V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 3 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 3 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-5a-250vac-thtpcb",
@@ -308318,6 +313534,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308337,7 +313561,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-5a-250vac-pluginsocket",
@@ -308388,6 +313656,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308407,7 +313683,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-10a-250vac-thtpcb",
@@ -308458,6 +313778,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308477,7 +313805,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-10a-250vac-pluginsocket",
@@ -308528,6 +313900,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308547,7 +313927,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-15a-250vac-thtpcb",
@@ -308598,6 +314022,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308617,7 +314049,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-15a-250vac-pluginsocket",
@@ -308668,6 +314144,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308687,7 +314171,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-20a-250vac-thtpcb",
@@ -308738,6 +314266,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308757,7 +314293,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-5v-20a-250vac-pluginsocket",
@@ -308808,6 +314388,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308827,7 +314415,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 5V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 5 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 5 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-5a-250vac-thtpcb",
@@ -308878,6 +314510,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308897,7 +314537,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-5a-250vac-pluginsocket",
@@ -308948,6 +314632,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -308967,7 +314659,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-10a-250vac-thtpcb",
@@ -309018,6 +314754,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309037,7 +314781,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-10a-250vac-pluginsocket",
@@ -309088,6 +314876,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309107,7 +314903,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-15a-250vac-thtpcb",
@@ -309158,6 +314998,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309177,7 +315025,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-15a-250vac-pluginsocket",
@@ -309228,6 +315120,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309247,7 +315147,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-20a-250vac-thtpcb",
@@ -309298,6 +315242,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309317,7 +315269,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-6v-20a-250vac-pluginsocket",
@@ -309368,6 +315364,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309387,7 +315391,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 6V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 6 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 6 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-5a-250vac-thtpcb",
@@ -309438,6 +315486,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309457,7 +315513,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-5a-250vac-pluginsocket",
@@ -309508,6 +315608,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309527,7 +315635,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-10a-250vac-thtpcb",
@@ -309578,6 +315730,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309597,7 +315757,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-10a-250vac-pluginsocket",
@@ -309648,6 +315852,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309667,7 +315879,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-15a-250vac-thtpcb",
@@ -309718,6 +315974,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309737,7 +316001,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-15a-250vac-pluginsocket",
@@ -309788,6 +316096,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309807,7 +316123,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-20a-250vac-thtpcb",
@@ -309858,6 +316218,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309877,7 +316245,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-9v-20a-250vac-pluginsocket",
@@ -309928,6 +316340,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -309947,7 +316367,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 9V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 9 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 9 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-5a-250vac-thtpcb",
@@ -309998,6 +316462,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310017,7 +316489,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-5a-250vac-pluginsocket",
@@ -310068,6 +316584,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310087,7 +316611,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-10a-250vac-thtpcb",
@@ -310138,6 +316706,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310157,7 +316733,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-10a-250vac-pluginsocket",
@@ -310208,6 +316828,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310227,7 +316855,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-15a-250vac-thtpcb",
@@ -310278,6 +316950,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310297,7 +316977,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-15a-250vac-pluginsocket",
@@ -310348,6 +317072,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310367,7 +317099,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-20a-250vac-thtpcb",
@@ -310418,6 +317194,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310437,7 +317221,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-12v-20a-250vac-pluginsocket",
@@ -310488,6 +317316,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310507,7 +317343,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 12V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 12 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 12 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-5a-250vac-thtpcb",
@@ -310558,6 +317438,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310577,7 +317465,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-5a-250vac-pluginsocket",
@@ -310628,6 +317560,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310647,7 +317587,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-10a-250vac-thtpcb",
@@ -310698,6 +317682,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310717,7 +317709,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-10a-250vac-pluginsocket",
@@ -310768,6 +317804,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310787,7 +317831,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-15a-250vac-thtpcb",
@@ -310838,6 +317926,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310857,7 +317953,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-15a-250vac-pluginsocket",
@@ -310908,6 +318048,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310927,7 +318075,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-20a-250vac-thtpcb",
@@ -310978,6 +318170,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -310997,7 +318197,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-24v-20a-250vac-pluginsocket",
@@ -311048,6 +318292,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311067,7 +318319,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 24V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 24 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 24 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-5a-250vac-thtpcb",
@@ -311118,6 +318414,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311137,7 +318441,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-5a-250vac-pluginsocket",
@@ -311188,6 +318536,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 5 A at 230 V AC: its contacts are rated 5 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311207,7 +318563,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 5A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 5 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 5 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 5 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-10a-250vac-thtpcb",
@@ -311258,6 +318658,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311277,7 +318685,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-10a-250vac-pluginsocket",
@@ -311328,6 +318780,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 10 A at 230 V AC: its contacts are rated 10 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311347,7 +318807,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 10A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 10 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 10 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 10 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-15a-250vac-thtpcb",
@@ -311398,6 +318902,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311417,7 +318929,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-15a-250vac-pluginsocket",
@@ -311468,6 +319024,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 15 A at 230 V AC: its contacts are rated 15 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311487,7 +319051,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 15A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 15 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 15 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 15 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-20a-250vac-thtpcb",
@@ -311538,6 +319146,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311557,7 +319173,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: through-hole PCB",
+              "Soldered into the board."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "relay-dpdt-48v-20a-250vac-pluginsocket",
@@ -311608,6 +319268,14 @@ export const products = [
       {
         "q": "What is the switching configuration?",
         "a": "DPDT."
+      },
+      {
+        "q": "Do I need a diode across the relay coil?",
+        "a": "Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver's COM pin to the relay supply."
+      },
+      {
+        "q": "Can this relay switch 230V mains?",
+        "a": "Yes, for loads up to 20 A at 230 V AC: its contacts are rated 20 A at 250 V AC. Allow a margin for motors, lamps and other loads with a switch-on surge."
       }
     ],
     "heroImage": {
@@ -311627,7 +319295,51 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "What 48V, 20A and 250VAC mean on this relay",
+          "paras": [
+            "A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a 48 V coil and switches up to 20 A at 250 V AC."
+          ],
+          "rows": [
+            [
+              "Coil: 48 V",
+              "The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet."
+            ],
+            [
+              "Contacts: 20 A 250 V AC",
+              "The most the contacts may switch for a resistive load at up to 250 V AC. India's 230 V mains is within it."
+            ],
+            [
+              "Configuration: DPDT",
+              "Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins."
+            ],
+            [
+              "Mount: plug-in socket",
+              "Plugs into a matching socket, so the relay can be replaced in the field without soldering."
+            ]
+          ]
+        },
+        {
+          "heading": "Driving the coil from a microcontroller",
+          "paras": [
+            "A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.",
+            "Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay."
+          ],
+          "links": []
+        },
+        {
+          "heading": "Loads that need a margin",
+          "paras": [
+            "The 20 A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.",
+            "A 250 V AC rating does not cover 250 V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "reed-relay-5v-0.5a-200vdc",

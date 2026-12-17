@@ -8,6 +8,7 @@ import { PAGE_META, categoryMeta } from '../src/data/pageMeta.js';
 import { categoryDistributorData } from '../src/data/categoryDistributorData.js';
 import authorizedBrands from '../src/data/authorizedBrands.js';
 import homeFaqs from '../src/data/homeFaqs.js';
+import homeSemiconductor from '../src/data/homeSemiconductor.js';
 import { icFamilies } from '../src/data/icFamilies.js';
 import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from './prerender_ic.mjs';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
@@ -31,6 +32,30 @@ const baseTemplate = rawTemplate
   .replace(/<link\s+rel="canonical"\s+href="[^"]*"\s*\/?>\s*/gi, '')
   .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?>\s*/gi, '');
 const cityPages = JSON.parse(fs.readFileSync(CITY_PAGES_PATH, 'utf8'));
+
+// Home page "Semiconductor distributor" section: same data as HomeSemiconductorSection.jsx.
+function homeSemiconductorHtml() {
+  const d = homeSemiconductor, rel = d.reliability, ss = d.secondSource;
+  const table = (head, rows, caption) => `<table>${caption ? `<caption>${escHtml(caption)}</caption>` : ''}<thead><tr>${head.map(h => `<th scope="col">${escHtml(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${escHtml(c)}</th>` : `<td>${escHtml(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+  return `<section>
+    <h2>${escHtml(d.heading)}</h2>
+    ${d.intro.map(p => `<p>${escHtml(p)}</p>`).join('\n    ')}
+    <h3>${escHtml(d.makersHeading)}</h3>
+    <ul>${d.makers.map(m => `<li><strong>${escHtml(m.name)}:</strong> ${escHtml(m.families)}</li>`).join('')}</ul>
+    <h3>${escHtml(d.categoriesHeading)}</h3>
+    <ul>${d.categories.map(c => `<li><a href="${c.href}">${escHtml(c.label)}</a></li>`).join('')}</ul>
+    <h3>${escHtml(rel.heading)}</h3>
+    ${rel.paras.map(p => `<p>${escHtml(p)}</p>`).join('\n    ')}
+    ${table(rel.example.head, rel.example.rows, rel.example.caption)}
+    <p>${escHtml(rel.example.note)}</p>
+    <h3>${escHtml(ss.heading)}</h3>
+    <p>${escHtml(ss.intro)}</p>
+    ${table(ss.head, ss.rows)}
+    <p>${escHtml(ss.checksHeading)}</p>
+    <ul>${ss.checks.map(c => `<li>${escHtml(c)}</li>`).join('')}</ul>
+    <p>${escHtml(ss.outro)} <a href="/contact">Send a part list</a></p>
+  </section>`;
+}
 
 // 404 page: the bare app shell marked noindex. .htaccess serves it (ErrorDocument 404) for any
 // URL without a page, so crawlers get a real 404 status and visitors get the app's own
@@ -646,9 +671,13 @@ const homeBody = `
     </div>
     <div style="margin-top: 16px;">
       <h3>Relays</h3>
-      <p>Electromechanical and reed relays, 3V/5V/12V/24V coils, up to 10A contacts. See all electromechanical components.</p>
+      <p>Electromechanical relays with 3V to 48V coils and contacts rated up to 20A 250VAC, plus reed relays.</p>
     </div>
   </section>
+
+  <hr style="margin: 40px 0; border: 0; border-top: 1px solid #e2e8f0;" />
+
+  ${homeSemiconductorHtml()}
 
   <hr style="margin: 40px 0; border: 0; border-top: 1px solid #e2e8f0;" />
 

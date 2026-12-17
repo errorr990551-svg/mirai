@@ -12,7 +12,7 @@ import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import { isAuthorizedBrand } from '../src/utils/brandAuth.js';
-import { addTvsGuides, addElectrolyticGuides } from './product_guides.mjs';
+import { addTvsGuides, addElectrolyticGuides, addSwitchGuides, addRelayGuides } from './product_guides.mjs';
 import XLSX from 'xlsx';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -704,6 +704,8 @@ const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
   const tvsRef = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'tvs-reference.json'), 'utf8'));
   console.log(`    TVS reference sections: ${addTvsGuides(products, tvsRef)} pages`);
   console.log(`    Electrolytic capacitor sections: ${addElectrolyticGuides(products)} pages`);
+  console.log(`    Switch sections: ${addSwitchGuides(products)} pages`);
+  console.log(`    Relay sections: ${addRelayGuides(products)} pages`);
 }
 if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts.length - products.length} product pages`);
 

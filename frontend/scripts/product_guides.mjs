@@ -234,3 +234,191 @@ export function addElectrolyticGuides(products) {
   }
   return n;
 }
+
+// Switches and relays: the catalog pages list only the configuration and rating, so these
+// sections explain what those mean and how to apply them. They state nothing about a specific
+// maker's part beyond the page's own listed rating, and point buyers to the maker's datasheet
+// for figures that differ between makes (DC ratings, coil resistance, travel, contact plating).
+
+const POLE_ROWS = {
+  spst: ['SPST: single pole, single throw', 'One circuit, switched on or off. Usually 2 terminals.'],
+  spdt: ['SPDT: single pole, double throw', 'One common terminal connected to either of two others: a changeover. Usually 3 terminals.'],
+  dpst: ['DPST: double pole, single throw', 'Two separate circuits switched on or off together. Usually 4 terminals.'],
+  dpdt: ['DPDT: double pole, double throw', 'Two separate changeover circuits operated together. Usually 6 terminals.'],
+  dp3t: ['DP3T: double pole, triple throw', 'Two circuits, each connected to one of three terminals, one per switch position. Usually 8 terminals.'],
+};
+const POLE_MEANING = {
+  spst: 'single pole, single throw: it switches one circuit on or off',
+  spdt: 'single pole, double throw: one common terminal connects to either of two others, so it changes a circuit over between two paths',
+  dpst: 'double pole, single throw: it switches two separate circuits on or off together, such as both wires of a mains supply',
+  dpdt: 'double pole, double throw: two separate changeover circuits operated by the same actuator',
+  dp3t: 'double pole, triple throw: two separate circuits, each connected to one of three terminals depending on the switch position',
+};
+const MAINS_V = 230;
+
+function ratingParas(amps, volts) {
+  const paras = [];
+  if (volts >= 250) {
+    paras.push(`${amps} A ${volts} V AC is the contact rating: the switch can make and break ${amps} A in a circuit of up to ${volts} V AC. India's ${MAINS_V} V AC mains is within it.`);
+  } else {
+    paras.push(`${amps} A ${volts} V AC is the contact rating: the switch can make and break ${amps} A in a circuit of up to ${volts} V AC. India's mains supply is ${MAINS_V} V AC, above this rating, so do not use it to switch ${MAINS_V} V mains. For mains, choose a switch rated 250 V AC.`);
+  }
+  paras.push('The rating is for resistive loads such as heaters. Motors, transformers, lamps and the input capacitors of power supplies draw a surge at switch-on several times their running current, so leave a margin above the running current for these loads.');
+  paras.push('An AC rating does not cover DC. A DC arc does not stop at a current zero the way an AC arc does, so the DC rating of the same switch, where the maker gives one, is much lower. Ask for the DC rating before using it on a battery or DC supply.');
+  return paras;
+}
+
+export function addSwitchGuides(products) {
+  const bySlug = new Set(products.map(p => p.fullSlug));
+  const link = (slug, label) => (bySlug.has(slug) ? { href: `/product/${slug}`, label } : null);
+  let n = 0;
+  for (const p of products) {
+    if (p.category !== 'switch') continue;
+    const id = p.id || '';
+    const sections = [];
+    const faqs = [];
+    let m;
+
+    if ((m = /^toggle-switch-(spst|spdt|dpst|dpdt)-(\d+)a-(\d+)vac$/.exec(id))) {
+      const [, type, a, v] = m; const T = type.toUpperCase(); const amps = Number(a); const volts = Number(v);
+      // The brief's text mixed up poles and positions, and offered 125 V AC parts for mains switching.
+      p.longDescription = String(p.longDescription || '')
+        .replace('provides a positive mechanical latch between ON and OFF (or multiple positions for multi-pole variants)', 'latches in each position, so the lever shows the switch state at a glance');
+      if (volts < 250) {
+        p.longDescription = p.longDescription.replace('It is built for mains power switching, equipment control panels, and industrial machine enclosures where a durable, visible switch position is required.', `It suits equipment control panels and machine enclosures where a durable, visible switch position is required, on circuits up to ${volts} V AC.`);
+        p.shortDescription = String(p.shortDescription || '').replace('for mains power switching and equipment control panels', `for equipment control panels and circuits up to ${volts} V AC`);
+        p.applications = `Equipment control panels and machine enclosures, on circuits up to ${volts} V AC`;
+      }
+      p.faqs = (p.faqs || []).map(f => (f.q === 'Is this switch suitable for mains power switching?'
+        ? { q: `Is this switch suitable for ${MAINS_V} V mains?`, a: volts >= 250
+          ? `Yes. It is rated ${amps} A at ${volts} V AC, which covers India's ${MAINS_V} V mains, as long as the load current, including any switch-on surge, stays within ${amps} A.`
+          : `No. It is rated ${amps} A at ${volts} V AC, below India's ${MAINS_V} V mains. For mains switching choose a toggle switch rated 250 V AC.` }
+        : f));
+      sections.push({
+        heading: `What ${T} means on a toggle switch`,
+        paras: [`${T} stands for ${POLE_MEANING[type]}. The table shows the four common configurations.`,
+          (type === 'spdt' || type === 'dpdt') ? `${T} toggle switches are made as ON-ON (two positions) or ON-OFF-ON (with a centre off position). Say which one you need when you order.` : ''].filter(Boolean),
+        rows: ['spst', 'spdt', 'dpst', 'dpdt'].map(k => POLE_ROWS[k]),
+        note: type === 'dpst' ? 'A DPST switch breaks both supply wires at once, so it suits a main on/off switch that must isolate both line and neutral.' : (type === 'spst' ? 'An SPST switch breaks one wire only: on mains, wire it in the line (phase) conductor, not the neutral.' : ''),
+      });
+      sections.push({
+        heading: `Reading the ${amps}A ${volts}VAC rating`,
+        paras: ratingParas(amps, volts),
+        links: volts < 250 ? [link(`switch/toggle-switch-${type}-3a-250vac`, `${T} toggle switch, 3A 250VAC`)].filter(Boolean) : [],
+      });
+      faqs.push({ q: `What does ${T} mean on a toggle switch?`, a: `${T} stands for ${POLE_MEANING[type]}.` });
+    } else if ((m = /^rocker-switch-(spst|dpst)-(\d+)a-(\d+)vac-(non-illuminated|illuminated)$/.exec(id))) {
+      const [, type, a, v, lit] = m; const T = type.toUpperCase(); const amps = Number(a); const volts = Number(v);
+      sections.push({
+        heading: `${T} rocker switch: what it switches`,
+        paras: [`${T} stands for ${POLE_MEANING[type]}.`,
+          type === 'dpst' ? 'Because it breaks both supply wires at once, a DPST rocker suits the main on/off switch of mains equipment, where both line and neutral should be disconnected.' : 'An SPST rocker breaks one wire only. On mains, wire it in the line (phase) conductor, not the neutral, so the equipment is not live when switched off.',
+          lit === 'illuminated' ? 'An illuminated rocker has a lamp that lights when the switch is on. Illuminated versions can have an extra terminal for the lamp, and the lamp is made for one supply voltage, so check the wiring diagram before connecting.' : ''].filter(Boolean),
+        rows: ['spst', 'dpst'].map(k => POLE_ROWS[k]),
+      });
+      sections.push({ heading: `Reading the ${amps}A ${volts}VAC rating`, paras: ratingParas(amps, volts) });
+      faqs.push({ q: `What is the difference between SPST and DPST rocker switches?`, a: 'An SPST rocker switches one circuit (one wire); a DPST rocker switches two circuits together, so it can disconnect both line and neutral of a mains supply.' });
+      faqs.push({ q: `Can I use this rocker switch on ${MAINS_V}V mains?`, a: `Yes. It is rated ${amps} A at ${volts} V AC, which covers India's ${MAINS_V} V mains, as long as the load current, including any switch-on surge, stays within ${amps} A.` });
+    } else if ((m = /^slide-switch-(spst|spdt|dpdt|dp3t)-(tht|smd)$/.exec(id))) {
+      const [, type, mount] = m; const T = type.toUpperCase();
+      sections.push({
+        heading: `What ${T} means on a slide switch`,
+        paras: [`${T} stands for ${POLE_MEANING[type]}.`],
+        rows: ['spst', 'spdt', 'dpdt', 'dp3t'].map(k => POLE_ROWS[k]),
+      });
+      sections.push({
+        heading: 'Where a slide switch fits',
+        paras: [
+          'Miniature PCB slide switches are made for signal and low-power circuits: power on/off on battery devices, choosing between two supplies, or setting a mode. Their contact ratings are usually a few hundred milliamps at a low DC voltage, so do not use one to switch mains, and check the rating of the exact switch before putting it in a power path.',
+          mount === 'smd' ? 'The SMD version is placed and reflow-soldered with the rest of an SMT assembly. Through-hole versions are anchored more strongly, which helps where the switch is operated often.' : 'The through-hole version is anchored more strongly in the board than an SMD switch, which helps where the switch is operated often. SMD versions suit fully surface-mount assemblies.',
+        ],
+        links: [link(`switch/slide-switch-${type}-${mount === 'smd' ? 'tht' : 'smd'}`, `${T} slide switch (${mount === 'smd' ? 'THT' : 'SMD'})`)].filter(Boolean),
+      });
+      faqs.push({ q: `What does ${T} mean on a slide switch?`, a: `${T} stands for ${POLE_MEANING[type]}.` });
+    } else if ((m = /^limit-switch-(pin-plunger|short-lever|long-lever|roller-lever)-(\d+)a-(\d+)vac$/.exec(id))) {
+      const [, act, a, v] = m; const amps = Number(a); const volts = Number(v);
+      const ACT = { 'pin-plunger': 'Pin plunger', 'short-lever': 'Short lever', 'long-lever': 'Long lever', 'roller-lever': 'Roller lever' };
+      p.faqs = (p.faqs || []).map(f => (f.q === 'What is this switch commonly used for?'
+        ? { q: f.q, a: 'End-stop detection and position sensing in 3D printers, CNC machines, vending equipment and automation. For machine guards and emergency stops, use a safety switch with positive-opening contacts instead.' }
+        : f));
+      sections.push({
+        heading: 'Choosing the actuator',
+        paras: [`This switch has a ${ACT[act].toLowerCase()} actuator. A lever lowers the force needed to operate the switch and increases its travel; a longer lever does more of both but is less precise about where the switch operates.`],
+        rows: [
+          ['Pin plunger', 'Short, precise travel in a straight line. Needs the most force, and the moving part must press squarely on the pin.'],
+          ['Short lever', 'Less force and more travel than the pin plunger.'],
+          ['Long lever', 'The least force and the most travel; the least precise operating position.'],
+          ['Roller lever', 'For cams, slides and doors that move across the switch: the roller cuts wear and side load on the lever.'],
+        ],
+        links: Object.keys(ACT).filter(k => k !== act).map(k => link(`switch/limit-switch-${k}-${a}a-${v}vac`, `${ACT[k]} limit switch, ${a}A ${v}VAC`)).filter(Boolean),
+      });
+      sections.push({
+        heading: 'Setting it up: travel figures and terminals',
+        paras: [
+          'Datasheets give four travel figures. Operating force is the force needed to operate the switch. Pretravel is the movement from rest to the point where the contacts change over. Overtravel is the further movement allowed after that point. Movement differential is the gap between the operate and release points. Set the stop so the actuator passes the operating point but stays within the overtravel: pushing past it can damage the switch.',
+          'The SPDT contacts have three terminals: COM, NO (normally open) and NC (normally closed). At rest COM connects to NC; when the switch is pressed COM connects to NO. Many machine controllers wire end-stops through the NC contact, so a broken wire reads the same as a triggered stop and the machine halts.',
+          'A standard micro limit switch is not made for machine guarding. For guard doors and emergency stops, use a safety switch with positive-opening (direct opening action) contacts.',
+        ],
+      });
+      sections.push({
+        heading: `Reading the ${amps}A ${volts}VAC rating`,
+        paras: [
+          `${amps} A ${volts} V AC is the contact rating for resistive loads, and India's ${MAINS_V} V mains is within it. Motors and solenoids, or any DC load, allow less current: ask for the maker's ratings for those loads.`,
+          'When the switch feeds a microcontroller or PLC input it carries only a few milliamps, and contacts built for amps may not make reliable contact at such low currents. For logic-level signals, ask for a switch with gold-plated or low-current contacts.',
+        ],
+      });
+      faqs.push({ q: 'What do NO and NC mean on a limit switch?', a: 'NC (normally closed) is connected to COM when the switch is not pressed; NO (normally open) connects to COM when it is pressed.' });
+    }
+
+    if (!sections.length) continue;
+    p.guide = { sections, sources: [] };
+    p.faqs = [...(p.faqs || []), ...faqs];
+    n++;
+  }
+  return n;
+}
+
+export function addRelayGuides(products) {
+  const bySlug = new Set(products.map(p => p.fullSlug));
+  const uln = bySlug.has('integrated-circuit/uln2003') ? { href: '/product/integrated-circuit/uln2003', label: 'ULN2003 relay driver' } : null;
+  let n = 0;
+  for (const p of products) {
+    if (p.category !== 'relay') continue;
+    const m = /^relay-(spdt|dpdt)-(\d+)v-(\d+)a-(\d+)vac-(thtpcb|pluginsocket)$/.exec(p.id || '');
+    if (!m) continue;
+    const [, type, cv, a, v, mount] = m; const T = type.toUpperCase(); const amps = Number(a); const volts = Number(v);
+    const sections = [];
+    sections.push({
+      heading: `What ${cv}V, ${amps}A and ${volts}VAC mean on this relay`,
+      paras: [`A relay has two separate ratings: the coil voltage, which operates it, and the contact rating, which is what it can switch. This one works from a ${cv} V coil and switches up to ${amps} A at ${volts} V AC.`],
+      rows: [
+        [`Coil: ${cv} V`, `The voltage that operates the relay. Much less may not pull it in reliably, and much more overheats the coil. The coil current is the coil voltage divided by the coil resistance given in the maker's datasheet.`],
+        [`Contacts: ${amps} A ${volts} V AC`, `The most the contacts may switch for a resistive load at up to ${volts} V AC. India's ${MAINS_V} V mains is within it.`],
+        [`Configuration: ${T}`, type === 'dpdt' ? 'Two independent changeover contacts, each with COM, NO and NC, operated together. Usually 8 pins, counting the two coil pins.' : 'One changeover contact with COM, NO and NC terminals. Usually 5 pins, counting the two coil pins.'],
+        [mount === 'thtpcb' ? 'Mount: through-hole PCB' : 'Mount: plug-in socket', mount === 'thtpcb' ? 'Soldered into the board.' : 'Plugs into a matching socket, so the relay can be replaced in the field without soldering.'],
+      ],
+    });
+    sections.push({
+      heading: 'Driving the coil from a microcontroller',
+      paras: [
+        'A microcontroller pin usually cannot supply enough current for a relay coil. Switch the coil with an NPN transistor or a logic-level MOSFET, or with a driver IC such as the ULN2003.',
+        'Fit a diode across the coil, cathode to the positive supply, to absorb the voltage spike when the coil turns off; without it the spike can destroy the transistor. The diode makes the contacts release a little more slowly. Where fast release matters, a Zener diode in series with it shortens the delay.',
+      ],
+      links: uln ? [uln] : [],
+    });
+    sections.push({
+      heading: 'Loads that need a margin',
+      paras: [
+        `The ${amps} A rating is for resistive loads such as heaters. Motors, compressors, transformers, lamps and switch-mode power supplies draw a surge at switch-on, and inductive loads arc when the contacts open, so choose a relay rated well above the running current for these loads.`,
+        `A ${volts} V AC rating does not cover ${volts} V DC. DC ratings for the same contacts are usually much lower, so check the relay's DC rating before switching a DC load.`,
+      ],
+    });
+    p.guide = { sections, sources: [] };
+    p.faqs = [...(p.faqs || []),
+      { q: 'Do I need a diode across the relay coil?', a: 'Yes, when you switch the coil with a transistor or MOSFET: fit a diode across the coil, cathode to the positive side, to absorb the turn-off spike. Driver ICs such as the ULN2003 include these diodes; connect the driver\'s COM pin to the relay supply.' },
+      { q: `Can this relay switch ${MAINS_V}V mains?`, a: `Yes, for loads up to ${amps} A at ${MAINS_V} V AC: its contacts are rated ${amps} A at ${volts} V AC. Allow a margin for motors, lamps and other loads with a switch-on surge.` },
+    ];
+    n++;
+  }
+  return n;
+}

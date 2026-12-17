@@ -73,6 +73,7 @@ function NotFound() {
 
 
 import HomeProductSections from './components/HomeProductSections';
+import HomeSemiconductorSection from './components/HomeSemiconductorSection';
 import HomeQualityAndDelivery from './components/HomeQualityAndDelivery';
 import HomeContactSection from './components/HomeContactSection';
 
@@ -100,6 +101,7 @@ function Home() {
       <HeroSection />
       <AboutSection />
       <HomeProductSections />
+      <HomeSemiconductorSection />
       <IndustriesSection />
       <HomeQualityAndDelivery />
       <FAQSection />

@@ -358,7 +358,7 @@ const HomeProductSections = () => {
             <div className="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/80 shadow-sm hover:border-mirai-primary/40 hover:shadow-md transition-all">
               <h3 className="text-lg font-heading font-black text-slate-900 mb-2">Relays</h3>
               <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                Electromechanical and reed relays, 3V/5V/12V/24V coils, up to 10A contacts. See all electromechanical components.
+                Electromechanical relays with 3V to 48V coils and contacts rated up to 20A 250VAC, plus reed relays.
               </p>
               <Link to="/products/relay" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
                 View Relays <ArrowRight className="w-3.5 h-3.5" />
