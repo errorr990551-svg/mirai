@@ -1084,71 +1084,68 @@ prerenderPage('/authorized-distributor-brands', {
 console.log('✅ Prerendered: /authorized-distributor-brands');
 
 // 4c. Category Distributor Pillar Pages
-const distributorPages = [
-  { slug: 'mosfet-distributor', title: 'Power MOSFET Distributor India | Mirai Tech', desc: 'Power MOSFET distributor for OEMs & EMS across India: ST and onsemi authorized lines, plus Infineon and Vishay parts. Low MOQ, GST invoice, fast quote.' },
-  { slug: 'transistor-distributor', title: 'BJT & Power Transistor Distributor | Mirai Tech', desc: 'Bulk transistor distributor for OEM and EMS buyers in India. Genuine BJT & power transistors, GST invoice, low MOQ and same-day technical quotation.' },
-  { slug: 'microcontroller-distributor', title: 'Microcontroller Distributor India | Mirai Tech', desc: 'Microcontroller distributor for OEM & EMS design teams, with authorized Microchip, ST and TI lines. Genuine MCUs, low MOQ, same-day quote, GST invoice.' },
-  { slug: 'voltage-regulator-distributor', title: 'Voltage Regulator IC Distributor | Mirai Tech', desc: 'Voltage regulator distributor for OEMs, with authorized TI, ST and onsemi lines. Genuine linear & switching regulator ICs, low MOQ, GST invoice.' },
-  { slug: 'diode-rectifier-distributor', title: 'Diode & Rectifier Distributor | Mirai Tech', desc: 'Diode & rectifier distributor for OEM and EMS buyers, with authorized onsemi and ST lines. Genuine parts, GST invoice, low MOQ, pan-India delivery.' },
-  { slug: 'optocoupler-distributor', title: 'Optocoupler Distributor in India | Mirai Tech', desc: 'Optocoupler distributor for OEM & EMS design teams, with an authorized onsemi line. Genuine parts, low MOQ, GST invoice and same-day quotation.' },
-  { slug: 'igbt-distributor', title: 'IGBT Modules & Discrete Distributor | Mirai Tech', desc: 'IGBT distributor for EV, solar inverter & motor drive designs, with authorized onsemi and ST lines. Genuine stock, low MOQ, GST invoice.' },
-  { slug: 'ic-distributor', title: 'Integrated Circuits (IC) Distributor | Mirai Tech', desc: 'IC distributor with authorized TI, ST, Microchip and onsemi lines: op-amps, comparators, timers, RTCs and interface ICs. CoC, GST invoice, low MOQ.' }
-];
+// Title, description and all body text come from src/data/categoryDistributorData.js, the same
+// object the app renders, so the static HTML and the hydrated page never disagree. Every string
+// from the data is HTML-escaped.
+const distributorPages = Object.values(categoryDistributorData);
+const fmtDistDate = (iso) => {
+  const d = new Date(`${iso}T00:00:00Z`);
+  return Number.isNaN(d.getTime()) ? iso : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+};
+const distLinks = (links) => (links || []).length
+  ? `<p style="margin-top: 12px;">${links.map(l => `<a href="${escHtml(l.href)}">${escHtml(l.label)}</a>`).join(' · ')}</p>`
+  : '';
+const distTable = (t) => t ? `
+      <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #cbd5e1; margin-top: 16px;">
+        ${t.caption ? `<caption style="text-align: left;">${escHtml(t.caption)}</caption>` : ''}
+        <thead><tr style="background-color: #f8fafc;">${t.columns.map(c => `<th scope="col">${escHtml(c)}</th>`).join('')}</tr></thead>
+        <tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${escHtml(c)}</td>`).join('')}</tr>`).join('\n')}</tbody>
+      </table>` : '';
 
-distributorPages.forEach(p => {
-  const data = categoryDistributorData[p.slug] || {};
+distributorPages.forEach(data => {
+  const slug = data.slug;
   const sectionsHtml = (data.sections || []).map(s => `
     <section style="margin-top: 32px;">
-      <h2>${s.heading}</h2>
-      <p style="margin-top: 12px; line-height: 1.7; color: #334155;">${s.content}</p>
+      <h2>${escHtml(s.heading)}</h2>
+      ${s.content ? `<p style="margin-top: 12px; line-height: 1.7; color: #334155;">${escHtml(s.content)}</p>` : ''}
+      ${(s.paragraphs || []).map(t => `<p style="margin-top: 12px; line-height: 1.7; color: #334155;">${escHtml(t)}</p>`).join('\n')}
+      ${(s.bullets || []).length ? `<ul style="margin-top: 12px; line-height: 1.7; color: #334155;">${s.bullets.map(b => `<li>${escHtml(b)}</li>`).join('\n')}</ul>` : ''}
+      ${distTable(s.table)}
+      ${distLinks(s.links)}
     </section>
   `).join('\n');
 
   const packageTableHtml = (data.packageTable || []).length > 0 ? `
     <section style="margin-top: 32px;">
-      <h2>Standard Package Types & Form Factors</h2>
-      <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #cbd5e1; margin-top: 16px;">
-        <thead>
-          <tr style="background-color: #f8fafc;">
-            <th>Package</th>
-            <th>Mounting</th>
-            <th>Power Rating</th>
-            <th>Typical Application</th>
-          </tr>
-        </thead>
-        <tbody>
-          ${data.packageTable.map(pkg => `
-            <tr>
-              <td><strong>${pkg.packageType}</strong></td>
-              <td>${pkg.mounting}</td>
-              <td>${pkg.powerRating}</td>
-              <td>${pkg.typicalUse}</td>
-            </tr>
-          `).join('\n')}
-        </tbody>
-      </table>
+      <h2>${escHtml(data.packageTableTitle || 'Package Types & Ratings Breakdown')}</h2>
+      ${distTable({
+        columns: ['Package', 'Mounting', 'Power & Thermal Notes', 'Typical Applications'],
+        rows: data.packageTable.map(pkg => [pkg.packageType, pkg.mounting, pkg.powerRating, pkg.typicalUse])
+      })}
     </section>
   ` : '';
 
   const featuredPartsHtml = (data.featuredParts || []).length > 0 ? `
     <section style="margin-top: 32px;">
-      <h2>Featured ${data.h1 || p.title} Sourcing Inventory</h2>
+      <h2>Popular Part Numbers</h2>
       <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #cbd5e1; margin-top: 16px;">
         <thead>
           <tr style="background-color: #f8fafc;">
-            <th>Part Number</th>
-            <th>Specifications</th>
-            <th>Manufacturer</th>
-            <th>Recommended Circuit / Application</th>
+            <th scope="col">Part Number</th>
+            <th scope="col">Datasheet Figures</th>
+            <th scope="col">Maker</th>
+            <th scope="col">Typical Use</th>
+            <th scope="col">Availability</th>
           </tr>
         </thead>
         <tbody>
           ${data.featuredParts.map(part => `
             <tr>
-              <td><strong>${part.partNumber}</strong></td>
-              <td>${part.specs}</td>
-              <td>${part.brand}</td>
-              <td>${part.application}</td>
+              <td><strong>${part.href ? `<a href="${escHtml(part.href)}">${escHtml(part.partNumber)}</a>` : escHtml(part.partNumber)}</strong></td>
+              <td>${escHtml(part.specs)}</td>
+              <td>${escHtml(part.brand)}</td>
+              <td>${escHtml(part.application)}</td>
+              <td>${part.inCatalog ? 'In stock' : 'Quote on request'}</td>
             </tr>
           `).join('\n')}
         </tbody>
@@ -1161,19 +1158,35 @@ distributorPages.forEach(p => {
       <h2>Frequently Asked Questions</h2>
       ${data.faqs.map(faq => `
         <div style="margin-top: 16px;">
-          <h3 style="font-size: 18px; color: #0f172a;">${faq.q}</h3>
-          <p style="margin-top: 6px; line-height: 1.6; color: #475569;">${faq.a}</p>
+          <h3 style="font-size: 18px; color: #0f172a;">${escHtml(faq.q)}</h3>
+          <p style="margin-top: 6px; line-height: 1.6; color: #475569;">${escHtml(faq.a)}</p>
         </div>
       `).join('\n')}
     </section>
   ` : '';
 
+  const relatedHtml = (data.related || []).length > 0 ? `
+    <section style="margin-top: 32px;">
+      <h2>Related Pages</h2>
+      <ul>${data.related.map(r => `<li><a href="${escHtml(r.href)}">${escHtml(r.label)}</a></li>`).join('\n')}</ul>
+    </section>
+  ` : '';
+
+  const sourcesHtml = (data.sources || []).length > 0 ? `
+    <section style="margin-top: 32px;">
+      <h2>Sources</h2>
+      <p>Part figures on this page are taken from these manufacturer documents:</p>
+      <ul>${data.sources.map(src => `<li>${escHtml(src)}</li>`).join('\n')}</ul>
+    </section>
+  ` : '';
+
   const pillarBody = `
-    <h1>${data.h1 || p.title}</h1>
-    <p style="font-size: 18px; line-height: 1.6; color: #1e293b; margin-top: 12px;"><strong>${data.intro || p.desc}</strong></p>
+    <h1>${escHtml(data.h1)}</h1>
+    <p style="font-size: 18px; line-height: 1.6; color: #1e293b; margin-top: 12px;"><strong>${escHtml(data.intro)}</strong></p>
+    <p style="margin-top: 8px; color: #475569;">By ${escHtml(data.author)} · Updated ${escHtml(fmtDistDate(data.updatedDate))}</p>
     <div style="margin-top: 20px;">
       <a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; margin-right: 12px;">Request a Quote</a>
-      <a href="/products/${data.categorySlug || 'integrated-circuit'}" style="display: inline-block; padding: 10px 20px; border: 1px solid #2563eb; color: #2563eb; text-decoration: none; border-radius: 6px; font-weight: bold;">Browse Catalog</a>
+      <a href="/products/${escHtml(data.categorySlug || 'integrated-circuit')}" style="display: inline-block; padding: 10px 20px; border: 1px solid #2563eb; color: #2563eb; text-decoration: none; border-radius: 6px; font-weight: bold;">Browse Catalog</a>
     </div>
     <hr style="margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0;" />
     ${sectionsHtml}
@@ -1181,10 +1194,12 @@ distributorPages.forEach(p => {
     ${featuredPartsHtml}
     <hr style="margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0;" />
     ${faqsHtml}
+    ${relatedHtml}
+    ${sourcesHtml}
     <hr style="margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0;" />
     <section style="margin-top: 32px;">
       <h2>B2B Procurement & Sourcing Support</h2>
-      <p style="line-height: 1.7; color: #334155;">Mirai Technologies supplies OEM and EMS manufacturers across India with factory-direct traceability, Certificate of Conformance (CoC), and full GST invoicing. Send your complete Bill of Materials (BOM) or list of part numbers for rapid pricing and stock reservation within 2 to 24 hours.</p>
+      <p style="line-height: 1.7; color: #334155;">Mirai Technologies supplies OEM and EMS manufacturers across India with a Certificate of Conformance (CoC) on authorized-line orders and full GST invoicing. Send your Bill of Materials (BOM) or list of part numbers and we reply with pricing and availability within 24 hours.</p>
       <p style="margin-top: 12px;"><strong>Phone:</strong> +91 93213 98188 | <strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
       <p style="margin-top: 12px;"><a href="/contact" style="color: #2563eb; font-weight: bold; text-decoration: underline;">Submit Your RFQ Online &rarr;</a></p>
     </section>
@@ -1203,10 +1218,10 @@ distributorPages.forEach(p => {
     });
   }
 
-  prerenderPage(`/${p.slug}`, {
-    title: p.title,
-    description: p.desc,
-    canonical: `https://miraitechnologies.net/${p.slug}`
+  prerenderPage(`/${slug}`, {
+    title: data.metaTitle,
+    description: data.metaDescription,
+    canonical: `https://miraitechnologies.net/${slug}`
   }, pillarBody, schemas);
 });
 console.log(`✅ Prerendered: ${distributorPages.length} category distributor pillar pages`);

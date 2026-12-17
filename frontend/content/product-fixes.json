@@ -524,5 +524,97 @@
    "Category": "MOSFET Transistor",
    "URL Slug": "mosfet-transistor/f4n65"
   }
+ },
+ "IRFP4668": {
+  "checked": "2026-12-17",
+  "verified": true,
+  "source": {
+   "maker": "Infineon Technologies",
+   "title": "IRFP4668PbF HEXFET Power MOSFET",
+   "docNumber": "",
+   "revision": "Rev. 2.2, 2024-10-30",
+   "url": "https://www.infineon.com/dgdl/irfp4668pbf.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "IRFP4668 (Infineon order code IRFP4668PbF) is a 200V/130A N-channel HEXFET power MOSFET in TO-247AC. RDS(on) is 8.0mΩ typical and 9.7mΩ maximum at VGS 10V, and total gate charge is 161nC typical. Infineon lists synchronous rectification in switch-mode supplies, UPS, high-speed power switching and hard-switched, high-frequency circuits as applications.",
+   "Key Specifications": "• Package: TO-247AC\n• Vds: 200V\n• Id: 130A at 25°C case (92A at 100°C)\n• Rds(on): 9.7mΩ max (8.0mΩ typ) at VGS 10V, ID 81A\n• Vgs: ±30V\n• Vgs(th): 3.0V to 5.0V\n• Qg: 161nC typ (241nC max)\n• Pd: 520W at 25°C case\n• Temp: -55°C to +175°C",
+   "Meta Title (≤60 chars)": "IRFP4668 – N-ch MOSFET, 200V, 130A, TO-247 | Buy India",
+   "Meta Description (≤160 chars)": "Buy IRFP4668 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 130A, 9.7mΩ max Rds(on), TO-247AC. ₹195/pc. GST invoice, pan-India delivery.",
+   "Applications": "Synchronous rectification in SMPS, UPS, High-speed power switching, Hard-switched and high-frequency circuits",
+   "Alternatives": "",
+   "FAQ A1": "Infineon lists synchronous rectification in switch-mode power supplies, UPS, high-speed power switching and hard-switched, high-frequency circuits. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "What is the voltage rating of IRFP4668?",
+   "FAQ A2": "The IRFP4668 is rated for 200V drain-to-source (VDS) and ±30V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal."
+  }
+ },
+ "IRFB4227": {
+  "checked": "2026-12-17",
+  "verified": true,
+  "source": {
+   "maker": "Infineon Technologies",
+   "title": "IRFB4227PbF HEXFET Power MOSFET",
+   "docNumber": "",
+   "revision": "Rev. 2.1, 2026-08-03",
+   "url": "https://www.infineon.com/dgdl/irfb4227pbf.pdf"
+  },
+  "set": {
+   "Full Name": "IRFB4227 N-Channel Power MOSFET 200V 65A",
+   "H1 Tag": "IRFB4227 N-Channel Power MOSFET 200V 65A – Buy Online India",
+   "Short Description (50-80 words)": "IRFB4227 (Infineon order code IRFB4227PbF) is a 200V/65A N-channel HEXFET power MOSFET in TO-220. RDS(on) is 19.7mΩ typical and 24mΩ maximum at VGS 10V, total gate charge is 70nC typical, and it is rated for 130A repetitive peak current at 100°C case. Infineon designed it for plasma display sustain, energy-recovery and pass switches, and lists 300–500W half-bridge Class-D audio amplifiers.",
+   "Key Specifications": "• Package: TO-220AB\n• Vds: 200V\n• Id: 65A at 25°C case (46A at 100°C)\n• Repetitive peak current: 130A at 100°C case\n• Rds(on): 24mΩ max (19.7mΩ typ) at VGS 10V, ID 46A\n• Vgs: ±30V\n• Vgs(th): 3.0V to 5.0V\n• Qg: 70nC typ (98nC max)\n• Pd: 330W at 25°C case\n• Temp: -40°C to +175°C",
+   "Current/Output": "65A Id",
+   "Meta Title (≤60 chars)": "IRFB4227 – N-ch MOSFET, 200V, 65A, TO-220 | Buy India",
+   "Meta Description (≤160 chars)": "Buy IRFB4227 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 65A, 24mΩ max Rds(on), TO-220. ₹75/pc. GST invoice, pan-India delivery.",
+   "Applications": "Plasma display sustain and energy-recovery switches, PDP pass switches, 300–500W half-bridge Class-D audio amplifiers",
+   "Alternatives": "",
+   "FAQ A1": "Infineon designed the IRFB4227 for plasma display panel sustain, energy-recovery and pass switches, and lists 300–500W half-bridge Class-D audio amplifiers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "What is the voltage rating of IRFB4227?",
+   "FAQ A2": "The IRFB4227 is rated for 200V drain-to-source (VDS) and ±30V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal."
+  }
+ },
+ "IRFZ24N": {
+  "checked": "2026-12-17",
+  "verified": true,
+  "source": {
+   "maker": "Infineon Technologies",
+   "title": "IRFZ24NPbF HEXFET Power MOSFET",
+   "docNumber": "",
+   "revision": "Rev. 2.1, 2026-08-14",
+   "url": "https://www.infineon.com/dgdl/irfz24npbf.pdf"
+  },
+  "set": {
+   "Brand": "Infineon / IR",
+   "Short Description (50-80 words)": "IRFZ24N (Infineon order code IRFZ24NPbF) is a 55V/17A N-channel HEXFET power MOSFET in TO-220 with 0.07Ω maximum RDS(on) at VGS 10V. It is a standard-gate part, not logic-level: the gate threshold is 2.0V to 4.0V and RDS(on) is specified only at 10V, so a 5V microcontroller pin will not switch it fully on. Use a gate driver, or a logic-level MOSFET for direct 5V drive.",
+   "Key Specifications": "• Package: TO-220\n• Vds: 55V\n• Id: 17A at 25°C case (12A at 100°C)\n• Rds(on): 0.07Ω max at VGS 10V, ID 10A\n• Vgs: ±20V\n• Vgs(th): 2.0V to 4.0V\n• Qg: 20nC max\n• Pd: 45W at 25°C case\n• Temp: -55°C to +175°C",
+   "Meta Title (≤60 chars)": "IRFZ24N – N-ch MOSFET, 55V, 17A, TO-220 | Buy India",
+   "Meta Description (≤160 chars)": "Buy IRFZ24N from Mirai Technologies Mumbai. N-ch MOSFET, 55V, 17A, 0.07Ω max Rds(on) at 10V gate, TO-220. ₹12/pc. GST invoice, pan-India delivery.",
+   "Applications": "DC motor H-bridges with a gate driver, Load switching on 12V and 24V rails, LED dimmers, Low-voltage DC-DC converters",
+   "FAQ A1": "The IRFZ24N is a general-purpose 55V switch for DC motor H-bridges, 12V and 24V load switching, LED dimmers and low-voltage DC-DC converters, driven from a 10V gate supply. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "Is IRFZ24N a logic-level MOSFET?",
+   "FAQ A2": "No. The IRFZ24N gate threshold is 2.0V to 4.0V and its RDS(on) (0.07Ω max) is specified only at VGS 10V, so it needs a 10V gate drive. For direct drive from a 5V pin, choose a logic-level MOSFET whose RDS(on) is specified at 4.5V or 5V."
+  }
+ },
+ "IRF9Z24N": {
+  "checked": "2026-12-17",
+  "verified": true,
+  "source": {
+   "maker": "Infineon Technologies",
+   "title": "IRF9Z24NPbF HEXFET Power MOSFET",
+   "docNumber": "",
+   "revision": "Rev. 2.1, 2026-08-19",
+   "url": "https://www.infineon.com/dgdl/irf9z24npbf.pdf"
+  },
+  "set": {
+   "Brand": "Infineon / IR",
+   "Short Description (50-80 words)": "IRF9Z24N (Infineon order code IRF9Z24NPbF) is a -55V/-12A P-channel HEXFET power MOSFET in TO-220. RDS(on) is 0.175Ω maximum at VGS -10V and the gate threshold is -2.0V to -4.0V, so it is a standard-gate part, not logic-level. It pairs with the N-channel IRFZ24N (both 55V, TO-220, 45W) in H-bridges and is used as a high-side load switch.",
+   "Key Specifications": "• Package: TO-220\n• Vds: -55V\n• Id: -12A at 25°C case (-8.5A at 100°C)\n• Rds(on): 0.175Ω max at VGS -10V, ID -7.2A\n• Vgs: ±20V\n• Vgs(th): -2.0V to -4.0V\n• Qg: 19nC max\n• Pd: 45W at 25°C case\n• Temp: -55°C to +175°C",
+   "Current/Output": "-12A Id",
+   "Meta Title (≤60 chars)": "IRF9Z24N – P-ch MOSFET, -55V, -12A, TO-220 | Buy India",
+   "Meta Description (≤160 chars)": "Buy IRF9Z24N from Mirai Technologies Mumbai. P-ch MOSFET, -55V, -12A, 0.175Ω max Rds(on) at -10V gate, TO-220. ₹12/pc. GST invoice, pan-India delivery.",
+   "Applications": "High-side load switches, Upper switches of H-bridges, Complementary stages with the IRFZ24N",
+   "FAQ A1": "The IRF9Z24N is used as a high-side load switch and as the upper switch of H-bridges, often paired with the N-channel IRFZ24N. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "What gate voltage does IRF9Z24N need?",
+   "FAQ A2": "Its RDS(on) (0.175Ω max) is specified at VGS -10V, with the gate 10V below the source, and the gate-to-source limit is ±20V. On a 12V high-side switch, pulling the gate to 0V gives -12V, inside that limit; on rails above 20V, clamp the gate-source voltage."
+  }
  }
 }

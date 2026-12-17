@@ -27,7 +27,7 @@ export const applicationsData = [
     bom: [
       { partNumber: 'STW4N150', category: 'Power MOSFET', specs: '1500V 4A N-Ch TO-247', application: 'Auxiliary SMPS High-Voltage Switch', slug: 'mosfet-transistor' },
       { partNumber: 'IRFP460', category: 'Power MOSFET', specs: '500V 20A N-Ch TO-247', application: 'MPPT Boost Converter Stage', slug: 'mosfet-transistor' },
-      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-247', application: 'Grid-Tie Full Bridge Inverter Stage', slug: 'igbts' },
+      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-264', application: 'Grid-Tie Full Bridge Inverter Stage', slug: 'igbts' },
       { partNumber: 'PC817', category: 'Optocoupler', specs: 'Phototransistor DIP-4', application: 'High-Voltage Galvanic Signal Isolation', slug: 'optocouplers' },
       { partNumber: 'LM339', category: 'Comparator IC', specs: 'Quad Voltage Comparator DIP-14', application: 'Grid Voltage & Current Sensing Protection', slug: 'integrated-circuit' }
     ]
@@ -56,7 +56,7 @@ export const applicationsData = [
       }
     ],
     bom: [
-      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A NPT TO-247', application: 'Main Inverter Switching Bridge', slug: 'igbts' },
+      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A NPT TO-264', application: 'Main Inverter Switching Bridge', slug: 'igbts' },
       { partNumber: 'IRFP460', category: 'Power MOSFET', specs: '500V 20A N-Ch TO-247', application: 'Auxiliary Power Supply & High-Freq Inverter', slug: 'mosfet-transistor' },
       { partNumber: 'IR2110', category: 'Gate Driver IC', specs: 'High/Low-Side Driver 500V DIP-14', application: 'Half-Bridge IGBT/MOSFET Gate Drive', slug: 'integrated-circuit', href: '/product/integrated-circuit/ir2110' },
       { partNumber: 'LM339', category: 'Comparator IC', specs: 'Quad Comparator DIP-14', application: 'Over-Current & Arc Protection Circuit', slug: 'integrated-circuit' }
@@ -118,7 +118,7 @@ export const applicationsData = [
     ],
     bom: [
       { partNumber: 'IRFP4668', category: 'Power MOSFET', specs: '200V 130A N-Ch TO-247', application: 'High-Current DC Switch & Synchronous Rectification', slug: 'mosfet-transistor' },
-      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-247', application: 'PFC Stage & DC Fast Charger Inverter', slug: 'igbts' },
+      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-264', application: 'PFC Stage & DC Fast Charger Inverter', slug: 'igbts' },
       { partNumber: 'STP55NF06', category: 'Power MOSFET', specs: '60V 50A TO-220', application: 'Auxiliary Control & Lock Actuator Driver', slug: 'mosfet-transistor' },
       { partNumber: 'PC817', category: 'Optocoupler', specs: 'Phototransistor DIP-4', application: 'Safety Interlock & Signal Isolation', slug: 'optocouplers' }
     ]
@@ -147,7 +147,7 @@ export const applicationsData = [
       }
     ],
     bom: [
-      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-247', application: 'Three-Phase Inverter Bridge Arm', slug: 'igbts' },
+      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-264', application: 'Three-Phase Inverter Bridge Arm', slug: 'igbts' },
       { partNumber: 'IRFP4668', category: 'Power MOSFET', specs: '200V 130A TO-247', application: 'Low-Voltage BLDC Motor Drive Stage', slug: 'mosfet-transistor' },
       { partNumber: 'ULN2003', category: 'Driver IC', specs: '7-Ch Darlington Array DIP-16', application: 'Relay & Indicator Peripheral Driver', slug: 'integrated-circuit' },
       { partNumber: 'TIP122', category: 'Transistor', specs: '100V 5A NPN Darlington TO-220', application: 'Braking Resistor Switch Driver', slug: 'transistor' },
@@ -210,7 +210,7 @@ export const applicationsData = [
     ],
     bom: [
       { partNumber: 'IRFP4668', category: 'Power MOSFET', specs: '200V 130A N-Ch TO-247', application: 'High-Current Battery Disconnect & BMS Switch', slug: 'mosfet-transistor' },
-      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A NPT TO-247', application: 'EV Traction Inverter & Main Drive Stage', slug: 'igbts' },
+      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A NPT TO-264', application: 'EV Traction Inverter & Main Drive Stage', slug: 'igbts' },
       { partNumber: 'STP55NF06', category: 'Power MOSFET', specs: '60V 50A TO-220', application: 'Low-Voltage Auxiliary DC-DC Switch', slug: 'mosfet-transistor' },
       { partNumber: 'PC817', category: 'Optocoupler', specs: 'Phototransistor DIP-4', application: 'Galvanic Signal Isolation for BMS Logic', slug: 'optocouplers' }
     ]
@@ -241,7 +241,7 @@ export const applicationsData = [
     bom: [
       { partNumber: 'STW4N150', category: 'Power MOSFET', specs: '1500V 4A N-Ch TO-247', application: 'High-Voltage Auxiliary SMPS Switch', slug: 'mosfet-transistor' },
       { partNumber: 'IRFP460', category: 'Power MOSFET', specs: '500V 20A N-Ch TO-247', application: 'MPPT Boost Stage Power Switch', slug: 'mosfet-transistor' },
-      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-247', application: 'Grid-Tie Full Bridge Inverter Stage', slug: 'igbts' },
+      { partNumber: 'FGL60N100', category: 'Discrete IGBT', specs: '1000V 60A TO-264', application: 'Grid-Tie Full Bridge Inverter Stage', slug: 'igbts' },
       { partNumber: 'LM339', category: 'Comparator IC', specs: 'Quad Voltage Comparator DIP-14', application: 'Grid Voltage Monitoring & Protection', slug: 'integrated-circuit' }
     ]
   },

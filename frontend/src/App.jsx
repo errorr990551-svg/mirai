@@ -1,14 +1,10 @@
-import React, { useEffect, Suspense, lazy } from 'react';
+import { useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import { updateMeta, injectOrganizationSchema, updatePageSEO } from './utils/seo';
 import HeroSection from './components/HeroSection';
 import AboutSection from './components/AboutSection';
-import FeaturesSection from './components/FeaturesSection';
-import PartnersSection from './components/PartnersSection';
-import StatsSection from './components/StatsSection';
 import IndustriesSection from './components/IndustriesSection';
-import CTASection from './components/CTASection';
 import FAQSection from './components/FAQSection';
 import Footer from './components/Footer';
 import AboutUs from './components/AboutUs';
@@ -43,7 +39,7 @@ import { citySlugs } from './data/citySlugs';
 
 import ApplicationsListPage from './components/ApplicationsListPage';
 import ApplicationPage from './components/ApplicationPage';
-import CategoryDistributorPage from './components/CategoryDistributorPage';
+const CategoryDistributorPage = lazyPage(() => import('./components/CategoryDistributorPage'));
 import AuthorizedBrandsPage from './components/AuthorizedBrandsPage';
 import RedirectHandler from './components/RedirectHandler';
 import IcFamilyPage from './components/IcFamilyPage';
