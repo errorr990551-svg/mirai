@@ -297920,6 +297920,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 2-pin block the end pins would be 0.04 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -297939,7 +297943,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 2.54 mm apart. On a 2.5 mm footprint they would be 2.5 mm apart, 0.04 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-2p54mm-right-angle",
+              "label": "2-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-2p54mm-right-angle",
@@ -297989,6 +298026,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 2-pin block the end pins would be 0.04 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298008,7 +298049,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 2.54 mm apart. On a 2.5 mm footprint they would be 2.5 mm apart, 0.04 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-2p54mm-straight",
+              "label": "2-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-2p54mm-straight",
@@ -298058,6 +298132,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 3-pin block the end pins would be 0.08 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298077,7 +298155,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 5.08 mm apart. On a 2.5 mm footprint they would be 5 mm apart, 0.08 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-2p54mm-right-angle",
+              "label": "3-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-2p54mm-right-angle",
@@ -298127,6 +298238,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 3-pin block the end pins would be 0.08 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298146,7 +298261,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 5.08 mm apart. On a 2.5 mm footprint they would be 5 mm apart, 0.08 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-2p54mm-straight",
+              "label": "3-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-2p54mm-straight",
@@ -298196,6 +298344,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 4-pin block the end pins would be 0.12 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298215,7 +298367,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 7.62 mm apart. On a 2.5 mm footprint they would be 7.5 mm apart, 0.12 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-2p54mm-right-angle",
+              "label": "4-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-2p54mm-right-angle",
@@ -298265,6 +298450,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 4-pin block the end pins would be 0.12 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298284,7 +298473,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 7.62 mm apart. On a 2.5 mm footprint they would be 7.5 mm apart, 0.12 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-2p54mm-straight",
+              "label": "4-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-2p54mm-straight",
@@ -298334,6 +298556,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 5-pin block the end pins would be 0.16 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298353,7 +298579,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 10.16 mm apart. On a 2.5 mm footprint they would be 10 mm apart, 0.16 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-2p54mm-right-angle",
+              "label": "5-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-2p54mm-right-angle",
@@ -298403,6 +298662,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 5-pin block the end pins would be 0.16 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298422,7 +298685,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 10.16 mm apart. On a 2.5 mm footprint they would be 10 mm apart, 0.16 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-2p54mm-straight",
+              "label": "5-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-2p54mm-straight",
@@ -298472,6 +298768,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 6-pin block the end pins would be 0.2 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298491,7 +298791,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 12.7 mm apart. On a 2.5 mm footprint they would be 12.5 mm apart, 0.2 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-2p54mm-right-angle",
+              "label": "6-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-2p54mm-right-angle",
@@ -298541,6 +298874,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 6-pin block the end pins would be 0.2 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298560,7 +298897,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 12.7 mm apart. On a 2.5 mm footprint they would be 12.5 mm apart, 0.2 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-2p54mm-straight",
+              "label": "6-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-2p54mm-straight",
@@ -298610,6 +298980,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 8-pin block the end pins would be 0.28 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298629,7 +299003,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 17.78 mm apart. On a 2.5 mm footprint they would be 17.5 mm apart, 0.28 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-2p54mm-right-angle",
+              "label": "8-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-2p54mm-right-angle",
@@ -298679,6 +299086,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 8-pin block the end pins would be 0.28 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298698,7 +299109,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 17.78 mm apart. On a 2.5 mm footprint they would be 17.5 mm apart, 0.28 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-2p54mm-straight",
+              "label": "8-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-2p54mm-straight",
@@ -298748,6 +299192,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 10-pin block the end pins would be 0.36 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298767,7 +299215,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 22.86 mm apart. On a 2.5 mm footprint they would be 22.5 mm apart, 0.36 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-2p54mm-right-angle",
+              "label": "10-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-2p54mm-right-angle",
@@ -298817,6 +299298,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 10-pin block the end pins would be 0.36 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298836,7 +299321,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 22.86 mm apart. On a 2.5 mm footprint they would be 22.5 mm apart, 0.36 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-2p54mm-straight",
+              "label": "10-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-2p54mm-straight",
@@ -298886,6 +299404,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 12-pin block the end pins would be 0.44 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298905,7 +299427,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 27.94 mm apart. On a 2.5 mm footprint they would be 27.5 mm apart, 0.44 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-2p54mm-right-angle",
+              "label": "12-pin 2.54 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-2p54mm-right-angle",
@@ -298955,6 +299510,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 2.54mm terminal block the same as 2.5mm?",
+        "a": "No. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch. Over this 12-pin block the end pins would be 0.44 mm out on a 2.5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -298974,7 +299533,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "2.54 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 2.54 mm is 0.1 inch; 2.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 27.94 mm apart. On a 2.5 mm footprint they would be 27.5 mm apart, 0.44 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-2p54mm-straight",
+              "label": "12-pin 2.54 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire, and small pitches such as 2.54 mm are made for low-voltage, low-current wiring. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-3p5mm-straight",
@@ -299024,6 +299616,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 2-pin block the end pins would be 0.31 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299043,7 +299639,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 3.5 mm apart. On a 3.81 mm footprint they would be 3.81 mm apart, 0.31 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-3p5mm-right-angle",
+              "label": "2-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-3p5mm-right-angle",
@@ -299093,6 +299722,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 2-pin block the end pins would be 0.31 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299112,7 +299745,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 3.5 mm apart. On a 3.81 mm footprint they would be 3.81 mm apart, 0.31 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-3p5mm-straight",
+              "label": "2-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-3p5mm-straight",
@@ -299162,6 +299828,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 3-pin block the end pins would be 0.62 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299181,7 +299851,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 7 mm apart. On a 3.81 mm footprint they would be 7.62 mm apart, 0.62 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-3p5mm-right-angle",
+              "label": "3-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-3p5mm-right-angle",
@@ -299231,6 +299934,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 3-pin block the end pins would be 0.62 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299250,7 +299957,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 7 mm apart. On a 3.81 mm footprint they would be 7.62 mm apart, 0.62 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-3p5mm-straight",
+              "label": "3-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-3p5mm-straight",
@@ -299300,6 +300040,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 4-pin block the end pins would be 0.93 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299319,7 +300063,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 10.5 mm apart. On a 3.81 mm footprint they would be 11.43 mm apart, 0.93 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-3p5mm-right-angle",
+              "label": "4-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-3p5mm-right-angle",
@@ -299369,6 +300146,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 4-pin block the end pins would be 0.93 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299388,7 +300169,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 10.5 mm apart. On a 3.81 mm footprint they would be 11.43 mm apart, 0.93 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-3p5mm-straight",
+              "label": "4-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-3p5mm-straight",
@@ -299438,6 +300252,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 5-pin block the end pins would be 1.24 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299457,7 +300275,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 14 mm apart. On a 3.81 mm footprint they would be 15.24 mm apart, 1.24 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-3p5mm-right-angle",
+              "label": "5-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-3p5mm-right-angle",
@@ -299507,6 +300358,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 5-pin block the end pins would be 1.24 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299526,7 +300381,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 14 mm apart. On a 3.81 mm footprint they would be 15.24 mm apart, 1.24 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-3p5mm-straight",
+              "label": "5-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-3p5mm-straight",
@@ -299576,6 +300464,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 6-pin block the end pins would be 1.55 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299595,7 +300487,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 17.5 mm apart. On a 3.81 mm footprint they would be 19.05 mm apart, 1.55 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-3p5mm-right-angle",
+              "label": "6-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-3p5mm-right-angle",
@@ -299645,6 +300570,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 6-pin block the end pins would be 1.55 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299664,7 +300593,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 17.5 mm apart. On a 3.81 mm footprint they would be 19.05 mm apart, 1.55 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-3p5mm-straight",
+              "label": "6-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-3p5mm-straight",
@@ -299714,6 +300676,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 8-pin block the end pins would be 2.17 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299733,7 +300699,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 24.5 mm apart. On a 3.81 mm footprint they would be 26.67 mm apart, 2.17 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-3p5mm-right-angle",
+              "label": "8-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-3p5mm-right-angle",
@@ -299783,6 +300782,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 8-pin block the end pins would be 2.17 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299802,7 +300805,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 24.5 mm apart. On a 3.81 mm footprint they would be 26.67 mm apart, 2.17 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-3p5mm-straight",
+              "label": "8-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-3p5mm-straight",
@@ -299852,6 +300888,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 10-pin block the end pins would be 2.79 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299871,7 +300911,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 31.5 mm apart. On a 3.81 mm footprint they would be 34.29 mm apart, 2.79 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-3p5mm-right-angle",
+              "label": "10-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-3p5mm-right-angle",
@@ -299921,6 +300994,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 10-pin block the end pins would be 2.79 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -299940,7 +301017,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 31.5 mm apart. On a 3.81 mm footprint they would be 34.29 mm apart, 2.79 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-3p5mm-straight",
+              "label": "10-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-3p5mm-straight",
@@ -299990,6 +301100,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 12-pin block the end pins would be 3.41 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300009,7 +301123,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 38.5 mm apart. On a 3.81 mm footprint they would be 41.91 mm apart, 3.41 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-3p5mm-right-angle",
+              "label": "12-pin 3.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-3p5mm-right-angle",
@@ -300059,6 +301206,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 3.5mm terminal block the same as 3.81mm?",
+        "a": "No. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch. Over this 12-pin block the end pins would be 3.41 mm out on a 3.81 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300078,7 +301229,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "3.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 3.81 mm is 0.15 inch; 3.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 38.5 mm apart. On a 3.81 mm footprint they would be 41.91 mm apart, 3.41 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-3p5mm-straight",
+              "label": "12-pin 3.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-5p0mm-straight",
@@ -300128,6 +301312,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 2-pin block the end pins would be 0.08 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300147,7 +301335,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 5 mm apart. On a 5.08 mm footprint they would be 5.08 mm apart, 0.08 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-5p08mm-straight",
+              "label": "2-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-2pin-5p0mm-right-angle",
+              "label": "2-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-5p0mm-right-angle",
@@ -300197,6 +301422,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 2-pin block the end pins would be 0.08 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300216,7 +301445,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 5 mm apart. On a 5.08 mm footprint they would be 5.08 mm apart, 0.08 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-5p08mm-right-angle",
+              "label": "2-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-2pin-5p0mm-straight",
+              "label": "2-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-5p0mm-straight",
@@ -300266,6 +301532,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 3-pin block the end pins would be 0.16 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300285,7 +301555,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 10 mm apart. On a 5.08 mm footprint they would be 10.16 mm apart, 0.16 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-5p08mm-straight",
+              "label": "3-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-3pin-5p0mm-right-angle",
+              "label": "3-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-5p0mm-right-angle",
@@ -300335,6 +301642,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 3-pin block the end pins would be 0.16 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300354,7 +301665,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 10 mm apart. On a 5.08 mm footprint they would be 10.16 mm apart, 0.16 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-5p08mm-right-angle",
+              "label": "3-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-3pin-5p0mm-straight",
+              "label": "3-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-5p0mm-straight",
@@ -300404,6 +301752,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 4-pin block the end pins would be 0.24 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300423,7 +301775,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 15 mm apart. On a 5.08 mm footprint they would be 15.24 mm apart, 0.24 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-5p08mm-straight",
+              "label": "4-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-4pin-5p0mm-right-angle",
+              "label": "4-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-5p0mm-right-angle",
@@ -300473,6 +301862,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 4-pin block the end pins would be 0.24 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300492,7 +301885,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 15 mm apart. On a 5.08 mm footprint they would be 15.24 mm apart, 0.24 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-5p08mm-right-angle",
+              "label": "4-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-4pin-5p0mm-straight",
+              "label": "4-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-5p0mm-straight",
@@ -300542,6 +301972,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 5-pin block the end pins would be 0.32 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300561,7 +301995,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 20 mm apart. On a 5.08 mm footprint they would be 20.32 mm apart, 0.32 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-5p08mm-straight",
+              "label": "5-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-5pin-5p0mm-right-angle",
+              "label": "5-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-5p0mm-right-angle",
@@ -300611,6 +302082,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 5-pin block the end pins would be 0.32 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300630,7 +302105,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 20 mm apart. On a 5.08 mm footprint they would be 20.32 mm apart, 0.32 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-5p08mm-right-angle",
+              "label": "5-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-5pin-5p0mm-straight",
+              "label": "5-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-5p0mm-straight",
@@ -300680,6 +302192,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 6-pin block the end pins would be 0.4 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300699,7 +302215,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 25 mm apart. On a 5.08 mm footprint they would be 25.4 mm apart, 0.4 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-5p08mm-straight",
+              "label": "6-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-6pin-5p0mm-right-angle",
+              "label": "6-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-5p0mm-right-angle",
@@ -300749,6 +302302,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 6-pin block the end pins would be 0.4 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300768,7 +302325,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 25 mm apart. On a 5.08 mm footprint they would be 25.4 mm apart, 0.4 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-5p08mm-right-angle",
+              "label": "6-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-6pin-5p0mm-straight",
+              "label": "6-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-5p0mm-straight",
@@ -300818,6 +302412,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 8-pin block the end pins would be 0.56 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300837,7 +302435,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 35 mm apart. On a 5.08 mm footprint they would be 35.56 mm apart, 0.56 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-5p08mm-straight",
+              "label": "8-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-8pin-5p0mm-right-angle",
+              "label": "8-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-5p0mm-right-angle",
@@ -300887,6 +302522,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 8-pin block the end pins would be 0.56 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300906,7 +302545,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 35 mm apart. On a 5.08 mm footprint they would be 35.56 mm apart, 0.56 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-5p08mm-right-angle",
+              "label": "8-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-8pin-5p0mm-straight",
+              "label": "8-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-5p0mm-straight",
@@ -300956,6 +302632,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 10-pin block the end pins would be 0.72 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -300975,7 +302655,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 45 mm apart. On a 5.08 mm footprint they would be 45.72 mm apart, 0.72 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-5p08mm-straight",
+              "label": "10-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-10pin-5p0mm-right-angle",
+              "label": "10-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-5p0mm-right-angle",
@@ -301025,6 +302742,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 10-pin block the end pins would be 0.72 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301044,7 +302765,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 45 mm apart. On a 5.08 mm footprint they would be 45.72 mm apart, 0.72 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-5p08mm-right-angle",
+              "label": "10-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-10pin-5p0mm-straight",
+              "label": "10-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-5p0mm-straight",
@@ -301094,6 +302852,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 12-pin block the end pins would be 0.88 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301113,7 +302875,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 55 mm apart. On a 5.08 mm footprint they would be 55.88 mm apart, 0.88 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-5p08mm-straight",
+              "label": "12-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-12pin-5p0mm-right-angle",
+              "label": "12-pin 5.0 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-5p0mm-right-angle",
@@ -301163,6 +302962,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.0mm terminal block the same as 5.08mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 12-pin block the end pins would be 0.88 mm out on a 5.08 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301182,7 +302985,44 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.0 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 55 mm apart. On a 5.08 mm footprint they would be 55.88 mm apart, 0.88 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-5p08mm-right-angle",
+              "label": "12-pin 5.08 mm terminal block"
+            },
+            {
+              "href": "/product/connector/terminal-block-12pin-5p0mm-straight",
+              "label": "12-pin 5.0 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-5p08mm-straight",
@@ -301232,6 +303072,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 2-pin block the end pins would be 0.08 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301251,7 +303095,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 5.08 mm apart. On a 5 mm footprint they would be 5 mm apart, 0.08 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-5p08mm-right-angle",
+              "label": "2-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-5p08mm-right-angle",
@@ -301301,6 +303178,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 2-pin block the end pins would be 0.08 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301320,7 +303201,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 5.08 mm apart. On a 5 mm footprint they would be 5 mm apart, 0.08 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-5p08mm-straight",
+              "label": "2-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-5p08mm-straight",
@@ -301370,6 +303284,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 3-pin block the end pins would be 0.16 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301389,7 +303307,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 10.16 mm apart. On a 5 mm footprint they would be 10 mm apart, 0.16 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-5p08mm-right-angle",
+              "label": "3-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-5p08mm-right-angle",
@@ -301439,6 +303390,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 3-pin block the end pins would be 0.16 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301458,7 +303413,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 10.16 mm apart. On a 5 mm footprint they would be 10 mm apart, 0.16 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-5p08mm-straight",
+              "label": "3-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-5p08mm-straight",
@@ -301508,6 +303496,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 4-pin block the end pins would be 0.24 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301527,7 +303519,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 15.24 mm apart. On a 5 mm footprint they would be 15 mm apart, 0.24 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-5p08mm-right-angle",
+              "label": "4-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-5p08mm-right-angle",
@@ -301577,6 +303602,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 4-pin block the end pins would be 0.24 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301596,7 +303625,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 15.24 mm apart. On a 5 mm footprint they would be 15 mm apart, 0.24 mm less. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-5p08mm-straight",
+              "label": "4-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-5p08mm-straight",
@@ -301646,6 +303708,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 5-pin block the end pins would be 0.32 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301665,7 +303731,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 20.32 mm apart. On a 5 mm footprint they would be 20 mm apart, 0.32 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-5p08mm-right-angle",
+              "label": "5-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-5p08mm-right-angle",
@@ -301715,6 +303814,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 5-pin block the end pins would be 0.32 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301734,7 +303837,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 20.32 mm apart. On a 5 mm footprint they would be 20 mm apart, 0.32 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-5p08mm-straight",
+              "label": "5-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-5p08mm-straight",
@@ -301784,6 +303920,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 6-pin block the end pins would be 0.4 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301803,7 +303943,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 25.4 mm apart. On a 5 mm footprint they would be 25 mm apart, 0.4 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-5p08mm-right-angle",
+              "label": "6-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-5p08mm-right-angle",
@@ -301853,6 +304026,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 6-pin block the end pins would be 0.4 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301872,7 +304049,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 25.4 mm apart. On a 5 mm footprint they would be 25 mm apart, 0.4 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-5p08mm-straight",
+              "label": "6-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-5p08mm-straight",
@@ -301922,6 +304132,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 8-pin block the end pins would be 0.56 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -301941,7 +304155,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 35.56 mm apart. On a 5 mm footprint they would be 35 mm apart, 0.56 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-5p08mm-right-angle",
+              "label": "8-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-5p08mm-right-angle",
@@ -301991,6 +304238,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 8-pin block the end pins would be 0.56 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302010,7 +304261,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 35.56 mm apart. On a 5 mm footprint they would be 35 mm apart, 0.56 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-5p08mm-straight",
+              "label": "8-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-5p08mm-straight",
@@ -302060,6 +304344,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 10-pin block the end pins would be 0.72 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302079,7 +304367,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 45.72 mm apart. On a 5 mm footprint they would be 45 mm apart, 0.72 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-5p08mm-right-angle",
+              "label": "10-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-5p08mm-right-angle",
@@ -302129,6 +304450,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 10-pin block the end pins would be 0.72 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302148,7 +304473,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 45.72 mm apart. On a 5 mm footprint they would be 45 mm apart, 0.72 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-5p08mm-straight",
+              "label": "10-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-5p08mm-straight",
@@ -302198,6 +304556,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 12-pin block the end pins would be 0.88 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302217,7 +304579,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 55.88 mm apart. On a 5 mm footprint they would be 55 mm apart, 0.88 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-5p08mm-right-angle",
+              "label": "12-pin 5.08 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-5p08mm-right-angle",
@@ -302267,6 +304662,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 5.08mm terminal block the same as 5mm?",
+        "a": "No. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch. Over this 12-pin block the end pins would be 0.88 mm out on a 5 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302286,7 +304685,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "5.08 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 5.08 mm is 0.2 inch; 5.0 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 55.88 mm apart. On a 5 mm footprint they would be 55 mm apart, 0.88 mm less. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-5p08mm-straight",
+              "label": "12-pin 5.08 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-7p5mm-straight",
@@ -302336,6 +304768,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 2-pin block the end pins would be 0.12 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302355,7 +304791,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 7.5 mm apart. On a 7.62 mm footprint they would be 7.62 mm apart, 0.12 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-7p5mm-right-angle",
+              "label": "2-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-2pin-7p5mm-right-angle",
@@ -302405,6 +304874,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 2-pin block the end pins would be 0.12 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302424,7 +304897,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 2-pin block the first and last pins are 7.5 mm apart. On a 7.62 mm footprint they would be 7.62 mm apart, 0.12 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-2pin-7p5mm-straight",
+              "label": "2-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-7p5mm-straight",
@@ -302474,6 +304980,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 3-pin block the end pins would be 0.24 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302493,7 +305003,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 15 mm apart. On a 7.62 mm footprint they would be 15.24 mm apart, 0.24 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-7p5mm-right-angle",
+              "label": "3-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-3pin-7p5mm-right-angle",
@@ -302543,6 +305086,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 3-pin block the end pins would be 0.24 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302562,7 +305109,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 3-pin block the first and last pins are 15 mm apart. On a 7.62 mm footprint they would be 15.24 mm apart, 0.24 mm more. The error grows with every pin, so on a longer row it soon becomes too large to fit. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-3pin-7p5mm-straight",
+              "label": "3-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-7p5mm-straight",
@@ -302612,6 +305192,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 4-pin block the end pins would be 0.36 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302631,7 +305215,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 22.5 mm apart. On a 7.62 mm footprint they would be 22.86 mm apart, 0.36 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-7p5mm-right-angle",
+              "label": "4-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-4pin-7p5mm-right-angle",
@@ -302681,6 +305298,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 4-pin block the end pins would be 0.36 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302700,7 +305321,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 4-pin block the first and last pins are 22.5 mm apart. On a 7.62 mm footprint they would be 22.86 mm apart, 0.36 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-4pin-7p5mm-straight",
+              "label": "4-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-7p5mm-straight",
@@ -302750,6 +305404,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 5-pin block the end pins would be 0.48 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302769,7 +305427,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 30 mm apart. On a 7.62 mm footprint they would be 30.48 mm apart, 0.48 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-7p5mm-right-angle",
+              "label": "5-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-5pin-7p5mm-right-angle",
@@ -302819,6 +305510,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 5-pin block the end pins would be 0.48 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302838,7 +305533,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 5-pin block the first and last pins are 30 mm apart. On a 7.62 mm footprint they would be 30.48 mm apart, 0.48 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-5pin-7p5mm-straight",
+              "label": "5-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-7p5mm-straight",
@@ -302888,6 +305616,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 6-pin block the end pins would be 0.6 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302907,7 +305639,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 37.5 mm apart. On a 7.62 mm footprint they would be 38.1 mm apart, 0.6 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-7p5mm-right-angle",
+              "label": "6-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-6pin-7p5mm-right-angle",
@@ -302957,6 +305722,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 6-pin block the end pins would be 0.6 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -302976,7 +305745,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 6-pin block the first and last pins are 37.5 mm apart. On a 7.62 mm footprint they would be 38.1 mm apart, 0.6 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-6pin-7p5mm-straight",
+              "label": "6-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-7p5mm-straight",
@@ -303026,6 +305828,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 8-pin block the end pins would be 0.84 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -303045,7 +305851,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 52.5 mm apart. On a 7.62 mm footprint they would be 53.34 mm apart, 0.84 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-7p5mm-right-angle",
+              "label": "8-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-8pin-7p5mm-right-angle",
@@ -303095,6 +305934,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 8-pin block the end pins would be 0.84 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -303114,7 +305957,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 8-pin block the first and last pins are 52.5 mm apart. On a 7.62 mm footprint they would be 53.34 mm apart, 0.84 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-8pin-7p5mm-straight",
+              "label": "8-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-7p5mm-straight",
@@ -303164,6 +306040,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 10-pin block the end pins would be 1.08 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -303183,7 +306063,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 67.5 mm apart. On a 7.62 mm footprint they would be 68.58 mm apart, 1.08 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-7p5mm-right-angle",
+              "label": "10-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-10pin-7p5mm-right-angle",
@@ -303233,6 +306146,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 10-pin block the end pins would be 1.08 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -303252,7 +306169,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 10-pin block the first and last pins are 67.5 mm apart. On a 7.62 mm footprint they would be 68.58 mm apart, 1.08 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-10pin-7p5mm-straight",
+              "label": "10-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-7p5mm-straight",
@@ -303302,6 +306252,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 12-pin block the end pins would be 1.32 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -303321,7 +306275,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 82.5 mm apart. On a 7.62 mm footprint they would be 83.82 mm apart, 1.32 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-7p5mm-right-angle",
+              "label": "12-pin 7.5 mm, right-angle"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "terminal-block-12pin-7p5mm-right-angle",
@@ -303371,6 +306358,10 @@ export const products = [
       {
         "q": "What is it commonly used for?",
         "a": "Field wiring for power supplies, motor control, and industrial panels."
+      },
+      {
+        "q": "Is a 7.5mm terminal block the same as 7.62mm?",
+        "a": "No. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch. Over this 12-pin block the end pins would be 1.32 mm out on a 7.62 mm footprint, so order the pitch your PCB was drawn for."
       }
     ],
     "heroImage": {
@@ -303390,7 +306381,40 @@ export const products = [
     },
     "alternativesLinks": [],
     "relatedLinks": [],
-    "fbtLinks": []
+    "fbtLinks": [],
+    "guide": {
+      "sections": [
+        {
+          "heading": "7.5 mm pitch: match the footprint exactly",
+          "paras": [
+            "Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. 7.62 mm is 0.3 inch; 7.5 mm is a metric pitch, and the two are easy to confuse.",
+            "Across this 12-pin block the first and last pins are 82.5 mm apart. On a 7.62 mm footprint they would be 83.82 mm apart, 1.32 mm more. That is enough to stop the pins going into the holes. Check the pitch on the PCB drawing before you order."
+          ],
+          "links": [
+            {
+              "href": "/product/connector/terminal-block-12pin-7p5mm-straight",
+              "label": "12-pin 7.5 mm, straight"
+            }
+          ]
+        },
+        {
+          "heading": "Wire entry and ratings",
+          "paras": [
+            "Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.",
+            "Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them."
+          ]
+        },
+        {
+          "heading": "Wiring a screw terminal",
+          "paras": [
+            "Strip the wire to the length in the maker's datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.",
+            "On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.",
+            "Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two."
+          ]
+        }
+      ],
+      "sources": []
+    }
   },
   {
     "id": "ffc-connector-4pin-0p5mm-top",

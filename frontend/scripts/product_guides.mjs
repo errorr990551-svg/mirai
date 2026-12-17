@@ -570,3 +570,69 @@ export function addZenerGuides(products, ref) {
   }
   return n;
 }
+
+// Screw terminal blocks: the catalog gives pitch, pin count and orientation only. The sections
+// work out how far a near-miss pitch drifts over the row (arithmetic on the listed pitch) and
+// give general wiring practice; current, voltage and wire ratings are left to the maker's datasheet.
+const TB_NEIGHBOUR = {
+  '2.54': { other: 2.5, why: '2.54 mm is 0.1 inch; 2.5 mm is a metric pitch' },
+  '3.5': { other: 3.81, why: '3.81 mm is 0.15 inch; 3.5 mm is a metric pitch' },
+  '5': { other: 5.08, why: '5.08 mm is 0.2 inch; 5.0 mm is a metric pitch' },
+  '5.08': { other: 5.0, why: '5.08 mm is 0.2 inch; 5.0 mm is a metric pitch' },
+  '7.5': { other: 7.62, why: '7.62 mm is 0.3 inch; 7.5 mm is a metric pitch' },
+};
+const mm = (x) => Number(x.toFixed(2)).toString();
+
+export function addTerminalBlockGuides(products) {
+  const slugs = new Set(products.map(p => p.fullSlug));
+  let n = 0;
+  for (const p of products) {
+    if (p.category !== 'terminal-block') continue;
+    const m = /^terminal-block-(\d+)pin-(\d+)p(\d+)mm-(straight|right-angle)$/.exec(p.id || '');
+    if (!m) continue;
+    const pins = Number(m[1]);
+    const pitch = Number(`${m[2]}.${m[3]}`);
+    const pitchLabel = `${m[2]}.${m[3]}`; // as listed: 2.54, 3.5, 5.0, 5.08, 7.5
+    const nb = TB_NEIGHBOUR[num(pitch)];
+    if (!nb) continue;
+    const span = (pins - 1) * pitch;
+    const spanOther = (pins - 1) * nb.other;
+    const diff = Math.abs(spanOther - span);
+    const sections = [];
+    const link = (slug, label) => (slugs.has(slug) ? { href: `/product/${slug}`, label } : null);
+    const otherPitchSlug = `connector/terminal-block-${pins}pin-${mm(nb.other).replace('.', 'p')}mm-${m[4]}`;
+    const otherOrient = m[4] === 'straight' ? 'right-angle' : 'straight';
+
+    sections.push({
+      heading: `${pitchLabel} mm pitch: match the footprint exactly`,
+      paras: [
+        `Pitch is the distance between neighbouring pins, and the PCB footprint must match it exactly. ${nb.why}, and the two are easy to confuse.`,
+        `Across this ${pins}-pin block the first and last pins are ${mm(span)} mm apart. On a ${mm(nb.other)} mm footprint they would be ${mm(spanOther)} mm apart, ${mm(diff)} mm ${spanOther > span ? 'more' : 'less'}. ${diff >= 0.3 ? 'That is enough to stop the pins going into the holes.' : 'The error grows with every pin, so on a longer row it soon becomes too large to fit.'} Check the pitch on the PCB drawing before you order.`,
+      ],
+      links: [link(otherPitchSlug, `${pins}-pin ${mm(nb.other)} mm terminal block`), link(`connector/terminal-block-${pins}pin-${m[2]}p${m[3]}mm-${otherOrient}`, `${pins}-pin ${pitchLabel} mm, ${otherOrient === 'straight' ? 'straight' : 'right-angle'}`)].filter(Boolean),
+    });
+    sections.push({
+      heading: 'Wire entry and ratings',
+      paras: [
+        'Blocks are made with the wire entering parallel to the board or at right angles to it, and makers name these versions differently. The direction decides where the cable runs and how a screwdriver reaches the screws, so check the drawing against your enclosure, and tell us the wire direction you need when you order.',
+        `Current and voltage ratings and the wire size range depend on the maker and the series. Larger pitches generally carry more current and take thicker wire${pitch < 3 ? ', and small pitches such as 2.54 mm are made for low-voltage, low-current wiring' : ''}. For mains wiring, also check the block's rated voltage and the creepage and clearance distances your safety standard requires. Send your current, voltage and wire size and we quote a block rated for them.`,
+      ],
+    });
+    sections.push({
+      heading: 'Wiring a screw terminal',
+      paras: [
+        'Strip the wire to the length in the maker\'s datasheet: too long leaves bare copper outside the block, too short and the clamp grips the insulation.',
+        'On stranded wire, crimp a ferrule so that every strand is held. Do not tin stranded wire with solder before clamping it: solder creeps under the clamp pressure and the joint works loose.',
+        'Tighten to the torque the datasheet gives, and put one wire in each clamp unless the datasheet allows two.',
+      ],
+    });
+
+    p.guide = { sections, sources: [] };
+    p.faqs = [...(p.faqs || []), {
+      q: `Is a ${pitchLabel}mm terminal block the same as ${mm(nb.other)}mm?`,
+      a: `No. ${nb.why}. Over this ${pins}-pin block the end pins would be ${mm(diff)} mm out on a ${mm(nb.other)} mm footprint, so order the pitch your PCB was drawn for.`,
+    }];
+    n++;
+  }
+  return n;
+}
