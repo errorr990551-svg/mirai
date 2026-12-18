@@ -127,7 +127,7 @@ const ApplicationPage = () => {
             {/* Author Byline */}
             <div className="flex items-center gap-3 pt-4 border-t border-slate-800 text-xs sm:text-sm text-slate-400 font-medium">
               <UserCheck className="h-5 w-5 text-emerald-400 shrink-0" />
-              <span>Technical Author: <strong className="text-slate-200">{application.author}</strong> (Mirai Technologies Engineering Desk)</span>
+              <span>Published by <strong className="text-slate-200">{application.author}</strong></span>
             </div>
           </div>
 

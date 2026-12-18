@@ -404,6 +404,7 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
           "headline": post.title,
           "description": post.metaDescription || post.excerpt,
           "datePublished": post.publishDate,
+          "dateModified": post.updatedDate || post.publishDate,
           "author": {
             "@type": "Organization",
             "name": "Mirai Technologies"
@@ -987,7 +988,7 @@ console.log('✅ Prerendered: /about');
 
 // 3. Contact page
 const contactBody = `
-  <h1>Contact Us | Get a Quote | Mirai Technologies Mumbai</h1>
+  <h1>Get Your Quote in 24 Hours – Guaranteed</h1>
   <p>Sourcing components for an upcoming production run? Submit your RFQ, BOM, or part number list today. Our engineering and sales team will respond with competitive pricing, availability, and traceability within 24 hours.</p>
   
   <h2>Contact Information</h2>
@@ -1005,7 +1006,7 @@ console.log('✅ Prerendered: /contact');
 
 // 4. Certifications page
 const certBody = `
-  <h1>Quality Certifications & Compliance | Mirai Technologies</h1>
+  <h1>Certified. Verified. Trusted.</h1>
   <p>At Mirai Technologies, quality assurance is at the heart of our operations. We maintain strict compliance standards to ensure every component is factory original.</p>
   <h2>ISO 9001:2015 Certified</h2>
   <p>Our quality management system is fully certified to ISO 9001:2015, ensuring consistent and transparent business processes.</p>

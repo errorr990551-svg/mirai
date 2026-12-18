@@ -7,6 +7,14 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 const excelPath = path.join(ROOT, 'Mirai-Technologies-20-Article-SEO-Master.xlsx');
+const blogFile = path.join(ROOT, 'src', 'data', 'blog.js');
+
+// The posts in src/data/blog.js were rewritten by hand (December 2026). Regenerating from the
+// spreadsheet would bring back the old templated text, so only do it when asked explicitly.
+if (fs.existsSync(blogFile) && fs.readFileSync(blogFile, 'utf8').includes('rewritten by hand') && !process.env.FORCE_BLOG_REGEN) {
+  console.log('src/data/blog.js holds hand-written posts; skipping blog generation (set FORCE_BLOG_REGEN=1 to overwrite).');
+  process.exit(0);
+}
 
 if (!fs.existsSync(excelPath)) {
   console.log(`⚠️ Warning: Mirai-Technologies-20-Article-SEO-Master.xlsx not found at ${excelPath}`);

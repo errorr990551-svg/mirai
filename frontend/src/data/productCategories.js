@@ -27,7 +27,7 @@ export const categories = [
     "name": "MOSFET Transistors",
     "slug": "mosfet-transistor",
     "metaTitle": "Power MOSFET Distributor India — Mirai Technologies",
-    "metaDescription": "Power MOSFETs in stock in India: N-channel and P-channel parts in TO-220, TO-220F, TO-247, TO-3P, TO-264 and SOT-23, with authorized ST and onsemi lines.",
+    "metaDescription": "Power MOSFETs in stock in India: N-channel and P-channel parts in SOT-23, TO-220, TO-220F, TO-247 and TO-3P, plus IGBTs, with authorized ST and onsemi lines.",
     "h1": "Power MOSFET Transistors Catalog",
     "description": "Power MOSFETs from Infineon (including International Rectifier), STMicroelectronics, onsemi (including Fairchild) and Vishay, from 30V logic-level parts to 1500V high-voltage devices, plus IGBTs, SCRs and a triac.",
     "priority": "High"

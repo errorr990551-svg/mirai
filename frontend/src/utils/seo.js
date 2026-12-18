@@ -347,13 +347,9 @@ export function injectApplicationSchema(application) {
     "headline": application.title,
     "description": application.metaDescription,
     "author": {
-      "@type": "Person",
-      "name": application.author || "Senior Applications Engineer",
-      "jobTitle": "Field Applications Engineer",
-      "worksFor": {
-        "@type": "Organization",
-        "name": "Mirai Technologies"
-      }
+      "@type": "Organization",
+      "name": "Mirai Technologies",
+      "url": "https://miraitechnologies.net/"
     },
     "publisher": {
       "@type": "Organization",

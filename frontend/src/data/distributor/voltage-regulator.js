@@ -8,7 +8,7 @@ export default {
   metaTitle: 'Voltage Regulator Distributor India: LDO & Buck | Mirai',
   metaDescription: 'Voltage regulator distributor and linear regulator wholesaler in India: 78xx, LM317, 1117 LDOs, LM2596 buck and TL431, with authorized TI, ST and onsemi lines.',
   h1: 'Voltage Regulator IC Distributor in India: Linear, LDO and Switching Regulators',
-  author: 'Power IC Sourcing Specialist',
+  author: 'Mirai Power IC Sourcing Team',
   updatedDate: '2026-12-17',
   intro: 'Mirai Technologies supplies linear, low-dropout (LDO) and switching voltage regulator ICs to power-supply and equipment makers across India, with authorized Texas Instruments, STMicroelectronics and onsemi lines. From 78xx and LM317 parts in TO-220 to 1117 LDOs in SOT-223 and LM2596 buck regulators, we quote prototype and wholesale quantities with a GST invoice.',
   sections: [

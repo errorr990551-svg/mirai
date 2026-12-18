@@ -338,21 +338,29 @@ const MarkdownRenderer = ({ markdown }) => {
 
         const headerLine = tableRows[0];
         const bodyLines = tableRows.slice(1);
+        // On phones, wide tables scroll sideways at a readable width instead of squeezing every column.
+        const colCount = headerLine.split('|').length - 2;
+        const minWidth = colCount >= 4 ? 'min-w-[40rem]' : colCount === 3 ? 'min-w-[32rem]' : '';
 
         parsedElements.push(
-          <div key={index} className="overflow-x-auto my-6 border border-slate-200 rounded-xl shadow-sm">
-            <table className="w-full border-collapse text-left">
-              <thead>
-                <tr className="bg-slate-50">{renderRow(headerLine, true)}</tr>
-              </thead>
-              <tbody>
-                {bodyLines.map((row, rIdx) => (
-                  <tr key={rIdx} className="hover:bg-slate-50/50 transition-colors">
-                    {renderRow(row)}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
+          <div key={index} className="my-6">
+            <div className="overflow-x-auto border border-slate-200 rounded-xl shadow-sm">
+              <table className={`w-full ${minWidth} border-collapse text-left`}>
+                <thead>
+                  <tr className="bg-slate-50">{renderRow(headerLine, true)}</tr>
+                </thead>
+                <tbody>
+                  {bodyLines.map((row, rIdx) => (
+                    <tr key={rIdx} className="hover:bg-slate-50/50 transition-colors">
+                      {renderRow(row)}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            {minWidth && (
+              <p className="md:hidden mt-1.5 text-[11px] text-slate-400 text-right">Swipe sideways to see all columns →</p>
+            )}
           </div>
         );
       }
@@ -408,10 +416,16 @@ const BlogPostPage = () => {
   const post = getPostBySlug(cleanSlug);
   
   // Extract and clean layout elements
-  const headings = useMemo(() => post ? extractHeadings(post.body) : [], [post]);
   const parsedFaqs = useMemo(() => post ? parseFaqsFromMarkdown(post.body) : [], [post]);
   const cleanBody = useMemo(() => post ? getCleanBody(post.body) : '', [post]);
   const displayFaqs = useMemo(() => (parsedFaqs.length > 0 ? parsedFaqs : (post ? post.faqs : [])), [parsedFaqs, post]);
+  // Table of contents: only headings that are rendered in the article body (the FAQ questions and the
+  // trailing CTA are removed from it), plus one entry for the FAQ accordion below the article.
+  const headings = useMemo(() => {
+    const list = extractHeadings(cleanBody);
+    if (displayFaqs?.length > 0) list.push({ text: 'Frequently Asked Questions', id: 'frequently-asked-questions', level: 2 });
+    return list;
+  }, [cleanBody, displayFaqs]);
 
   // Auto-scroll to top on load
   useEffect(() => {
@@ -561,7 +575,7 @@ const BlogPostPage = () => {
 
           {/* FAQs Section */}
           {displayFaqs?.length > 0 && (
-            <div className="border-t border-slate-100 mt-10 pt-8 max-w-3xl mx-auto">
+            <div id="frequently-asked-questions" className="border-t border-slate-100 mt-10 pt-8 max-w-3xl mx-auto scroll-mt-24">
               <h3 className="text-lg sm:text-xl font-heading font-extrabold text-slate-950 mb-4 text-center">
                 Key FAQs & Sourcing Answers
               </h3>
