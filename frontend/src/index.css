@@ -122,3 +122,78 @@
 .hover\:border-mirai-primary:hover {
   border-color: #2563eb !important;
 }
+
+/* Lightweight CSS animations, used instead of an animation library on the parts every page loads
+   (navbar menus, home sections). Nothing is hidden before the stylesheet applies, and people who ask
+   for reduced motion get no movement. */
+@media (prefers-reduced-motion: no-preference) {
+  .anim-pop-in { animation: anim-pop-in 0.15s ease-out both; }
+  .anim-drop-in { animation: anim-drop-in 0.2s ease-out both; }
+  .anim-center-drop-in { animation: anim-center-drop-in 0.15s ease-out both; }
+  .anim-fade-up { animation: anim-fade-up 0.2s ease-out both; }
+  .anim-fade-in { animation: anim-fade-in 0.2s ease-in-out both; }
+  .anim-slide-in-left { animation: anim-slide-in-left 0.25s ease-out both; }
+
+  /* Below-the-fold reveal tied to scrolling, in browsers that support scroll-driven animations;
+     elsewhere the content is simply shown. */
+  @supports (animation-timeline: view()) {
+    .reveal-up,
+    .reveal-left,
+    .reveal-right {
+      animation: linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+    .reveal-up { animation-name: anim-reveal-up; }
+    .reveal-left { animation-name: anim-reveal-left; }
+    .reveal-right { animation-name: anim-reveal-right; }
+  }
+}
+
+@keyframes anim-pop-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.95); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes anim-drop-in {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes anim-fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes anim-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes anim-slide-in-left {
+  from { opacity: 0; transform: translateX(-300px); }
+  to { opacity: 1; transform: none; }
+}
+/* For panels centred with translateX(-50%), which the animation must keep. */
+@keyframes anim-center-drop-in {
+  from { opacity: 0; transform: translate(-50%, 8px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+/* The reveals move with the `translate` property, not `transform`, so they never override an element's
+   own hover transform (e.g. the lift on the industry cards). */
+@keyframes anim-reveal-up {
+  from { opacity: 0; translate: 0 20px; }
+  to { opacity: 1; translate: none; }
+}
+@keyframes anim-reveal-left {
+  from { opacity: 0; translate: -30px 0; }
+  to { opacity: 1; translate: none; }
+}
+@keyframes anim-reveal-right {
+  from { opacity: 0; translate: 30px 0; }
+  to { opacity: 1; translate: none; }
+}
+
+/* Hero background (home, about and city pages): a 1000-px copy on phones (74 kB instead of 259 kB),
+   the full 1600-px image from tablet width up. scripts/prerender.mjs preloads the same two files with
+   the same media queries on the city pages whose largest element is this banner. */
+.bg-banner { background-image: url('/banner-1000.webp'); }
+@media (min-width: 768px) {
+  .bg-banner { background-image: url('/banner.webp'); }
+}

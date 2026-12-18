@@ -28,3 +28,5 @@ dist-ssr
 
 # Generated at build time from content/ic/_parts.tsv.gz
 public/parts-data/
+# Generated at build time by scripts/build_page_data.mjs (one data file per page)
+public/data/

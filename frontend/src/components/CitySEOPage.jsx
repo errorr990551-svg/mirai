@@ -1,6 +1,5 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
 import { 
   Building2, CheckCircle2, ShieldCheck, Award, 
   MapPin, Zap, ChevronDown, ChevronUp, MessageSquare, Mail, Phone,
@@ -9,7 +8,7 @@ import {
   Truck, Factory, GraduationCap, Hammer
 } from 'lucide-react';
 import { updatePageSEO, updateSchemaScripts } from '../utils/seo';
-import cityPages from '../data/cityPages.json';
+import cityPages from '../data/cityIndex.json';
 import { categories } from '../data/productCategories';
 
 import DetailedCityBlueprint from './DetailedCityBlueprint';
@@ -446,8 +445,7 @@ const CitySEOPage = ({ page }) => {
       
       {/* 1. HERO SECTION (Dark Banner Theme matching Home Hero) */}
       <section 
-        className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-cover bg-[position:10%_center] bg-no-repeat text-white"
-        style={{ backgroundImage: "url('/banner.webp')" }}
+        className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-cover bg-[position:10%_center] bg-no-repeat bg-banner text-white"
       >
         {/* Dark background overlays */}
         <div className="absolute inset-0 bg-slate-950/45 z-0" />
@@ -552,7 +550,7 @@ const CitySEOPage = ({ page }) => {
             {/* MOSFETs */}
             <div className="bg-white rounded-2xl border border-slate-200/60 hover:border-mirai-primary/60 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
               <div className="h-44 bg-gradient-to-br from-slate-50 to-slate-100/50 flex items-center justify-center p-4 border-b border-slate-100 relative group-hover:bg-slate-50 transition-colors">
-                <img 
+                <img loading="lazy" decoding="async" 
                   src="/irfp460-mirai-technologies.webp" 
                   alt={page.altProduct1 || "Power MOSFET Transistors"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -574,7 +572,7 @@ const CitySEOPage = ({ page }) => {
             {/* IGBTs */}
             <div className="bg-white rounded-2xl border border-slate-200/60 hover:border-mirai-primary/60 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
               <div className="h-44 bg-gradient-to-br from-slate-50 to-slate-100/50 flex items-center justify-center p-4 border-b border-slate-100 relative group-hover:bg-slate-50 transition-colors">
-                <img 
+                <img loading="lazy" decoding="async" 
                   src="/75n60-mirai-technologies.webp" 
                   alt={page.altProduct2 || "IGBT Transistors"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -596,7 +594,7 @@ const CitySEOPage = ({ page }) => {
             {/* ICs */}
             <div className="bg-white rounded-2xl border border-slate-200/60 hover:border-mirai-primary/60 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
               <div className="h-44 bg-gradient-to-br from-slate-50 to-slate-100/50 flex items-center justify-center p-4 border-b border-slate-100 relative group-hover:bg-slate-50 transition-colors">
-                <img 
+                <img loading="lazy" decoding="async" 
                   src="/lm358ld08t-mirai-technologies.webp" 
                   alt={page.altProduct3 || "Integrated Circuits"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -618,7 +616,7 @@ const CitySEOPage = ({ page }) => {
             {/* Diodes */}
             <div className="bg-white rounded-2xl border border-slate-200/60 hover:border-mirai-primary/60 shadow-sm hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between group">
               <div className="h-44 bg-gradient-to-br from-slate-50 to-slate-100/50 flex items-center justify-center p-4 border-b border-slate-100 relative group-hover:bg-slate-50 transition-colors">
-                <img 
+                <img loading="lazy" decoding="async" 
                   src="/mb6s-mirai-technologies.webp" 
                   alt={page.altProduct4 || "Diodes and bridge rectifiers"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
@@ -719,15 +717,10 @@ const CitySEOPage = ({ page }) => {
                     </p>
 
                     {/* Featured Active Industry Card */}
-                    <AnimatePresence mode="wait">
-                      {activeIndustry && activeText && (
-                        <motion.div
+                    {activeIndustry && activeText && (
+                        <div
                           key={activeIndustry}
-                          initial={{ opacity: 0, y: 10 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 0, y: -10 }}
-                          transition={{ duration: 0.2 }}
-                          className="bg-white p-6 sm:p-8 rounded-3xl border border-blue-100/60 shadow-md relative overflow-hidden"
+                          className="anim-fade-up bg-white p-6 sm:p-8 rounded-3xl border border-blue-100/60 shadow-md relative overflow-hidden"
                         >
                           {/* Accent color bar */}
                           <div className="absolute top-0 left-0 w-1.5 h-full bg-mirai-primary" />
@@ -749,9 +742,8 @@ const CitySEOPage = ({ page }) => {
                           <p className="text-slate-700 text-sm leading-relaxed font-semibold">
                             {highlightPartNumbers(activeText)}
                           </p>
-                        </motion.div>
+                        </div>
                       )}
-                    </AnimatePresence>
 
                     {/* General Regional Sourcing Requirements Collapsible */}
                     <div className="bg-white rounded-2xl border border-slate-200/60 shadow-sm overflow-hidden px-5">
@@ -770,15 +762,8 @@ const CitySEOPage = ({ page }) => {
                           }
                         </button>
                         
-                        <AnimatePresence initial={false}>
-                          {openFaq === 'general_sourcing' && (
-                            <motion.div
-                              initial={{ height: 0, opacity: 0 }}
-                              animate={{ height: 'auto', opacity: 1 }}
-                              exit={{ height: 0, opacity: 0 }}
-                              transition={{ duration: 0.2, ease: 'easeInOut' }}
-                              className="overflow-hidden"
-                            >
+                        {openFaq === 'general_sourcing' && (
+                            <div className="anim-fade-in overflow-hidden">
                               <div className="pt-4 pb-2 text-slate-600 text-xs sm:text-sm space-y-3.5 border-t border-slate-100 mt-2 text-left">
                                 {(() => {
                                   const textVal = page.industriesWeServe || '';
@@ -802,9 +787,8 @@ const CitySEOPage = ({ page }) => {
                                   return renderedAny ? elements : <p className="text-slate-400 italic">No additional regional sectors found.</p>;
                                 })()}
                               </div>
-                            </motion.div>
+                            </div>
                           )}
-                        </AnimatePresence>
                       </div>
                     </div>
                   </>
@@ -955,21 +939,13 @@ const CitySEOPage = ({ page }) => {
                         : <ChevronDown className="h-4.5 w-4.5 text-slate-400 shrink-0 transition-colors" />
                       }
                     </button>
-                    <AnimatePresence initial={false}>
-                      {isOpen && (
-                        <motion.div
-                          initial={{ height: 0, opacity: 0 }}
-                          animate={{ height: 'auto', opacity: 1 }}
-                          exit={{ height: 0, opacity: 0 }}
-                          transition={{ duration: 0.2, ease: 'easeInOut' }}
-                          className="overflow-hidden"
-                        >
+                    {isOpen && (
+                        <div className="anim-fade-in overflow-hidden">
                           <p className="text-slate-600 text-sm sm:text-base leading-relaxed pt-3 pb-2 text-left">
                             {faq.a}
                           </p>
-                        </motion.div>
+                        </div>
                       )}
-                    </AnimatePresence>
                   </div>
                 );
               })}

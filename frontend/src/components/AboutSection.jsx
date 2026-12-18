@@ -1,6 +1,5 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import { Check } from 'lucide-react';
 
 const AboutSection = () => {
@@ -11,40 +10,34 @@ const AboutSection = () => {
           
           {/* Left Side: Image with overlapping badge */}
           <div className="lg:col-span-6 mb-12 lg:mb-0 relative pr-4 lg:pr-8">
-            <motion.div 
-              initial={{ opacity: 0, x: -30 }}
-              whileInView={{ opacity: 1, x: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.6 }}
-              className="relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100"
+            <div
+              className="reveal-left relative rounded-3xl overflow-hidden shadow-2xl border border-slate-100"
             >
-              <img 
-                src="/about.webp" 
-                alt="Mirai Sourcing Facility" 
+              <img
+                src="/about-800.webp"
+                srcSet="/about-800.webp 800w, /about.webp 1536w"
+                sizes="(min-width: 1024px) 600px, 100vw"
+                width="800"
+                height="533"
+                loading="lazy"
+                decoding="async"
+                alt="Mirai Sourcing Facility"
                 className="w-full h-[450px] object-cover object-[12%_center] hover:scale-105 transition-transform duration-700"
               />
-            </motion.div>
+            </div>
             
             {/* Overlapping Badge */}
-            <motion.div 
-              initial={{ opacity: 0, scale: 0.8 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.5, delay: 0.3 }}
-              className="absolute -bottom-6 -right-2 bg-mirai-primary text-white p-6 rounded-2xl shadow-xl max-w-[200px] border border-white/20"
+            <div
+              className="reveal-up absolute -bottom-6 -right-2 bg-mirai-primary text-white p-6 rounded-2xl shadow-xl max-w-[200px] border border-white/20"
             >
               <div className="text-4xl font-extrabold mb-1">25+</div>
               <div className="text-sm font-semibold opacity-90 leading-snug">Years of Sourcing Excellence</div>
-            </motion.div>
+            </div>
           </div>
           
           {/* Right Side: Content */}
-          <motion.div 
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="lg:col-span-6"
+          <div
+            className="reveal-right lg:col-span-6"
           >
             <p className="text-mirai-primary font-bold text-sm tracking-widest uppercase mb-4">
               WHO WE ARE
@@ -124,7 +117,7 @@ const AboutSection = () => {
                 View Authorized Brands &rarr;
               </Link>
             </div>
-          </motion.div>
+          </div>
           
         </div>
 

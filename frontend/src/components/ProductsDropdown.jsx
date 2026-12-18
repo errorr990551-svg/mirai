@@ -1,6 +1,5 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
 import { Cpu, Zap, Radio, Layers, Activity, Thermometer, ArrowRight, Settings, MessageSquare, Box, SlidersHorizontal, Disc, Plug, ToggleLeft, Repeat, Cable, Grid, Power } from 'lucide-react';
 import { categories, categoryCounts } from '../data/productCategories';
 
@@ -50,12 +49,9 @@ const ProductsDropdown = ({ closeMenu }) => {
   const getPartLink = (partName) => `/products?q=${encodeURIComponent(partName)}`;
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 8, x: '-50%' }}
-      animate={{ opacity: 1, y: 0, x: '-50%' }}
-      exit={{ opacity: 0, y: 8, x: '-50%' }}
-      transition={{ duration: 0.15 }}
-      className="absolute left-1/2 top-full mt-3 w-[760px] h-[480px] max-h-[80vh] bg-white border border-slate-200 rounded-2xl shadow-2xl overflow-hidden z-50 flex"
+    <div
+      style={{ transform: 'translateX(-50%)' }}
+      className="anim-center-drop-in absolute left-1/2 top-full mt-3 w-[760px] h-[480px] max-h-[80vh] bg-white border border-slate-200 rounded-2xl shadow-2xl overflow-hidden z-50 flex"
     >
       {/* Top accent */}
       <div className="absolute top-0 left-0 w-full h-[3px] bg-gradient-to-r from-mirai-primary to-mirai-accent z-10" />
@@ -182,7 +178,7 @@ const ProductsDropdown = ({ closeMenu }) => {
           </button>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 };
 

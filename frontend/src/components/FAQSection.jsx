@@ -1,5 +1,4 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown } from 'lucide-react';
 import homeFaqs from '../data/homeFaqs';
 
@@ -52,23 +51,21 @@ const FAQSection = () => {
                   }`} />
                 </button>
 
-                {/* Answer Box */}
-                <AnimatePresence initial={false}>
-                  {isOpen && (
-                    <motion.div
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: 'easeInOut' }}
-                    >
-                      <div className="px-6 pb-6 pt-0 border-t border-slate-100 mt-[-4px]">
-                        <p className="text-slate-600 text-sm sm:text-base leading-relaxed pt-4">
-                          {faq.a}
-                        </p>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                {/* Answer Box: opens and closes with a CSS height transition (grid rows 0fr -> 1fr) */}
+                <div
+                  aria-hidden={!isOpen}
+                  className={`grid transition-[grid-template-rows,opacity] duration-300 ease-in-out ${
+                    isOpen ? 'grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
+                  }`}
+                >
+                  <div className="overflow-hidden">
+                    <div className="px-6 pb-6 pt-0 border-t border-slate-100">
+                      <p className="text-slate-600 text-sm sm:text-base leading-relaxed pt-4">
+                        {faq.a}
+                      </p>
+                    </div>
+                  </div>
+                </div>
               </div>
             );
           })}

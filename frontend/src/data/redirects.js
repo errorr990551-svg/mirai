@@ -1,5 +1,5 @@
 import { citySlugs } from './citySlugs';
-import { icRedirects } from './icFamilies';
+import { icRedirects } from './icRoutes';
 import legacyRedirects from './legacyRedirects.json';
 
 // Active city slugs dictionary for ultra-fast lookup

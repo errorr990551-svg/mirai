@@ -44,9 +44,24 @@ const PopupForm = () => {
       }
     };
 
+    // This form loads on demand (DeferredModals.jsx). A request made while it was loading is
+    // waiting in window.miraiPendingRFQ: open it now.
+    window.miraiPopupReady = true;
+    const pending = window.miraiPendingRFQ;
+    let pendingTimer;
+    if (pending) {
+      pendingTimer = setTimeout(() => {
+        if (window.miraiPendingRFQ !== pending) return;
+        window.miraiPendingRFQ = null;
+        handleOpenRFQ({ detail: pending });
+      }, 0);
+    }
+
     return () => {
       window.removeEventListener('open-rfq', handleOpenRFQ);
       delete window.openMiraiRFQ;
+      window.miraiPopupReady = false;
+      clearTimeout(pendingTimer);
     };
   }, []);
 

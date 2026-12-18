@@ -35,8 +35,7 @@ const DetailedCityBlueprint = ({
       
       {/* 1. HERO SECTION */}
       <section 
-        className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-cover bg-[position:10%_center] bg-no-repeat text-white"
-        style={{ backgroundImage: "url('/banner.webp')" }}
+        className="relative pt-32 pb-20 lg:pt-40 lg:pb-28 bg-cover bg-[position:10%_center] bg-no-repeat bg-banner text-white"
       >
         <div className="absolute inset-0 bg-slate-950/65 z-0" />
         <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-950/70 to-transparent z-0" />

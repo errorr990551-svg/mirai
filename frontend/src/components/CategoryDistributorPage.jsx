@@ -5,13 +5,40 @@ import {
   HelpCircle, Award, Truck, FileText, BookOpen
 } from 'lucide-react';
 import { updatePageSEO, injectFAQSchema } from '../utils/seo';
-import { categoryDistributorData } from '../data/categoryDistributorData';
 import { Section } from './ContentSection';
 import { formatDate } from '../utils/formatDate';
+import { reloadOnce, clearReloadFlag } from '../utils/chunkReload';
+
+// Each distributor page's text is its own module (src/data/distributor/), loaded with the page, so a
+// visitor downloads one page's text rather than all eight. (categoryDistributorData.js gathers them for
+// the prerender script.)
+const pageModules = import.meta.glob('../data/distributor/*.js');
 
 const CategoryDistributorPage = ({ pageSlug }) => {
   const targetSlug = (pageSlug || '').replace(/\/+$/, '');
-  const data = categoryDistributorData[targetSlug];
+  const [loaded, setLoaded] = useState({ slug: null, data: null });
+
+  useEffect(() => {
+    let alive = true;
+    const load = pageModules[`../data/distributor/${targetSlug.replace(/-distributor$/, '')}.js`];
+    (load ? load() : Promise.resolve({ default: null }))
+      .then((mod) => {
+        clearReloadFlag();
+        const data = mod.default && mod.default.slug === targetSlug ? mod.default : null;
+        if (alive) setLoaded({ slug: targetSlug, data });
+      })
+      .catch(() => {
+        // A file from an older deploy: reload once to get the current one, as App.jsx does for pages.
+        if (!reloadOnce() && alive) setLoaded({ slug: targetSlug, data: null });
+      });
+    return () => { alive = false; };
+  }, [targetSlug]);
+
+  if (loaded.slug !== targetSlug) return <div className="min-h-screen" />;
+  return <CategoryDistributorView key={targetSlug} targetSlug={targetSlug} data={loaded.data} />;
+};
+
+const CategoryDistributorView = ({ targetSlug, data }) => {
 
   // RFQ Form State
   const [formData, setFormData] = useState({

@@ -1,8 +1,9 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { Zap, Menu, X } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
-import ProductsDropdown from './ProductsDropdown';
+// The mega-menu (and the category list it shows) loads on first hover, not with every page.
+// If its file cannot be loaded (e.g. a tab left open across a deploy), the menu just does not open.
+const ProductsDropdown = lazy(() => import('./ProductsDropdown').catch(() => ({ default: () => null })));
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -103,15 +104,8 @@ const Navbar = () => {
                       </button>
 
                       {/* Dropdown Menu */}
-                      <AnimatePresence>
-                        {aboutDropdownOpen && (
-                          <motion.div
-                            initial={{ opacity: 0, y: 10, scale: 0.95 }}
-                            animate={{ opacity: 1, y: 0, scale: 1 }}
-                            exit={{ opacity: 0, y: 10, scale: 0.95 }}
-                            transition={{ duration: 0.15 }}
-                            className="absolute left-0 mt-2 w-48 bg-white border border-slate-100 rounded-xl shadow-xl overflow-hidden z-50 origin-top-left"
-                          >
+                      {aboutDropdownOpen && (
+                          <div className="anim-pop-in absolute left-0 mt-2 w-48 bg-white border border-slate-100 rounded-xl shadow-xl overflow-hidden z-50 origin-top-left">
                             {/* Top Accent Highlight Bar (matching hint screenshot style) */}
                             <div className="h-1 w-full bg-mirai-primary" />
                             
@@ -131,9 +125,8 @@ const Navbar = () => {
                                 </Link>
                               ))}
                             </div>
-                          </motion.div>
+                          </div>
                         )}
-                      </AnimatePresence>
                     </div>
                   );
                 }
@@ -160,11 +153,11 @@ const Navbar = () => {
                         </svg>
                       </button>
 
-                      <AnimatePresence>
-                        {productsDropdownOpen && (
+                      {productsDropdownOpen && (
+                        <Suspense fallback={null}>
                           <ProductsDropdown closeMenu={() => setProductsDropdownOpen(false)} />
-                        )}
-                      </AnimatePresence>
+                        </Suspense>
+                      )}
                     </div>
                   );
                 }
@@ -184,14 +177,12 @@ const Navbar = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <motion.button 
+            <button
               onClick={() => window.dispatchEvent(new CustomEvent('open-rfq'))}
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="bg-mirai-primary text-white font-semibold px-6 py-2 rounded-md flex items-center shadow-md shadow-blue-500/30 hover:shadow-lg transition-shadow"
+              className="bg-mirai-primary text-white font-semibold px-6 py-2 rounded-md flex items-center shadow-md shadow-blue-500/30 hover:shadow-lg hover:scale-105 active:scale-95 transition"
             >
               Request a Quote &rarr;
-            </motion.button>
+            </button>
           </div>
 
           {/* Mobile menu button */}
@@ -211,11 +202,7 @@ const Navbar = () => {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <motion.div 
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          className="md:hidden bg-white shadow-sm absolute top-full left-0 w-full border-t border-slate-350"
-        >
+        <div className="anim-drop-in md:hidden bg-white shadow-sm absolute top-full left-0 w-full border-t border-slate-350">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             {navLinks.map((link) => {
               if (link.submenu) {
@@ -263,7 +250,7 @@ const Navbar = () => {
               Request a Quote &rarr;
             </button>
           </div>
-        </motion.div>
+        </div>
       )}
     </nav>
   );

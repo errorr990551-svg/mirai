@@ -1,32 +1,26 @@
 import { useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Navbar from './components/Navbar';
-import { updateMeta, injectOrganizationSchema, updatePageSEO } from './utils/seo';
-import HeroSection from './components/HeroSection';
-import AboutSection from './components/AboutSection';
-import IndustriesSection from './components/IndustriesSection';
-import FAQSection from './components/FAQSection';
+import { updatePageSEO } from './utils/seo';
 import Footer from './components/Footer';
-import AboutUs from './components/AboutUs';
-import Certifications from './components/Certifications';
-import Contact from './components/Contact';
-import PopupForm from './components/PopupForm';
-import ContactUnlockModal from './components/ContactUnlockModal';
+import DeferredModals from './components/DeferredModals';
 import { ContactProvider } from './context/ContactContext';
 import ScrollToTop from './components/ScrollToTop';
-// Heavy routes load on demand so the product list (≈13 MB) and city data (≈3 MB) stay out of the main bundle.
+import { reloadOnce, clearReloadFlag } from './utils/chunkReload';
+// Every page loads on demand, so the first download of any page holds only the shared frame (navbar,
+// footer, router) plus that page; page data comes from small per-page files (utils/dataFiles.js).
 // If a chunk fails to load (e.g. a tab opened before a deploy asks for an old file), reload the
 // page once to pick up the current build instead of leaving a blank screen.
 const lazyPage = (load) => lazy(() => load()
-  .then((mod) => { sessionStorage.removeItem('chunk-reload'); return mod; })
+  .then((mod) => { clearReloadFlag(); return mod; })
   .catch((err) => {
-    if (!sessionStorage.getItem('chunk-reload')) {
-      sessionStorage.setItem('chunk-reload', '1');
-      window.location.reload();
-      return new Promise(() => {});
-    }
+    if (reloadOnce()) return new Promise(() => {});
     throw err;
   }));
+const HomePage = lazyPage(() => import('./components/HomePage'));
+const AboutUs = lazyPage(() => import('./components/AboutUs'));
+const Certifications = lazyPage(() => import('./components/Certifications'));
+const Contact = lazyPage(() => import('./components/Contact'));
 const ProductsPage = lazyPage(() => import('./components/ProductsPage'));
 const ProductDetailPage = lazyPage(() => import('./components/ProductDetailPage'));
 const BlogPage = lazyPage(() => import('./components/BlogPage'));
@@ -37,13 +31,13 @@ import { citySlugs } from './data/citySlugs';
 
 
 
-import ApplicationsListPage from './components/ApplicationsListPage';
-import ApplicationPage from './components/ApplicationPage';
+const ApplicationsListPage = lazyPage(() => import('./components/ApplicationsListPage'));
+const ApplicationPage = lazyPage(() => import('./components/ApplicationPage'));
 const CategoryDistributorPage = lazyPage(() => import('./components/CategoryDistributorPage'));
 const AuthorizedBrandsPage = lazyPage(() => import('./components/AuthorizedBrandsPage'));
 import RedirectHandler from './components/RedirectHandler';
-import IcFamilyPage from './components/IcFamilyPage';
-import { icFamilies } from './data/icFamilies';
+const IcFamilyPage = lazyPage(() => import('./components/IcFamilyPage'));
+import { icFamilyRoutes } from './data/icRoutes';
 const IcPartSearch = lazyPage(() => import('./components/IcPartSearch'));
 
 // Shown for any URL without a page. The server answers such URLs with 404.html (a real 404
@@ -72,11 +66,6 @@ function NotFound() {
 }
 
 
-import HomeProductSections from './components/HomeProductSections';
-import HomeSemiconductorSection from './components/HomeSemiconductorSection';
-import HomeQualityAndDelivery from './components/HomeQualityAndDelivery';
-import HomeContactSection from './components/HomeContactSection';
-
 function SitemapRedirect() {
   useEffect(() => {
     window.location.replace('/sitemap.xml');
@@ -84,43 +73,22 @@ function SitemapRedirect() {
   return null;
 }
 
-function Home() {
-  useEffect(() => {
-    updateMeta(
-      'Electronic Components Distributor India | Mirai Tech',
-      'Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers & passives with CoC, GST bill & pan-India delivery.',
-      'electronic components distributor India, semiconductor distributor Mumbai, buy electronic components India',
-      'Mirai Technologies',
-      'Mirai Technologies'
-    );
-    injectOrganizationSchema();
-  }, []);
-
-  return (
-    <>
-      <HeroSection />
-      <AboutSection />
-      <HomeProductSections />
-      <HomeSemiconductorSection />
-      <IndustriesSection />
-      <HomeQualityAndDelivery />
-      <FAQSection />
-      <HomeContactSection />
-    </>
-  );
-}
-
 function App() {
   useEffect(() => {
-    // Wake up Render backend on app mount
+    // Wake up the form backend, a few seconds after the page has loaded so the request never
+    // competes with the page's own files.
     const apiUrl = import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api';
-    const healthUrl = apiUrl.endsWith('/api') 
-      ? apiUrl.replace(/\/api$/, '/health') 
+    const healthUrl = apiUrl.endsWith('/api')
+      ? apiUrl.replace(/\/api$/, '/health')
       : `${apiUrl}/health`;
-    
-    fetch(healthUrl)
+    const ping = () => fetch(healthUrl)
       .then(res => console.log('Backend server keep-warm ping status:', res.status))
       .catch(err => console.warn('Backend server keep-warm ping failed:', err));
+    let timer;
+    const schedule = () => { timer = setTimeout(ping, 3000); };
+    if (document.readyState === 'complete') schedule();
+    else window.addEventListener('load', schedule, { once: true });
+    return () => { window.removeEventListener('load', schedule); clearTimeout(timer); };
   }, []);
 
   return (
@@ -129,13 +97,12 @@ function App() {
         <ScrollToTop />
         <RedirectHandler />
         <div className="min-h-screen bg-white font-sans text-slate-900 overflow-x-hidden">
-          <PopupForm />
-          <ContactUnlockModal />
+          <DeferredModals />
           <Navbar />
           
           <Suspense fallback={<div className="min-h-screen" />}>
           <Routes>
-            <Route path="/" element={<Home />} />
+            <Route path="/" element={<HomePage />} />
             <Route path="/about" element={<AboutUs />} />
             <Route path="/certificate" element={<Certifications />} />
             
@@ -154,7 +121,7 @@ function App() {
             <Route path="/products" element={<ProductsPage />} />
             <Route path="/products/:categorySlug" element={<ProductsPage />} />
             {/* Product detail – wildcard supports multi-segment slugs like /product/integrated-circuit/lm358ld08t */}
-            {icFamilies.map((f) => (
+            {icFamilyRoutes.map((f) => (
               <Route key={f.id} path={f.url} element={<IcFamilyPage id={f.id} />} />
             ))}
             <Route path="/ic-part-search" element={<IcPartSearch />} />

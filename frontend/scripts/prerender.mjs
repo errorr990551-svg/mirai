@@ -297,6 +297,84 @@ function getNearbyCities(currentCity, currentState) {
   return siblings;
 }
 
+// ── Preload hints ─────────────────────────────────────────────────────────────
+// Without them a page fetches its code in a chain: main script, then (once that runs) the page's
+// own chunk, then its data. The hints let the browser fetch all of them together with the main script.
+const MANIFEST_PATH = path.join(DIST, '.vite', 'manifest.json');
+const manifest = fs.existsSync(MANIFEST_PATH) ? JSON.parse(fs.readFileSync(MANIFEST_PATH, 'utf8')) : null;
+if (!manifest) console.warn('⚠️  dist/.vite/manifest.json not found: pages get no preload hints.');
+const entryKey = manifest ? Object.keys(manifest).find(k => manifest[k].isEntry) : null;
+
+// Built files a source module needs before it can run (its chunk and everything it imports
+// statically), without the main entry the page loads anyway.
+function moduleFiles(srcKey) {
+  const out = [];
+  const seen = new Set();
+  const visit = (key) => {
+    if (!manifest || seen.has(key) || !manifest[key] || key === entryKey) return;
+    seen.add(key);
+    out.push('/' + manifest[key].file);
+    for (const imp of manifest[key].imports || []) visit(imp);
+  };
+  visit(srcKey);
+  if (manifest && !manifest[srcKey]) console.warn(`⚠️  No chunk for ${srcKey} in the Vite manifest`);
+  return out;
+}
+
+const PAGE_MODULE = {
+  '': 'src/components/HomePage.jsx',
+  about: 'src/components/AboutUs.jsx',
+  certificate: 'src/components/Certifications.jsx',
+  contact: 'src/components/Contact.jsx',
+  rfq: 'src/components/Contact.jsx',
+  'bom-upload': 'src/components/Contact.jsx',
+  quote: 'src/components/Contact.jsx',
+  'authorized-distributor-brands': 'src/components/AuthorizedBrandsPage.jsx',
+  applications: 'src/components/ApplicationsListPage.jsx',
+  products: 'src/components/ProductsPage.jsx',
+  blog: 'src/components/BlogPage.jsx',
+  'market-area': 'src/components/MarketArea.jsx',
+  'ic-part-search': 'src/components/IcPartSearch.jsx',
+};
+const cityRoutes = new Set(cityPages.map(p => p.slug.replace(/^\/+|\/+$/g, '')));
+const icFamilyByRoute = new Map(icFamilies.map(f => [f.url.replace(/^\/+|\/+$/g, ''), f.id]));
+
+// Code and data a page needs for its first render, mirroring the routes in src/App.jsx and the data
+// files each page loads (src/utils/dataFiles.js, written by scripts/build_page_data.mjs).
+function pagePreloads(cleanRoute) {
+  const modules = [];
+  const data = [];
+  if (cleanRoute in PAGE_MODULE) {
+    modules.push(PAGE_MODULE[cleanRoute]);
+    if (cleanRoute === 'products') data.push('/data/products/all.json');
+  } else if (icFamilyByRoute.has(cleanRoute)) {
+    modules.push('src/components/IcFamilyPage.jsx', `content/ic/${icFamilyByRoute.get(cleanRoute)}.json`);
+  } else if (cleanRoute.startsWith('product/')) {
+    modules.push('src/components/ProductDetailPage.jsx');
+    data.push(`/data/${cleanRoute}.json`);
+  } else if (cleanRoute.startsWith('products/')) {
+    modules.push('src/components/ProductsPage.jsx');
+    data.push(`/data/products/${cleanRoute.slice('products/'.length)}.json`);
+  } else if (cleanRoute.startsWith('applications/')) {
+    modules.push('src/components/ApplicationPage.jsx');
+  } else if (cleanRoute.startsWith('blog/')) {
+    modules.push('src/components/BlogPostPage.jsx');
+  } else if (cleanRoute in categoryDistributorData) {
+    modules.push('src/components/CategoryDistributorPage.jsx', `src/data/distributor/${cleanRoute.replace(/-distributor$/, '')}.js`);
+  } else if (cityRoutes.has(cleanRoute)) {
+    modules.push('src/components/CityRoute.jsx');
+    data.push(`/data/city/${cleanRoute}.json`);
+  }
+  for (const d of data) {
+    if (!fs.existsSync(path.join(DIST, d))) throw new Error(`prerender: ${cleanRoute || '/'} would preload ${d}, which is not in dist`);
+  }
+  const files = [...new Set(modules.flatMap(moduleFiles))];
+  return [
+    ...files.map(f => `<link rel="modulepreload" crossorigin href="${f}">`),
+    ...data.map(d => `<link rel="preload" href="${d}" as="fetch" crossorigin="anonymous">`),
+  ];
+}
+
 // Main prerender helper
 function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
   // Normalize route to clean path without leading or trailing slashes
@@ -507,6 +585,17 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
   `;
 
   html = html.replace(/<div\s+id="root">[\s\S]*?(?=\s*<script\b|<\/body>)/i, `<div id="root">${fullBodyHtml}</div>`);
+
+  // Preload hints for this page's code and data, plus its largest image when it is known
+  // (the first product photo on a category page).
+  const preloads = pagePreloads(cleanRoute);
+  if (seoDetails.preloadImage) {
+    preloads.push(`<link rel="preload" href="${seoDetails.preloadImage}" as="image" fetchpriority="high">`);
+  }
+  for (const img of seoDetails.preloadImages || []) {
+    preloads.push(`<link rel="preload" href="${img.href}" as="image" media="${img.media}" fetchpriority="high">`);
+  }
+  if (preloads.length) html = html.replace(/<\/head>/i, `  ${preloads.join('\n  ')}\n</head>`);
 
   fs.writeFileSync(targetFile, html, 'utf8');
   if (flatFile) {
@@ -1375,10 +1464,15 @@ categories.forEach(category => {
 
   const { title: catTitle, description: catDesc } = categoryMeta(category);
 
+  // The first product card (most popular first, as ProductsPage.jsx sorts) is usually the largest
+  // thing on a phone screen: start loading its photo with the page.
+  const rank = { High: 0, Medium: 1, Low: 2 };
+  const firstCard = [...catProducts].sort((a, b) => (rank[a.priority] ?? 1) - (rank[b.priority] ?? 1))[0];
   prerenderPage(`/products/${category.slug}`, {
     title: catTitle,
     description: catDesc,
-    canonical: `https://miraitechnologies.net/products/${category.slug}`
+    canonical: `https://miraitechnologies.net/products/${category.slug}`,
+    preloadImage: firstCard?.heroImage?.filename ? `/${encodeURI(firstCard.heroImage.filename)}` : undefined,
   }, catBody, [itemListSchema, breadcrumbSchema, faqSchema].filter(Boolean));
 });
 console.log(`✅ Prerendered: ${categories.length} category listing pages`);
@@ -1627,6 +1721,13 @@ blogPosts.forEach(post => {
 console.log(`✅ Prerendered: ${blogPosts.length} blog posts`);
 
 // 10. City Pages
+// On the standard city layout (CitySEOPage.jsx) the hero banner is the largest element on a phone
+// screen: preload it with the page. Same files and media queries as .bg-banner in src/index.css.
+const BANNER_PRELOADS = [
+  { href: '/banner-1000.webp', media: 'not all and (min-width: 768px)' },
+  { href: '/banner.webp', media: '(min-width: 768px)' },
+];
+
 cityPages.forEach(page => {
   const cleanSlug = page.slug.replace(/^\//, '').replace(/\/$/, '');
   const nearby = getNearbyCities(page.city, page.state);
@@ -2015,7 +2116,8 @@ cityPages.forEach(page => {
   prerenderPage(cleanSlug, {
     title: page.metaTitle,
     description: page.metaDescription,
-    canonical: page.canonicalUrl
+    canonical: page.canonicalUrl,
+    preloadImages: page.hasDetailedBlueprint ? undefined : BANNER_PRELOADS,
   }, cityBody, page.schema ? [page.schema] : []);
 });
 console.log(`✅ Prerendered: ${cityPages.length} city geo-landing pages`);
@@ -2085,6 +2187,9 @@ function validateHtmlFiles(dir) {
 }
 
 validateHtmlFiles(DIST);
+
+// The Vite manifest was only needed for the preload hints above; it is not part of the site.
+fs.rmSync(path.join(DIST, '.vite'), { recursive: true, force: true });
 
 if (foundErrors.length > 0) {
   console.error(`\n❌ BUILD FAILURE: Found ${foundErrors.length} occurrences of "undefined" in prerendered HTML:`);

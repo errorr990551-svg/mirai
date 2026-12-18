@@ -15,3 +15,12 @@ fs.writeFileSync(
   'utf-8'
 );
 console.log(`✅ Generated src/data/citySlugs.js (${cityPages.length} routes)`);
+
+// Name, state and URL of every city, for the "other cities" links on city pages and the market-area list.
+// Each city page's own data is split into public/data/city/ by scripts/build_page_data.mjs.
+fs.writeFileSync(
+  path.join(__dirname, '../src/data/cityIndex.json'),
+  JSON.stringify(cityPages.map(p => ({ slug: p.slug, city: p.city, state: p.state }))),
+  'utf-8'
+);
+console.log(`✅ Generated src/data/cityIndex.json (${cityPages.length} cities)`);

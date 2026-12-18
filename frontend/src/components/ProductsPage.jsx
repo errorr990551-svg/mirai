@@ -1,12 +1,12 @@
 import React, { useEffect, useState, useMemo } from 'react';
 import { useParams, Link, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
 import {
   SlidersHorizontal, X, ChevronDown, ChevronUp,
   Cpu, Zap, Radio, Activity, Layers, Settings, Thermometer,
   Search, Box, Grid, Disc
 } from 'lucide-react';
-import { products, categories, getCategoryById, getProductsByCategory } from '../data/products';
+import { categories, categoryCounts, totalProducts, getCategoryById } from '../data/productCategories';
+import { getDataFile } from '../utils/dataFiles';
 import { updateMeta, injectCategorySchema } from '../utils/seo';
 import { PAGE_META, categoryMeta } from '../data/pageMeta';
 import { categoryGuides } from '../data/categoryGuides';
@@ -49,6 +49,7 @@ const SORT_OPTIONS = [
 ];
 
 const PRIORITY_ORDER = { High: 0, Medium: 1, Low: 2 };
+const NO_PRODUCTS = [];
 
 function sortProducts(arr, sortBy) {
   const copy = [...arr];
@@ -214,12 +215,7 @@ function ProductCard({ product, idx }) {
   const isInStock = product.stockStatus === 'In Stock';
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 12 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.2, delay: Math.min(idx * 0.02, 0.3) }}
-      className="bg-white border border-slate-200/80 rounded-2xl overflow-hidden flex flex-col group hover:shadow-md hover:border-mirai-primary/30 transition-all duration-200"
-    >
+    <div className="bg-white border border-slate-200/80 rounded-2xl overflow-hidden flex flex-col group hover:shadow-md hover:border-mirai-primary/30 transition-all duration-200">
       {/* Image / Icon area */}
       <Link to={`/product/${product.fullSlug}`} className="block relative">
         <div className="aspect-square bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center relative overflow-hidden">
@@ -230,6 +226,11 @@ function ProductCard({ product, idx }) {
               src={`/${product.heroImage.filename}`}
               alt={product.name || product.partNumber}
               title={product.heroImage.title || product.name}
+              width="400"
+              height="400"
+              loading={idx < 3 ? 'eager' : 'lazy'}
+              fetchPriority={idx === 0 ? 'high' : undefined}
+              decoding="async"
               className="w-full h-full object-contain p-4 transition-transform duration-500 ease-out group-hover:scale-105 relative z-10"
             />
           ) : (
@@ -294,7 +295,7 @@ function ProductCard({ product, idx }) {
           </button>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }
 
@@ -332,13 +333,20 @@ const ProductsPage = () => {
     : icFamilies;
   const CategoryIcon = categoryIcons[cleanCategorySlug] || Cpu;
 
-  // Products pool for category
-  const poolProducts = useMemo(() => {
-    if (cleanCategorySlug) {
-      return getProductsByCategory(cleanCategorySlug);
-    }
-    return products;
-  }, [cleanCategorySlug]);
+  // Products pool for category: only the listing fields of this category (public/data/products/<id>.json,
+  // written by scripts/build_page_data.mjs), not the whole catalog.
+  const listKey = cleanCategorySlug || 'all';
+  const [list, setList] = useState({ key: null, items: NO_PRODUCTS });
+  useEffect(() => {
+    let alive = true;
+    const request = /^[a-z0-9-]+$/.test(listKey) ? getDataFile(`products/${listKey}`) : Promise.resolve(NO_PRODUCTS);
+    request
+      .catch(() => NO_PRODUCTS)
+      .then((items) => { if (alive) setList({ key: listKey, items: Array.isArray(items) ? items : NO_PRODUCTS }); });
+    return () => { alive = false; };
+  }, [listKey]);
+  const listLoading = list.key !== listKey;
+  const poolProducts = listLoading ? NO_PRODUCTS : list.items;
 
   // Auto-scroll & filter resets
   useEffect(() => {
@@ -365,7 +373,7 @@ const ProductsPage = () => {
         'Mirai Technologies',
         'Mirai Technologies'
       );
-      injectCategorySchema(categoryData, poolProducts, categoryGuides[categoryData.id]?.faqs);
+      if (!listLoading) injectCategorySchema(categoryData, poolProducts, categoryGuides[categoryData.id]?.faqs);
     } else {
       updateMeta(
         PAGE_META['/products'].title,
@@ -375,7 +383,7 @@ const ProductsPage = () => {
         'Mirai Technologies'
       );
     }
-  }, [categoryData, poolProducts]);
+  }, [categoryData, poolProducts, listLoading]);
 
   // Apply search + filters
   const filteredProducts = useMemo(() => {
@@ -414,6 +422,8 @@ const ProductsPage = () => {
   }, [filteredProducts, currentPage]);
 
   const hasFilters = Object.values(activeFilters).some(v => v.length > 0) || searchQuery.trim();
+  // While the list loads, the header shows the category's size from the small category summary.
+  const shownCount = listLoading ? (categoryData ? categoryCounts[categoryData.id] ?? 0 : 0) : filteredProducts.length;
 
   return (
     <div className="bg-slate-50 min-h-screen pt-28 pb-20">
@@ -452,7 +462,7 @@ const ProductsPage = () => {
                   </div>
                 </div>
                 <span className="shrink-0 bg-mirai-primary/20 text-white text-sm font-black px-3 py-1.5 rounded-xl border border-mirai-primary/30">
-                  {filteredProducts.length} {filteredProducts.length === 1 ? 'part' : 'parts'}
+                  {shownCount} {shownCount === 1 ? 'part' : 'parts'}
                 </span>
               </div>
 
@@ -494,7 +504,7 @@ const ProductsPage = () => {
                 Electronic Components Catalog
               </h1>
               <p className="text-sm text-slate-300 mt-2 relative z-10">
-                {products.length}+ genuine electronic components — ICs, MOSFETs, resistors, capacitors, microcontrollers and more.
+                {totalProducts}+ genuine electronic components — ICs, MOSFETs, resistors, capacitors, microcontrollers and more.
               </p>
             </div>
           )}
@@ -503,9 +513,9 @@ const ProductsPage = () => {
         {/* ── Category Grid (if showing all products) ──────────────────────── */}
         {!categorySlug && (
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-7 gap-3 mb-10">
-            {categories.filter(cat => getProductsByCategory(cat.id).length > 0).map(cat => {
+            {categories.filter(cat => (categoryCounts[cat.id] || 0) > 0).map(cat => {
               const Icon = categoryIcons[cat.id] || Cpu;
-              const count = getProductsByCategory(cat.id).length;
+              const count = categoryCounts[cat.id];
               return (
                 <Link
                   key={cat.id}
@@ -553,15 +563,8 @@ const ProductsPage = () => {
                 <ChevronDown className={`w-3.5 h-3.5 text-slate-500 transition-transform duration-200 ${isSortOpen ? 'rotate-180' : ''}`} />
               </button>
 
-              <AnimatePresence>
-                {isSortOpen && (
-                  <motion.div
-                    initial={{ opacity: 0, y: 8 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: 8 }}
-                    transition={{ duration: 0.15 }}
-                    className="absolute right-0 top-full mt-2 w-48 bg-white border border-slate-200/80 rounded-xl shadow-lg py-1.5 z-40 overflow-hidden"
-                  >
+              {isSortOpen && (
+                  <div className="anim-pop-in absolute right-0 top-full mt-2 w-48 bg-white border border-slate-200/80 rounded-xl shadow-lg py-1.5 z-40 overflow-hidden">
                     {SORT_OPTIONS.map(opt => {
                       const isSelected = sortBy === opt.value;
                       return (
@@ -581,9 +584,8 @@ const ProductsPage = () => {
                         </button>
                       );
                     })}
-                  </motion.div>
+                  </div>
                 )}
-              </AnimatePresence>
             </div>
 
             <button
@@ -630,14 +632,8 @@ const ProductsPage = () => {
             />
           </aside>
 
-          <AnimatePresence>
-            {mobileFiltersOpen && (
-              <motion.div
-                initial={{ opacity: 0, x: -300 }}
-                animate={{ opacity: 1, x: 0 }}
-                exit={{ opacity: 0, x: -300 }}
-                className="fixed inset-0 z-50 lg:hidden"
-              >
+          {mobileFiltersOpen && (
+              <div className="anim-slide-in-left fixed inset-0 z-50 lg:hidden">
                 <div className="absolute inset-0 bg-black/40" onClick={() => setMobileFiltersOpen(false)} />
                 <div className="relative w-72 h-full bg-white shadow-2xl p-4 overflow-y-auto">
                   <div className="flex items-center justify-between mb-4">
@@ -653,13 +649,25 @@ const ProductsPage = () => {
                     setActiveFilters={setActiveFilters}
                   />
                 </div>
-              </motion.div>
+              </div>
             )}
-          </AnimatePresence>
 
           {/* Products Grid */}
           <div className="flex-1 min-w-0">
-            {filteredProducts.length === 0 ? (
+            {listLoading ? (
+              <div className="grid sm:grid-cols-2 xl:grid-cols-3 gap-4" aria-busy="true" aria-label="Loading products">
+                {Array.from({ length: 6 }, (_, i) => (
+                  <div key={i} className="bg-white border border-slate-200/80 rounded-2xl overflow-hidden">
+                    <div className="aspect-square bg-slate-100 animate-pulse" />
+                    <div className="p-3 space-y-2.5">
+                      <div className="h-2.5 w-1/3 bg-slate-100 rounded" />
+                      <div className="h-4 w-3/4 bg-slate-100 rounded" />
+                      <div className="h-8 bg-slate-100 rounded-lg" />
+                    </div>
+                  </div>
+                ))}
+              </div>
+            ) : filteredProducts.length === 0 ? (
               <div className="bg-white border border-slate-200/60 rounded-3xl p-12 text-center shadow-sm">
                 <Cpu className="w-12 h-12 text-slate-200 mx-auto mb-4" />
                 <h3 className="text-lg font-black text-slate-800 mb-1">No products found</h3>

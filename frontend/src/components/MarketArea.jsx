@@ -2,7 +2,7 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { MapPin, ChevronRight } from 'lucide-react';
-import cityPages from '../data/cityPages.json';
+import cityPages from '../data/cityIndex.json';
 import { updatePageSEO } from '../utils/seo';
 import { PAGE_META } from '../data/pageMeta';
 

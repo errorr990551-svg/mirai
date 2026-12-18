@@ -3,14 +3,24 @@ import React, { createContext, useContext, useState } from 'react';
 const ContactContext = createContext();
 
 export const ContactProvider = ({ children }) => {
+  // Browsers that block site storage throw on any localStorage access: treat that as "not unlocked"
+  // rather than letting it stop the whole site from rendering.
   const [isUnlocked, setIsUnlocked] = useState(() => {
-    return localStorage.getItem('contact_details_unlocked') === 'true';
+    try {
+      return localStorage.getItem('contact_details_unlocked') === 'true';
+    } catch {
+      return false;
+    }
   });
 
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const unlockDetails = () => {
-    localStorage.setItem('contact_details_unlocked', 'true');
+    try {
+      localStorage.setItem('contact_details_unlocked', 'true');
+    } catch {
+      // storage blocked: the details stay unlocked for this visit only
+    }
     setIsUnlocked(true);
   };
 

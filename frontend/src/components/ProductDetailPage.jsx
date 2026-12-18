@@ -11,6 +11,7 @@ import { updateMeta, injectProductSchema } from '../utils/seo';
 import { isAuthorizedBrand } from '../utils/brandAuth';
 import { distributorForProduct } from '../utils/distributorLinks';
 import DistributorNote from './DistributorNote';
+import { getDataFile, isDataSlug } from '../utils/dataFiles';
 
 // ── FAQ Accordion Item ────────────────────────────────────────────────────────
 function FaqItem({ q, a, idx }) {
@@ -127,23 +128,23 @@ function ImagePanel({ product }) {
 }
 
 // ── Data loading ──────────────────────────────────────────────────────────────
-// Product data is split per URL category (scripts/build_products.mjs) so a product page
-// downloads only its own category instead of the whole catalogue.
-const categoryLoaders = import.meta.glob('../data/products-by-category/*.json');
-
+// Each product has its own data file (scripts/build_page_data.mjs) holding the product and the four
+// related cards, so a product page no longer downloads its whole category.
 async function loadProductData(cleanSlug) {
-  const urlCat = cleanSlug.split('/')[0];
-  const productId = cleanSlug.split('/').pop();
-  const loader = categoryLoaders[`../data/products-by-category/${urlCat}.json`];
-  if (loader) {
-    const list = (await loader()).default;
-    const product = list.find(p => p.fullSlug === cleanSlug) || list.find(p => p.id === productId || p.partNumber === productId);
-    if (product) return { product, categoryProducts: list.filter(p => p.category === product.category) };
+  const slug = cleanSlug.toLowerCase();
+  if (isDataSlug(slug) && slug.includes('/')) {
+    try {
+      return await getDataFile(`product/${slug}`);
+    } catch { /* not an exact product slug: look the part up below */ }
   }
-  // Unusual URL (no category prefix, or a product filed elsewhere): fall back to the full catalogue
-  const all = await import('../data/products');
-  const product = all.getProductBySlug(cleanSlug) || all.getProductBySlug(productId);
-  return { product: product || null, categoryProducts: product ? all.getProductsByCategory(product.category) : [] };
+  // Unusual URL (no category prefix, or a product filed elsewhere): find it by id or part number
+  const key = (slug.split('/').pop() || '').trim();
+  if (!key) return { product: null, related: [] };
+  const shard = /^[a-z0-9]/.test(key) ? key[0] : '_';
+  const index = await getDataFile(`product-index/${shard}`).catch(() => ({}));
+  const fullSlug = Object.prototype.hasOwnProperty.call(index, key) ? index[key] : null;
+  if (!fullSlug) return { product: null, related: [] };
+  return getDataFile(`product/${fullSlug}`);
 }
 
 // ── Main Component ────────────────────────────────────────────────────────────
@@ -264,21 +265,21 @@ const ProductDetailPage = () => {
   // The wildcard route gives us params['*'] = 'integrated-circuit/lm358ld08t'
   const rawSlug = params['*'] || '';
   const cleanSlug = rawSlug.replace(/\/+$/, '');
-  const [data, setData] = useState({ slug: null, product: null, categoryProducts: [] });
+  const [data, setData] = useState({ slug: null, product: null, related: [] });
 
   useEffect(() => {
     let alive = true;
     loadProductData(cleanSlug)
-      .then(d => { if (alive) setData({ slug: cleanSlug, ...d }); })
-      .catch(() => { if (alive) setData({ slug: cleanSlug, product: null, categoryProducts: [] }); });
+      .then(d => { if (alive) setData({ slug: cleanSlug, product: d?.product || null, related: d?.related || [] }); })
+      .catch(() => { if (alive) setData({ slug: cleanSlug, product: null, related: [] }); });
     return () => { alive = false; };
   }, [cleanSlug]);
 
   if (data.slug !== cleanSlug) return <div className="min-h-screen bg-slate-50" />;
-  return <ProductDetailView key={cleanSlug} cleanSlug={cleanSlug} product={data.product} categoryProducts={data.categoryProducts} />;
+  return <ProductDetailView key={cleanSlug} cleanSlug={cleanSlug} product={data.product} relatedProducts={data.related} />;
 };
 
-const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
+const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
   const navigate = useNavigate();
   const [activeTab, setActiveTab] = useState('description');
   const productId = cleanSlug.split('/').pop();
@@ -320,12 +321,6 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
       </div>
     );
   }
-
-  // Related products
-  const relatedProducts = categoryProducts
-    .filter(p => p.id !== product.id)
-    .sort((a, b) => (({ High: 0, Medium: 1, Low: 2 })[a.priority] ?? 1) - (({ High: 0, Medium: 1, Low: 2 })[b.priority] ?? 1))
-    .slice(0, 4);
 
   const categoryData = getCategoryById(product.category);
 
