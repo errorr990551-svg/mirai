@@ -11,6 +11,9 @@ import { updateMeta, injectCategorySchema } from '../utils/seo';
 import { PAGE_META, categoryMeta } from '../data/pageMeta';
 import { categoryGuides } from '../data/categoryGuides';
 import CategoryGuide from './CategoryGuide';
+import DistributorNote from './DistributorNote';
+import { distributorsForCategory } from '../utils/distributorLinks';
+import { icFamilies } from '../data/icFamilies';
 
 const categoryIcons = {
   'integrated-circuit':    Cpu,
@@ -323,6 +326,10 @@ const ProductsPage = () => {
   }, []);
 
   const categoryData = cleanCategorySlug ? getCategoryById(cleanCategorySlug) : null;
+  // IC family guide pages for this category (all of them on /products), as in the prerendered page.
+  const familyGuides = cleanCategorySlug
+    ? (categoryData ? icFamilies.filter(f => f.category === categoryData.slug) : [])
+    : icFamilies;
   const CategoryIcon = categoryIcons[cleanCategorySlug] || Cpu;
 
   // Products pool for category
@@ -454,6 +461,12 @@ const ProductsPage = () => {
                   {categoryData.description}
                 </p>
               )}
+
+              <DistributorNote
+                pages={distributorsForCategory(categoryData.id)}
+                className="text-sm text-slate-300 leading-relaxed mb-6 max-w-4xl relative z-10"
+                linkClassName="font-semibold text-white underline decoration-mirai-primary/70 underline-offset-2 hover:text-mirai-primary"
+              />
 
               {categoryData.navigationLinks?.length > 0 && (
                 <div className="relative z-10 mb-6">
@@ -726,6 +739,25 @@ const ProductsPage = () => {
             )}
           </div>
         </div>
+
+        {familyGuides.length > 0 && (
+          <section className="mt-10" aria-labelledby="chip-family-guides">
+            <h2 id="chip-family-guides" className="text-lg font-black text-slate-800 mb-3">Chip family guides</h2>
+            <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+              {familyGuides.map(f => (
+                <li key={f.id}>
+                  <Link to={f.url} className="block h-full bg-white border border-slate-200 hover:border-mirai-primary rounded-xl p-4 transition-colors">
+                    <span className="font-bold text-slate-900 text-sm">{f.name}</span>
+                    <span className="block text-xs text-slate-600 mt-1">{f.subcategory || f.categoryLabel}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-3 text-sm">
+              <Link to="/ic-part-search" className="font-semibold text-mirai-primary underline">Search all IC part numbers</Link>
+            </p>
+          </section>
+        )}
 
         {categoryData && <CategoryGuide guide={categoryGuides[categoryData.id]} />}
 

@@ -4,6 +4,8 @@ import { ChevronRight, FileText, ShieldCheck, Search, ArrowRight, Info } from 'l
 import { icFamilies, AUTHORIZED_MAKERS } from '../data/icFamilies';
 import familyStock from '../data/icFamilyStock.json';
 import { updatePageSEO } from '../utils/seo';
+import { distributorForFamily } from '../utils/distributorLinks';
+import DistributorNote from './DistributorNote';
 
 // One small JSON chunk per family, loaded on demand (files starting with "_" are data, not pages).
 const loaders = import.meta.glob('../../content/ic/[!_]*.json');
@@ -166,6 +168,12 @@ export default function IcFamilyPage({ id }) {
                 </ul>
               </section>
             )}
+
+            <DistributorNote
+              pages={[distributorForFamily(meta)]}
+              className="mb-10 text-slate-700 leading-relaxed"
+              linkClassName="font-semibold text-mirai-primary underline"
+            />
 
             <section className="mb-10 bg-slate-50 border border-slate-200 rounded-xl p-5" aria-labelledby="sources">
               <h2 id="sources" className="text-xl font-black text-slate-900 mb-3 flex items-center gap-2"><FileText className="w-5 h-5" /> Sources</h2>

@@ -9,6 +9,8 @@ import {
 import { getCategoryById } from '../data/productCategories';
 import { updateMeta, injectProductSchema } from '../utils/seo';
 import { isAuthorizedBrand } from '../utils/brandAuth';
+import { distributorForProduct } from '../utils/distributorLinks';
+import DistributorNote from './DistributorNote';
 
 // ── FAQ Accordion Item ────────────────────────────────────────────────────────
 function FaqItem({ q, a, idx }) {
@@ -291,7 +293,7 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
     if (product) {
       updateMeta(
         product.metaTitle || `${product.partNumber} Supplier in India | Mirai Technologies`,
-        product.metaDescription || `Get a quote for ${product.partNumber} from Mirai Technologies, Mumbai. Low MOQ, GST invoice and pan-India delivery.`,
+        product.metaDescription || `Get a quote for ${product.partNumber} from Mirai Technologies, Mumbai, with a GST invoice and pan-India delivery.`,
         product.lsiKeywords,
         'Mirai Technologies',
         'Mirai Technologies'
@@ -686,6 +688,12 @@ const ProductDetailView = ({ cleanSlug, product, categoryProducts }) => {
                     </div>
                   </div>
                 )}
+
+                <DistributorNote
+                  pages={[distributorForProduct(product)]}
+                  className="text-sm text-slate-600 leading-relaxed font-sans mt-6"
+                  linkClassName="font-bold text-mirai-primary hover:underline"
+                />
 
                 <p className="text-sm text-slate-500 leading-relaxed font-sans mt-6">
                   Mirai Technologies operates in close partnership with international semiconductor vendors to secure genuine materials.

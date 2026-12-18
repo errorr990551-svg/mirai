@@ -4,6 +4,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { icFamilies, AUTHORIZED_MAKERS } from '../src/data/icFamilies.js';
 import { icSearchDescription } from '../src/data/pageMeta.js';
+import { distributorForFamily, distributorNoteHtml } from '../src/utils/distributorLinks.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -75,6 +76,7 @@ export function renderIcFamily(meta) {
   if (related.length) {
     parts.push(`<h2>Related chip families</h2><ul>${related.map(r => `<li><a href="${r.url}">${esc(r.name)}</a> — ${esc(r.subcategory)}</li>`).join('')}</ul>`);
   }
+  parts.push(distributorNoteHtml([distributorForFamily(meta)]));
   parts.push(`<h2>Sources</h2>\n<p>Every specification on this page is taken from the manufacturers' documents listed below. Check the latest datasheet before you finalise a design. Last reviewed: ${esc(f.lastReviewed)}.</p>`);
   parts.push(`<ul>${sources.map(s => `<li><a href="${esc(s.url)}" rel="noopener">${esc(s.maker)}: ${esc(s.title)}</a> — ${s.docNumber || s.kind ? esc(s.docNumber || s.kind) + ', ' : ''}${esc(s.revision)}</li>`).join('')}</ul>`);
 

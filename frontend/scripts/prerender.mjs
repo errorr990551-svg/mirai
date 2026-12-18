@@ -12,6 +12,7 @@ import homeSemiconductor from '../src/data/homeSemiconductor.js';
 import { categoryGuides } from '../src/data/categoryGuides.js';
 import { icFamilies } from '../src/data/icFamilies.js';
 import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from './prerender_ic.mjs';
+import { distributorForProduct, distributorsForCategory, distributorNoteHtml } from '../src/utils/distributorLinks.js';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -1296,6 +1297,7 @@ categories.forEach(category => {
   const catBody = `
     <h1>${escHtml(category.h1 || category.name)}</h1>
     <p>${escHtml(category.description || '')}</p>
+    ${distributorNoteHtml(distributorsForCategory(category.id))}
     
     <h2>Products in ${category.name}</h2>
     <table border="1" cellpadding="8" style="border-collapse: collapse; width: 100%; text-align: left; border-color: #e2e8f0;">
@@ -1441,12 +1443,12 @@ products.forEach(product => {
 
     <h2>Pricing & Sourcing Status</h2>
     <p><strong>Price:</strong> ${product.priceDisplay ? `${product.priceDisplay}${product.stockItems?.length ? ' per piece (1–9 pcs)' : ''}` : 'Request pricing for large orders'}</p>
-    <p><strong>Minimum Order Quantity (MOQ):</strong> ${product.moq} pcs</p>
     <p><strong>Stock Position:</strong> ${product.stockStatus}</p>
     <p><strong>GST Compliance:</strong> ${product.gstRate}</p>
 
     ${product.datasheetUrl ? `<h2>Datasheet Link</h2><p><a href="${product.datasheetUrl}" target="_blank" rel="noopener">Download official ${product.partNumber} Datasheet (PDF)</a></p>` : ''}
     ${related.length ? `<h2>Related parts</h2><ul>${related.map(l => `<li><a href="/product/${l.toSlug}">${escH(l.anchorText)}</a></li>`).join('')}</ul>` : ''}
+    ${distributorNoteHtml([distributorForProduct(product)])}
 
     ${faqList ? `<h2>Frequently Asked Questions</h2>${faqList}` : ''}
   `;
