@@ -900,9 +900,9 @@ const fallbackBaseCategories = [
     name: 'Integrated Circuits',
     slug: 'integrated-circuit',
     metaTitle: 'Integrated Circuits (IC) Distributor India — Mirai Technologies',
-    metaDescription: 'Op-amps, instrumentation amps, ADCs, motor and gate drivers, optocouplers and interface ICs in India, with authorized TI, ST, Microchip and onsemi lines.',
+    metaDescription: 'Op-amps, ADCs, DACs, I2C EEPROMs, CAN and interface ICs, motor and gate drivers and optocouplers in India, with authorized TI, ST, Microchip and onsemi lines.',
     h1: 'Integrated Circuits (ICs) Catalog',
-    description: 'Op-amps, comparators, instrumentation and audio amplifiers, ADCs and DACs, motor and gate drivers, power-factor and SMPS controllers, optocouplers, line drivers and receivers, real-time clocks and other integrated circuits.',
+    description: 'Op-amps, comparators, instrumentation and audio amplifiers, ADCs and DACs, serial EEPROMs, CAN controllers and transceivers, I/O expanders, motor and gate drivers, power-factor, SMPS and ballast controllers, optocouplers, line drivers and receivers, real-time clocks and other integrated circuits.',
     priority: 'High',
   },
   {
@@ -930,9 +930,9 @@ const fallbackBaseCategories = [
     name: 'Microcontrollers (MCU)',
     slug: 'microcontroller',
     metaTitle: 'Microcontroller Distributor India — Mirai Technologies',
-    metaDescription: '8-bit microcontrollers in stock in India: ATmega32A (AVR), STM8S003, AT89S52 and Megawin 8051 parts, with authorized ST and Microchip lines for other families.',
+    metaDescription: '8-bit microcontrollers in India: ATmega128A, ATmega32A and ATmega8535 (AVR), STM8S003, AT89S52 and Megawin 8051 parts, with authorized ST and Microchip lines.',
     h1: 'Microcontrollers (MCUs)',
-    description: '8-bit microcontrollers for industrial control and embedded designs: AVR (ATmega32A), STM8 (STM8S003) and 8051 (AT89S52, Megawin MG82F6D17). STM32, PIC and other families are quoted on request.',
+    description: '8-bit microcontrollers for industrial control and embedded designs: AVR (ATmega128A, ATmega32A and ATmega8535), STM8 (STM8S003) and 8051 (AT89S52, Megawin MG82F6D17). STM32, PIC and other families are quoted on request.',
     priority: 'High',
   },
   {
@@ -940,9 +940,9 @@ const fallbackBaseCategories = [
     name: 'Voltage Regulators',
     slug: 'voltage-regulator',
     metaTitle: 'Voltage Regulator IC Distributor India — Mirai Technologies',
-    metaDescription: 'Buck, linear and LDO voltage regulators in India: LM2596, L497x, MC34063, 78xx, 78Mxx, 79xx, LM317 and 1117, with authorized TI, ST and onsemi lines.',
+    metaDescription: 'Buck, linear and LDO voltage regulators in India: LM2596, L497x, MC34063, 78xx, 78Mxx, 79xx, 79Mxx, LM317 and 1117, with authorized TI, ST and onsemi lines.',
     h1: 'Voltage Regulators – Linear, LDO and Switching',
-    description: 'Step-down (buck) switching regulators such as the LM2576, LM2596 and L4970/L4975/L4978, the MC34063 buck/boost converter, fixed positive 78xx and 78Mxx and negative 79xx linear regulators, the adjustable LM317, low-dropout (LDO) regulators such as the 1117 types, LM1085, LM1086 and LM3940, and the KA431 shunt regulator.',
+    description: 'Step-down (buck) switching regulators such as the LM2576, LM2596 and L4970/L4975/L4978, the MC34063 buck/boost converter, fixed positive 78xx and 78Mxx and negative 79xx and 79Mxx linear regulators, the adjustable LM317, low-dropout (LDO) regulators such as the 1117 types, LM1085, LM1086 and LM3940, and the KA431 shunt regulator.',
     priority: 'High',
   }
 ];

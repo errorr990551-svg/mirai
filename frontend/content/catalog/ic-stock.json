@@ -24375,6 +24375,130 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "icl7107",
+   "partNumber": "ICL7107",
+   "fullSlug": "integrated-circuit/icl7107",
+   "name": "ICL7107 3½-Digit A/D Converter with LED Display Driver",
+   "h1": "ICL7107 3½-Digit A/D Converter with LED Display Driver (DIP-40)",
+   "category": "integrated-circuit",
+   "categoryLabel": "ADC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-40",
+   "pins": "40",
+   "supplyVoltage": "±5 V",
+   "currentOutput": "",
+   "applications": "Digital panel meters with LED displays, Load-cell readouts, Strain-gauge and other bridge measurements",
+   "alternatives": "",
+   "datasheetUrl": "https://www.renesas.com/en/document/dst/icl7106-icl7107-icl7107s-datasheet",
+   "priority": "Medium",
+   "shortDescription": "ICL7107 3½-digit A/D converter with LED display driver, DIP-40. In stock in India at ₹105 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Display": "3½ digits, drives LED displays directly",
+    "Full scale": "200 mV or 2 V",
+    "Input leakage current": "1 pA typical, 10 pA maximum",
+    "Zero reading drift": "0.2 µV/°C typical, 1 µV/°C maximum",
+    "Rollover error": "±0.2 counts typical, ±1 count maximum",
+    "Noise": "15 µV peak-to-peak",
+    "Segment drive": "8 mA typical sink current (5 mA minimum)",
+    "Supply": "±5 V",
+    "Packages (ICL7107)": "40-pin PDIP, 44-pin MQFP",
+    "Package in stock": "DIP-40",
+    "Reference part": "ICL7107 (Renesas)"
+   },
+   "metaTitle": "ICL7107 3½-Digit Panel Meter ADC IC, DIP-40 | Buy in India",
+   "metaDescription": "ICL7107 3½-digit A/D converter with LED display driver, DIP-40. In stock at ₹105 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "ICL7107 IC",
+   "lsiKeywords": "ICL7107 price India, buy ICL7107 online, ICL7107 datasheet, 3½-digit panel meter adc",
+   "h2Tags": "",
+   "price": 105.0,
+   "priceDisplay": "₹105 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the ICL7107?",
+     "a": "The ICL7107 is a 3½-digit A/D converter with LED display driver. It reads zero for a 0 V input on every scale and shows true polarity at zero."
+    },
+    {
+     "q": "What is the ICL7107 used for?",
+     "a": "Typical uses include digital panel meters with LED displays, load-cell readouts, and strain-gauge and other bridge measurements."
+    },
+    {
+     "q": "What supply voltage does the ICL7107 need?",
+     "a": "The Renesas datasheet for the ICL7107 gives a supply range of ±5 V."
+    },
+    {
+     "q": "What is the ICL7107 price in India?",
+     "a": "Mirai lists the ICL7107 at ₹105 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "ICL7135 – 4½-Digit Dual-Slope ADC",
+     "toPartNumber": "ICL7135",
+     "toSlug": "integrated-circuit/icl7135",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CA3161 – BCD-to-7-Segment Driver",
+     "toPartNumber": "CA3161",
+     "toSlug": "integrated-circuit/ca3161",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Renesas",
+      "title": "ICL7106, ICL7107, ICL7107S 3 1/2 Digit, LCD/LED Display, A/D Converters",
+      "docNumber": "FN3082",
+      "revision": "Rev. 10.00, December 2025",
+      "url": "https://www.renesas.com/en/document/dst/icl7106-icl7107-icl7107s-datasheet"
+     }
+    ]
+   },
+   "overview": [
+    "The ICL7107 is a complete 3½-digit A/D converter for panel meters: it includes seven-segment decoders, display drivers, a reference and a clock, and drives an instrument-size LED display directly. It reads zero for a 0 V input on every scale and shows true polarity at zero.",
+    "It works from ±5 V supplies, auto-zeroes to less than 10 µV with zero drift below 1 µV/°C, and has a true differential input and reference, which suits load cells, strain gauges and other bridge transducers. Full scale is 200 mV or 2 V, and each segment output sinks 8 mA typical.",
+    "Mirai stocks ICL7107 (DIP-40) at ₹105 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Renesas datasheet for the ICL7107. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "ICL7107",
+     "package": "DIP-40",
+     "price": 105.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "icl7135",
    "partNumber": "ICL7135",
    "fullSlug": "integrated-circuit/icl7135",
@@ -24459,6 +24583,12 @@
      "toPartNumber": "HI7190",
      "toSlug": "integrated-circuit/hi7190",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "ICL7107 – 3½-Digit Panel Meter ADC",
+     "toPartNumber": "ICL7107",
+     "toSlug": "integrated-circuit/icl7107",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -24484,6 +24614,1277 @@
      "pn": "ICL7135",
      "package": "DIP-28",
      "price": 220.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp3008",
+   "partNumber": "MCP3008",
+   "fullSlug": "integrated-circuit/mcp3008",
+   "name": "MCP3008 8-Channel 10-Bit A/D Converter with SPI Interface",
+   "h1": "MCP3008 8-Channel 10-Bit A/D Converter with SPI Interface (DIP-16)",
+   "category": "integrated-circuit",
+   "categoryLabel": "ADC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-16",
+   "pins": "16",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Sensor interfaces, Process control, Data acquisition, Battery-operated systems",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21295d.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP3008 8-channel 10-bit A/D converter with SPI interface, DIP-16. In stock in India at ₹399 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "10 bits",
+    "Inputs": "8 single-ended or 4 pseudo-differential pairs",
+    "Sampling rate": "200 ksps at 5 V, 75 ksps at 2.7 V (maximum)",
+    "DNL and INL": "±1 LSB maximum",
+    "Interface": "SPI, modes 0,0 and 1,1",
+    "Supply": "2.7 V to 5.5 V",
+    "Supply current": "500 µA maximum active at 5 V; 5 nA typical standby",
+    "Temperature range": "−40 °C to +85 °C",
+    "Packages (MCP3008)": "16-pin PDIP and SOIC",
+    "Package in stock": "DIP-16",
+    "Reference part": "MCP3008 (Microchip Technology)"
+   },
+   "metaTitle": "MCP3008 8-Channel 10-Bit SPI ADC IC, DIP-16 | Buy in India",
+   "metaDescription": "MCP3008 8-channel 10-bit A/D converter with SPI interface, DIP-16. In stock at ₹399 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP3008 IC",
+   "lsiKeywords": "MCP3008 price India, buy MCP3008 online, MCP3008 datasheet, 8-channel 10-bit spi adc",
+   "h2Tags": "",
+   "price": 399.0,
+   "priceDisplay": "₹399 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP3008?",
+     "a": "The MCP3008 is an 8-channel 10-bit A/D converter with SPI interface. Its eight inputs can be used as eight single-ended channels or four pseudo-differential pairs, and it samples at up to 200 ksps from a 5 V supply."
+    },
+    {
+     "q": "What is the MCP3008 used for?",
+     "a": "Typical uses include sensor interfaces, process control, data acquisition and battery-operated systems."
+    },
+    {
+     "q": "What supply voltage does the MCP3008 need?",
+     "a": "The Microchip Technology datasheet for the MCP3008 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP3008 price in India?",
+     "a": "Mirai lists the MCP3008 at ₹399 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP3208 – 8-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3208",
+     "toSlug": "integrated-circuit/mcp3208",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3204 – 4-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3204",
+     "toSlug": "integrated-circuit/mcp3204",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3202 – 2-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3202",
+     "toSlug": "integrated-circuit/mcp3202",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP3004/3008 2.7V 4-Channel/8-Channel 10-Bit A/D Converters with SPI Serial Interface",
+      "docNumber": "DS21295D",
+      "revision": "Revision D, December 2008",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21295d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP3008 is a 10-bit successive-approximation A/D converter with on-board sample and hold. Its eight inputs can be used as eight single-ended channels or four pseudo-differential pairs, and it samples at up to 200 ksps from a 5 V supply.",
+    "It talks to a microcontroller over SPI (modes 0,0 and 1,1) and runs from 2.7 V to 5.5 V, drawing at most 500 µA at 5 V while converting and typically 5 nA in standby. The MCP3004 is the 4-channel version.",
+    "Mirai stocks MCP3008 (DIP-16) at ₹399 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP3008. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP3008",
+     "package": "DIP-16",
+     "price": 399.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp3201",
+   "partNumber": "MCP3201",
+   "fullSlug": "integrated-circuit/mcp3201",
+   "name": "MCP3201 12-Bit A/D Converter with SPI Interface",
+   "h1": "MCP3201 12-Bit A/D Converter with SPI Interface (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "ADC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Sensor interfaces, Process control, Data acquisition, Battery-operated systems",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21290F.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP3201 12-bit A/D converter with SPI interface, DIP-8. In stock in India at ₹185 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "12 bits",
+    "Input": "1 pseudo-differential input",
+    "Sampling rate": "100 ksps at 5 V, 50 ksps at 2.7 V (maximum)",
+    "DNL": "±1 LSB maximum",
+    "INL": "±1 LSB (MCP3201-B) or ±2 LSB (MCP3201-C) maximum",
+    "Interface": "SPI",
+    "Supply": "2.7 V to 5.5 V",
+    "Supply current": "400 µA maximum active at 5 V; 500 nA typical standby",
+    "Temperature range": "−40 °C to +85 °C",
+    "Packages (MCP3201)": "8-pin MSOP, PDIP, SOIC and TSSOP",
+    "Package in stock": "DIP-8",
+    "Reference part": "MCP3201 (Microchip Technology)"
+   },
+   "metaTitle": "MCP3201 12-Bit SPI ADC IC, DIP-8 | Buy in India",
+   "metaDescription": "MCP3201 12-bit A/D converter with SPI interface, DIP-8. In stock at ₹185 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "MCP3201 IC",
+   "lsiKeywords": "MCP3201 price India, buy MCP3201 online, MCP3201 datasheet, 12-bit spi adc",
+   "h2Tags": "",
+   "price": 185.0,
+   "priceDisplay": "₹185 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP3201?",
+     "a": "The MCP3201 is a 12-bit A/D converter with SPI interface. It samples at up to 100 ksps from a 5 V supply and 50 ksps at 2.7 V."
+    },
+    {
+     "q": "What is the MCP3201 used for?",
+     "a": "Typical uses include sensor interfaces, process control, data acquisition and battery-operated systems."
+    },
+    {
+     "q": "What supply voltage does the MCP3201 need?",
+     "a": "The Microchip Technology datasheet for the MCP3201 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP3201 price in India?",
+     "a": "Mirai lists the MCP3201 at ₹185 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP3202 – 2-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3202",
+     "toSlug": "integrated-circuit/mcp3202",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3301 – 13-Bit Differential SPI ADC",
+     "toPartNumber": "MCP3301",
+     "toSlug": "integrated-circuit/mcp3301",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3008 – 8-Channel 10-Bit SPI ADC",
+     "toPartNumber": "MCP3008",
+     "toSlug": "integrated-circuit/mcp3008",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP3201 2.7V 12-Bit A/D Converter with SPI Serial Interface",
+      "docNumber": "DS21290F",
+      "revision": "Revision F, August 2011",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21290F.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP3201 is a 12-bit successive-approximation A/D converter with on-board sample and hold and a single pseudo-differential input. It samples at up to 100 ksps from a 5 V supply and 50 ksps at 2.7 V.",
+    "Results come out over a simple SPI-compatible serial interface. Differential nonlinearity is ±1 LSB maximum, and integral nonlinearity is ±1 LSB in the MCP3201-B grade and ±2 LSB in the MCP3201-C grade.",
+    "Mirai stocks MCP3201 (DIP-8) at ₹185 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP3201. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP3201",
+     "package": "DIP-8",
+     "price": 185.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp3202",
+   "partNumber": "MCP3202",
+   "fullSlug": "integrated-circuit/mcp3202",
+   "name": "MCP3202 2-Channel 12-Bit A/D Converter with SPI Interface",
+   "h1": "MCP3202 2-Channel 12-Bit A/D Converter with SPI Interface (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "ADC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Sensor interfaces, Process control, Data acquisition, Battery-operated systems",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21034F.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP3202 2-channel 12-bit A/D converter with SPI interface, DIP-8. In stock in India at ₹225 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "12 bits",
+    "Inputs": "2 single-ended or 1 pseudo-differential pair",
+    "Sampling rate": "100 ksps at 5 V, 50 ksps at 2.7 V (maximum)",
+    "DNL": "±1 LSB maximum",
+    "INL": "±1 LSB (MCP3202-B) or ±2 LSB (MCP3202-C) maximum",
+    "Interface": "SPI, modes 0,0 and 1,1",
+    "Supply": "2.7 V to 5.5 V",
+    "Supply current": "550 µA maximum active at 5 V; 500 nA typical standby",
+    "Temperature range": "−40 °C to +85 °C",
+    "Packages (MCP3202)": "8-pin MSOP, PDIP, SOIC and TSSOP",
+    "Package in stock": "DIP-8",
+    "Reference part": "MCP3202 (Microchip Technology)"
+   },
+   "metaTitle": "MCP3202 2-Channel 12-Bit SPI ADC IC, DIP-8 | Buy in India",
+   "metaDescription": "MCP3202 2-channel 12-bit A/D converter with SPI interface, DIP-8. In stock at ₹225 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP3202 IC",
+   "lsiKeywords": "MCP3202 price India, buy MCP3202 online, MCP3202 datasheet, 2-channel 12-bit spi adc",
+   "h2Tags": "",
+   "price": 225.0,
+   "priceDisplay": "₹225 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP3202?",
+     "a": "The MCP3202 is a 2-channel 12-bit A/D converter with SPI interface. It can be set up as two single-ended inputs or one pseudo-differential pair, and converts at up to 100 ksps at 5 V and 50 ksps at 2.7 V."
+    },
+    {
+     "q": "What is the MCP3202 used for?",
+     "a": "Typical uses include sensor interfaces, process control, data acquisition and battery-operated systems."
+    },
+    {
+     "q": "What supply voltage does the MCP3202 need?",
+     "a": "The Microchip Technology datasheet for the MCP3202 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP3202 price in India?",
+     "a": "Mirai lists the MCP3202 at ₹225 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP3201 – 12-Bit SPI ADC",
+     "toPartNumber": "MCP3201",
+     "toSlug": "integrated-circuit/mcp3201",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3204 – 4-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3204",
+     "toSlug": "integrated-circuit/mcp3204",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3008 – 8-Channel 10-Bit SPI ADC",
+     "toPartNumber": "MCP3008",
+     "toSlug": "integrated-circuit/mcp3008",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP3202 2.7V Dual Channel 12-Bit A/D Converter with SPI Serial Interface",
+      "docNumber": "DS21034F",
+      "revision": "Revision F, November 2011",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21034F.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP3202 is a 12-bit successive-approximation A/D converter with on-board sample and hold. It can be set up as two single-ended inputs or one pseudo-differential pair, and converts at up to 100 ksps at 5 V and 50 ksps at 2.7 V.",
+    "It communicates over an SPI-compatible serial interface and runs from 2.7 V to 5.5 V, with typical standby and active currents of 500 nA and 375 µA. Integral nonlinearity is ±1 LSB in the MCP3202-B grade and ±2 LSB in the MCP3202-C grade.",
+    "Mirai stocks MCP3202 (DIP-8) at ₹225 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP3202. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP3202",
+     "package": "DIP-8",
+     "price": 225.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp3204",
+   "partNumber": "MCP3204",
+   "fullSlug": "integrated-circuit/mcp3204",
+   "name": "MCP3204 4-Channel 12-Bit A/D Converter with SPI Interface",
+   "h1": "MCP3204 4-Channel 12-Bit A/D Converter with SPI Interface (DIP-14)",
+   "category": "integrated-circuit",
+   "categoryLabel": "ADC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-14",
+   "pins": "14",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Sensor interfaces, Process control, Data acquisition, Battery-operated systems",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21298E.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP3204 4-channel 12-bit A/D converter with SPI interface, DIP-14. In stock in India at ₹275 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "12 bits",
+    "Inputs": "4 single-ended or 2 pseudo-differential pairs",
+    "Sampling rate": "100 ksps at 5 V, 50 ksps at 2.7 V (maximum)",
+    "DNL": "±1 LSB maximum",
+    "INL": "±1 LSB (B grade) or ±2 LSB (C grade) maximum",
+    "Interface": "SPI, modes 0,0 and 1,1",
+    "Supply": "2.7 V to 5.5 V",
+    "Supply current": "400 µA maximum active at 5 V; 500 nA typical standby",
+    "Temperature range": "−40 °C to +85 °C",
+    "Packages (MCP3204)": "14-pin PDIP, SOIC and TSSOP",
+    "Package in stock": "DIP-14",
+    "Reference part": "MCP3204 (Microchip Technology)"
+   },
+   "metaTitle": "MCP3204 4-Channel 12-Bit SPI ADC IC, DIP-14 | Buy in India",
+   "metaDescription": "MCP3204 4-channel 12-bit A/D converter with SPI interface, DIP-14. In stock at ₹275 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP3204 IC",
+   "lsiKeywords": "MCP3204 price India, buy MCP3204 online, MCP3204 datasheet, 4-channel 12-bit spi adc",
+   "h2Tags": "",
+   "price": 275.0,
+   "priceDisplay": "₹275 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP3204?",
+     "a": "The MCP3204 is a 4-channel 12-bit A/D converter with SPI interface. Its inputs can be set up as four single-ended channels or two pseudo-differential pairs, and it converts at up to 100 ksps at 5 V."
+    },
+    {
+     "q": "What is the MCP3204 used for?",
+     "a": "Typical uses include sensor interfaces, process control, data acquisition and battery-operated systems."
+    },
+    {
+     "q": "What supply voltage does the MCP3204 need?",
+     "a": "The Microchip Technology datasheet for the MCP3204 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP3204 price in India?",
+     "a": "Mirai lists the MCP3204 at ₹275 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP3208 – 8-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3208",
+     "toSlug": "integrated-circuit/mcp3208",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3202 – 2-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3202",
+     "toSlug": "integrated-circuit/mcp3202",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3008 – 8-Channel 10-Bit SPI ADC",
+     "toPartNumber": "MCP3008",
+     "toSlug": "integrated-circuit/mcp3008",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP3204/3208 2.7V 4-Channel/8-Channel 12-Bit A/D Converters with SPI Serial Interface",
+      "docNumber": "DS21298E",
+      "revision": "Revision E, September 2008",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21298E.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP3204 is a 12-bit successive-approximation A/D converter with on-board sample and hold. Its inputs can be set up as four single-ended channels or two pseudo-differential pairs, and it converts at up to 100 ksps at 5 V.",
+    "It runs from 2.7 V to 5.5 V, with typical standby and active currents of 500 nA and 320 µA, and talks to a microcontroller over SPI. Integral nonlinearity is ±1 LSB in the B grade and ±2 LSB in the C grade. The MCP3208 is the 8-channel version.",
+    "Mirai stocks MCP3204 (DIP-14) at ₹275 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP3204. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP3204",
+     "package": "DIP-14",
+     "price": 275.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp3208",
+   "partNumber": "MCP3208",
+   "fullSlug": "integrated-circuit/mcp3208",
+   "name": "MCP3208 8-Channel 12-Bit A/D Converter with SPI Interface",
+   "h1": "MCP3208 8-Channel 12-Bit A/D Converter with SPI Interface (DIP-16)",
+   "category": "integrated-circuit",
+   "categoryLabel": "ADC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-16",
+   "pins": "16",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Sensor interfaces, Process control, Data acquisition, Battery-operated systems",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21298E.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP3208 8-channel 12-bit A/D converter with SPI interface, DIP-16. In stock in India at ₹195 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "12 bits",
+    "Inputs": "8 single-ended or 4 pseudo-differential pairs",
+    "Sampling rate": "100 ksps at 5 V, 50 ksps at 2.7 V (maximum)",
+    "DNL": "±1 LSB maximum",
+    "INL": "±1 LSB (B grade) or ±2 LSB (C grade) maximum",
+    "Interface": "SPI, modes 0,0 and 1,1",
+    "Supply": "2.7 V to 5.5 V",
+    "Supply current": "400 µA maximum active at 5 V; 500 nA typical standby",
+    "Temperature range": "−40 °C to +85 °C",
+    "Packages (MCP3208)": "16-pin PDIP and SOIC",
+    "Package in stock": "DIP-16",
+    "Reference part": "MCP3208 (Microchip Technology)"
+   },
+   "metaTitle": "MCP3208 8-Channel 12-Bit SPI ADC IC, DIP-16 | Buy in India",
+   "metaDescription": "MCP3208 8-channel 12-bit A/D converter with SPI interface, DIP-16. In stock at ₹195 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP3208 IC",
+   "lsiKeywords": "MCP3208 price India, buy MCP3208 online, MCP3208 datasheet, 8-channel 12-bit spi adc",
+   "h2Tags": "",
+   "price": 195.0,
+   "priceDisplay": "₹195 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP3208?",
+     "a": "The MCP3208 is an 8-channel 12-bit A/D converter with SPI interface. Its inputs can be set up as eight single-ended channels or four pseudo-differential pairs, and it converts at up to 100 ksps at 5 V."
+    },
+    {
+     "q": "What is the MCP3208 used for?",
+     "a": "Typical uses include sensor interfaces, process control, data acquisition and battery-operated systems."
+    },
+    {
+     "q": "What supply voltage does the MCP3208 need?",
+     "a": "The Microchip Technology datasheet for the MCP3208 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP3208 price in India?",
+     "a": "Mirai lists the MCP3208 at ₹195 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP3204 – 4-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3204",
+     "toSlug": "integrated-circuit/mcp3204",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3008 – 8-Channel 10-Bit SPI ADC",
+     "toPartNumber": "MCP3008",
+     "toSlug": "integrated-circuit/mcp3008",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP3204/3208 2.7V 4-Channel/8-Channel 12-Bit A/D Converters with SPI Serial Interface",
+      "docNumber": "DS21298E",
+      "revision": "Revision E, September 2008",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21298E.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP3208 is a 12-bit successive-approximation A/D converter with on-board sample and hold. Its inputs can be set up as eight single-ended channels or four pseudo-differential pairs, and it converts at up to 100 ksps at 5 V.",
+    "It runs from 2.7 V to 5.5 V, with typical standby and active currents of 500 nA and 320 µA, and talks to a microcontroller over SPI. Integral nonlinearity is ±1 LSB in the B grade and ±2 LSB in the C grade. The MCP3204 is the 4-channel version.",
+    "Mirai stocks MCP3208 (DIP-16) at ₹195 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP3208. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP3208",
+     "package": "DIP-16",
+     "price": 195.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp3301",
+   "partNumber": "MCP3301",
+   "fullSlug": "integrated-circuit/mcp3301",
+   "name": "MCP3301 13-Bit Differential-Input A/D Converter with SPI Interface",
+   "h1": "MCP3301 13-Bit Differential-Input A/D Converter with SPI Interface (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "ADC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "4.5 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Remote sensors, Battery-operated systems, Transducer interfaces",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21700E.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP3301 13-bit differential-input A/D converter with SPI interface, DIP-8. In stock in India at ₹325 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "13 bits (12 data bits plus sign)",
+    "Input": "Fully differential",
+    "Sampling rate": "100 ksps with a 5 V supply",
+    "Interface": "SPI",
+    "DNL": "±1 LSB maximum",
+    "INL": "±1 LSB (MCP3301-B) or ±2 LSB (MCP3301-C) maximum",
+    "Reference voltage": "400 mV to 5 V",
+    "Supply": "4.5 V to 5.5 V",
+    "Supply current": "450 µA maximum active at 5 V; 50 nA typical standby",
+    "Temperature range": "−40 °C to +85 °C",
+    "Packages (MCP3301)": "8-pin MSOP, PDIP and SOIC",
+    "Package in stock": "DIP-8",
+    "Reference part": "MCP3301 (Microchip Technology)"
+   },
+   "metaTitle": "MCP3301 13-Bit Differential SPI ADC IC, DIP-8 | Buy in India",
+   "metaDescription": "MCP3301 13-bit differential-input A/D converter with SPI interface, DIP-8. In stock at ₹325 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP3301 IC",
+   "lsiKeywords": "MCP3301 price India, buy MCP3301 online, MCP3301 datasheet, 13-bit differential spi adc",
+   "h2Tags": "",
+   "price": 325.0,
+   "priceDisplay": "₹325 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP3301?",
+     "a": "The MCP3301 is a 13-bit differential-input A/D converter with SPI interface. It samples at up to 100 ksps over a 4.5 V to 5.5 V supply range."
+    },
+    {
+     "q": "What is the MCP3301 used for?",
+     "a": "Typical uses include remote sensors, battery-operated systems and transducer interfaces."
+    },
+    {
+     "q": "What supply voltage does the MCP3301 need?",
+     "a": "The Microchip Technology datasheet for the MCP3301 gives a supply range of 4.5 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP3301 price in India?",
+     "a": "Mirai lists the MCP3301 at ₹325 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP3201 – 12-Bit SPI ADC",
+     "toPartNumber": "MCP3201",
+     "toSlug": "integrated-circuit/mcp3201",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP3202 – 2-Channel 12-Bit SPI ADC",
+     "toPartNumber": "MCP3202",
+     "toSlug": "integrated-circuit/mcp3202",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP3301 13-Bit Differential Input, Low Power A/D Converter with SPI Serial Interface",
+      "docNumber": "DS21700E",
+      "revision": "Revision E, November 2011",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21700E.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP3301 is a 13-bit A/D converter with fully differential inputs: it returns 12 data bits plus a sign bit. It samples at up to 100 ksps over a 4.5 V to 5.5 V supply range.",
+    "It connects to a microcontroller over SPI. The reference can be set anywhere from 400 mV to 5 V, giving an input-referred resolution between 98 µV and 1.22 mV. Typical standby and active currents are 50 nA and 300 µA.",
+    "Mirai stocks MCP3301 (DIP-8) at ₹325 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP3301. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP3301",
+     "package": "DIP-8",
+     "price": 325.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp4802",
+   "partNumber": "MCP4802",
+   "fullSlug": "integrated-circuit/mcp4802",
+   "name": "MCP4802 Dual 8-Bit Voltage-Output D/A Converter with Internal Reference and SPI Interface",
+   "h1": "MCP4802 Dual 8-Bit Voltage-Output D/A Converter with Internal Reference and SPI Interface",
+   "category": "integrated-circuit",
+   "categoryLabel": "DAC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Set-point or offset trimming, Sensor calibration, Precision selectable voltage references, Battery-powered portable instruments",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/20002249B.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP4802 dual 8-bit voltage-output D/A converter with internal reference and SPI interface. In stock in India at ₹330 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "8 bits",
+    "Channels": "2",
+    "Internal reference": "2.048 V, 50 ppm/°C",
+    "Full-scale output": "2.048 V or 4.096 V (gain of 1 or 2)",
+    "Settling time": "4.5 µs",
+    "Interface": "SPI, 20 MHz clock",
+    "Supply": "2.7 V to 5.5 V",
+    "Temperature range": "−40 °C to +125 °C",
+    "Package in stock": "On request",
+    "Reference part": "MCP4802 (Microchip Technology)"
+   },
+   "metaTitle": "MCP4802 Dual 8-Bit SPI DAC IC | Buy in India",
+   "metaDescription": "MCP4802 dual 8-bit voltage-output D/A converter with internal reference and SPI interface. In stock at ₹330 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP4802 IC",
+   "lsiKeywords": "MCP4802 price India, buy MCP4802 online, MCP4802 datasheet, dual 8-bit spi dac",
+   "h2Tags": "",
+   "price": 330.0,
+   "priceDisplay": "₹330 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP4802?",
+     "a": "The MCP4802 is a dual 8-bit voltage-output D/A converter with internal reference and SPI interface. A gain bit sets each output's full scale to 2.048 V or 4.096 V."
+    },
+    {
+     "q": "What is the MCP4802 used for?",
+     "a": "Typical uses include set-point or offset trimming, sensor calibration, precision selectable voltage references and battery-powered portable instruments."
+    },
+    {
+     "q": "What supply voltage does the MCP4802 need?",
+     "a": "The Microchip Technology datasheet for the MCP4802 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP4802 price in India?",
+     "a": "Mirai lists the MCP4802 at ₹330 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP4821 – 12-Bit SPI DAC with Internal Reference",
+     "toPartNumber": "MCP4821",
+     "toSlug": "integrated-circuit/mcp4821",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP4922 – Dual 12-Bit SPI DAC",
+     "toPartNumber": "MCP4922",
+     "toSlug": "integrated-circuit/mcp4922",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP4802/4812/4822 8/10/12-Bit Dual Voltage Output Digital-to-Analog Converter with Internal VREF and SPI Interface",
+      "docNumber": "DS20002249B",
+      "revision": "Revision B, May 2015",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/20002249B.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP4802 holds two 8-bit voltage-output D/A converters with buffered rail-to-rail outputs and a 2.048 V internal reference, so it needs no external reference. A gain bit sets each output's full scale to 2.048 V or 4.096 V.",
+    "Both outputs can be updated together with the LDAC pin, and each channel can be shut down on its own to save power. It runs from 2.7 V to 5.5 V and is specified from −40 °C to +125 °C. The MCP4812 and MCP4822 are the 10-bit and 12-bit versions.",
+    "Mirai stocks MCP4802 (package on request) at ₹330 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP4802. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP4802",
+     "package": "",
+     "price": 330.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp4821",
+   "partNumber": "MCP4821",
+   "fullSlug": "integrated-circuit/mcp4821",
+   "name": "MCP4821 12-Bit Voltage-Output D/A Converter with Internal Reference and SPI Interface",
+   "h1": "MCP4821 12-Bit Voltage-Output D/A Converter with Internal Reference and SPI Interface",
+   "category": "integrated-circuit",
+   "categoryLabel": "DAC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Set-point or offset trimming, Sensor calibration, Precision selectable voltage references, Battery-powered portable instruments",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/22244B.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP4821 12-bit voltage-output D/A converter with internal reference and SPI interface. In stock in India at ₹204 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "12 bits",
+    "Channels": "1",
+    "Internal reference": "2.048 V, 50 ppm/°C",
+    "Full-scale output": "2.048 V or 4.096 V (gain of 1 or 2)",
+    "Settling time": "4.5 µs",
+    "Interface": "SPI, 20 MHz clock",
+    "Shutdown": "SHDN pin or register bit",
+    "Supply": "2.7 V to 5.5 V",
+    "Temperature range": "−40 °C to +125 °C",
+    "Package in stock": "On request",
+    "Reference part": "MCP4821 (Microchip Technology)"
+   },
+   "metaTitle": "MCP4821 12-Bit SPI DAC with Internal Reference | Mirai",
+   "metaDescription": "MCP4821 12-bit voltage-output D/A converter with internal reference and SPI interface. In stock at ₹204 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP4821 IC",
+   "lsiKeywords": "MCP4821 price India, buy MCP4821 online, MCP4821 datasheet, 12-bit spi dac with internal reference",
+   "h2Tags": "",
+   "price": 204.0,
+   "priceDisplay": "₹204 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP4821?",
+     "a": "The MCP4821 is a 12-bit voltage-output D/A converter with internal reference and SPI interface. A gain bit sets its full scale to 2.048 V or 4.096 V."
+    },
+    {
+     "q": "What is the MCP4821 used for?",
+     "a": "Typical uses include set-point or offset trimming, sensor calibration, precision selectable voltage references and battery-powered portable instruments."
+    },
+    {
+     "q": "What supply voltage does the MCP4821 need?",
+     "a": "The Microchip Technology datasheet for the MCP4821 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP4821 price in India?",
+     "a": "Mirai lists the MCP4821 at ₹204 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP4921 – 12-Bit SPI DAC",
+     "toPartNumber": "MCP4921",
+     "toSlug": "integrated-circuit/mcp4921",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP4802 – Dual 8-Bit SPI DAC",
+     "toPartNumber": "MCP4802",
+     "toSlug": "integrated-circuit/mcp4802",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP4801/4811/4821 8/10/12-Bit Voltage Output Digital-to-Analog Converter with Internal VREF and SPI Interface",
+      "docNumber": "DS22244B",
+      "revision": "Revision B, April 2010",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/22244B.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP4821 is a single 12-bit voltage-output D/A converter with a buffered rail-to-rail output and a 2.048 V internal reference. A gain bit sets its full scale to 2.048 V or 4.096 V.",
+    "The output can be updated with the LDAC pin and shut down with the SHDN pin or a register bit, when it presents a known high resistance (500 kΩ typical). It runs from 2.7 V to 5.5 V over −40 °C to +125 °C. The MCP4801 and MCP4811 are the 8-bit and 10-bit versions.",
+    "Mirai stocks MCP4821 (package on request) at ₹204 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP4821. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP4821",
+     "package": "",
+     "price": 204.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp4921",
+   "partNumber": "MCP4921",
+   "fullSlug": "integrated-circuit/mcp4921",
+   "name": "MCP4921 12-Bit D/A Converter with SPI Interface and External Reference Input",
+   "h1": "MCP4921 12-Bit D/A Converter with SPI Interface and External Reference Input (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "DAC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Set-point or offset trimming, Sensor calibration, Digitally controlled multipliers and dividers, Battery-powered portable instruments, Motor feedback loop control",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21897B.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP4921 12-bit D/A converter with SPI interface and external reference input, DIP-8. In stock in India at ₹295 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "12 bits",
+    "Channels": "1",
+    "DNL": "±0.2 LSB typical",
+    "INL": "±2 LSB typical",
+    "Reference": "External VREF input",
+    "Settling time": "4.5 µs",
+    "Interface": "SPI, 20 MHz clock",
+    "Supply": "2.7 V to 5.5 V",
+    "Temperature range": "−40 °C to +125 °C",
+    "Packages (MCP4921)": "8-pin PDIP, SOIC and MSOP",
+    "Package in stock": "DIP-8",
+    "Reference part": "MCP4921 (Microchip Technology)"
+   },
+   "metaTitle": "MCP4921 12-Bit SPI DAC IC, DIP-8 | Buy in India",
+   "metaDescription": "MCP4921 12-bit D/A converter with SPI interface and external reference input, DIP-8. In stock at ₹295 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP4921 IC",
+   "lsiKeywords": "MCP4921 price India, buy MCP4921 online, MCP4921 datasheet, 12-bit spi dac",
+   "h2Tags": "",
+   "price": 295.0,
+   "priceDisplay": "₹295 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP4921?",
+     "a": "The MCP4921 is a 12-bit D/A converter with SPI interface and external reference input. Its output is buffered and rail-to-rail, with a selectable gain of 1 or 2."
+    },
+    {
+     "q": "What is the MCP4921 used for?",
+     "a": "Typical uses include set-point or offset trimming, sensor calibration, digitally controlled multipliers and dividers, battery-powered portable instruments, and motor feedback loop control."
+    },
+    {
+     "q": "What supply voltage does the MCP4921 need?",
+     "a": "The Microchip Technology datasheet for the MCP4921 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP4921 price in India?",
+     "a": "Mirai lists the MCP4921 at ₹295 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP4922 – Dual 12-Bit SPI DAC",
+     "toPartNumber": "MCP4922",
+     "toSlug": "integrated-circuit/mcp4922",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP4821 – 12-Bit SPI DAC with Internal Reference",
+     "toPartNumber": "MCP4821",
+     "toSlug": "integrated-circuit/mcp4821",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP4921/4922 12-Bit DAC with SPI Interface",
+      "docNumber": "DS21897B",
+      "revision": "Revision B, February 2007",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21897B.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP4921 is a single 12-bit D/A converter with an SPI interface and an external reference input. Its output is buffered and rail-to-rail, with a selectable gain of 1 or 2.",
+    "Differential nonlinearity is ±0.2 LSB typical and settling time 4.5 µs, and a 450 kHz multiplier mode lets it work as a digitally controlled multiplier or divider. It runs from 2.7 V to 5.5 V over −40 °C to +125 °C. The MCP4922 is the dual version.",
+    "Mirai stocks MCP4921 (DIP-8) at ₹295 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP4921. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP4921",
+     "package": "DIP-8",
+     "price": 295.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp4922",
+   "partNumber": "MCP4922",
+   "fullSlug": "integrated-circuit/mcp4922",
+   "name": "MCP4922 Dual 12-Bit D/A Converter with SPI Interface and External Reference Inputs",
+   "h1": "MCP4922 Dual 12-Bit D/A Converter with SPI Interface and External Reference Inputs (DIP-14)",
+   "category": "integrated-circuit",
+   "categoryLabel": "DAC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-14",
+   "pins": "14",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Set-point or offset trimming, Sensor calibration, Digitally controlled multipliers and dividers, Battery-powered portable instruments, Motor feedback loop control",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21897B.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP4922 dual 12-bit D/A converter with SPI interface and external reference inputs, DIP-14. In stock in India at ₹299 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Resolution": "12 bits",
+    "Channels": "2",
+    "DNL": "±0.2 LSB typical",
+    "INL": "±2 LSB typical",
+    "Reference": "External VREFA and VREFB inputs",
+    "Settling time": "4.5 µs",
+    "Interface": "SPI, 20 MHz clock",
+    "Supply": "2.7 V to 5.5 V",
+    "Temperature range": "−40 °C to +125 °C",
+    "Packages (MCP4922)": "14-pin PDIP, SOIC and TSSOP",
+    "Package in stock": "DIP-14",
+    "Reference part": "MCP4922 (Microchip Technology)"
+   },
+   "metaTitle": "MCP4922 Dual 12-Bit SPI DAC IC, DIP-14 | Buy in India",
+   "metaDescription": "MCP4922 dual 12-bit D/A converter with SPI interface and external reference inputs, DIP-14. In stock at ₹299 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCP4922 IC",
+   "lsiKeywords": "MCP4922 price India, buy MCP4922 online, MCP4922 datasheet, dual 12-bit spi dac",
+   "h2Tags": "",
+   "price": 299.0,
+   "priceDisplay": "₹299 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP4922?",
+     "a": "The MCP4922 is a dual 12-bit D/A converter with SPI interface and external reference inputs. Its outputs are buffered and rail-to-rail, with a selectable gain of 1 or 2."
+    },
+    {
+     "q": "What is the MCP4922 used for?",
+     "a": "Typical uses include set-point or offset trimming, sensor calibration, digitally controlled multipliers and dividers, battery-powered portable instruments, and motor feedback loop control."
+    },
+    {
+     "q": "What supply voltage does the MCP4922 need?",
+     "a": "The Microchip Technology datasheet for the MCP4922 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP4922 price in India?",
+     "a": "Mirai lists the MCP4922 at ₹299 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP4921 – 12-Bit SPI DAC",
+     "toPartNumber": "MCP4921",
+     "toSlug": "integrated-circuit/mcp4921",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP4802 – Dual 8-Bit SPI DAC",
+     "toPartNumber": "MCP4802",
+     "toSlug": "integrated-circuit/mcp4802",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP4921/4922 12-Bit DAC with SPI Interface",
+      "docNumber": "DS21897B",
+      "revision": "Revision B, February 2007",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21897B.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP4922 holds two 12-bit D/A converters with an SPI interface and a separate external reference input for each channel (VREFA and VREFB). Its outputs are buffered and rail-to-rail, with a selectable gain of 1 or 2.",
+    "Both outputs can be latched together with the LDAC pin. Differential nonlinearity is ±0.2 LSB typical and settling time 4.5 µs. It runs from 2.7 V to 5.5 V over −40 °C to +125 °C. The MCP4921 is the single version.",
+    "Mirai stocks MCP4922 (DIP-14) at ₹299 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP4922. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP4922",
+     "package": "DIP-14",
+     "price": 299.0,
      "gst": 18.0
     }
    ],
@@ -27384,6 +28785,1266 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "mcp23017",
+   "partNumber": "MCP23017",
+   "fullSlug": "integrated-circuit/mcp23017",
+   "name": "MCP23017 16-Bit I/O Expander with I2C Interface",
+   "h1": "MCP23017 16-Bit I/O Expander with I2C Interface (DIP-28)",
+   "category": "integrated-circuit",
+   "categoryLabel": "I/O Expander",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-28",
+   "pins": "28",
+   "supplyVoltage": "1.8 V to 5.5 V from −40 °C to +85 °C (4.5 V to 5.5 V up to +125 °C)",
+   "currentOutput": "",
+   "applications": "Adding I/O pins to a microcontroller over I2C, Reading switches and keypads with interrupt-on-change, Boards with few free microcontroller pins",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP23017 16-bit I/O expander with I2C interface, DIP-28. In stock in India at ₹550 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "I/O": "16 bidirectional pins, inputs by default",
+    "Interface": "I2C at 100 kHz, 400 kHz or 1.7 MHz",
+    "Bus addresses": "3 address pins, up to 8 devices on one bus",
+    "Interrupt outputs": "INTA and INTB: active-high, active-low or open-drain",
+    "Standby current": "1 µA maximum",
+    "Supply": "1.8 V to 5.5 V (−40 °C to +85 °C); 4.5 V to 5.5 V (−40 °C to +125 °C)",
+    "Packages (MCP23017)": "28-pin SPDIP, SOIC, SSOP and QFN",
+    "Package in stock": "DIP-28",
+    "Reference part": "MCP23017 (Microchip Technology)"
+   },
+   "metaTitle": "MCP23017 16-Bit I2C I/O Expander IC, DIP-28 | Buy in India",
+   "metaDescription": "MCP23017 16-bit I/O expander with I2C interface, DIP-28. In stock at ₹550 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "MCP23017 IC",
+   "lsiKeywords": "MCP23017 price India, buy MCP23017 online, MCP23017 datasheet, 16-bit i2c i/o expander",
+   "h2Tags": "",
+   "price": 550.0,
+   "priceDisplay": "₹550 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP23017?",
+     "a": "The MCP23017 is a 16-bit I/O expander with I2C interface. Three hardware address pins let up to eight of them share one bus."
+    },
+    {
+     "q": "What is the MCP23017 used for?",
+     "a": "Typical uses include adding I/O pins to a microcontroller over I2C, reading switches and keypads with interrupt-on-change, and boards with few free microcontroller pins."
+    },
+    {
+     "q": "What supply voltage does the MCP23017 need?",
+     "a": "The Microchip Technology datasheet for the MCP23017 gives a supply range of 1.8 V to 5.5 V from −40 °C to +85 °C (4.5 V to 5.5 V up to +125 °C)."
+    },
+    {
+     "q": "What is the MCP23017 price in India?",
+     "a": "Mirai lists the MCP23017 at ₹550 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "PCF8574 / PCF8574A I2C I/O expander",
+     "toPartNumber": "PCF8574",
+     "toSlug": "integrated-circuit/pcf8574",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP23017/MCP23S17 16-Bit I/O Expander with Serial Interface",
+      "docNumber": "DS20001952C",
+      "revision": "Revision C, July 2016",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/20001952C.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP23017 adds 16 bidirectional I/O pins to a microcontroller over an I2C bus running at 100 kHz, 400 kHz or 1.7 MHz. Three hardware address pins let up to eight of them share one bus.",
+    "Each pin can be enabled for interrupt-on-change and an internal weak pull-up, and the two interrupt outputs, INTA and INTB, can be set active-high, active-low or open-drain and work separately or together. Standby current is 1 µA maximum. The MCP23S17 is the same expander with an SPI interface.",
+    "Mirai stocks MCP23017 (DIP-28) at ₹550 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP23017. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP23017",
+     "package": "DIP-28",
+     "price": 550.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp2510",
+   "partNumber": "MCP2510",
+   "fullSlug": "integrated-circuit/mcp2510",
+   "name": "MCP2510 Stand-Alone CAN Controller with SPI Interface",
+   "h1": "MCP2510 Stand-Alone CAN Controller with SPI Interface (DIP-18)",
+   "category": "integrated-circuit",
+   "categoryLabel": "CAN Controller",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-18",
+   "pins": "18",
+   "supplyVoltage": "3.0 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Adding CAN to microcontrollers without a CAN peripheral, CAN 2.0A and 2.0B network nodes",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21291F.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP2510 stand-alone CAN controller with SPI interface, DIP-18. In stock in India at ₹299 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Protocol": "CAN 2.0A and 2.0B, up to 1 Mb/s",
+    "Message buffers": "3 transmit, 2 receive",
+    "Acceptance filtering": "6 filters, 2 masks",
+    "Host interface": "SPI, modes 0,0 and 1,1",
+    "Supply": "3.0 V to 5.5 V",
+    "Supply current": "5 mA typical active; 10 µA typical standby at 5.5 V",
+    "Temperature range": "−40 °C to +85 °C (I), −40 °C to +125 °C (E)",
+    "Packages (MCP2510)": "18-pin PDIP/SOIC, 20-pin TSSOP",
+    "Package in stock": "DIP-18",
+    "Reference part": "MCP2510 (Microchip Technology)"
+   },
+   "metaTitle": "MCP2510 SPI CAN Controller IC, DIP-18 | Buy in India",
+   "metaDescription": "MCP2510 stand-alone CAN controller with SPI interface, DIP-18. In stock at ₹299 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "MCP2510 IC",
+   "lsiKeywords": "MCP2510 price India, buy MCP2510 online, MCP2510 datasheet, spi can controller",
+   "h2Tags": "",
+   "price": 299.0,
+   "priceDisplay": "₹299 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP2510?",
+     "a": "The MCP2510 is a stand-alone CAN controller with SPI interface. It sends and receives standard and extended messages, filters them with six acceptance filters and two masks, and holds them in three transmit and two receive buffers."
+    },
+    {
+     "q": "What is the MCP2510 used for?",
+     "a": "Typical uses include adding CAN to microcontrollers without a CAN peripheral and CAN 2.0A and 2.0B network nodes."
+    },
+    {
+     "q": "What supply voltage does the MCP2510 need?",
+     "a": "The Microchip Technology datasheet for the MCP2510 gives a supply range of 3.0 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP2510 price in India?",
+     "a": "Mirai lists the MCP2510 at ₹299 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP2515 – SPI CAN Controller",
+     "toPartNumber": "MCP2515",
+     "toSlug": "integrated-circuit/mcp2515",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP2551 – High-Speed CAN Transceiver",
+     "toPartNumber": "MCP2551",
+     "toSlug": "integrated-circuit/mcp2551",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP2510 Stand-Alone CAN Controller with SPI Interface",
+      "docNumber": "DS21291F",
+      "revision": "Revision F, January 2007",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21291F.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP2510 is a stand-alone CAN controller that implements CAN specification 2.0A and 2.0B at up to 1 Mb/s. It sends and receives standard and extended messages, filters them with six acceptance filters and two masks, and holds them in three transmit and two receive buffers.",
+    "The host microcontroller talks to it over SPI (modes 0,0 and 1,1). It runs from 3.0 V to 5.5 V with 5 mA typical active current and 10 µA typical standby current.",
+    "Mirai stocks MCP2510 (DIP-18) at ₹299 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP2510. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP2510",
+     "package": "DIP-18",
+     "price": 299.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp2515",
+   "partNumber": "MCP2515",
+   "fullSlug": "integrated-circuit/mcp2515",
+   "name": "MCP2515 Stand-Alone CAN Controller with SPI Interface",
+   "h1": "MCP2515 Stand-Alone CAN Controller with SPI Interface (DIP-18)",
+   "category": "integrated-circuit",
+   "categoryLabel": "CAN Controller",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-18",
+   "pins": "18",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Adding CAN to microcontrollers without a CAN peripheral, CAN 2.0B network nodes",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2515-Stand-Alone-CAN-Controller-with-SPI-20001801J.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP2515 stand-alone CAN controller with SPI interface, DIP-18. In stock in India at ₹155 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Protocol": "CAN 2.0B at 1 Mb/s",
+    "Message buffers": "3 transmit, 2 receive",
+    "Acceptance filtering": "6 filters and 2 masks, 29-bit",
+    "Host interface": "SPI up to 10 MHz, modes 0,0 and 1,1",
+    "Supply": "2.7 V to 5.5 V",
+    "Supply current": "5 mA typical active; 1 µA typical in Sleep mode",
+    "Temperature range": "−40 °C to +85 °C (I), −40 °C to +125 °C (E)",
+    "Packages (MCP2515)": "18-pin PDIP/SOIC, 20-pin TSSOP and QFN",
+    "Package in stock": "DIP-18",
+    "Reference part": "MCP2515 (Microchip Technology)"
+   },
+   "metaTitle": "MCP2515 SPI CAN Controller IC, DIP-18 | Buy in India",
+   "metaDescription": "MCP2515 stand-alone CAN controller with SPI interface, DIP-18. In stock at ₹155 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "MCP2515 IC",
+   "lsiKeywords": "MCP2515 price India, buy MCP2515 online, MCP2515 datasheet, spi can controller",
+   "h2Tags": "",
+   "price": 155.0,
+   "priceDisplay": "₹155 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP2515?",
+     "a": "The MCP2515 is a stand-alone CAN controller with SPI interface. Two acceptance masks and six acceptance filters drop unwanted messages, which reduces the work left to the host microcontroller."
+    },
+    {
+     "q": "What is the MCP2515 used for?",
+     "a": "Typical uses include adding CAN to microcontrollers without a CAN peripheral and CAN 2.0B network nodes."
+    },
+    {
+     "q": "What supply voltage does the MCP2515 need?",
+     "a": "The Microchip Technology datasheet for the MCP2515 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP2515 price in India?",
+     "a": "Mirai lists the MCP2515 at ₹155 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP2551 – High-Speed CAN Transceiver",
+     "toPartNumber": "MCP2551",
+     "toSlug": "integrated-circuit/mcp2551",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP2510 – SPI CAN Controller",
+     "toPartNumber": "MCP2510",
+     "toSlug": "integrated-circuit/mcp2510",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP2515 Stand-Alone CAN Controller with SPI Interface",
+      "docNumber": "DS20001801J",
+      "revision": "Revision J, January 2019",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP2515-Stand-Alone-CAN-Controller-with-SPI-20001801J.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP2515 is a stand-alone CAN controller that implements CAN specification 2.0B at up to 1 Mb/s, with standard and extended data and remote frames. Two acceptance masks and six acceptance filters drop unwanted messages, which reduces the work left to the host microcontroller.",
+    "It has three transmit buffers with prioritization and abort, two receive buffers, a one-shot mode and a start-of-frame output, and talks to the host over SPI at up to 10 MHz. It runs from 2.7 V to 5.5 V with 5 mA typical active current and 1 µA typical in Sleep mode.",
+    "Mirai stocks MCP2515 (DIP-18) at ₹155 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP2515. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP2515",
+     "package": "DIP-18",
+     "price": 155.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "mcp2551",
+   "partNumber": "MCP2551",
+   "fullSlug": "integrated-circuit/mcp2551",
+   "name": "MCP2551 High-Speed CAN Transceiver",
+   "h1": "MCP2551 High-Speed CAN Transceiver (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "CAN Transceiver",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "4.5 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "CAN bus nodes in 12 V and 24 V systems, Connecting CAN controllers such as the MCP2515 to the bus",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/20001667G.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCP2551 high-speed CAN transceiver, DIP-8. In stock in India at ₹235 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Data rate": "Up to 1 Mb/s",
+    "Standard": "ISO-11898 physical layer",
+    "Supply": "4.5 V to 5.5 V",
+    "Nodes on one bus": "Up to 112",
+    "Systems": "12 V and 24 V",
+    "Modes": "High-speed, slope-control and standby (RS pin)",
+    "Protection": "Bus short circuits, high-voltage transients, thermal shutdown",
+    "Temperature range": "−40 °C to +85 °C (I), −40 °C to +125 °C (E)",
+    "Package in stock": "DIP-8",
+    "Reference part": "MCP2551 (Microchip Technology)"
+   },
+   "metaTitle": "MCP2551 High-Speed CAN Transceiver IC, DIP-8 | Buy in India",
+   "metaDescription": "MCP2551 high-speed CAN transceiver, DIP-8. In stock at ₹235 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "MCP2551 IC",
+   "lsiKeywords": "MCP2551 price India, buy MCP2551 online, MCP2551 datasheet, high-speed can transceiver",
+   "h2Tags": "",
+   "price": 235.0,
+   "priceDisplay": "₹235 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCP2551?",
+     "a": "The MCP2551 is a high-speed CAN transceiver. It meets the ISO-11898 physical layer requirements and runs at up to 1 Mb/s."
+    },
+    {
+     "q": "What is the MCP2551 used for?",
+     "a": "Typical uses include CAN bus nodes in 12 V and 24 V systems and connecting CAN controllers such as the MCP2515 to the bus."
+    },
+    {
+     "q": "What supply voltage does the MCP2551 need?",
+     "a": "The Microchip Technology datasheet for the MCP2551 gives a supply range of 4.5 V to 5.5 V."
+    },
+    {
+     "q": "What is the MCP2551 price in India?",
+     "a": "Mirai lists the MCP2551 at ₹235 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MCP2515 – SPI CAN Controller",
+     "toPartNumber": "MCP2515",
+     "toSlug": "integrated-circuit/mcp2515",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCP2510 – SPI CAN Controller",
+     "toPartNumber": "MCP2510",
+     "toSlug": "integrated-circuit/mcp2510",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "MCP2551 High-Speed CAN Transceiver",
+      "docNumber": "DS20001667G",
+      "revision": "Revision G, December 2016",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/20001667G.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCP2551 is a high-speed CAN transceiver: it sits between a CAN protocol controller, such as the MCP2515, and the physical bus, and turns the controller's digital signals into differential signals on the bus cable. It meets the ISO-11898 physical layer requirements and runs at up to 1 Mb/s.",
+    "It suits 12 V and 24 V systems, allows up to 112 nodes, and is protected against bus short circuits to either battery polarity, high-voltage transients and overheating. The RS pin selects high-speed, slope-control (for lower RFI) or standby mode.",
+    "Mirai stocks MCP2551 (DIP-8) at ₹235 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the MCP2551. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "Microchip marks the MCP2551 \"Not Recommended for New Designs\" and suggests the MCP2561 instead."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCP2551",
+     "package": "DIP-8",
+     "price": 235.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "24c1024",
+   "partNumber": "24C1024",
+   "fullSlug": "integrated-circuit/24c1024",
+   "name": "24C1024 1 Mbit I2C Serial EEPROM",
+   "h1": "24C1024 1 Mbit I2C Serial EEPROM (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "EEPROM",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Data logging, Storing large tables and settings, Low-voltage industrial and commercial designs",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc1471.pdf",
+   "priority": "Medium",
+   "shortDescription": "24C1024 1 Mbit I2C serial EEPROM, DIP-8. In stock in India at ₹325 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Memory": "1 Mbit (131,072 x 8)",
+    "Clock": "1 MHz at 5 V; 400 kHz at 2.7 V",
+    "Page write": "256 bytes, partial pages allowed",
+    "Write cycle": "5 ms typical, self-timed",
+    "Endurance": "100,000 write cycles per page",
+    "Data retention": "40 years",
+    "Devices per bus": "Up to 2",
+    "Supply (AT24C1024)": "2.7 V to 5.5 V",
+    "Package in stock": "DIP-8",
+    "Reference part": "AT24C1024 (Microchip Technology)"
+   },
+   "metaTitle": "24C1024 1 Mbit I2C EEPROM IC, DIP-8 | Buy in India",
+   "metaDescription": "24C1024 1 Mbit I2C serial EEPROM, DIP-8. In stock at ₹325 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "24C1024 EEPROM",
+   "lsiKeywords": "24C1024 price India, buy 24C1024 online, 24C1024 datasheet, 1 mbit i2c eeprom",
+   "h2Tags": "",
+   "price": 325.0,
+   "priceDisplay": "₹325 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 24C1024?",
+     "a": "The 24C1024 is a 1 Mbit I2C serial EEPROM. Atmel's AT24C1024 writes 256-byte pages with a self-timed write cycle of 5 ms typical, and runs at 1 MHz from 5 V or 400 kHz at 2.7 V."
+    },
+    {
+     "q": "What is the 24C1024 used for?",
+     "a": "Typical uses include data logging, storing large tables and settings, and low-voltage industrial and commercial designs."
+    },
+    {
+     "q": "What supply voltage does the 24C1024 need?",
+     "a": "The Microchip Technology datasheet for the AT24C1024 gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the 24C1024 price in India?",
+     "a": "Mirai lists the 24C1024 at ₹325 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "24LC512 – 512 Kbit I2C EEPROM",
+     "toPartNumber": "24LC512",
+     "toSlug": "integrated-circuit/24lc512",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "24LC256 – 256 Kbit I2C EEPROM",
+     "toPartNumber": "24LC256",
+     "toSlug": "integrated-circuit/24lc256",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "AT24C1024 Two-wire Serial EEPROM, 1M (131,072 x 8) (Atmel datasheet)",
+      "docNumber": "Atmel-1471O",
+      "revision": "1471O–SEEPR–3/07, March 2007",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc1471.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 24C1024 is a 1 Mbit (131,072 x 8) serial EEPROM on a two-wire serial (I2C) bus. Atmel's AT24C1024 writes 256-byte pages with a self-timed write cycle of 5 ms typical, and runs at 1 MHz from 5 V or 400 kHz at 2.7 V.",
+    "The AT24C1024 is rated for 100,000 write cycles per page and 40 years of data retention, has a write-protect pin, and allows up to two devices on one bus. It runs from 2.7 V to 5.5 V.",
+    "Mirai stocks 24C1024 (DIP-8) at ₹325 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the AT24C1024. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 24C1024 in stock carries the generic part number, without a maker prefix. Page size, clock rate and write time can differ between makers, so check them against the datasheet of the maker you receive. Atmel marks the AT24C1024 as not recommended for new designs and refers to the AT24C1024B datasheet."
+   ],
+   "stockItems": [
+    {
+     "pn": "24C1024",
+     "package": "DIP-8",
+     "price": 325.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "24c128",
+   "partNumber": "24C128",
+   "fullSlug": "integrated-circuit/24c128",
+   "name": "24C128 128 Kbit I2C Serial EEPROM",
+   "h1": "24C128 128 Kbit I2C Serial EEPROM (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "EEPROM",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.7 V to 5.5 V (AT24C128 2.7 V version) or 1.8 V to 3.6 V (1.8 V version)",
+   "currentOutput": "",
+   "applications": "Storing settings and calibration data, Low-voltage industrial and commercial designs",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0670.pdf",
+   "priority": "Medium",
+   "shortDescription": "24C128 128 Kbit I2C serial EEPROM, DIP-8. In stock in India at ₹84 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Memory": "128 Kbit (16,384 x 8)",
+    "Clock": "1 MHz at 5 V; 400 kHz at 2.7 V and 2.5 V; 100 kHz at 1.8 V",
+    "Page write": "64 bytes, partial pages allowed",
+    "Write cycle": "5 ms maximum, self-timed",
+    "Endurance": "1 million write cycles",
+    "Data retention": "40 years",
+    "Devices per bus": "Up to 4",
+    "Supply (AT24C128)": "2.7 V to 5.5 V or 1.8 V to 3.6 V, by version",
+    "Package in stock": "DIP-8",
+    "Reference part": "AT24C128 (Microchip Technology)"
+   },
+   "metaTitle": "24C128 128 Kbit I2C EEPROM IC, DIP-8 | Buy in India",
+   "metaDescription": "24C128 128 Kbit I2C serial EEPROM, DIP-8. In stock at ₹84 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "24C128 EEPROM",
+   "lsiKeywords": "24C128 price India, buy 24C128 online, 24C128 datasheet, 128 kbit i2c eeprom",
+   "h2Tags": "",
+   "price": 84.0,
+   "priceDisplay": "₹84 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 24C128?",
+     "a": "The 24C128 is a 128 Kbit I2C serial EEPROM. Atmel's AT24C128 writes 64-byte pages in 5 ms maximum and runs at up to 1 MHz from 5 V."
+    },
+    {
+     "q": "What is the 24C128 used for?",
+     "a": "Typical uses include storing settings and calibration data and low-voltage industrial and commercial designs."
+    },
+    {
+     "q": "What supply voltage does the 24C128 need?",
+     "a": "The Microchip Technology datasheet for the AT24C128 gives a supply range of 2.7 V to 5.5 V (AT24C128 2.7 V version) or 1.8 V to 3.6 V (1.8 V version)."
+    },
+    {
+     "q": "What is the 24C128 price in India?",
+     "a": "Mirai lists the 24C128 at ₹84 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "24LC256 – 256 Kbit I2C EEPROM",
+     "toPartNumber": "24LC256",
+     "toSlug": "integrated-circuit/24lc256",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "24C64 – 64 Kbit I2C EEPROM",
+     "toPartNumber": "24C64",
+     "toSlug": "integrated-circuit/24c64",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "AT24C02 / 24C02 to 24C16 I2C EEPROMs",
+     "toPartNumber": "AT24C02",
+     "toSlug": "integrated-circuit/at24c02",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "AT24C128/AT24C256 Two-wire Serial EEPROMs, 128K (16,384 x 8) and 256K (32,768 x 8) (Atmel datasheet)",
+      "docNumber": "Atmel-0670T",
+      "revision": "0670T–SEEPR–3/07, March 2007",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0670.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 24C128 is a 128 Kbit (16,384 x 8) serial EEPROM on a two-wire serial (I2C) bus. Atmel's AT24C128 writes 64-byte pages in 5 ms maximum and runs at up to 1 MHz from 5 V.",
+    "The AT24C128 is rated for one million write cycles and 40 years of data retention, has a write-protect pin, and allows up to four devices on one bus. Its 2.7 V version runs from 2.7 V to 5.5 V and its 1.8 V version from 1.8 V to 3.6 V.",
+    "Mirai stocks 24C128 (DIP-8) at ₹84 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the AT24C128. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 24C128 in stock carries the generic part number, without a maker prefix. Page size, clock rate and write time can differ between makers, so check them against the datasheet of the maker you receive. Atmel marks the AT24C128 as not recommended for new designs and refers to the AT24C128B datasheet."
+   ],
+   "stockItems": [
+    {
+     "pn": "24C128",
+     "package": "DIP-8",
+     "price": 84.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "24c32",
+   "partNumber": "24C32",
+   "fullSlug": "integrated-circuit/24c32",
+   "name": "24C32 32 Kbit I2C Serial EEPROM",
+   "h1": "24C32 32 Kbit I2C Serial EEPROM (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "EEPROM",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.7 V to 5.5 V (AT24C32 2.7 V version) or 1.8 V to 5.5 V (1.8 V version)",
+   "currentOutput": "",
+   "applications": "Storing settings and calibration data, Low-voltage industrial and commercial designs",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0336.pdf",
+   "priority": "Medium",
+   "shortDescription": "24C32 32 Kbit I2C serial EEPROM, DIP-8. In stock in India at ₹10 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Memory": "32 Kbit (4096 x 8)",
+    "Clock": "400 kHz at 5 V; 100 kHz at 1.8 V, 2.5 V and 2.7 V",
+    "Page write": "32 bytes, partial pages allowed",
+    "Write cycle": "10 ms maximum, self-timed",
+    "Endurance": "1 million write cycles",
+    "Data retention": "100 years",
+    "Devices per bus": "Up to 8",
+    "Supply (AT24C32)": "2.7 V to 5.5 V or 1.8 V to 5.5 V, by version",
+    "Package in stock": "DIP-8",
+    "Reference part": "AT24C32 (Microchip Technology)"
+   },
+   "metaTitle": "24C32 32 Kbit I2C EEPROM IC, DIP-8 | Buy in India",
+   "metaDescription": "24C32 32 Kbit I2C serial EEPROM, DIP-8. In stock at ₹10 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "24C32 EEPROM",
+   "lsiKeywords": "24C32 price India, buy 24C32 online, 24C32 datasheet, 32 kbit i2c eeprom",
+   "h2Tags": "",
+   "price": 10.0,
+   "priceDisplay": "₹10 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 24C32?",
+     "a": "The 24C32 is a 32 Kbit I2C serial EEPROM. Atmel's AT24C32 writes 32-byte pages with a self-timed write cycle of 10 ms maximum, and up to eight devices can share one bus."
+    },
+    {
+     "q": "What is the 24C32 used for?",
+     "a": "Typical uses include storing settings and calibration data and low-voltage industrial and commercial designs."
+    },
+    {
+     "q": "What supply voltage does the 24C32 need?",
+     "a": "The Microchip Technology datasheet for the AT24C32 gives a supply range of 2.7 V to 5.5 V (AT24C32 2.7 V version) or 1.8 V to 5.5 V (1.8 V version)."
+    },
+    {
+     "q": "What is the 24C32 price in India?",
+     "a": "Mirai lists the 24C32 at ₹10 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "24C64 – 64 Kbit I2C EEPROM",
+     "toPartNumber": "24C64",
+     "toSlug": "integrated-circuit/24c64",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "24C128 – 128 Kbit I2C EEPROM",
+     "toPartNumber": "24C128",
+     "toSlug": "integrated-circuit/24c128",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "AT24C02 / 24C02 to 24C16 I2C EEPROMs",
+     "toPartNumber": "AT24C02",
+     "toSlug": "integrated-circuit/at24c02",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "AT24C32/AT24C64 2-Wire Serial EEPROM, 32K (4096 x 8) and 64K (8192 x 8) (Atmel datasheet)",
+      "docNumber": "Atmel-0336K",
+      "revision": "0336K–SEEPR–7/03, July 2003",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0336.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 24C32 is a 32 Kbit (4096 x 8) serial EEPROM on a two-wire serial (I2C) bus. Atmel's AT24C32 writes 32-byte pages with a self-timed write cycle of 10 ms maximum, and up to eight devices can share one bus.",
+    "The AT24C32 runs at 400 kHz from 5 V and 100 kHz at 2.7 V and below, is rated for 1 million write cycles and 100 years of data retention, and has a write-protect pin. The 24C64 is the 64 Kbit version.",
+    "Mirai stocks 24C32 (DIP-8) at ₹10 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the AT24C32. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 24C32 in stock carries the generic part number, without a maker prefix. Page size, clock rate and write time can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "24C32",
+     "package": "DIP-8",
+     "price": 10.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "24c64",
+   "partNumber": "24C64",
+   "fullSlug": "integrated-circuit/24c64",
+   "name": "24C64 64 Kbit I2C Serial EEPROM",
+   "h1": "24C64 64 Kbit I2C Serial EEPROM (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "EEPROM",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.7 V to 5.5 V (AT24C64 2.7 V version) or 1.8 V to 5.5 V (1.8 V version)",
+   "currentOutput": "",
+   "applications": "Storing settings and calibration data, Low-voltage industrial and commercial designs",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0336.pdf",
+   "priority": "Medium",
+   "shortDescription": "24C64 64 Kbit I2C serial EEPROM, DIP-8. In stock in India at ₹29 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Memory": "64 Kbit (8192 x 8)",
+    "Clock": "400 kHz at 5 V; 100 kHz at 1.8 V, 2.5 V and 2.7 V",
+    "Page write": "32 bytes, partial pages allowed",
+    "Write cycle": "10 ms maximum, self-timed",
+    "Endurance": "1 million write cycles",
+    "Data retention": "100 years",
+    "Devices per bus": "Up to 8",
+    "Supply (AT24C64)": "2.7 V to 5.5 V or 1.8 V to 5.5 V, by version",
+    "Package in stock": "DIP-8",
+    "Reference part": "AT24C64 (Microchip Technology)"
+   },
+   "metaTitle": "24C64 64 Kbit I2C EEPROM IC, DIP-8 | Buy in India",
+   "metaDescription": "24C64 64 Kbit I2C serial EEPROM, DIP-8. In stock at ₹29 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "24C64 EEPROM",
+   "lsiKeywords": "24C64 price India, buy 24C64 online, 24C64 datasheet, 64 kbit i2c eeprom",
+   "h2Tags": "",
+   "price": 29.0,
+   "priceDisplay": "₹29 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 24C64?",
+     "a": "The 24C64 is a 64 Kbit I2C serial EEPROM. Atmel's AT24C64 writes 32-byte pages with a self-timed write cycle of 10 ms maximum, and up to eight devices can share one bus."
+    },
+    {
+     "q": "What is the 24C64 used for?",
+     "a": "Typical uses include storing settings and calibration data and low-voltage industrial and commercial designs."
+    },
+    {
+     "q": "What supply voltage does the 24C64 need?",
+     "a": "The Microchip Technology datasheet for the AT24C64 gives a supply range of 2.7 V to 5.5 V (AT24C64 2.7 V version) or 1.8 V to 5.5 V (1.8 V version)."
+    },
+    {
+     "q": "What is the 24C64 price in India?",
+     "a": "Mirai lists the 24C64 at ₹29 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "24C32 – 32 Kbit I2C EEPROM",
+     "toPartNumber": "24C32",
+     "toSlug": "integrated-circuit/24c32",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "24C128 – 128 Kbit I2C EEPROM",
+     "toPartNumber": "24C128",
+     "toSlug": "integrated-circuit/24c128",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "AT24C02 / 24C02 to 24C16 I2C EEPROMs",
+     "toPartNumber": "AT24C02",
+     "toSlug": "integrated-circuit/at24c02",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "AT24C32/AT24C64 2-Wire Serial EEPROM, 32K (4096 x 8) and 64K (8192 x 8) (Atmel datasheet)",
+      "docNumber": "Atmel-0336K",
+      "revision": "0336K–SEEPR–7/03, July 2003",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc0336.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 24C64 is a 64 Kbit (8192 x 8) serial EEPROM on a two-wire serial (I2C) bus. Atmel's AT24C64 writes 32-byte pages with a self-timed write cycle of 10 ms maximum, and up to eight devices can share one bus.",
+    "The AT24C64 runs at 400 kHz from 5 V and 100 kHz at 2.7 V and below, is rated for 1 million write cycles and 100 years of data retention, and has a write-protect pin. The 24C32 is the 32 Kbit version.",
+    "Mirai stocks 24C64 (DIP-8) at ₹29 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the AT24C64. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 24C64 in stock carries the generic part number, without a maker prefix. Page size, clock rate and write time can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "24C64",
+     "package": "DIP-8",
+     "price": 29.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "24lc256",
+   "partNumber": "24LC256",
+   "fullSlug": "integrated-circuit/24lc256",
+   "name": "24LC256 256 Kbit I2C Serial EEPROM",
+   "h1": "24LC256 256 Kbit I2C Serial EEPROM (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "EEPROM",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.5 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Storing settings and calibration data, Data acquisition, Low-power portable devices",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/24AA256-24LC256-24FC256-Data-Sheet-20001203W.pdf",
+   "priority": "Medium",
+   "shortDescription": "24LC256 256 Kbit I2C serial EEPROM, DIP-8. In stock in India at ₹48 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Memory": "256 Kbit (32K x 8)",
+    "Interface": "I2C, 400 kHz",
+    "Page write": "64 bytes, 5 ms maximum",
+    "Endurance": "More than 1 million erase/write cycles",
+    "Data retention": "More than 200 years",
+    "Devices per bus": "Up to 8",
+    "Write protection": "Hardware WP pin",
+    "Supply": "2.5 V to 5.5 V",
+    "Temperature range": "−40 °C to +85 °C (I), −40 °C to +125 °C (E)",
+    "Package in stock": "DIP-8",
+    "Reference part": "24LC256 (Microchip Technology)"
+   },
+   "metaTitle": "24LC256 256 Kbit I2C EEPROM IC, DIP-8 | Buy in India",
+   "metaDescription": "24LC256 256 Kbit I2C serial EEPROM, DIP-8. In stock at ₹48 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "24LC256 EEPROM",
+   "lsiKeywords": "24LC256 price India, buy 24LC256 online, 24LC256 datasheet, 256 kbit i2c eeprom",
+   "h2Tags": "",
+   "price": 48.0,
+   "priceDisplay": "₹48 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 24LC256?",
+     "a": "The 24LC256 is a 256 Kbit I2C serial EEPROM. It writes up to 64 bytes at a time in 5 ms maximum, and its address pins let up to eight devices share one bus."
+    },
+    {
+     "q": "What is the 24LC256 used for?",
+     "a": "Typical uses include storing settings and calibration data, data acquisition, and low-power portable devices."
+    },
+    {
+     "q": "What supply voltage does the 24LC256 need?",
+     "a": "The Microchip Technology datasheet for the 24LC256 gives a supply range of 2.5 V to 5.5 V."
+    },
+    {
+     "q": "What is the 24LC256 price in India?",
+     "a": "Mirai lists the 24LC256 at ₹48 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "24LC512 – 512 Kbit I2C EEPROM",
+     "toPartNumber": "24LC512",
+     "toSlug": "integrated-circuit/24lc512",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "24C128 – 128 Kbit I2C EEPROM",
+     "toPartNumber": "24C128",
+     "toSlug": "integrated-circuit/24c128",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "AT24C02 / 24C02 to 24C16 I2C EEPROMs",
+     "toPartNumber": "AT24C02",
+     "toSlug": "integrated-circuit/at24c02",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "24AA256/24LC256/24FC256 256K I2C Serial EEPROM",
+      "docNumber": "DS20001203W",
+      "revision": "Revision W, August 2019",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/24AA256-24LC256-24FC256-Data-Sheet-20001203W.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 24LC256 is a 256 Kbit (32K x 8) EEPROM that is read and written over a two-wire I2C bus at up to 400 kHz. It writes up to 64 bytes at a time in 5 ms maximum, and its address pins let up to eight devices share one bus.",
+    "It is rated for more than one million erase/write cycles and more than 200 years of data retention, and a write-protect pin guards stored data. It runs from 2.5 V to 5.5 V; the 24AA256 (down to 1.7 V) and 24FC256 (1 MHz) are covered by the same datasheet.",
+    "Mirai stocks 24LC256 (DIP-8) at ₹48 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the 24LC256. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "24LC256",
+     "package": "DIP-8",
+     "price": 48.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "24lc512",
+   "partNumber": "24LC512",
+   "fullSlug": "integrated-circuit/24lc512",
+   "name": "24LC512 512 Kbit I2C Serial EEPROM",
+   "h1": "24LC512 512 Kbit I2C Serial EEPROM (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "EEPROM",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "2.5 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Storing settings and calibration data, Data acquisition, Low-power portable devices",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/21754M.pdf",
+   "priority": "Medium",
+   "shortDescription": "24LC512 512 Kbit I2C serial EEPROM, DIP-8. In stock in India at ₹79 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Memory": "512 Kbit (64K x 8)",
+    "Interface": "I2C, 100 kHz and 400 kHz",
+    "Page write": "128 bytes, 5 ms maximum",
+    "Endurance": "More than 1 million erase/write cycles",
+    "Data retention": "More than 200 years",
+    "Devices per bus": "Up to 8",
+    "Supply current": "400 µA typical active; 100 nA typical standby",
+    "Supply": "2.5 V to 5.5 V",
+    "Temperature range": "−40 °C to +85 °C (I), −40 °C to +125 °C (E)",
+    "Package in stock": "DIP-8",
+    "Reference part": "24LC512 (Microchip Technology)"
+   },
+   "metaTitle": "24LC512 512 Kbit I2C EEPROM IC, DIP-8 | Buy in India",
+   "metaDescription": "24LC512 512 Kbit I2C serial EEPROM, DIP-8. In stock at ₹79 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "24LC512 EEPROM",
+   "lsiKeywords": "24LC512 price India, buy 24LC512 online, 24LC512 datasheet, 512 kbit i2c eeprom",
+   "h2Tags": "",
+   "price": 79.0,
+   "priceDisplay": "₹79 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 24LC512?",
+     "a": "The 24LC512 is a 512 Kbit I2C serial EEPROM. It writes up to 128 bytes at a time in 5 ms maximum, and its address pins let up to eight devices share one bus."
+    },
+    {
+     "q": "What is the 24LC512 used for?",
+     "a": "Typical uses include storing settings and calibration data, data acquisition, and low-power portable devices."
+    },
+    {
+     "q": "What supply voltage does the 24LC512 need?",
+     "a": "The Microchip Technology datasheet for the 24LC512 gives a supply range of 2.5 V to 5.5 V."
+    },
+    {
+     "q": "What is the 24LC512 price in India?",
+     "a": "Mirai lists the 24LC512 at ₹79 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "24LC256 – 256 Kbit I2C EEPROM",
+     "toPartNumber": "24LC256",
+     "toSlug": "integrated-circuit/24lc256",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "24C1024 – 1 Mbit I2C EEPROM",
+     "toPartNumber": "24C1024",
+     "toSlug": "integrated-circuit/24c1024",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "AT24C02 / 24C02 to 24C16 I2C EEPROMs",
+     "toPartNumber": "AT24C02",
+     "toSlug": "integrated-circuit/at24c02",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "24AA512/24LC512/24FC512 512K I2C Serial EEPROM",
+      "docNumber": "DS21754M",
+      "revision": "Revision M, March 2010",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21754M.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 24LC512 is a 512 Kbit (64K x 8) EEPROM that is read and written over a two-wire I2C bus at up to 400 kHz. It writes up to 128 bytes at a time in 5 ms maximum, and its address pins let up to eight devices share one bus.",
+    "Typical active current is 400 µA and standby current 100 nA. It is rated for more than one million erase/write cycles and more than 200 years of data retention, and runs from 2.5 V to 5.5 V; the 24AA512 (down to 1.7 V) and 24FC512 (1 MHz) are covered by the same datasheet.",
+    "Mirai stocks 24LC512 (DIP-8) at ₹79 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the 24LC512. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "24LC512",
+     "package": "DIP-8",
+     "price": 79.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "ca3130",
    "partNumber": "CA3130",
    "fullSlug": "integrated-circuit/ca3130",
@@ -28610,6 +31271,136 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "lf351",
+   "partNumber": "LF351",
+   "fullSlug": "integrated-circuit/lf351",
+   "name": "LF351 Wide-Bandwidth Single JFET-Input Operational Amplifier",
+   "h1": "LF351 Wide-Bandwidth Single JFET-Input Operational Amplifier (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Op-Amp",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "6 V to 32 V",
+   "currentOutput": "",
+   "applications": "Audio stages, Active filters, Integrators, High-impedance buffers",
+   "alternatives": "",
+   "datasheetUrl": "https://www.st.com/resource/en/datasheet/lf351.pdf",
+   "priority": "Medium",
+   "shortDescription": "LF351 wide-bandwidth single JFET-input operational amplifier, DIP-8. In stock in India at ₹129 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Gain-bandwidth": "4 MHz typical",
+    "Slew rate": "16 V/µs typical",
+    "Input bias current": "20 pA typical",
+    "Input offset current": "5 pA typical",
+    "Input noise": "15 nV/√Hz typical",
+    "Total harmonic distortion": "0.01% typical",
+    "Supply": "6 V to 32 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Packages (ST)": "DIP-8, SO-8",
+    "Package in stock": "DIP-8",
+    "Reference part": "LF351 (STMicroelectronics)"
+   },
+   "metaTitle": "LF351 Single JFET Op-Amp IC, DIP-8 | Buy in India",
+   "metaDescription": "LF351 wide-bandwidth single JFET-input operational amplifier, DIP-8. In stock at ₹129 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "LF351 IC",
+   "lsiKeywords": "LF351 price India, buy LF351 online, LF351 datasheet, single jfet op-amp",
+   "h2Tags": "",
+   "price": 129.0,
+   "priceDisplay": "₹129 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the LF351?",
+     "a": "The LF351 is a wide-bandwidth single JFET-input operational amplifier. Its input bias and offset currents are in the picoamp range (20 pA and 5 pA typical), and the input offset voltage can be trimmed with the two offset-null pins."
+    },
+    {
+     "q": "What is the LF351 used for?",
+     "a": "Typical uses include audio stages, active filters, integrators and high-impedance buffers."
+    },
+    {
+     "q": "What supply voltage does the LF351 need?",
+     "a": "The STMicroelectronics datasheet for the LF351 gives a supply range of 6 V to 32 V."
+    },
+    {
+     "q": "What is the LF351 price in India?",
+     "a": "Mirai lists the LF351 at ₹129 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "LF353 – Dual JFET Op-Amp",
+     "toPartNumber": "LF353",
+     "toSlug": "integrated-circuit/lf353",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LF356 – JFET-Input Op-Amp",
+     "toPartNumber": "LF356",
+     "toSlug": "integrated-circuit/lf356",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "TL082 – Dual JFET Op-Amp",
+     "toPartNumber": "TL082",
+     "toSlug": "integrated-circuit/tl082",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "STMicroelectronics",
+      "title": "LF351 Wide bandwidth single JFET operational amplifiers",
+      "docNumber": "",
+      "revision": "Rev. 2, April 2008",
+      "url": "https://www.st.com/resource/en/datasheet/lf351.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The LF351 is a single JFET-input op-amp with a 4 MHz gain-bandwidth product and a 16 V/µs slew rate. Its input bias and offset currents are in the picoamp range (20 pA and 5 pA typical), and the input offset voltage can be trimmed with the two offset-null pins.",
+    "Distortion is 0.01% and input noise 15 nV/√Hz typical, the output is short-circuit protected and operation is latch-up free. STMicroelectronics specifies the LF351 for 0 °C to 70 °C.",
+    "Mirai stocks LF351 (DIP-8) at ₹129 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the STMicroelectronics datasheet for the LF351. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "LF351",
+     "package": "DIP-8",
+     "price": 129.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "lf353",
    "partNumber": "LF353",
    "fullSlug": "integrated-circuit/lf353",
@@ -28699,6 +31490,12 @@
      "anchorText": "LF412 – Dual FET-Input Op-Amp",
      "toPartNumber": "LF412",
      "toSlug": "integrated-circuit/lf412",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LF351 – Single JFET Op-Amp",
+     "toPartNumber": "LF351",
+     "toSlug": "integrated-circuit/lf351",
      "location": "Related Products"
     }
    ],
@@ -30825,7 +33622,7 @@
     },
     {
      "q": "What is the 78Mxx price in India?",
-     "a": "Mirai lists the 78Mxx at ₹19 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+     "a": "Mirai lists the 78M05, 78M08, 78M09, 78M12 and 78M15 at ₹19 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
     }
    ],
    "heroImage": {
@@ -30855,6 +33652,12 @@
      "anchorText": "LM79xx – Negative Voltage Regulator",
      "toPartNumber": "LM79xx",
      "toSlug": "voltage-regulator/79xx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "79Mxx – 500mA Negative Regulator",
+     "toPartNumber": "79Mxx",
+     "toSlug": "voltage-regulator/79mxx",
      "location": "Related Products"
     },
     {
@@ -30909,6 +33712,137 @@
     },
     {
      "pn": "78M15",
+     "package": "TO-252/DPAK",
+     "price": 19.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "79mxx",
+   "partNumber": "79Mxx",
+   "fullSlug": "voltage-regulator/79mxx",
+   "name": "79Mxx 500 mA Negative Fixed-Voltage Regulator Series (79M12, 79M15)",
+   "h1": "79Mxx 500 mA Negative Fixed-Voltage Regulator Series (79M12, 79M15, TO-252/DPAK)",
+   "category": "voltage-regulator",
+   "categoryLabel": "Linear Regulator",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "TO-252/DPAK",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Negative rails for op-amp circuits, Split ±12 V and ±15 V supplies, Local negative rails on a board",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/mc79m00-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "79M12 and 79M15: 500 mA negative fixed-voltage regulators, TO-252/DPAK. In stock in India at ₹19 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output current": "More than 0.5 A with adequate heatsinking",
+    "Output voltages (onsemi MC79M00)": "−5 V, −8 V, −12 V and −15 V",
+    "Output voltage at 25 °C": "79M12: −11.5 V to −12.5 V; 79M15: −14.4 V to −15.6 V",
+    "Dropout": "1.1 V typical at 500 mA",
+    "Ripple rejection": "60 dB typical at 120 Hz",
+    "Maximum input": "−35 V",
+    "Protection": "Current limiting, thermal shutdown, safe-area compensation",
+    "Packages (onsemi)": "TO-220, DPAK",
+    "Package in stock": "TO-252/DPAK",
+    "Reference part": "MC79M00 series (onsemi)"
+   },
+   "metaTitle": "79M12, 79M15 500mA Negative Regulator | Buy in India",
+   "metaDescription": "79M12 and 79M15: 500 mA negative fixed-voltage regulators, TO-252/DPAK. In stock at ₹19 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "79Mxx regulator",
+   "lsiKeywords": "79M12 price India, 79M15 price India, buy 79Mxx online, 79Mxx datasheet, 500ma negative regulator",
+   "h2Tags": "",
+   "price": 19.0,
+   "priceDisplay": "₹19 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What are the 79Mxx regulators?",
+     "a": "The 79Mxx parts (79M12, 79M15) are a 500 mA negative fixed-voltage regulator series. Each part number gives one fixed output: the 79M12 is −12 V and the 79M15 is −15 V."
+    },
+    {
+     "q": "What are the 79Mxx regulators used for?",
+     "a": "Typical uses include negative rails for op-amp circuits, split ±12 V and ±15 V supplies, and local negative rails on a board."
+    },
+    {
+     "q": "What is the 79Mxx price in India?",
+     "a": "Mirai lists the 79M12 and 79M15 at ₹19 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "78Mxx – 500mA Positive Regulator",
+     "toPartNumber": "78Mxx",
+     "toSlug": "voltage-regulator/78mxx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM79xx – Negative Voltage Regulator",
+     "toPartNumber": "LM79xx",
+     "toSlug": "voltage-regulator/79xx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "78xx (7805 to 7824) positive regulators",
+     "toPartNumber": "78XX",
+     "toSlug": "voltage-regulator/78xx",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "MC79M00 Series 500 mA Negative Voltage Regulators",
+      "docNumber": "MC79M00/D",
+      "revision": "Rev. 16, February 2026",
+      "url": "https://www.onsemi.com/pdf/datasheet/mc79m00-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 79Mxx parts are three-terminal regulators for negative rails up to 500 mA, the complements of the 78Mxx positive regulators. Each part number gives one fixed output: the 79M12 is −12 V and the 79M15 is −15 V.",
+    "They have current limiting, thermal shutdown and output safe-area compensation, and with adequate heatsinking deliver more than 0.5 A. The input must stay typically 1.1 V more negative than the output, even at the high point of the input ripple.",
+    "Mirai stocks 79M12 (TO-252/DPAK) and 79M15 (TO-252/DPAK) at ₹19 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the onsemi datasheet for the MC79M00 series. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "79M12",
+     "package": "TO-252/DPAK",
+     "price": 19.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "79M15",
      "package": "TO-252/DPAK",
      "price": 19.0,
      "gst": 18.0
@@ -31148,6 +34082,266 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "atmega128a",
+   "partNumber": "ATmega128A",
+   "fullSlug": "microcontroller/atmega128a",
+   "name": "ATmega128A 8-Bit AVR Microcontroller with 128 KB Flash",
+   "h1": "ATmega128A 8-Bit AVR Microcontroller with 128 KB Flash (TQFP-64)",
+   "category": "microcontroller",
+   "categoryLabel": "Microcontroller",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "TQFP-64",
+   "pins": "64",
+   "supplyVoltage": "2.7 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Embedded control boards that need many I/O lines, Designs with two serial (USART) ports, Capacitive touch buttons and sliders (Atmel QTouch library), Upgrades of ATmega103 designs",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8151-8-bit-AVR-ATmega128A_Datasheet.pdf",
+   "priority": "Medium",
+   "shortDescription": "ATmega128A 8-bit AVR microcontroller with 128 KB flash, TQFP-64. In stock in India at ₹399 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Core": "8-bit AVR RISC, up to 16 MIPS at 16 MHz",
+    "Flash": "128 KB, in-system self-programmable",
+    "EEPROM": "4 KB",
+    "SRAM": "4 KB",
+    "I/O lines": "53",
+    "ADC": "8-channel, 10-bit",
+    "Serial interfaces": "2 USARTs, SPI, two-wire serial interface (TWI, I2C)",
+    "Timers": "Two 8-bit and two 16-bit timer/counters",
+    "Debug and programming": "JTAG (IEEE 1149.1), SPI",
+    "Supply": "2.7 V to 5.5 V",
+    "Clock speed": "0 to 16 MHz",
+    "Packages (ATmega128A)": "64-lead TQFP, 64-pad QFN/MLF",
+    "Package in stock": "TQFP-64",
+    "Reference part": "ATmega128A (Microchip Technology)"
+   },
+   "metaTitle": "ATmega128A 8-bit AVR Microcontroller, TQFP-64 | Buy in India",
+   "metaDescription": "ATmega128A 8-bit AVR microcontroller with 128 KB flash, TQFP-64. In stock at ₹399 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "ATmega128A microcontroller",
+   "lsiKeywords": "ATmega128A price India, buy ATmega128A online, ATmega128A datasheet, 8-bit avr microcontroller",
+   "h2Tags": "",
+   "price": 399.0,
+   "priceDisplay": "₹399 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the ATmega128A?",
+     "a": "The ATmega128A is an 8-bit AVR microcontroller with 128 KB flash. Most of its 133 instructions run in a single clock cycle, giving up to 16 MIPS at 16 MHz."
+    },
+    {
+     "q": "What is the ATmega128A used for?",
+     "a": "Typical uses include embedded control boards that need many I/O lines, designs with two serial (USART) ports, capacitive touch buttons and sliders (Atmel QTouch library), and upgrades of ATmega103 designs."
+    },
+    {
+     "q": "What supply voltage does the ATmega128A need?",
+     "a": "The Microchip Technology datasheet for the ATmega128A gives a supply range of 2.7 V to 5.5 V."
+    },
+    {
+     "q": "What is the ATmega128A price in India?",
+     "a": "Mirai lists the ATmega128A at ₹399 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "ATmega8535 – 8-bit AVR Microcontroller",
+     "toPartNumber": "ATmega8535",
+     "toSlug": "microcontroller/atmega8535",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "ATMEGA32A-AU – 8-bit AVR Microcontroller",
+     "toPartNumber": "ATMEGA32A-AU",
+     "toSlug": "microcontroller/atmega32aau",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "ATmega128A 8-bit AVR Microcontroller, Datasheet Complete (Atmel datasheet)",
+      "docNumber": "Atmel-8151J",
+      "revision": "September 2015",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8151-8-bit-AVR-ATmega128A_Datasheet.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The ATmega128A is an 8-bit AVR microcontroller with 4 KB of SRAM, 4 KB of EEPROM and 128 KB of in-system self-programmable flash. Most of its 133 instructions run in a single clock cycle, giving up to 16 MIPS at 16 MHz.",
+    "It has 53 programmable I/O lines, an 8-channel 10-bit ADC, two USARTs, SPI, a two-wire serial interface, four timer/counters and a JTAG interface for programming and on-chip debugging. A fuse selects ATmega103 compatibility mode. It runs from 2.7 V to 5.5 V.",
+    "Mirai stocks ATMEGA128A (TQFP-64) at ₹399 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the ATmega128A. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "ATMEGA128A",
+     "package": "TQFP-64",
+     "price": 399.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "atmega8535",
+   "partNumber": "ATmega8535",
+   "fullSlug": "microcontroller/atmega8535",
+   "name": "ATmega8535 8-Bit AVR Microcontroller with 8 KB Flash",
+   "h1": "ATmega8535 8-Bit AVR Microcontroller with 8 KB Flash",
+   "category": "microcontroller",
+   "categoryLabel": "Microcontroller",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.5 V to 5.5 V (the low-voltage ATmega8535L runs from 2.7 V to 5.5 V)",
+   "currentOutput": "",
+   "applications": "5 V embedded control, Analog sensing with the built-in 10-bit ADC, Serial communication over USART or SPI",
+   "alternatives": "",
+   "datasheetUrl": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc2502.pdf",
+   "priority": "Medium",
+   "shortDescription": "ATmega8535 8-bit AVR microcontroller with 8 KB flash. In stock in India at ₹275 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Core": "8-bit AVR RISC, up to 16 MIPS at 16 MHz",
+    "Flash": "8 KB, in-system self-programmable",
+    "EEPROM": "512 bytes",
+    "SRAM": "512 bytes",
+    "I/O lines": "32",
+    "ADC": "8-channel, 10-bit",
+    "Serial interfaces": "USART, SPI, two-wire serial interface",
+    "Timers": "Two 8-bit and one 16-bit timer/counter",
+    "PWM channels": "4",
+    "Supply": "4.5 V to 5.5 V (ATmega8535); 2.7 V to 5.5 V (ATmega8535L)",
+    "Clock speed": "0 to 16 MHz (ATmega8535); 0 to 8 MHz (ATmega8535L)",
+    "Packages (ATmega8535)": "40-pin PDIP; 44-lead TQFP and PLCC; 44-pad QFN/MLF",
+    "Package in stock": "On request",
+    "Reference part": "ATmega8535 (Microchip Technology)"
+   },
+   "metaTitle": "ATmega8535 8-bit AVR Microcontroller | Buy in India",
+   "metaDescription": "ATmega8535 8-bit AVR microcontroller with 8 KB flash. In stock at ₹275 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "ATmega8535 microcontroller",
+   "lsiKeywords": "ATmega8535 price India, buy ATmega8535 online, ATmega8535 datasheet, 8-bit avr microcontroller",
+   "h2Tags": "",
+   "price": 275.0,
+   "priceDisplay": "₹275 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the ATmega8535?",
+     "a": "The ATmega8535 is an 8-bit AVR microcontroller with 8 KB flash. It runs up to 16 MIPS at 16 MHz."
+    },
+    {
+     "q": "What is the ATmega8535 used for?",
+     "a": "Typical uses include 5 V embedded control, analog sensing with the built-in 10-bit ADC and serial communication over USART or SPI."
+    },
+    {
+     "q": "What supply voltage does the ATmega8535 need?",
+     "a": "The Microchip Technology datasheet for the ATmega8535 gives a supply range of 4.5 V to 5.5 V (the low-voltage ATmega8535L runs from 2.7 V to 5.5 V)."
+    },
+    {
+     "q": "What is the ATmega8535 price in India?",
+     "a": "Mirai lists the ATmega8535 at ₹275 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "ATMEGA32A-AU – 8-bit AVR Microcontroller",
+     "toPartNumber": "ATMEGA32A-AU",
+     "toSlug": "microcontroller/atmega32aau",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "ATmega128A – 8-bit AVR Microcontroller",
+     "toPartNumber": "ATmega128A",
+     "toSlug": "microcontroller/atmega128a",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "ATMEGA16A-PU – AVR MCU DIP-40",
+     "toPartNumber": "ATMEGA16A-PU",
+     "toSlug": "integrated-circuit/atmega16apu",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Microchip Technology",
+      "title": "ATmega8535/ATmega8535L 8-bit AVR Microcontroller with 8K Bytes In-System Programmable Flash (Atmel datasheet)",
+      "docNumber": "Atmel-2502K",
+      "revision": "2502K–AVR–10/06, October 2006",
+      "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/doc2502.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The ATmega8535 is an 8-bit AVR microcontroller with 8 KB of in-system self-programmable flash, 512 bytes of EEPROM, 512 bytes of SRAM and 32 programmable I/O lines. It runs up to 16 MIPS at 16 MHz.",
+    "Peripherals include an 8-channel 10-bit ADC, a USART, SPI, a two-wire serial interface, two 8-bit and one 16-bit timer/counters and four PWM channels. The ATmega8535 runs from 4.5 V to 5.5 V at up to 16 MHz; the low-voltage ATmega8535L runs from 2.7 V at up to 8 MHz.",
+    "Mirai stocks ATMEGA8535 (package on request) at ₹275 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Microchip Technology datasheet for the ATmega8535. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "ATMEGA8535",
+     "package": "",
+     "price": 275.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "dg408",
    "partNumber": "DG408",
    "fullSlug": "integrated-circuit/dg408",
@@ -31249,6 +34443,125 @@
      "pn": "DG408D",
      "package": "",
      "price": 145.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "ir2520d",
+   "partNumber": "IR2520D",
+   "fullSlug": "integrated-circuit/ir2520d",
+   "name": "IR2520D Adaptive Ballast Controller with 600 V Half-Bridge Driver",
+   "h1": "IR2520D Adaptive Ballast Controller with 600 V Half-Bridge Driver (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Ballast Controller",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Compact fluorescent lamps (CFLs), Electronic fluorescent lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.infineon.com/dgdl/ir2520d.pdf",
+   "priority": "Medium",
+   "shortDescription": "IR2520D adaptive ballast controller with 600 V half-bridge driver, DIP-8. In stock in India at ₹155 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "High-side offset": "Up to 600 V",
+    "Oscillator": "Voltage-controlled, 0 to 6 V input; minimum frequency set by RFMIN (20 kΩ to 140 kΩ)",
+    "Frequency range": "34 kHz (VCO at 6 V) to 86 kHz (VCO at 0 V), typical with RFMIN = 82 kΩ",
+    "Start-up current": "80 µA",
+    "VCC clamp": "15.6 V internal zener",
+    "Undervoltage lockout": "12.6 V rising, 10.0 V falling (typical)",
+    "Protection": "Crest-factor over-current, adaptive zero-voltage switching",
+    "Packages": "8-pin DIP (IR2520D), 8-pin SOIC (IR2520DS)",
+    "Package in stock": "DIP-8",
+    "Reference part": "IR2520D (Infineon Technologies)"
+   },
+   "metaTitle": "IR2520D Adaptive Ballast Control IC, DIP-8 | Buy in India",
+   "metaDescription": "IR2520D adaptive ballast controller with 600 V half-bridge driver, DIP-8. In stock at ₹155 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "IR2520D IC",
+   "lsiKeywords": "IR2520D price India, buy IR2520D online, IR2520D datasheet, adaptive ballast control ic",
+   "h2Tags": "",
+   "price": 155.0,
+   "priceDisplay": "₹155 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the IR2520D?",
+     "a": "The IR2520D is an adaptive ballast controller with 600 V half-bridge driver. It includes adaptive zero-voltage switching, internal crest-factor over-current protection and an integrated bootstrap FET."
+    },
+    {
+     "q": "What is the IR2520D used for?",
+     "a": "Typical uses include compact fluorescent lamps (CFLs) and electronic fluorescent lamp ballasts."
+    },
+    {
+     "q": "What is the IR2520D price in India?",
+     "a": "Mirai lists the IR2520D at ₹155 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "IR2110 / IR2113 high- and low-side gate driver",
+     "toPartNumber": "IR2110",
+     "toSlug": "integrated-circuit/ir2110",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "L6565 – Quasi-Resonant SMPS Controller",
+     "toPartNumber": "L6565",
+     "toSlug": "integrated-circuit/l6565",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Infineon Technologies",
+      "title": "IR2520D(S) & (PbF) Adaptive Ballast Control IC (International Rectifier datasheet)",
+      "docNumber": "PD60212",
+      "revision": "Rev. C",
+      "url": "https://www.infineon.com/dgdl/ir2520d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The IR2520D is a complete adaptive ballast controller and 600 V half-bridge driver in one 8-pin IC, made for fluorescent lighting. It includes adaptive zero-voltage switching, internal crest-factor over-current protection and an integrated bootstrap FET.",
+    "The lamp frequency comes from a voltage-controlled oscillator (0 to 6 V input) whose minimum frequency is set with one external resistor. Start-up current is 80 µA and an internal 15.6 V zener clamps VCC.",
+    "Mirai stocks IR2520D (DIP-8) at ₹155 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Infineon Technologies datasheet for the IR2520D. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "IR2520D",
+     "package": "DIP-8",
+     "price": 155.0,
      "gst": 18.0
     }
    ],
@@ -32723,6 +36036,12 @@
      "anchorText": "78Mxx – 500mA Positive Regulator",
      "toPartNumber": "78Mxx",
      "toSlug": "voltage-regulator/78mxx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "79Mxx – 500mA Negative Regulator",
+     "toPartNumber": "79Mxx",
+     "toSlug": "voltage-regulator/79mxx",
      "location": "Related Products"
     }
    ],
