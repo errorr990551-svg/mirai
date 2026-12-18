@@ -32846,6 +32846,143 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "4n25",
+   "partNumber": "4N25",
+   "fullSlug": "integrated-circuit/4n25",
+   "name": "4N25 / 4N28 6-Pin General-Purpose Phototransistor Optocoupler",
+   "h1": "4N25 / 4N28 6-Pin General-Purpose Phototransistor Optocoupler (DIP-6)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-6",
+   "pins": "6",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Power supply regulators, Digital logic inputs, Microprocessor inputs",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/4n37m-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "4N25 / 4N28 6-pin general-purpose phototransistor optocoupler, DIP-6. In stock in India from ₹15 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Current transfer ratio (4N25)": "20% minimum at IF = 10 mA, VCE = 10 V (4N25M)",
+    "Current transfer ratio (4N28)": "10% minimum at IF = 10 mA, VCE = 10 V (4N28M)",
+    "Output": "Silicon phototransistor, base on pin 6",
+    "Emitter": "Gallium arsenide infrared LED",
+    "Collector-emitter voltage": "30 V maximum",
+    "Saturation voltage": "0.5 V maximum at IC = 2 mA, IF = 50 mA",
+    "LED forward voltage": "1.18 V typical, 1.50 V maximum at IF = 10 mA",
+    "LED forward current": "60 mA maximum",
+    "Switching time": "2 µs typical turn-on and turn-off (IF = 10 mA, VCC = 10 V, RL = 100 Ω)",
+    "Isolation": "4170 VAC RMS for 1 minute (UL 1577)",
+    "Working insulation voltage": "850 V peak (DIN EN/IEC 60747-5-5)",
+    "Operating temperature": "−40 °C to +100 °C",
+    "Package": "6-pin DIP",
+    "Package in stock": "DIP-6",
+    "Reference part": "4N25M and 4N28M (onsemi)"
+   },
+   "metaTitle": "4N25 / 4N28 Phototransistor Optocoupler DIP-6 | Mirai India",
+   "metaDescription": "4N25 / 4N28 6-pin general-purpose phototransistor optocoupler, DIP-6. In stock from ₹15 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "4N25 optocoupler",
+   "lsiKeywords": "4N25 price India, 4N28 price India, buy 4N25 online, 4N25 datasheet, phototransistor optocoupler",
+   "h2Tags": "",
+   "price": 15.0,
+   "priceDisplay": "from ₹15 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 4N25?",
+     "a": "The 4N25 is a 6-pin general-purpose phototransistor optocoupler. The base of the phototransistor is brought out on pin 6."
+    },
+    {
+     "q": "What is the 4N25 used for?",
+     "a": "Typical uses include power supply regulators, digital logic inputs and microprocessor inputs."
+    },
+    {
+     "q": "What is the 4N25 price in India?",
+     "a": "Mirai lists the 4N25 at ₹15 and the 4N28 at ₹16 per piece for 1–9 pieces, plus 18% GST. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "4N35 – Phototransistor Optocoupler",
+     "toPartNumber": "4N35",
+     "toSlug": "integrated-circuit/4n35",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCT2E – Phototransistor Optocoupler",
+     "toPartNumber": "MCT2E",
+     "toSlug": "integrated-circuit/mct2e",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CNY17 – 70 V Phototransistor Optocoupler",
+     "toPartNumber": "CNY17",
+     "toSlug": "integrated-circuit/cny17",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "4N25M, 4N26M, 4N27M, 4N28M, 4N35M, 4N36M, 4N37M - 6-Pin General Purpose Phototransistor Optocouplers",
+      "docNumber": "4N37M/D",
+      "revision": "Rev. 2, September 2021",
+      "url": "https://www.onsemi.com/pdf/datasheet/4n37m-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 4N25 is a general-purpose optocoupler: a gallium arsenide infrared LED drives a silicon phototransistor in a standard 6-pin DIP, so a signal can pass between two circuits whose grounds stay separate. The base of the phototransistor is brought out on pin 6.",
+    "onsemi guarantees at least 20% current transfer ratio for the 4N25M and 10% for the 4N28M, at 10 mA of LED current and 10 V across the transistor. The phototransistor is rated for 30 V, switching takes about 2 µs, and the coupler is UL 1577 recognized for 4170 VAC RMS for 1 minute. The same onsemi datasheet covers the 4N35M, 4N36M and 4N37M, the 100% minimum CTR grades.",
+    "Mirai stocks 4N25 (DIP-6, ₹15) and 4N28 (DIP-6, ₹16); prices are per piece for 1–9 pieces, plus 18% GST. Specifications on this page come from the onsemi datasheet for the 4N25M and 4N28M. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 4N25 and 4N28 in stock carry the industry-standard part numbers without onsemi's M suffix. Current transfer ratio and other limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "4N25",
+     "package": "DIP-6",
+     "price": 15.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "4N28",
+     "package": "DIP-6",
+     "price": 16.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "4n35",
    "partNumber": "4N35",
    "fullSlug": "integrated-circuit/4n35",
@@ -32941,6 +33078,12 @@
      "anchorText": "6N137 – 10 MBd Logic-Output Optocoupler",
      "toPartNumber": "6N137",
      "toSlug": "integrated-circuit/6n137",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "4N25 – Phototransistor Optocoupler",
+     "toPartNumber": "4N25",
+     "toSlug": "integrated-circuit/4n25",
      "location": "Related Products"
     }
    ],
@@ -33387,6 +33530,149 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "cny17",
+   "partNumber": "CNY17",
+   "fullSlug": "integrated-circuit/cny17",
+   "name": "CNY17 6-Pin 70 V Phototransistor Optocoupler (CNY17-2, CNY17-3, CNY17-4)",
+   "h1": "CNY17 6-Pin 70 V Phototransistor Optocoupler (CNY17-2, CNY17-3, CNY17-4; DIP-6)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-6",
+   "pins": "6",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Power supply regulators, Digital logic inputs, Microprocessor inputs, Appliance sensor systems, Industrial controls",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/cny17f4m-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "CNY17-2, CNY17-3 and CNY17-4: 6-pin 70 V phototransistor optocouplers, DIP-6. In stock in India at ₹19 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Current transfer ratio (CNY17-2)": "63% to 125% at IF = 10 mA, VCE = 5 V",
+    "Current transfer ratio (CNY17-3)": "100% to 200% at IF = 10 mA, VCE = 5 V",
+    "Current transfer ratio (CNY17-4)": "160% to 320% at IF = 10 mA, VCE = 5 V",
+    "Collector-emitter breakdown voltage": "70 V minimum",
+    "Output": "NPN phototransistor, base on pin 6",
+    "Emitter": "Gallium arsenide infrared LED",
+    "Collector current": "50 mA maximum (continuous)",
+    "LED forward voltage": "1.15 V typical, 1.50 V maximum at IF = 10 mA",
+    "Switching time": "2.0 µs typical turn-on, 3.0 µs typical turn-off; 10.0 µs maximum (IC = 2.0 mA, VCC = 10 V, RL = 100 Ω)",
+    "Isolation": "4170 VAC RMS for 1 minute (UL 1577)",
+    "Working insulation voltage": "850 V peak (DIN EN/IEC 60747-5-5)",
+    "Operating temperature": "−40 °C to +100 °C",
+    "Package": "6-pin DIP",
+    "Package in stock": "DIP-6",
+    "Reference part": "CNY172M, CNY173M and CNY174M (onsemi)"
+   },
+   "metaTitle": "CNY17-2/-3/-4 70 V Phototransistor Optocoupler | Mirai",
+   "metaDescription": "CNY17-2, CNY17-3 and CNY17-4: 6-pin 70 V phototransistor optocouplers, DIP-6. In stock at ₹19 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "CNY17 optocoupler",
+   "lsiKeywords": "CNY17-2 price India, CNY17-3 price India, CNY17-4 price India, buy CNY17 online, CNY17 datasheet, 70 v phototransistor optocoupler",
+   "h2Tags": "",
+   "price": 19.0,
+   "priceDisplay": "₹19 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What are the CNY17 optocouplers?",
+     "a": "The CNY17-2, CNY17-3 and CNY17-4 are 6-pin 70 V phototransistor optocouplers. The CNY17 is sold in current-transfer-ratio (CTR) groups with a closely matched range, which keeps unit-to-unit variation low."
+    },
+    {
+     "q": "What are the CNY17 optocouplers used for?",
+     "a": "Typical uses include power supply regulators, digital logic inputs, microprocessor inputs, appliance sensor systems and industrial controls."
+    },
+    {
+     "q": "What is the CNY17 price in India?",
+     "a": "Mirai lists the CNY17-2, CNY17-3 and CNY17-4 at ₹19 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "4N35 – Phototransistor Optocoupler",
+     "toPartNumber": "4N35",
+     "toSlug": "integrated-circuit/4n35",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "4N25 – Phototransistor Optocoupler",
+     "toPartNumber": "4N25",
+     "toSlug": "integrated-circuit/4n25",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MCT2E – Phototransistor Optocoupler",
+     "toPartNumber": "MCT2E",
+     "toSlug": "integrated-circuit/mct2e",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "CNY17 Series, MOC8106M - 6-Pin DIP High BVCEO Phototransistor Optocouplers",
+      "docNumber": "CNY17F4M/D",
+      "revision": "Rev. 3, December 2022",
+      "url": "https://www.onsemi.com/pdf/datasheet/cny17f4m-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The CNY17 is a 6-pin phototransistor optocoupler, a gallium arsenide infrared LED coupled to an NPN phototransistor, whose transistor withstands at least 70 V between collector and emitter. The CNY17 is sold in current-transfer-ratio (CTR) groups with a closely matched range, which keeps unit-to-unit variation low.",
+    "The CNY17-2, CNY17-3 and CNY17-4 are three of those groups: at 10 mA of LED current, onsemi specifies 63% to 125% CTR for the CNY172M, 100% to 200% for the CNY173M and 160% to 320% for the CNY174M. The transistor base is on pin 6, switching takes 2 µs to 3 µs typical, and the coupler is UL 1577 recognized for 4170 VAC RMS for 1 minute.",
+    "Mirai stocks CNY17-2 (DIP-6), CNY17-3 (DIP-6) and CNY17-4 (DIP-6) at ₹19 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the onsemi datasheet for the CNY172M, CNY173M and CNY174M. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The CNY17-2, CNY17-3 and CNY17-4 in stock carry the industry-standard part numbers; onsemi sells these grades as the CNY172M, CNY173M and CNY174M. Limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "CNY17-2",
+     "package": "DIP-6",
+     "price": 19.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "CNY17-3",
+     "package": "DIP-6",
+     "price": 19.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "CNY17-4",
+     "package": "DIP-6",
+     "price": 19.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "h11a1",
    "partNumber": "H11A1",
    "fullSlug": "integrated-circuit/h11a1",
@@ -33471,6 +33757,12 @@
      "toPartNumber": "EL817C",
      "toSlug": "integrated-circuit/el817c",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "H11AA1 – AC-Input Phototransistor Optocoupler",
+     "toPartNumber": "H11AA1",
+     "toSlug": "integrated-circuit/h11aa1",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -33496,6 +33788,404 @@
      "pn": "H11A1",
      "package": "DIP-6",
      "price": 35.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "h11aa1",
+   "partNumber": "H11AA1",
+   "fullSlug": "integrated-circuit/h11aa1",
+   "name": "H11AA1 6-Pin AC-Input Phototransistor Optocoupler",
+   "h1": "H11AA1 6-Pin AC-Input Phototransistor Optocoupler (DIP-6)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-6",
+   "pins": "6",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "AC line monitors, Unknown-polarity DC sensors, Telephone line interfaces",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/h11aa4m-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "H11AA1 6-pin AC-input phototransistor optocoupler, DIP-6. In stock in India at ₹34 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Input": "Two gallium arsenide infrared LEDs in inverse parallel",
+    "Output": "Silicon phototransistor, base on pin 6",
+    "Current transfer ratio": "20% minimum at IF = ±10 mA, VCE = 10 V",
+    "CTR symmetry": "0.33 to 3.00 between the two input polarities",
+    "Saturation voltage": "0.40 V maximum at IF = ±10 mA, IC = 0.5 mA",
+    "Input forward voltage": "1.17 V typical, 1.50 V maximum at IF = ±10 mA",
+    "Input current": "60 mA maximum (continuous)",
+    "Collector-emitter breakdown voltage": "30 V minimum",
+    "Isolation": "4170 VAC RMS for 1 minute (UL 1577)",
+    "Working insulation voltage": "850 V peak (DIN EN/IEC 60747-5-5)",
+    "Operating temperature": "−40 °C to +100 °C",
+    "Package": "6-pin DIP",
+    "Package in stock": "DIP-6",
+    "Reference part": "H11AA1M (onsemi)"
+   },
+   "metaTitle": "H11AA1 AC-Input Phototransistor Optocoupler | Buy in India",
+   "metaDescription": "H11AA1 6-pin AC-input phototransistor optocoupler, DIP-6. In stock at ₹34 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "H11AA1 optocoupler",
+   "lsiKeywords": "H11AA1 price India, buy H11AA1 online, H11AA1 datasheet, ac-input phototransistor optocoupler",
+   "h2Tags": "",
+   "price": 34.0,
+   "priceDisplay": "₹34 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the H11AA1?",
+     "a": "The H11AA1 is a 6-pin AC-input phototransistor optocoupler. Input current in either direction turns the output on, so it can sense an AC signal or a DC signal of unknown polarity, and the input has built-in reverse-polarity protection."
+    },
+    {
+     "q": "What is the H11AA1 used for?",
+     "a": "Typical uses include AC line monitors, unknown-polarity DC sensors and telephone line interfaces."
+    },
+    {
+     "q": "What is the H11AA1 price in India?",
+     "a": "Mirai lists the H11AA1 at ₹34 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "H11A1 – Phototransistor Optocoupler",
+     "toPartNumber": "H11A1",
+     "toSlug": "integrated-circuit/h11a1",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-3700 – AC/DC Threshold Detector Optocoupler",
+     "toPartNumber": "HCPL-3700",
+     "toSlug": "integrated-circuit/hcpl-3700",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "4N35 – Phototransistor Optocoupler",
+     "toPartNumber": "4N35",
+     "toSlug": "integrated-circuit/4n35",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "H11AA1M, H11AA4M - 6-Pin DIP AC Input Phototransistor Optocouplers",
+      "docNumber": "H11AA4M/D",
+      "revision": "Rev. 2, September 2026",
+      "url": "https://www.onsemi.com/pdf/datasheet/h11aa4m-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The H11AA1 has two gallium arsenide infrared LEDs connected in inverse parallel on its input, driving a single silicon phototransistor. Input current in either direction turns the output on, so it can sense an AC signal or a DC signal of unknown polarity, and the input has built-in reverse-polarity protection.",
+    "onsemi specifies the H11AA1M for at least 20% current transfer ratio at ±10 mA of input current, with the CTR of the two polarities matched within a ratio of 0.33 to 3.00. The phototransistor breaks down at no less than 30 V, its base is on pin 6, and the coupler is UL 1577 recognized for 4170 VAC RMS for 1 minute.",
+    "Mirai stocks H11AA1 (DIP-6) at ₹34 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the onsemi datasheet for the H11AA1M. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The H11AA1 in stock carries the industry-standard part number without onsemi's M suffix. Current transfer ratio and other limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "H11AA1",
+     "package": "DIP-6",
+     "price": 34.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "h11f1",
+   "partNumber": "H11F1",
+   "fullSlug": "integrated-circuit/h11f1",
+   "name": "H11F1 6-Pin Photo-FET Optocoupler",
+   "h1": "H11F1 6-Pin Photo-FET Optocoupler (DIP-6)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-6",
+   "pins": "6",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Isolated variable attenuators, Automatic gain control, Active filter fine tuning and band switching, Isolated sample-and-hold circuits, Multiplexed optically isolated A/D conversion",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/h11f3m-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "H11F1 6-pin photo-FET optocoupler, DIP-6. In stock in India at ₹105 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output": "Symmetrical bilateral silicon photodetector that behaves like an isolated FET",
+    "Emitter": "Gallium aluminium arsenide infrared LED",
+    "On-state resistance": "200 Ω maximum at IF = 16 mA",
+    "Off-state resistance": "300 MΩ minimum at 15 V, IF = 0",
+    "Resistance range": "100 Ω or less to 300 MΩ or more, as a remote variable resistor",
+    "Signal capability": "60 V peak-to-peak as an analog switch",
+    "Output breakdown voltage": "±30 V minimum, either polarity",
+    "Output current": "±100 mA maximum (continuous)",
+    "Output capacitance": "15 pF maximum (off, 15 V, 1 MHz)",
+    "Turn-on and turn-off time": "45 µs maximum (RL = 50 Ω, IF = 16 mA, 5 V)",
+    "LED forward voltage": "1.3 V typical, 1.75 V maximum at IF = 16 mA",
+    "Isolation": "4170 VAC RMS for 1 minute; 100 GΩ minimum isolation resistance",
+    "Safety approval": "UL recognized (file E90700)",
+    "Operating temperature": "−40 °C to +100 °C",
+    "Package": "6-pin DIP",
+    "Package in stock": "DIP-6",
+    "Reference part": "H11F1M (onsemi)"
+   },
+   "metaTitle": "H11F1 Photo-FET Optocoupler, DIP-6 | Buy in India",
+   "metaDescription": "H11F1 6-pin photo-FET optocoupler, DIP-6. In stock at ₹105 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "H11F1 optocoupler",
+   "lsiKeywords": "H11F1 price India, buy H11F1 online, H11F1 datasheet, photo-fet optocoupler",
+   "h2Tags": "",
+   "price": 105.0,
+   "priceDisplay": "₹105 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the H11F1?",
+     "a": "The H11F1 is a 6-pin photo-FET optocoupler. The detector is electrically isolated from the input and behaves like an ideal isolated FET, made for distortion-free control of low-level AC and DC analog signals."
+    },
+    {
+     "q": "What is the H11F1 used for?",
+     "a": "Typical uses include isolated variable attenuators, automatic gain control, active filter fine tuning and band switching, isolated sample-and-hold circuits, and multiplexed optically isolated A/D conversion."
+    },
+    {
+     "q": "What is the H11F1 price in India?",
+     "a": "Mirai lists the H11F1 at ₹105 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "H11A1 – Phototransistor Optocoupler",
+     "toPartNumber": "H11A1",
+     "toSlug": "integrated-circuit/h11a1",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "H11L1 – Schmitt-Trigger Optocoupler",
+     "toPartNumber": "H11L1",
+     "toSlug": "integrated-circuit/h11l1",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "4N35 – Phototransistor Optocoupler",
+     "toPartNumber": "4N35",
+     "toSlug": "integrated-circuit/4n35",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "H11F1M, H11F2M, H11F3M - Photo FET Optocouplers",
+      "docNumber": "H11F3M/D",
+      "revision": "Rev. 3, September 2022",
+      "url": "https://www.onsemi.com/pdf/datasheet/h11f3m-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The H11F1 couples a gallium aluminium arsenide infrared LED to a symmetrical, bilateral silicon photodetector. The detector is electrically isolated from the input and behaves like an ideal isolated FET, made for distortion-free control of low-level AC and DC analog signals.",
+    "Used as a remote variable resistor, its output spans 100 Ω or less to 300 MΩ or more, with no more than 15 pF of shunt capacitance. As an analog switch it handles 60 V peak-to-peak signals with extremely low offset voltage and no charge injection or latch-up. onsemi specifies the H11F1M for 200 Ω maximum on-resistance at 16 mA of LED current and ±30 V output breakdown, with 4170 VAC RMS input-to-output isolation for 1 minute, and the part is UL recognized (file E90700).",
+    "Mirai stocks H11F1 (DIP-6) at ₹105 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the onsemi datasheet for the H11F1M. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The H11F1 in stock carries the industry-standard part number without onsemi's M suffix. On-resistance and other limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "H11F1",
+     "package": "DIP-6",
+     "price": 105.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "h11l1",
+   "partNumber": "H11L1",
+   "fullSlug": "integrated-circuit/h11l1",
+   "name": "H11L1 6-Pin Schmitt-Trigger Output Optocoupler",
+   "h1": "H11L1 6-Pin Schmitt-Trigger Output Optocoupler (DIP-6)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-6",
+   "pins": "6",
+   "supplyVoltage": "3 V to 15 V",
+   "currentOutput": "",
+   "applications": "Logic-to-logic isolators, Programmable current-level sensors, Line receivers that reject noise and transients, AC-to-TTL conversion and square-wave shaping, Digital programming of power supplies, Computer-to-peripheral interfaces",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/h11l3m-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "H11L1 6-pin Schmitt-trigger output optocoupler, DIP-6. In stock in India at ₹65 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output": "Schmitt trigger with open-collector output; output low while the LED is on",
+    "Turn-on threshold current": "1.6 mA maximum",
+    "Turn-off threshold current": "0.3 mA minimum, 1.0 mA typical",
+    "Hysteresis ratio": "0.50 to 0.90, 0.75 typical (turn-off to turn-on threshold)",
+    "Output low voltage": "0.4 V maximum, sinking 16 mA",
+    "Data rate": "1 MHz typical (NRZ)",
+    "Switching time": "1.0 µs typical turn-on, 1.2 µs typical turn-off; 4.0 µs maximum",
+    "Supply": "3 V to 15 V; 16 V absolute maximum",
+    "Supply current": "1.6 mA typical, 5.0 mA maximum",
+    "LED forward current": "30 mA maximum",
+    "Isolation": "4170 VAC RMS for 1 minute (UL 1577)",
+    "Operating temperature": "−40 °C to +85 °C",
+    "Package": "6-pin DIP",
+    "Package in stock": "DIP-6",
+    "Reference part": "H11L1M (onsemi)"
+   },
+   "metaTitle": "H11L1 Schmitt-Trigger Optocoupler, DIP-6 | Buy in India",
+   "metaDescription": "H11L1 6-pin Schmitt-trigger output optocoupler, DIP-6. In stock at ₹65 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "H11L1 optocoupler",
+   "lsiKeywords": "H11L1 price India, buy H11L1 online, H11L1 datasheet, schmitt-trigger optocoupler",
+   "h2Tags": "",
+   "price": 65.0,
+   "priceDisplay": "₹65 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the H11L1?",
+     "a": "The H11L1 is a 6-pin Schmitt-trigger output optocoupler. Its hysteresis gives noise immunity and squares up slow or noisy input signals, and the open-collector output is logic compatible, sinking 16 mA at 0.4 V maximum."
+    },
+    {
+     "q": "What is the H11L1 used for?",
+     "a": "Typical uses include logic-to-logic isolators, programmable current-level sensors, line receivers that reject noise and transients, AC-to-TTL conversion and square-wave shaping, digital programming of power supplies, and computer-to-peripheral interfaces."
+    },
+    {
+     "q": "What supply voltage does the H11L1 need?",
+     "a": "The onsemi datasheet for the H11L1M gives a supply range of 3 V to 15 V."
+    },
+    {
+     "q": "What is the H11L1 price in India?",
+     "a": "Mirai lists the H11L1 at ₹65 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "6N137 – 10 MBd Logic-Output Optocoupler",
+     "toPartNumber": "6N137",
+     "toSlug": "integrated-circuit/6n137",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "H11A1 – Phototransistor Optocoupler",
+     "toPartNumber": "H11A1",
+     "toSlug": "integrated-circuit/h11a1",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "6N138 – High-Gain Optocoupler",
+     "toPartNumber": "6N138",
+     "toSlug": "integrated-circuit/6n138",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "H11L1M, H11L2M, H11L3M - 6-Pin DIP Schmitt Trigger Output Optocoupler",
+      "docNumber": "H11L3M/D",
+      "revision": "Rev. 4, September 2024",
+      "url": "https://www.onsemi.com/pdf/datasheet/h11l3m-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The H11L1 couples a gallium arsenide infrared LED to a high-speed integrated detector whose output stage is a Schmitt trigger. Its hysteresis gives noise immunity and squares up slow or noisy input signals, and the open-collector output is logic compatible, sinking 16 mA at 0.4 V maximum.",
+    "The output goes low while the LED is on. onsemi guarantees the H11L1M to switch on at 1.6 mA of LED current or less, with the turn-off threshold held between 0.50 and 0.90 of the turn-on threshold, and it runs at 1 MHz typical from a 3 V to 15 V supply. onsemi recommends a 10% guard band above the threshold to allow for LED ageing. The part is free from latch-up and oscillation across its voltage and temperature ranges and is UL 1577 recognized for 4170 VAC RMS for 1 minute.",
+    "Mirai stocks H11L1 (DIP-6) at ₹65 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the onsemi datasheet for the H11L1M. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The H11L1 in stock carries the industry-standard part number without onsemi's M suffix. Threshold current and other limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "H11L1",
+     "package": "DIP-6",
+     "price": 65.0,
      "gst": 18.0
     }
    ],
@@ -33762,11 +34452,141 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "mct2e",
+   "partNumber": "MCT2E",
+   "fullSlug": "integrated-circuit/mct2e",
+   "name": "MCT2E 6-Pin General-Purpose Phototransistor Optocoupler",
+   "h1": "MCT2E 6-Pin General-Purpose Phototransistor Optocoupler (DIP-6)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-6",
+   "pins": "6",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Power supply regulators, Digital logic inputs, Microprocessor inputs",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/mct2em-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "MCT2E 6-pin general-purpose phototransistor optocoupler, DIP-6. In stock in India at ₹14.50 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Current transfer ratio": "20% minimum at IF = 10 mA, VCE = 10 V",
+    "Output": "Silicon phototransistor, base on pin 6",
+    "Emitter": "Gallium arsenide infrared LED",
+    "Collector-emitter voltage": "30 V maximum",
+    "Saturation voltage": "0.4 V maximum at IC = 2 mA, IF = 16 mA",
+    "LED forward voltage": "1.18 V typical, 1.50 V maximum at IF = 10 mA",
+    "LED forward current": "60 mA maximum",
+    "Switching time": "2 µs typical turn-on and turn-off (IF = 10 mA, VCC = 10 V, RL = 100 Ω)",
+    "Isolation": "4170 VAC RMS for 1 minute (UL 1577)",
+    "Working insulation voltage": "850 V peak (DIN EN/IEC 60747-5-5)",
+    "Operating temperature": "−40 °C to +100 °C",
+    "Package": "6-pin DIP",
+    "Package in stock": "DIP-6",
+    "Reference part": "MCT2EM (onsemi)"
+   },
+   "metaTitle": "MCT2E Phototransistor Optocoupler, DIP-6 | Buy in India",
+   "metaDescription": "MCT2E 6-pin general-purpose phototransistor optocoupler, DIP-6. In stock at ₹14.50 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MCT2E optocoupler",
+   "lsiKeywords": "MCT2E price India, buy MCT2E online, MCT2E datasheet, phototransistor optocoupler",
+   "h2Tags": "",
+   "price": 14.5,
+   "priceDisplay": "₹14.50 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MCT2E?",
+     "a": "The MCT2E is a 6-pin general-purpose phototransistor optocoupler. It carries logic and control signals between circuits that must not share a ground."
+    },
+    {
+     "q": "What is the MCT2E used for?",
+     "a": "Typical uses include power supply regulators, digital logic inputs and microprocessor inputs."
+    },
+    {
+     "q": "What is the MCT2E price in India?",
+     "a": "Mirai lists the MCT2E at ₹14.50 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "4N25 – Phototransistor Optocoupler",
+     "toPartNumber": "4N25",
+     "toSlug": "integrated-circuit/4n25",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "4N35 – Phototransistor Optocoupler",
+     "toPartNumber": "4N35",
+     "toSlug": "integrated-circuit/4n35",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "H11A1 – Phototransistor Optocoupler",
+     "toPartNumber": "H11A1",
+     "toSlug": "integrated-circuit/h11a1",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "MCT2EM, TIL111M, TIL117M - General Purpose Phototransistor Optocouplers, 6-Pin",
+      "docNumber": "MCT2EM/D",
+      "revision": "Rev. 3, April 2024",
+      "url": "https://www.onsemi.com/pdf/datasheet/mct2em-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MCT2E is a general-purpose optocoupler in a standard 6-pin DIP: a gallium arsenide infrared LED drives a silicon phototransistor, with the transistor base available on pin 6. It carries logic and control signals between circuits that must not share a ground.",
+    "onsemi specifies the MCT2EM for at least 20% current transfer ratio at 10 mA of LED current and 0.4 V maximum saturation voltage at 2 mA of collector current. The phototransistor is rated for 30 V, the part works from −40 °C to +100 °C, and it is UL 1577 recognized for 4170 VAC RMS for 1 minute.",
+    "Mirai stocks MCT2E (DIP-6) at ₹14.50 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the onsemi datasheet for the MCT2EM. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The MCT2E in stock carries the industry-standard part number without onsemi's M suffix. Current transfer ratio and other limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "MCT2E",
+     "package": "DIP-6",
+     "price": 14.5,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "mct62",
    "partNumber": "MCT62",
    "fullSlug": "integrated-circuit/mct62",
-   "name": "MCT62 8-Pin Dual-Channel Phototransistor Optocoupler",
-   "h1": "MCT62 8-Pin Dual-Channel Phototransistor Optocoupler",
+   "name": "MCT62 / MCT6 8-Pin Dual-Channel Phototransistor Optocoupler",
+   "h1": "MCT62 / MCT6 8-Pin Dual-Channel Phototransistor Optocoupler",
    "category": "integrated-circuit",
    "categoryLabel": "Optocoupler",
    "categoryGroup": "Semiconductors",
@@ -33775,28 +34595,34 @@
    "pins": "",
    "supplyVoltage": "",
    "currentOutput": "",
-   "applications": "Multi-channel I/O isolation, Industrial controllers, Instrument interfaces",
+   "applications": "Isolating digital logic from AC line transients, Eliminating spurious grounds between logic circuits, Triac control from digital logic, Twisted-pair and telephone line receivers, High-frequency power supply feedback control",
    "alternatives": "",
    "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/mct62-d.pdf",
    "priority": "Medium",
-   "shortDescription": "MCT62 8-pin dual-channel phototransistor optocoupler. In stock in India at ₹115 + 18% GST for 1–9 pieces.",
+   "shortDescription": "MCT62 / MCT6 8-pin dual-channel phototransistor optocoupler. In stock in India from ₹24 + 18% GST for 1–9 pieces.",
    "longDescription": "",
    "keySpecsRaw": "",
    "specs": {
     "Channels": "2 isolated channels",
     "Output": "NPN silicon planar phototransistor per channel",
     "Emitter": "Gallium arsenide infrared LED",
+    "Current transfer ratio (MCT62)": "100% minimum at IF = 5 mA, VCE = 5 V",
+    "Current transfer ratio (MCT6)": "20% minimum at IF = 10 mA, VCE = 10 V",
+    "Saturation voltage": "0.4 V maximum at IF = 16 mA, IC = 2 mA",
+    "Collector-emitter breakdown voltage": "30 V minimum",
+    "Isolation": "5000 VAC RMS for 1 minute (UL 1577)",
+    "Working insulation voltage": "890 V peak (DIN EN/IEC 60747-5-5)",
     "Package": "8-pin DIP",
     "Package in stock": "On request",
     "Reference part": "MCT62 (onsemi)"
    },
-   "metaTitle": "MCT62 Dual-Channel Optocoupler | Buy in India",
-   "metaDescription": "MCT62 8-pin dual-channel phototransistor optocoupler. In stock at ₹115 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "metaTitle": "MCT62 / MCT6 Dual-Channel Optocoupler | Buy in India",
+   "metaDescription": "MCT62 / MCT6 8-pin dual-channel phototransistor optocoupler. In stock from ₹24 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
    "primaryKeyword": "MCT62 optocoupler",
-   "lsiKeywords": "MCT62 price India, buy MCT62 online, MCT62 datasheet, dual-channel optocoupler",
+   "lsiKeywords": "MCT62 price India, MCT6 price India, buy MCT62 online, MCT62 datasheet, dual-channel optocoupler",
    "h2Tags": "",
-   "price": 115.0,
-   "priceDisplay": "₹115 + GST",
+   "price": 24.0,
+   "priceDisplay": "from ₹24 + GST",
    "moq": "1",
    "stockStatus": "In Stock",
    "whatsappUrl": "",
@@ -33810,11 +34636,11 @@
     },
     {
      "q": "What is the MCT62 used for?",
-     "a": "Typical uses include multi-channel I/O isolation, industrial controllers and instrument interfaces."
+     "a": "Typical uses include isolating digital logic from AC line transients, eliminating spurious grounds between logic circuits, triac control from digital logic, twisted-pair and telephone line receivers, and high-frequency power supply feedback control."
     },
     {
      "q": "What is the MCT62 price in India?",
-     "a": "Mirai lists the MCT62 at ₹115 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+     "a": "Mirai lists the MCT62 at ₹115 and the MCT6 at ₹24 per piece for 1–9 pieces, plus 18% GST. Larger quantities are quoted on request, with a GST invoice and delivery across India."
     }
    ],
    "heroImage": {
@@ -33853,7 +34679,7 @@
     "sources": [
      {
       "maker": "onsemi",
-      "title": "MCT62 - 8-pin Dual-Channel Phototransistor Optocouplers",
+      "title": "MCT6, MCT61, MCT62 - 8-pin Dual-Channel Phototransistor Optocouplers",
       "docNumber": "MCT62/D",
       "revision": "Rev. 2",
       "url": "https://www.onsemi.com/pdf/datasheet/mct62-d.pdf"
@@ -33862,14 +34688,20 @@
    },
    "overview": [
     "The MCT62 puts two independent LED-phototransistor optocouplers in one 8-pin DIP, saving board space when several signals need isolation; two packages give four channels in a standard 16-pin footprint.",
-    "It is used for isolated digital inputs and outputs in controllers and instruments.",
-    "Mirai stocks MCT62 (package on request) at ₹115 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the onsemi datasheet for the MCT62. Ask for the brand and date code with your quote if your design calls for a specific maker."
+    "onsemi guarantees at least 100% current transfer ratio for the MCT62 at 5 mA of LED current. The MCT6, also in stock, is the lower-gain grade from the same datasheet, with 20% minimum at 10 mA. Both are UL 1577 recognized for 5000 VAC RMS for 1 minute.",
+    "Mirai stocks MCT62 (₹115) and MCT6 (₹24); prices are per piece for 1–9 pieces, plus 18% GST. Specifications on this page come from the onsemi datasheet for the MCT62. Ask for the brand and date code with your quote if your design calls for a specific maker."
    ],
    "stockItems": [
     {
      "pn": "MCT62",
      "package": "",
      "price": 115.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "MCT6",
+     "package": "",
+     "price": 24.0,
      "gst": 18.0
     }
    ],
@@ -33965,6 +34797,12 @@
      "anchorText": "MOC3021 / MOC3022 / MOC3023 random-phase triac drivers",
      "toPartNumber": "MOC302X",
      "toSlug": "integrated-circuit/moc3021",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MOC3061 – 600 V Zero-Cross Triac Driver",
+     "toPartNumber": "MOC3061",
+     "toSlug": "integrated-circuit/moc3061",
      "location": "Related Products"
     }
    ],
@@ -34125,6 +34963,148 @@
    "origin": "stock-sheet-2026-12"
   },
   {
+   "id": "moc3061",
+   "partNumber": "MOC3061",
+   "fullSlug": "integrated-circuit/moc3061",
+   "name": "MOC3061 / MOC3063 6-Pin Zero-Cross Triac Driver Optocoupler (600 V Peak)",
+   "h1": "MOC3061 / MOC3063 6-Pin Zero-Cross Triac Driver Optocoupler (600 V Peak)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Solenoid and valve controls, Static power switches, Temperature controls, AC motor starters and drives, Lighting controls, Electromagnetic contactors, Solid-state relays",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/moc3163m-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "MOC3061 / MOC3063 6-pin zero-cross triac driver optocoupler (600 V peak). In stock in India from ₹37 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output": "Zero-voltage-crossing bilateral triac driver",
+    "Peak blocking voltage": "600 V",
+    "LED trigger current": "15 mA maximum (MOC3061M); 5 mA maximum (MOC3063M)",
+    "Recommended LED current": "Between the rated trigger current and the 60 mA absolute maximum",
+    "Static dv/dt": "600 V/µs minimum, 1500 V/µs typical",
+    "Inhibit voltage": "12 V typical, 20 V maximum (above this voltage across the output it will not trigger)",
+    "Peak on-state voltage": "3.0 V maximum at 100 mA peak",
+    "Peak repetitive on-state current": "100 mA",
+    "Surge current": "1 A peak, single cycle of a 60 Hz sine wave",
+    "Isolation": "4170 VAC RMS for 1 minute (UL 1577)",
+    "Operating temperature": "−40 °C to +85 °C",
+    "Package": "6-pin DIP; pin 5 (triac substrate) must not be connected",
+    "Package in stock": "On request",
+    "Reference part": "MOC3061M and MOC3063M (onsemi)"
+   },
+   "metaTitle": "MOC3061 / MOC3063 600 V Zero-Cross Triac Driver | Mirai",
+   "metaDescription": "MOC3061 / MOC3063 6-pin zero-cross triac driver optocoupler (600 V peak). In stock from ₹37 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "MOC3061 optocoupler",
+   "lsiKeywords": "MOC3061 price India, MOC3063 price India, buy MOC3061 online, MOC3061 datasheet, 600 v zero-cross triac driver",
+   "h2Tags": "",
+   "price": 37.0,
+   "priceDisplay": "from ₹37 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the MOC3061?",
+     "a": "The MOC3061 is a 6-pin zero-cross triac driver optocoupler (600 V peak). Used with a power triac, it lets logic circuits control equipment powered from 115 V or 240 V AC lines, and switching at the zero crossing keeps conducted and radiated line noise low."
+    },
+    {
+     "q": "What is the MOC3061 used for?",
+     "a": "Typical uses include solenoid and valve controls, static power switches, temperature controls, AC motor starters and drives, lighting controls, electromagnetic contactors, and solid-state relays."
+    },
+    {
+     "q": "What is the MOC3061 price in India?",
+     "a": "Mirai lists the MOC3061 at ₹49 and the MOC3063 at ₹37 per piece for 1–9 pieces, plus 18% GST. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "MOC3041 – Zero-Cross Triac Driver Optocoupler",
+     "toPartNumber": "MOC3041",
+     "toSlug": "integrated-circuit/moc3041",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MOC3081 – Zero-Cross Triac Driver Optocoupler",
+     "toPartNumber": "MOC3081",
+     "toSlug": "integrated-circuit/moc3081",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MOC3051 – Random-Phase Triac Driver Optocoupler",
+     "toPartNumber": "MOC3051",
+     "toSlug": "integrated-circuit/moc3051",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MOC3021 / MOC3022 / MOC3023 random-phase triac drivers",
+     "toPartNumber": "MOC302X",
+     "toSlug": "integrated-circuit/moc3021",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "MOC3061M, MOC3062M, MOC3063M, MOC3162M, MOC3163M - 6-Pin DIP Zero-Cross Triac Driver Optocoupler (600 Volt Peak)",
+      "docNumber": "MOC3163M/D",
+      "revision": "Rev. 3, September 2022",
+      "url": "https://www.onsemi.com/pdf/datasheet/moc3163m-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The MOC3061 couples a gallium arsenide infrared LED to a monolithic silicon detector that works as a zero-voltage-crossing bilateral triac driver. Used with a power triac, it lets logic circuits control equipment powered from 115 V or 240 V AC lines, and switching at the zero crossing keeps conducted and radiated line noise low.",
+    "The output blocks 600 V peak and withstands a static dv/dt of at least 600 V/µs. onsemi guarantees the MOC3061M to trigger at 15 mA of LED current or less and the MOC3063M, also in stock, at 5 mA or less; the recommended drive lies between that rated trigger current and the 60 mA absolute maximum. It is UL 1577 recognized for 4170 VAC RMS for 1 minute.",
+    "Mirai stocks MOC3061 (₹49) and MOC3063 (₹37); prices are per piece for 1–9 pieces, plus 18% GST. Specifications on this page come from the onsemi datasheet for the MOC3061M and MOC3063M. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The MOC3061 and MOC3063 in stock carry the industry-standard part numbers without onsemi's M suffix. Trigger current, dv/dt and other limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "MOC3061",
+     "package": "",
+     "price": 49.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "MOC3063",
+     "package": "",
+     "price": 37.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
    "id": "moc3081",
    "partNumber": "MOC3081",
    "fullSlug": "integrated-circuit/moc3081",
@@ -34207,6 +35187,12 @@
      "anchorText": "MOC3021 / MOC3022 / MOC3023 random-phase triac drivers",
      "toPartNumber": "MOC302X",
      "toSlug": "integrated-circuit/moc3021",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MOC3061 – 600 V Zero-Cross Triac Driver",
+     "toPartNumber": "MOC3061",
+     "toSlug": "integrated-circuit/moc3061",
      "location": "Related Products"
     }
    ],
@@ -35224,6 +36210,12 @@
      "toPartNumber": "CD4051",
      "toSlug": "integrated-circuit/cd4051b",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "DG508 – 8-Channel Analog Multiplexer",
+     "toPartNumber": "DG508",
+     "toSlug": "integrated-circuit/dg508",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -35249,6 +36241,135 @@
      "pn": "DG408D",
      "package": "",
      "price": 145.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "dg508",
+   "partNumber": "DG508",
+   "fullSlug": "integrated-circuit/dg508",
+   "name": "DG508 8-Channel CMOS Analog Multiplexer",
+   "h1": "DG508 8-Channel CMOS Analog Multiplexer (SMD)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Analog Multiplexer",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "SMD",
+   "pins": "",
+   "supplyVoltage": "±15 V",
+   "currentOutput": "",
+   "applications": "Data acquisition systems, Communication systems, Signal multiplexing and demultiplexing, Audio signal multiplexing",
+   "alternatives": "",
+   "datasheetUrl": "https://www.renesas.com/en/document/dst/dg508a-datasheet",
+   "priority": "Medium",
+   "shortDescription": "DG508 8-channel CMOS analog multiplexer, SMD. In stock in India at ₹625 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Channels": "8 to 1 (single-ended); also works as a 1-to-8 demultiplexer",
+    "Control": "3-bit address (A0 to A2) and enable input; TTL and CMOS compatible (2.4 V high, 0.8 V low)",
+    "On-resistance": "270 Ω typical; 400 Ω maximum (A grade), 450 Ω maximum (B and C grades) at 25 °C",
+    "Analog signal range": "−15 V to +15 V with ±15 V supplies",
+    "Switching time": "0.6 µs typical",
+    "Break-before-make interval": "0.2 µs typical",
+    "Off isolation": "68 dB typical at 500 kHz",
+    "Charge injection": "4 pC typical",
+    "Supply current": "1.3 mA typical, 2.4 mA maximum (V+)",
+    "Supply": "±15 V specified; 44 V maximum between V+ and V−",
+    "Temperature range": "0 °C to 70 °C (C grade); −25 °C to +85 °C (B grade); −55 °C to +125 °C (A grade)",
+    "Renesas packages": "16-lead PDIP or CERDIP",
+    "Package in stock": "SMD",
+    "Reference part": "DG508A (Renesas)"
+   },
+   "metaTitle": "DG508 8-Channel Analog Multiplexer IC, SMD | Buy in India",
+   "metaDescription": "DG508 8-channel CMOS analog multiplexer, SMD. In stock at ₹625 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "DG508 IC",
+   "lsiKeywords": "DG508 price India, buy DG508 online, DG508 datasheet, 8-channel analog multiplexer",
+   "h2Tags": "",
+   "price": 625.0,
+   "priceDisplay": "₹625 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the DG508?",
+     "a": "The DG508 is an 8-channel CMOS analog multiplexer. A 3-bit address selects one of the eight inputs while the enable input is high; with enable low, all channels are off."
+    },
+    {
+     "q": "What is the DG508 used for?",
+     "a": "Typical uses include data acquisition systems, communication systems, signal multiplexing and demultiplexing, and audio signal multiplexing."
+    },
+    {
+     "q": "What supply voltage does the DG508 need?",
+     "a": "The Renesas datasheet specifies the DG508A at ±15 V supplies. The absolute maximum is 44 V between V+ and V−, and 25 V from V− to ground."
+    },
+    {
+     "q": "What is the DG508 price in India?",
+     "a": "Mirai lists the DG508 at ₹625 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "DG408 – 8-Channel Analog Multiplexer",
+     "toPartNumber": "DG408",
+     "toSlug": "integrated-circuit/dg408",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4051B analog multiplexer",
+     "toPartNumber": "CD4051",
+     "toSlug": "integrated-circuit/cd4051b",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Renesas",
+      "title": "DG508A CMOS Analog Multiplexers",
+      "docNumber": "FN3137",
+      "revision": "Rev 6.00, March 4, 2009",
+      "url": "https://www.renesas.com/en/document/dst/dg508a-datasheet"
+     }
+    ]
+   },
+   "overview": [
+    "The DG508A is a CMOS monolithic 8-channel analog multiplexer that can also be used as a demultiplexer. A 3-bit address selects one of the eight inputs while the enable input is high; with enable low, all channels are off. An ON channel conducts equally well in both directions, and an OFF channel blocks voltages up to the supply rails.",
+    "The address and enable inputs are TTL and CMOS compatible over the full temperature range, switching is break-before-make, and the supply rating is 44 V maximum. With ±15 V supplies, on-resistance is 270 Ω typical. Renesas marks the DG508A not recommended for new designs and recommends the DG408 as its replacement.",
+    "Mirai stocks DG508 (SMD) at ₹625 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Renesas datasheet for the DG508A. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The Renesas datasheet used for this page is for the DG508A. The DG508 in stock carries the part number without the A suffix, so check its maker's datasheet before relying on these figures.",
+    "Renesas lists the DG508A only in 16-lead plastic and ceramic DIP packages, while the DG508 on our stock list is a surface-mount part."
+   ],
+   "stockItems": [
+    {
+     "pn": "DG508",
+     "package": "SMD",
+     "price": 625.0,
      "gst": 18.0
     }
    ],

@@ -21511,6 +21511,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/4n25</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/4n35</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -21531,7 +21536,27 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/cny17</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/h11a1</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/h11aa1</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/h11f1</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/h11l1</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -21542,6 +21567,11 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/hcpl-4504</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/mct2e</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -21557,6 +21587,11 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/moc3051</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/moc3061</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -21602,6 +21637,11 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/dg408</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/dg508</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

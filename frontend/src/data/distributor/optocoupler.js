@@ -1,6 +1,7 @@
 // Optocoupler distributor page.
-// Part figures: onsemi MOC3010M-MOC3023M, MOC3051M-MOC3053M, MOC3031M-MOC3043M, 4N35, H11A1 and
-// FOD3120 datasheets. Links to the Broadcom-datasheet 6N137, 6N138 and HCPL-3150 product pages.
+// Part figures: onsemi MOC3010M-MOC3023M, MOC3051M-MOC3053M, MOC3031M-MOC3043M, MOC3061M-MOC3163M, 4N35, H11A1,
+// H11AA1M/H11AA4M, H11L1M-H11L3M and FOD3120 datasheets. Links to the Broadcom-datasheet 6N137, 6N138 and HCPL-3150
+// product pages and the onsemi-datasheet MOC3061, H11AA1 and H11L1 product pages.
 export default {
   slug: 'optocoupler-distributor',
   categorySlug: 'integrated-circuit',
@@ -20,16 +21,20 @@ export default {
         rows: [
           ['Phototransistor output', '4N35 (CTR ≥ 100%), H11A1 (CTR ≥ 50%), PC817-type 4-pin parts', 'SMPS voltage feedback with a TL431, PLC and digital inputs'],
           ['Triac driver, random-phase', 'MOC3021M (400 V), MOC3052M (600 V)', 'Phase control of AC loads, driving power triacs'],
-          ['Triac driver, zero-cross', 'MOC3041M (400 V)', 'Switching heaters and lamps at the zero crossing, solid-state relays'],
+          ['Triac driver, zero-cross', 'MOC3041M (400 V), MOC3061M (600 V)', 'Switching heaters and lamps at the zero crossing, solid-state relays'],
           ['Gate-drive output', 'FOD3120 (2.5 A peak output)', 'IGBT and MOSFET gates in inverters and motor drives'],
-          ['Logic output, high speed', '6N137-type couplers', 'Fast digital isolation such as UART and PWM signals']
+          ['Logic output, high speed', '6N137-type couplers', 'Fast digital isolation such as UART and PWM signals'],
+          ['AC input', 'H11AA1M (two LEDs in inverse parallel)', 'AC line monitoring, sensing DC of unknown polarity'],
+          ['Schmitt-trigger output', 'H11L1M (1 MHz typical, built-in hysteresis)', 'Noise-immune logic isolation, AC-to-TTL square-wave shaping']
         ]
       },
       links: [
         { label: 'MOC3021 / MOC3022 / MOC3023 guide', href: '/product/integrated-circuit/moc3021' },
         { label: 'TL431 guide', href: '/product/integrated-circuit/tl431' },
         { label: '6N137 high-speed optocoupler', href: '/product/integrated-circuit/6n137' },
-        { label: '6N138 / 6N139 high-gain optocoupler', href: '/product/integrated-circuit/6n138' }
+        { label: '6N138 / 6N139 high-gain optocoupler', href: '/product/integrated-circuit/6n138' },
+        { label: 'H11AA1 AC-input optocoupler', href: '/product/integrated-circuit/h11aa1' },
+        { label: 'H11L1 Schmitt-trigger optocoupler', href: '/product/integrated-circuit/h11l1' }
       ]
     },
     {
@@ -46,9 +51,12 @@ export default {
       content: 'The two kinds of triac driver look identical on a board but behave differently:',
       bullets: [
         'Random-phase drivers such as the MOC3021M and MOC3052M can fire the triac at any point in the mains cycle, which dimmers and motor speed controllers need.',
-        'Zero-cross drivers such as the MOC3041M switch on only near the zero crossing, which reduces inrush and conducted noise for heaters and lamps, but they cannot phase-control a load.',
-        'On 230 V mains the peak is about 325 V before any transients. The 600 V MOC3052M leaves more margin than the 400 V MOC3021M or MOC3041M.',
+        'Zero-cross drivers such as the MOC3041M (400 V) and MOC3061M (600 V) switch on only near the zero crossing, which reduces inrush and conducted noise for heaters and lamps, but they cannot phase-control a load.',
+        'On 230 V mains the peak is about 325 V before any transients. The 600 V MOC3052M (random-phase) and MOC3061M (zero-cross) leave more margin than the 400 V MOC3021M or MOC3041M.',
         'Drive the LED above the maximum trigger current (IFT) at your lowest operating temperature: onsemi gives 15 mA for the MOC3021M and MOC3041M and 10 mA for the MOC3052M.'
+      ],
+      links: [
+        { label: 'MOC3061 / MOC3063 600 V zero-cross triac driver', href: '/product/integrated-circuit/moc3061' }
       ]
     },
     {
@@ -94,6 +102,7 @@ export default {
     { partNumber: 'MOC3021M', specs: 'Random-phase triac driver, 400 V, IFT ≤ 15 mA, DIP-6', brand: 'onsemi', application: 'Phase control of AC loads', href: '/product/integrated-circuit/moc3021' },
     { partNumber: 'MOC3052M', specs: 'Random-phase triac driver, 600 V, IFT ≤ 10 mA, DIP-6', brand: 'onsemi', application: '230 V AC load control' },
     { partNumber: 'MOC3041M', specs: 'Zero-cross triac driver, 400 V, IFT ≤ 15 mA, DIP-6', brand: 'onsemi', application: 'Heaters, lamps, solid-state relays' },
+    { partNumber: 'MOC3061M', specs: 'Zero-cross triac driver, 600 V, IFT ≤ 15 mA, DIP-6', brand: 'onsemi', application: 'Zero-cross switching on 115/240 VAC lines', href: '/product/integrated-circuit/moc3061' },
     { partNumber: '4N35', specs: 'Phototransistor, CTR ≥ 100% (IF 10 mA, VCE 10 V)', brand: 'onsemi', application: 'Digital and feedback isolation' },
     { partNumber: 'H11A1', specs: 'Phototransistor, CTR ≥ 50% (IF 10 mA, VCE 10 V)', brand: 'onsemi', application: 'General-purpose isolation' },
     { partNumber: 'FOD3120', specs: '2.5 A gate drive, 35 kV/µs, 5000 VRMS (UL 1577), PDIP-8', brand: 'onsemi', application: 'IGBT and MOSFET gate drive' }
@@ -109,7 +118,7 @@ export default {
     },
     {
       q: 'Can I use a MOC3021 on 230 V mains?',
-      a: 'The MOC3021M is rated 400 V peak blocking voltage, against a 325 V peak on 230 V mains, which leaves little margin for transients. A 600 V part such as the MOC3052M gives more headroom.'
+      a: 'The MOC3021M is rated 400 V peak blocking voltage, against a 325 V peak on 230 V mains, which leaves little margin for transients. A 600 V part such as the MOC3052M (random-phase) or MOC3061M (zero-cross) gives more headroom.'
     },
     {
       q: 'Which optocoupler should I use for SMPS feedback?',
@@ -127,8 +136,9 @@ export default {
     { label: 'Authorized semiconductor brands', href: '/authorized-distributor-brands' }
   ],
   sources: [
-    'onsemi MOC3010M-MOC3023M, MOC3051M-MOC3053M and MOC3031M-MOC3043M triac driver datasheets',
+    'onsemi MOC3010M-MOC3023M, MOC3051M-MOC3053M, MOC3031M-MOC3043M and MOC3061M-MOC3163M triac driver datasheets',
     'onsemi 4N35 and H11A1 phototransistor optocoupler datasheets',
+    'onsemi H11AA1M/H11AA4M AC-input and H11L1M-H11L3M Schmitt-trigger optocoupler datasheets',
     'onsemi FOD3120 gate drive optocoupler datasheet'
   ]
 };
