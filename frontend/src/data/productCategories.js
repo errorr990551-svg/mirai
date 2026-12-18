@@ -7,9 +7,9 @@ export const categories = [
     "name": "Integrated Circuits",
     "slug": "integrated-circuit",
     "metaTitle": "Integrated Circuits (IC) Distributor India — Mirai Technologies",
-    "metaDescription": "Op-amps, comparators, interface ICs, timers and PMICs in stock in India, with authorized TI, ST, Microchip and onsemi lines. GST invoice, pan-India delivery.",
+    "metaDescription": "Op-amps, instrumentation amps, ADCs, motor and gate drivers, optocouplers and interface ICs in India, with authorized TI, ST, Microchip and onsemi lines.",
     "h1": "Integrated Circuits (ICs) Catalog",
-    "description": "Genuine integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip, and Analog Devices.",
+    "description": "Op-amps, comparators, instrumentation and audio amplifiers, ADCs and DACs, motor and gate drivers, power-factor and SMPS controllers, optocouplers, line drivers and receivers, real-time clocks and other integrated circuits.",
     "priority": "High"
   },
   {
@@ -57,9 +57,9 @@ export const categories = [
     "name": "Voltage Regulators",
     "slug": "voltage-regulator",
     "metaTitle": "Voltage Regulator IC Distributor India — Mirai Technologies",
-    "metaDescription": "Voltage regulators in India: LM2576 and LM2596 buck regulators, 78xx and LM317 linear regulators and 1117 LDOs, with authorized TI, ST and onsemi lines.",
-    "h1": "Voltage Regulators – Linear, LDO and Buck",
-    "description": "Step-down (buck) switching regulators such as the LM2576 and LM2596, fixed 78xx and adjustable LM317 linear regulators, and 1117-type low-dropout (LDO) regulators.",
+    "metaDescription": "Buck, linear and LDO voltage regulators in India: LM2596, L497x, MC34063, 78xx, 78Mxx, 79xx, LM317 and 1117, with authorized TI, ST and onsemi lines.",
+    "h1": "Voltage Regulators – Linear, LDO and Switching",
+    "description": "Step-down (buck) switching regulators such as the LM2576, LM2596 and L4970/L4975/L4978, the MC34063 buck/boost converter, fixed positive 78xx and 78Mxx and negative 79xx linear regulators, the adjustable LM317, low-dropout (LDO) regulators such as the 1117 types, LM1085, LM1086 and LM3940, and the KA431 shunt regulator.",
     "priority": "High"
   },
   {
@@ -490,12 +490,12 @@ export const categories = [
 ];
 
 export const categoryCounts = {
-  "integrated-circuit": 36,
+  "integrated-circuit": 105,
   "logic-ic": 217,
   "mosfet-transistor": 23,
   "transistor": 4,
   "microcontroller": 3,
-  "voltage-regulator": 1,
+  "voltage-regulator": 11,
   "smd-ceramic-capacitor": 384,
   "through-hole-resistor": 612,
   "smd-resistor": 714,
@@ -523,6 +523,6 @@ export const categoryCounts = {
   "electromechanical": 185
 };
 
-export const totalProducts = 4169;
+export const totalProducts = 4248;
 
 export const getCategoryById = (id) => categories.find(c => c.id === id || c.slug === id);
