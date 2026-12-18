@@ -4521,7 +4521,7 @@
         "rDsOn": 6,
         "tA": 46,
         "thetaJa": 40,
-        "note": "Worked example for Keonjhar-Joda-Barbil: IRFP4310Z in a 48V loader battery-charger stage. R_DS(on) 6 mΩ, T_A 46°C (hot compartment in a north Odisha summer), θ_JA 40°C/W (TO-247, free air). At 20 A: P_cond = 20 x 20 x 0.006 = 2.4 W. Temperature rise = 96°C. T_J = 142°C (Safe, with modest headroom). At 30 A: P_cond = 30 x 30 x 0.006 = 5.4 W. Temperature rise = 216°C. T_J = 262°C (Warning). A very hot ambient and the square of the current combine to remove thermal headroom. A heatsink lowers the thermal resistance and gives real safety margin. R_DS(on) also rises as the part heats up, so real temperatures are higher than this estimate."
+        "note": "Worked example for Keonjhar-Joda-Barbil: IRFP4310Z in a 48V loader battery-charger stage. R_DS(on) 6 mΩ, T_A 46°C (hot compartment in a north Odisha summer), θ_JA 40°C/W (TO-247, free air). At 20 A: P_cond = 20 x 20 x 0.006 = 2.4 W. Temperature rise = 96°C. T_J = 142°C (Caution: above 125°C, little thermal headroom). At 30 A: P_cond = 30 x 30 x 0.006 = 5.4 W. Temperature rise = 216°C. T_J = 262°C (Warning). A very hot ambient and the square of the current combine to remove thermal headroom. A heatsink lowers the thermal resistance and gives real safety margin. R_DS(on) also rises as the part heats up, so real temperatures are higher than this estimate."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
@@ -9409,7 +9409,7 @@
       "defaultRdsOn": 2,
       "defaultTa": 48,
       "defaultThetaJa": 62,
-      "workedExample": "Worked Example (IRFB7437): IRFB7437 in a 24V solar-controller stage. R_DS(on) 2 mΩ, T_A 48°C (a hot rooftop box in a Kurnool summer), θ_JA 62°C/W (TO-220, free air). At 25 A: P_cond = 25 × 25 × 0.002 = 1.25 W. Temperature rise = 77.5°C. T_J = 125.5°C (Safe, with modest headroom). At 40 A: P_cond = 40 × 40 × 0.002 = 3.2 W. Temperature rise = 198.4°C. T_J = 246.4°C (Warning). High ambient and current squared combine to remove thermal headroom. A heatsink lowers the thermal resistance and gives real safety margin.",
+      "workedExample": "Worked Example (IRFB7437): IRFB7437 in a 24V solar-controller stage. R_DS(on) 2 mΩ, T_A 48°C (a hot rooftop box in a Kurnool summer), θ_JA 62°C/W (TO-220, free air). At 25 A: P_cond = 25 × 25 × 0.002 = 1.25 W. Temperature rise = 77.5°C. T_J = 125.5°C (Caution: above 125°C, little thermal headroom). At 40 A: P_cond = 40 × 40 × 0.002 = 3.2 W. Temperature rise = 198.4°C. T_J = 246.4°C (Warning). High ambient and current squared combine to remove thermal headroom. A heatsink lowers the thermal resistance and gives real safety margin.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
     "qualityCompliance": {
@@ -12116,7 +12116,7 @@
       "defaultRdsOn": 4.5,
       "defaultTa": 40,
       "defaultThetaJa": 62,
-      "workedExample": "Worked Example (IPP045N10N3 G): IPP045N10N3 G in a 48V charger stage. R_DS(on) 4.5 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 18 A: P_cond = 18 x 18 x 0.0045 = 1.46 W. Temp rise = 90.4°C. T_J = 130.4°C (Safe, with modest headroom). At 28 A: P_cond = 3.53 W. Temp rise = 218.7°C. T_J = 258.7°C (Warning). Heat grows with the square of the current, so a 56% increase in current more than doubles the loss. A heatsink lowers the thermal resistance and gives real margin.",
+      "workedExample": "Worked Example (IPP045N10N3 G): IPP045N10N3 G in a 48V charger stage. R_DS(on) 4.5 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 18 A: P_cond = 18 x 18 x 0.0045 = 1.46 W. Temp rise = 90.4°C. T_J = 130.4°C (Caution: above 125°C, little thermal headroom). At 28 A: P_cond = 3.53 W. Temp rise = 218.7°C. T_J = 258.7°C (Warning). Heat grows with the square of the current, so a 56% increase in current more than doubles the loss. A heatsink lowers the thermal resistance and gives real margin.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
     "qualityCompliance": {
@@ -12662,7 +12662,7 @@
       "defaultRdsOn": 2.3,
       "defaultTa": 48,
       "defaultThetaJa": 62,
-      "workedExample": "Worked Example (IPP023N10N5): IPP023N10N5 in a 48V inverter stage. R_DS(on) 2.3 mΩ, T_A 48°C (a hot rooftop inverter box in a Gwalior summer), θ_JA 62°C/W (TO-220, free air). At 25 A: P_cond = 25 x 25 x 0.0023 = 1.44 W. Temp rise = 89.1°C. T_J = 137.1°C (Safe, with modest headroom). At 35 A: P_cond = 35 x 35 x 0.0023 = 2.82 W. Temp rise = 174.7°C. T_J = 222.7°C (Warning). A very hot ambient and the square of the current combine to remove thermal headroom. A heatsink is essential.",
+      "workedExample": "Worked Example (IPP023N10N5): IPP023N10N5 in a 48V inverter stage. R_DS(on) 2.3 mΩ, T_A 48°C (a hot rooftop inverter box in a Gwalior summer), θ_JA 62°C/W (TO-220, free air). At 25 A: P_cond = 25 x 25 x 0.0023 = 1.44 W. Temp rise = 89.1°C. T_J = 137.1°C (Caution: above 125°C, little thermal headroom). At 35 A: P_cond = 35 x 35 x 0.0023 = 2.82 W. Temp rise = 174.7°C. T_J = 222.7°C (Warning). A very hot ambient and the square of the current combine to remove thermal headroom. A heatsink is essential.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
     "qualityCompliance": {
@@ -13195,7 +13195,7 @@
       "defaultRdsOn": 4,
       "defaultTa": 42,
       "defaultThetaJa": 62,
-      "workedExample": "Worked Example (AUIRF1404): AUIRF1404 in a 12V DC stage. R_DS(on) 4 mΩ, T_A 42°C (a warm enclosure), θ_JA 62°C/W (TO-220, free air). At 20 A: P_cond = 20 x 20 x 0.004 = 1.6 W. Temp rise = 99.2°C. T_J = 141.2°C (Safe, with modest headroom). At 30 A: P_cond = 30 x 30 x 0.004 = 3.6 W. Temp rise = 223.2°C. T_J = 265.2°C (Warning). Heat grows with the square of the current, so a 50% increase in current more than doubles the loss. A heatsink lowers thermal resistance and provides real safety margin.",
+      "workedExample": "Worked Example (AUIRF1404): AUIRF1404 in a 12V DC stage. R_DS(on) 4 mΩ, T_A 42°C (a warm enclosure), θ_JA 62°C/W (TO-220, free air). At 20 A: P_cond = 20 x 20 x 0.004 = 1.6 W. Temp rise = 99.2°C. T_J = 141.2°C (Caution: above 125°C, little thermal headroom). At 30 A: P_cond = 30 x 30 x 0.004 = 3.6 W. Temp rise = 223.2°C. T_J = 265.2°C (Warning). Heat grows with the square of the current, so a 50% increase in current more than doubles the loss. A heatsink lowers thermal resistance and provides real safety margin.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
     "qualityCompliance": {
@@ -14275,7 +14275,7 @@
       "defaultRdsOn": 6.3,
       "defaultTa": 40,
       "defaultThetaJa": 62,
-      "workedExample": "Worked Example (IRFB3307): IRFB3307 in a solar-pump controller. R_DS(on) 6.3 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 15 A: P_cond = 15 x 15 x 0.0063 = 1.42 W. Temp rise = 87.9°C. T_J = 127.9°C (Safe, with modest headroom). At 25 A: P_cond = 25 x 25 x 0.0063 = 3.94 W. Temp rise = 244.1°C. T_J = 284.1°C (Warning). Heat grows with the square of the current, so a 67% increase in current nearly triples the loss. A heatsink lowers the thermal resistance and provides real safety margin.",
+      "workedExample": "Worked Example (IRFB3307): IRFB3307 in a solar-pump controller. R_DS(on) 6.3 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 15 A: P_cond = 15 x 15 x 0.0063 = 1.42 W. Temp rise = 87.9°C. T_J = 127.9°C (Caution: above 125°C, little thermal headroom). At 25 A: P_cond = 25 x 25 x 0.0063 = 3.94 W. Temp rise = 244.1°C. T_J = 284.1°C (Warning). Heat grows with the square of the current, so a 67% increase in current nearly triples the loss. A heatsink lowers the thermal resistance and provides real safety margin.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
     "qualityCompliance": {
@@ -15906,7 +15906,7 @@
       "defaultRdsOn": 380,
       "defaultTa": 40,
       "defaultThetaJa": 65,
-      "workedExample": "Worked Example (IPA60R380C6): IPA60R380C6 in a festival LED-driver stage. R_DS(on) 0.38 Ω, T_A 40°C, θ_JA assumed 65°C/W (TO-220FP, free air). At 1 A: P_cond = 1 x 1 x 0.38 = 0.38 W. Temp rise = 24.7°C. T_J = 64.7°C (Safe). At 2 A: P_cond = 2 x 2 x 0.38 = 1.52 W. Temp rise = 98.8°C. T_J = 138.8°C (Safe, with modest headroom). At 3 A: P_cond = 3 x 3 x 0.38 = 3.42 W. Temp rise = 222.3°C. T_J = 262.3°C (Warning). High-voltage MOSFETs need a heatsink even at small currents because on-resistance is high and loss grows with current squared.",
+      "workedExample": "Worked Example (IPA60R380C6): IPA60R380C6 in a festival LED-driver stage. R_DS(on) 0.38 Ω, T_A 40°C, θ_JA assumed 65°C/W (TO-220FP, free air). At 1 A: P_cond = 1 x 1 x 0.38 = 0.38 W. Temp rise = 24.7°C. T_J = 64.7°C (Safe). At 2 A: P_cond = 2 x 2 x 0.38 = 1.52 W. Temp rise = 98.8°C. T_J = 138.8°C (Caution: above 125°C, little thermal headroom). At 3 A: P_cond = 3 x 3 x 0.38 = 3.42 W. Temp rise = 222.3°C. T_J = 262.3°C (Warning). High-voltage MOSFETs need a heatsink even at small currents because on-resistance is high and loss grows with current squared.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
     "qualityCompliance": {
@@ -18016,7 +18016,7 @@
         "rDsOn": 13.5,
         "tA": 45,
         "thetaJa": 62,
-        "note": "IRFB4510 in a 48V battery-charger stage. R_DS(on) 13.5 mΩ, T_A 45°C (hot panel in a humid summer), θ_JA 62°C/W (TO-220, free air). At 10 A: P_cond = 10 x 10 x 0.0135 = 1.35 W. Temperature rise = 83.7°C. T_J = 128.7°C (Safe, with modest headroom). At 16 A: P_cond = 16 x 16 x 0.0135 = 3.46 W. Temperature rise = 214.3°C. T_J = 259.3°C (Warning). Heat grows with the square of the current, so a 60% increase in current more than doubles the loss. A heatsink lowers thermal resistance and provides real safety margin."
+        "note": "IRFB4510 in a 48V battery-charger stage. R_DS(on) 13.5 mΩ, T_A 45°C (hot panel in a humid summer), θ_JA 62°C/W (TO-220, free air). At 10 A: P_cond = 10 x 10 x 0.0135 = 1.35 W. Temperature rise = 83.7°C. T_J = 128.7°C (Caution: above 125°C, little thermal headroom). At 16 A: P_cond = 16 x 16 x 0.0135 = 3.46 W. Temperature rise = 214.3°C. T_J = 259.3°C (Warning). Heat grows with the square of the current, so a 60% increase in current more than doubles the loss. A heatsink lowers thermal resistance and provides real safety margin."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
@@ -19603,7 +19603,7 @@
         "rDsOn": 25,
         "tA": 40,
         "thetaJa": 62,
-        "note": "STP40NF10 in a 72V charger stage. R_DS(on) 25 mΩ, T_A 40°C (warm enclosure), θ_JA 62°C/W (TO-220, free air). At 8 A: P_cond = 8 x 8 x 0.025 = 1.6 W. Temperature rise = 99.2°C. T_J = 139.2°C (Safe, with modest headroom). At 12 A: P_cond = 12 x 12 x 0.025 = 3.6 W. Temperature rise = 223.2°C. T_J = 263.2°C (Warning). Heat grows with the square of the current, so a 50% increase in current more than doubles the loss. A heatsink lowers thermal resistance and provides real safety margin."
+        "note": "STP40NF10 in a 72V charger stage. R_DS(on) 25 mΩ, T_A 40°C (warm enclosure), θ_JA 62°C/W (TO-220, free air). At 8 A: P_cond = 8 x 8 x 0.025 = 1.6 W. Temperature rise = 99.2°C. T_J = 139.2°C (Caution: above 125°C, little thermal headroom). At 12 A: P_cond = 12 x 12 x 0.025 = 3.6 W. Temperature rise = 223.2°C. T_J = 263.2°C (Warning). Heat grows with the square of the current, so a 50% increase in current more than doubles the loss. A heatsink lowers thermal resistance and provides real safety margin."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
@@ -20672,7 +20672,7 @@
         "rDsOn": 2.8,
         "tA": 45,
         "thetaJa": 40,
-        "note": "IRFP3703 in a 12V inverter battery stage. R_DS(on) 2.8 mΩ, T_A 45°C (hot, humid enclosure), θ_JA 40°C/W (TO-247, free air). At 30 A: P_cond = 30 x 30 x 0.0028 = 2.52 W. Temperature rise = 100.8°C. T_J = 145.8°C (Just under the limit). At 40 A: P_cond = 40 x 40 x 0.0028 = 4.48 W. Temperature rise = 179.2°C. T_J = 224.2°C (Warning). Free-air parts have very little headroom at high current, as heat grows with the square of the current. A heatsink lowers thermal resistance and provides real safety margin."
+        "note": "IRFP3703 in a 12V inverter battery stage. R_DS(on) 2.8 mΩ, T_A 45°C (hot, humid enclosure), θ_JA 40°C/W (TO-247, free air). At 30 A: P_cond = 30 x 30 x 0.0028 = 2.52 W. Temperature rise = 100.8°C. T_J = 145.8°C (Caution: above 125°C, little thermal headroom). At 40 A: P_cond = 40 x 40 x 0.0028 = 4.48 W. Temperature rise = 179.2°C. T_J = 224.2°C (Warning). Free-air parts have very little headroom at high current, as heat grows with the square of the current. A heatsink lowers thermal resistance and provides real safety margin."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
@@ -22418,7 +22418,7 @@
         "rDsOn": 3.6,
         "tA": 42,
         "thetaJa": 62,
-        "note": "IRF2204 in an inverter battery stage. R_DS(on) 3.6 mΩ, T_A 42°C (hot panel), θ_JA 62°C/W (TO-220, free air). At 20 A: P_cond = 20 x 20 x 0.0036 = 1.44 W. Temperature rise = 89.3°C. T_J = 131.3°C (Safe, modest headroom). At 30 A: P_cond = 30 x 30 x 0.0036 = 3.24 W. Temperature rise = 200.9°C. T_J = 242.9°C (Warning). Loss quadruples as current doubles. A heatsink lowers thermal resistance significantly."
+        "note": "IRF2204 in an inverter battery stage. R_DS(on) 3.6 mΩ, T_A 42°C (hot panel), θ_JA 62°C/W (TO-220, free air). At 20 A: P_cond = 20 x 20 x 0.0036 = 1.44 W. Temperature rise = 89.3°C. T_J = 131.3°C (Caution: above 125°C, little thermal headroom). At 30 A: P_cond = 30 x 30 x 0.0036 = 3.24 W. Temperature rise = 200.9°C. T_J = 242.9°C (Warning). Loss quadruples as current doubles. A heatsink lowers thermal resistance significantly."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
@@ -26640,7 +26640,7 @@
         "rDsOn": 2.5,
         "tA": 48,
         "thetaJa": 40,
-        "note": "IRFP3006 in a battery-charger stage. R_DS(on) 2.5 mΩ, T_A 48°C (hot panel in a Ramagundam summer), θ_JA 40°C/W (TO-247, free air). At 30 A: P_cond = 30 x 30 x 0.0025 = 2.25 W. Temperature rise = 90°C. T_J = 138°C (Safe, modest headroom). At 40 A: P_cond = 40 x 40 x 0.0025 = 4.0 W. Temperature rise = 160°C. T_J = 208°C (Warning). Hot ambient and current squared combine to remove thermal headroom. A heatsink is vital."
+        "note": "IRFP3006 in a battery-charger stage. R_DS(on) 2.5 mΩ, T_A 48°C (hot panel in a Ramagundam summer), θ_JA 40°C/W (TO-247, free air). At 30 A: P_cond = 30 x 30 x 0.0025 = 2.25 W. Temperature rise = 90°C. T_J = 138°C (Caution: above 125°C, little thermal headroom). At 40 A: P_cond = 40 x 40 x 0.0025 = 4.0 W. Temperature rise = 160°C. T_J = 208°C (Warning). Hot ambient and current squared combine to remove thermal headroom. A heatsink is vital."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
@@ -27247,7 +27247,7 @@
         "rDsOn": 16,
         "tA": 45,
         "thetaJa": 40,
-        "note": "IRFP048N in an inverter stage. R_DS(on) 16 mΩ, T_A 45°C (hot rooftop inverter box), θ_JA 40°C/W (TO-247, free air). At 12 A: P_cond = 12 x 12 x 0.016 = 2.3 W. Temperature rise = 92.2°C. T_J = 137.2°C (Just under 150°C limit). At 18 A: P_cond = 18 x 18 x 0.016 = 5.18 W. Temperature rise = 207.4°C. T_J = 252.4°C (Warning). Hot ambient and current squared combine to remove thermal headroom. A heatsink lowers thermal resistance and provides real safety margin."
+        "note": "IRFP048N in an inverter stage. R_DS(on) 16 mΩ, T_A 45°C (hot rooftop inverter box), θ_JA 40°C/W (TO-247, free air). At 12 A: P_cond = 12 x 12 x 0.016 = 2.3 W. Temperature rise = 92.2°C. T_J = 137.2°C (Caution: above 125°C, little thermal headroom). At 18 A: P_cond = 18 x 18 x 0.016 = 5.18 W. Temperature rise = 207.4°C. T_J = 252.4°C (Warning). Hot ambient and current squared combine to remove thermal headroom. A heatsink lowers thermal resistance and provides real safety margin."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
     },
@@ -29370,7 +29370,7 @@
       "defaultThetaJa": 110,
       "workedExample": {
         "part": "IRF7413",
-        "note": "Worked Example (IRF7413): IRF7413 in a DC-DC converter. R_DS(on) 11 mΩ, T_A 40°C, θ_JA 62°C/W (SO-8, minimal copper). At 6 A: P_cond = 6 x 6 x 0.011 = 0.40 W. Temp rise = 24.6°C. T_J = 64.6°C (Safe). At 12 A: P_cond = 1.58 W. Temp rise = 98.2°C. T_J = 138.2°C (Warning). SO-8 parts depend on board copper, so layout decides real heat."
+        "note": "Worked Example (IRF7413): IRF7413 in a DC-DC converter. R_DS(on) 11 mΩ, T_A 40°C, θ_JA 62°C/W (SO-8, minimal copper). At 6 A: P_cond = 6 x 6 x 0.011 = 0.40 W. Temp rise = 24.6°C. T_J = 64.6°C (Safe). At 12 A: P_cond = 1.58 W. Temp rise = 98.2°C. T_J = 138.2°C (Caution: above 125°C, little thermal headroom). SO-8 parts depend on board copper, so layout decides real heat."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -29917,7 +29917,7 @@
       "defaultThetaJa": 40,
       "workedExample": {
         "part": "IRFP260N",
-        "note": "Worked Example (IRFP260N): IRFP260N in an inverter. R_DS(on) 40 mΩ, T_A 45°C, θ_JA 40°C/W (TO-247, free air). At 4 A: P_cond = 4 x 4 x 0.04 = 0.64 W. Temp rise = 25.6°C. T_J = 70.6°C (Safe). At 8 A: P_cond = 2.56 W. Temp rise = 102.4°C. T_J = 147.4°C (Warning). Loss quadruples when current doubles, so use a proper heatsink."
+        "note": "Worked Example (IRFP260N): IRFP260N in an inverter. R_DS(on) 40 mΩ, T_A 45°C, θ_JA 40°C/W (TO-247, free air). At 4 A: P_cond = 4 x 4 x 0.04 = 0.64 W. Temp rise = 25.6°C. T_J = 70.6°C (Safe). At 8 A: P_cond = 2.56 W. Temp rise = 102.4°C. T_J = 147.4°C (Caution: above 125°C, little thermal headroom). Loss quadruples when current doubles, so use a proper heatsink."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -30461,7 +30461,7 @@
       "defaultThetaJa": 62,
       "workedExample": {
         "part": "IRL540N",
-        "note": "Worked Example (IRL540N): IRL540N driving a 24V solenoid. R_DS(on) 44 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 4 A: P_cond = 4 x 4 x 0.044 = 0.70 W. Temp rise = 43.6°C. T_J = 83.6°C (Safe). At 6 A: P_cond = 1.58 W. Temp rise = 98.2°C. T_J = 138.2°C (Warning). A warm panel leaves little headroom, so derate."
+        "note": "Worked Example (IRL540N): IRL540N driving a 24V solenoid. R_DS(on) 44 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 4 A: P_cond = 4 x 4 x 0.044 = 0.70 W. Temp rise = 43.6°C. T_J = 83.6°C (Safe). At 6 A: P_cond = 1.58 W. Temp rise = 98.2°C. T_J = 138.2°C (Caution: above 125°C, little thermal headroom). A warm panel leaves little headroom, so derate."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -31013,7 +31013,7 @@
       "defaultThetaJa": 40,
       "workedExample": {
         "part": "IRFP4668",
-        "note": "Worked Example (IRFP4668): IRFP4668 in an inverter. R_DS(on) 9.7 mΩ, T_A 45°C, θ_JA 40°C/W (TO-247, free air). At 10 A: P_cond = 10 x 10 x 0.0097 = 0.97 W. Temp rise = 38.8°C. T_J = 83.8°C (Safe). At 15 A: P_cond = 2.18 W. Temp rise = 87.3°C. T_J = 132.3°C (Warning). In a hot Nagpur summer enclosure, a heatsink is critical."
+        "note": "Worked Example (IRFP4668): IRFP4668 in an inverter. R_DS(on) 9.7 mΩ, T_A 45°C, θ_JA 40°C/W (TO-247, free air). At 10 A: P_cond = 10 x 10 x 0.0097 = 0.97 W. Temp rise = 38.8°C. T_J = 83.8°C (Safe). At 15 A: P_cond = 2.18 W. Temp rise = 87.3°C. T_J = 132.3°C (Caution: above 125°C, little thermal headroom). In a hot Nagpur summer enclosure, a heatsink is critical."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -31566,7 +31566,7 @@
       "defaultThetaJa": 40,
       "workedExample": {
         "part": "IRFP460",
-        "note": "Worked Example (IRFP460): IRFP460 in a welding inverter. R_DS(on) 0.27 Ω, T_A 45°C, θ_JA 40°C/W (TO-247, free air). At 2 A: P_cond = 2 x 2 x 0.27 = 1.08 W. Temp rise = 43.2°C. T_J = 88.2°C (Safe). At 3 A: P_cond = 2.43 W. Temp rise = 97.2°C. T_J = 142.2°C (Warning). Foundry-floor heat removes headroom quickly."
+        "note": "Worked Example (IRFP460): IRFP460 in a welding inverter. R_DS(on) 0.27 Ω, T_A 45°C, θ_JA 40°C/W (TO-247, free air). At 2 A: P_cond = 2 x 2 x 0.27 = 1.08 W. Temp rise = 43.2°C. T_J = 88.2°C (Safe). At 3 A: P_cond = 2.43 W. Temp rise = 97.2°C. T_J = 142.2°C (Caution: above 125°C, little thermal headroom). Foundry-floor heat removes headroom quickly."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -32674,7 +32674,7 @@
       "defaultThetaJa": 62,
       "workedExample": {
         "part": "IRF3710",
-        "note": "Worked Example (IRF3710): IRF3710 in a dairy-chiller drive. R_DS(on) 23 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 5 A: P_cond = 5 x 5 x 0.023 = 0.58 W. Temp rise = 35.7°C. T_J = 75.7°C (Safe). At 8 A: P_cond = 1.47 W. Temp rise = 91.3°C. T_J = 131.3°C (Warning). A heatsink provides the necessary margin."
+        "note": "Worked Example (IRF3710): IRF3710 in a dairy-chiller drive. R_DS(on) 23 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 5 A: P_cond = 5 x 5 x 0.023 = 0.58 W. Temp rise = 35.7°C. T_J = 75.7°C (Safe). At 8 A: P_cond = 1.47 W. Temp rise = 91.3°C. T_J = 131.3°C (Caution: above 125°C, little thermal headroom). A heatsink provides the necessary margin."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -36723,7 +36723,7 @@
         "rDsOn": 650,
         "tA": 35,
         "thetaJa": 62,
-        "note": "STP10NK60Z in an LED driver. R_DS(on) 0.75 Ω (750 mΩ), T_A 35°C, θ_JA 62°C/W (TO-220, free air). At 1 A: P_cond = 1 x 1 x 0.75 = 0.75 W. Temp rise = 46.5°C. T_J = 81.5°C (Safe). At 1.5 A: P_cond = 1.69 W. Temp rise = 104.6°C. T_J = 139.6°C (Warning)."
+        "note": "STP10NK60Z in an LED driver. R_DS(on) 0.75 Ω (750 mΩ), T_A 35°C, θ_JA 62°C/W (TO-220, free air). At 1 A: P_cond = 1 x 1 x 0.75 = 0.75 W. Temp rise = 46.5°C. T_J = 81.5°C (Safe). At 1.5 A: P_cond = 1.69 W. Temp rise = 104.6°C. T_J = 139.6°C (Caution: above 125°C, little thermal headroom)."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -38278,7 +38278,7 @@
         "rDsOn": 12,
         "tA": 40,
         "thetaJa": 62,
-        "note": "IRF1010E in a boat battery charger. R_DS(on) 12 mΩ, T_A 40°C (warm, sealed engine compartment), θ_JA 62°C/W (TO-220, free air). At 10 A: P_cond = 10 x 10 x 0.012 = 1.2 W. Temp rise = 74.4°C. T_J = 114.4°C (Safe). At 12 A: P_cond = 1.73 W. Temp rise = 107.1°C. T_J = 147.1°C (Warning). Heat grows with current squared; in sealed marine boxes, a heatsink is essential."
+        "note": "IRF1010E in a boat battery charger. R_DS(on) 12 mΩ, T_A 40°C (warm, sealed engine compartment), θ_JA 62°C/W (TO-220, free air). At 10 A: P_cond = 10 x 10 x 0.012 = 1.2 W. Temp rise = 74.4°C. T_J = 114.4°C (Safe). At 12 A: P_cond = 1.73 W. Temp rise = 107.1°C. T_J = 147.1°C (Caution: above 125°C, little thermal headroom). Heat grows with current squared; in sealed marine boxes, a heatsink is essential."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -40881,7 +40881,7 @@
         "rDsOn": 25,
         "tA": 40,
         "thetaJa": 40,
-        "note": "IRFP3710 in an inverter. R_DS(on) 25 mΩ, T_A 40°C, θ_JA 40°C/W (TO-247, free air). At 8 A: P_cond = 8 x 8 x 0.025 = 1.6 W. Temp rise = 64°C. T_J = 104°C (Safe). At 10 A: P_cond = 2.5 W. Temp rise = 100°C. T_J = 140°C (Warning). Heat grows with the square of the current, so a 25% increase in current raises the loss by about 56%. A heatsink provides essential headroom."
+        "note": "IRFP3710 in an inverter. R_DS(on) 25 mΩ, T_A 40°C, θ_JA 40°C/W (TO-247, free air). At 8 A: P_cond = 8 x 8 x 0.025 = 1.6 W. Temp rise = 64°C. T_J = 104°C (Safe). At 10 A: P_cond = 2.5 W. Temp rise = 100°C. T_J = 140°C (Caution: above 125°C, little thermal headroom). Heat grows with the square of the current, so a 25% increase in current raises the loss by about 56%. A heatsink provides essential headroom."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -41395,7 +41395,7 @@
         "rDsOn": 36,
         "tA": 48,
         "thetaJa": 40,
-        "note": "IRFP150N in a pump drive. R_DS(on) 36 mΩ, T_A 48°C (hot Kalaburagi panel in summer), θ_JA 40°C/W (TO-247, free air). At 6 A: P_cond = 6 x 6 x 0.036 = 1.3 W. Temp rise = 51.8°C. T_J = 99.8°C (Safe). At 8 A: P_cond = 2.30 W. Temp rise = 92.2°C. T_J = 140.2°C (Warning). Extreme summer ambient and current squared combine to remove thermal headroom. A heatsink is critical."
+        "note": "IRFP150N in a pump drive. R_DS(on) 36 mΩ, T_A 48°C (hot Kalaburagi panel in summer), θ_JA 40°C/W (TO-247, free air). At 6 A: P_cond = 6 x 6 x 0.036 = 1.3 W. Temp rise = 51.8°C. T_J = 99.8°C (Safe). At 8 A: P_cond = 2.30 W. Temp rise = 92.2°C. T_J = 140.2°C (Caution: above 125°C, little thermal headroom). Extreme summer ambient and current squared combine to remove thermal headroom. A heatsink is critical."
       },
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
@@ -44893,7 +44893,7 @@
       "defaultRdsOn": 180,
       "defaultTa": 42,
       "defaultThetaJa": 62,
-      "workedExample": "Worked Example (IRF640): IRF640 in a pump-drive stage. R_DS(on) 0.18 Ohm, T_A 42°C (a warm plant panel), θ_JA 62°C/W (TO-220, free air). At 3 A: P_cond = 3 x 3 x 0.18 = 1.62 W. Temperature rise = 100.4°C. T_J = 142.4°C (Safe, just under the limit). At 4 A: P_cond = 4 x 4 x 0.18 = 2.88 W. Temperature rise = 178.6°C. T_J = 220.6°C (Warning). This shows how little headroom a bare TO-220 has in a warm panel, and how heat grows with the square of the current. A heatsink lowers the thermal resistance and gives real margin.",
+      "workedExample": "Worked Example (IRF640): IRF640 in a pump-drive stage. R_DS(on) 0.18 Ohm, T_A 42°C (a warm plant panel), θ_JA 62°C/W (TO-220, free air). At 3 A: P_cond = 3 x 3 x 0.18 = 1.62 W. Temperature rise = 100.4°C. T_J = 142.4°C (Caution: above 125°C, little thermal headroom). At 4 A: P_cond = 4 x 4 x 0.18 = 2.88 W. Temperature rise = 178.6°C. T_J = 220.6°C (Warning). This shows how little headroom a bare TO-220 has in a warm panel, and how heat grows with the square of the current. A heatsink lowers the thermal resistance and gives real margin.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
     "qualityCompliance": {
@@ -45331,7 +45331,7 @@
       "defaultRdsOn": 1400,
       "defaultTa": 42,
       "defaultThetaJa": 62,
-      "workedExample": "Worked Example (FQP9N90C): FQP9N90C in an off-line auxiliary supply. R_DS(on) 1.4 Ohm, T_A 42°C (a warm panel), θ_JA 62°C/W (TO-220, free air). At 1 A: P_cond = 1 x 1 x 1.4 = 1.4 W. Temperature rise = 86.8°C. T_J = 128.8°C (Safe). At 1.5 A: P_cond = 1.5 x 1.5 x 1.4 = 3.15 W. Temperature rise = 195.3°C. T_J = 237.3°C (Warning). This shows why high-voltage MOSFETs have little headroom even at small currents, because their on-resistance is high and heat grows with the square of the current. A heatsink lowers the thermal resistance and gives real margin.",
+      "workedExample": "Worked Example (FQP9N90C): FQP9N90C in an off-line auxiliary supply. R_DS(on) 1.4 Ohm, T_A 42°C (a warm panel), θ_JA 62°C/W (TO-220, free air). At 1 A: P_cond = 1 x 1 x 1.4 = 1.4 W. Temperature rise = 86.8°C. T_J = 128.8°C (Caution: above 125°C, little thermal headroom). At 1.5 A: P_cond = 1.5 x 1.5 x 1.4 = 3.15 W. Temperature rise = 195.3°C. T_J = 237.3°C (Warning). This shows why high-voltage MOSFETs have little headroom even at small currents, because their on-resistance is high and heat grows with the square of the current. A heatsink lowers the thermal resistance and gives real margin.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
     "qualityCompliance": {
@@ -45761,7 +45761,7 @@
       "defaultRdsOn": 6,
       "defaultTa": 42,
       "defaultThetaJa": 40,
-      "workedExample": "Worked Example (IRFP4310Z): IRFP4310Z in a winch-drive battery stage. R_DS(on) 6 mΩ, T_A 42°C (a hot, humid workshop panel), θ_JA 40°C/W (TO-247, free air). At 20 A: P_cond = 20 x 20 x 0.006 = 2.4 W. Temperature rise = 96°C. T_J = 138°C (Safe, with modest headroom). At 25 A: P_cond = 25 x 25 x 0.006 = 3.75 W. Temperature rise = 150°C. T_J = 192°C (Warning). This shows how quickly the margin disappears in a hot ambient, because heat grows with the square of the current. A heatsink lowers the thermal resistance and gives real margin.",
+      "workedExample": "Worked Example (IRFP4310Z): IRFP4310Z in a winch-drive battery stage. R_DS(on) 6 mΩ, T_A 42°C (a hot, humid workshop panel), θ_JA 40°C/W (TO-247, free air). At 20 A: P_cond = 20 x 20 x 0.006 = 2.4 W. Temperature rise = 96°C. T_J = 138°C (Caution: above 125°C, little thermal headroom). At 25 A: P_cond = 25 x 25 x 0.006 = 3.75 W. Temperature rise = 150°C. T_J = 192°C (Warning). This shows how quickly the margin disappears in a hot ambient, because heat grows with the square of the current. A heatsink lowers the thermal resistance and gives real margin.",
       "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
     },
     "qualityCompliance": {

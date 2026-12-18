@@ -4,11 +4,15 @@ import { Calculator, AlertTriangle, CheckCircle, Flame, ArrowRight, RotateCcw } 
 const MosfetCalculator = ({ calculatorData, scrollToForm }) => {
   if (!calculatorData) return null;
 
+  // Some city pages give the worked example as text, with the numbers in defaultIrms etc.; an
+  // `a && b` chain would yield `false` there, which `??` keeps, and the inputs would start blank.
+  const example = calculatorData.workedExample && typeof calculatorData.workedExample === 'object'
+    ? calculatorData.workedExample : {};
   const defaultValues = {
-    iRms: (calculatorData.workedExample && typeof calculatorData.workedExample === 'object' && calculatorData.workedExample.iRms) ?? calculatorData.defaultIrms ?? 10,
-    rDsOn: (calculatorData.workedExample && typeof calculatorData.workedExample === 'object' && calculatorData.workedExample.rDsOn) ?? calculatorData.defaultRdsOn ?? 17.5,
-    tA: (calculatorData.workedExample && typeof calculatorData.workedExample === 'object' && calculatorData.workedExample.tA) ?? calculatorData.defaultTa ?? 40,
-    thetaJa: (calculatorData.workedExample && typeof calculatorData.workedExample === 'object' && calculatorData.workedExample.thetaJa) ?? calculatorData.defaultThetaJa ?? 62
+    iRms: example.iRms ?? calculatorData.defaultIrms ?? 10,
+    rDsOn: example.rDsOn ?? calculatorData.defaultRdsOn ?? 17.5,
+    tA: example.tA ?? calculatorData.defaultTa ?? 40,
+    thetaJa: example.thetaJa ?? calculatorData.defaultThetaJa ?? 62
   };
 
   const [iRms, setIRms] = useState(defaultValues.iRms);
