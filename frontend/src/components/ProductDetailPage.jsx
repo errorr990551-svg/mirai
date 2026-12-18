@@ -386,9 +386,12 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                 <span className="text-xs font-bold text-slate-400">{product.brand}</span>
               </div>
 
-              {/* H1 Title */}
+              {/* H1 Title. Names such as '6N135 / 6N136 …' or 'HCPL-7840 (A7840) …' already lead with the
+                  part number, so they are shown as they are instead of as 'part number – rest'. */}
               <h1 className="text-xl sm:text-2xl font-heading font-extrabold text-slate-900 leading-tight mb-3">
-                {product.partNumber} – {product.name.replace(product.partNumber, '').trim() || product.name}
+                {/^[/(]/.test(product.name.replace(product.partNumber, '').trim())
+                  ? product.name
+                  : <>{product.partNumber} – {product.name.replace(product.partNumber, '').trim() || product.name}</>}
               </h1>
 
               {/* Key spec pills */}

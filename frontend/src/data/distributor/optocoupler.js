@@ -1,6 +1,6 @@
 // Optocoupler distributor page.
 // Part figures: onsemi MOC3010M-MOC3023M, MOC3051M-MOC3053M, MOC3031M-MOC3043M, 4N35, H11A1 and
-// FOD3120 datasheets.
+// FOD3120 datasheets. Links to the Broadcom-datasheet 6N137, 6N138 and HCPL-3150 product pages.
 export default {
   slug: 'optocoupler-distributor',
   categorySlug: 'integrated-circuit',
@@ -9,7 +9,7 @@ export default {
   metaDescription: 'Optocoupler distributor in India: phototransistor, triac-driver, logic-output and IGBT gate-drive optocouplers, with an authorized onsemi line. GST invoice.',
   h1: 'Optocoupler Distributor in India',
   author: 'Mirai Signal Isolation Desk',
-  updatedDate: '2026-12-17',
+  updatedDate: '2026-12-18',
   intro: "Mirai Technologies supplies optocouplers (opto-isolators) to manufacturers across India: phototransistor couplers for SMPS feedback and digital inputs, triac drivers for AC loads, logic-output couplers and IGBT gate-drive couplers. onsemi is an authorized line for us; other makers' parts, such as PC817-type couplers, are sourced on request.",
   sections: [
     {
@@ -27,7 +27,9 @@ export default {
       },
       links: [
         { label: 'MOC3021 / MOC3022 / MOC3023 guide', href: '/product/integrated-circuit/moc3021' },
-        { label: 'TL431 guide', href: '/product/integrated-circuit/tl431' }
+        { label: 'TL431 guide', href: '/product/integrated-circuit/tl431' },
+        { label: '6N137 high-speed optocoupler', href: '/product/integrated-circuit/6n137' },
+        { label: '6N138 / 6N139 high-gain optocoupler', href: '/product/integrated-circuit/6n138' }
       ]
     },
     {
@@ -67,7 +69,8 @@ export default {
         'Check propagation delay and its part-to-part spread when setting dead time in a half-bridge.'
       ],
       links: [
-        { label: 'IGBT supplier and distributor', href: '/igbt-distributor' }
+        { label: 'IGBT supplier and distributor', href: '/igbt-distributor' },
+        { label: 'HCPL-3150 IGBT gate-drive optocoupler', href: '/product/integrated-circuit/hcpl-3150' }
       ]
     },
     {

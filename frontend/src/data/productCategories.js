@@ -9,7 +9,7 @@ export const categories = [
     "metaTitle": "Integrated Circuits (IC) Distributor India — Mirai Technologies",
     "metaDescription": "Op-amps, ADCs, DACs, I2C EEPROMs, CAN and interface ICs, motor and gate drivers and optocouplers in India, with authorized TI, ST, Microchip and onsemi lines.",
     "h1": "Integrated Circuits (ICs) Catalog",
-    "description": "Op-amps, comparators, instrumentation and audio amplifiers, ADCs and DACs, serial EEPROMs, CAN controllers and transceivers, I/O expanders, motor and gate drivers, power-factor, SMPS and ballast controllers, optocouplers, line drivers and receivers, real-time clocks and other integrated circuits.",
+    "description": "Op-amps, comparators, instrumentation and audio amplifiers, ADCs and DACs, serial EEPROMs, CAN controllers and transceivers, I/O expanders, motor and gate drivers, power-factor, SMPS and ballast controllers, optocouplers, isolation amplifiers, line drivers and receivers, real-time clocks and other integrated circuits.",
     "priority": "High"
   },
   {
@@ -490,7 +490,7 @@ export const categories = [
 ];
 
 export const categoryCounts = {
-  "integrated-circuit": 128,
+  "integrated-circuit": 137,
   "logic-ic": 217,
   "mosfet-transistor": 23,
   "transistor": 4,
@@ -523,6 +523,6 @@ export const categoryCounts = {
   "electromechanical": 185
 };
 
-export const totalProducts = 4274;
+export const totalProducts = 4283;
 
 export const getCategoryById = (id) => categories.find(c => c.id === id || c.slug === id);

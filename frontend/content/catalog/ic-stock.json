@@ -28170,6 +28170,12 @@
      "toPartNumber": "FAN7392",
      "toSlug": "integrated-circuit/fan7392",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-3150 – IGBT Gate-Drive Optocoupler",
+     "toPartNumber": "HCPL-3150",
+     "toSlug": "integrated-circuit/hcpl-3150",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -32930,6 +32936,12 @@
      "toPartNumber": "EL817C",
      "toSlug": "integrated-circuit/el817c",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "6N137 – 10 MBd Logic-Output Optocoupler",
+     "toPartNumber": "6N137",
+     "toSlug": "integrated-circuit/6n137",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -32962,6 +32974,412 @@
      "pn": "4N35",
      "package": "DIP-6",
      "price": 15.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "6n135",
+   "partNumber": "6N135",
+   "fullSlug": "integrated-circuit/6n135",
+   "name": "6N135 / 6N136 High-Speed Diode-Transistor Optocoupler",
+   "h1": "6N135 / 6N136 High-Speed Diode-Transistor Optocoupler (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Line receivers, Video signal isolation, Feedback in switched-mode power supplies, High-speed logic ground isolation, Analog signal ground isolation, Replacing pulse transformers and slow phototransistor isolators",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/AV02-0171EN",
+   "priority": "Medium",
+   "shortDescription": "6N135 / 6N136 high-speed diode-transistor optocoupler, DIP-8. In stock in India from ₹27 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Data rate": "1 Mb/s",
+    "Current transfer ratio (6N135)": "7% minimum, 18% typical at IF = 16 mA",
+    "Current transfer ratio (6N136)": "19% minimum, 24% typical at IF = 16 mA",
+    "Propagation delay (6N135)": "1.5 µs maximum at 25 °C (RL = 4.1 kΩ)",
+    "Propagation delay (6N136)": "0.8 µs maximum at 25 °C (RL = 1.9 kΩ)",
+    "Output": "Open-collector transistor with base pin (pin 7); 8 mA average, 16 mA peak",
+    "Common-mode transient immunity": "1 kV/µs minimum (VCM = 10 Vp-p)",
+    "Supply voltage": "15 V absolute maximum (JEDEC-registered rating)",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute; 5000 Vrms with Option 020",
+    "Specified temperature range": "0 °C to 70 °C",
+    "Package": "8-pin DIP (300 mil)",
+    "Package in stock": "DIP-8",
+    "Reference part": "6N135 and 6N136 (Broadcom)"
+   },
+   "metaTitle": "6N135 / 6N136 1 Mb/s Transistor Optocoupler | Buy in India",
+   "metaDescription": "6N135 / 6N136 high-speed diode-transistor optocoupler, DIP-8. In stock from ₹27 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "6N135 optocoupler",
+   "lsiKeywords": "6N135 price India, 6N136 price India, buy 6N135 online, 6N135 datasheet, 1 mb/s transistor optocoupler",
+   "h2Tags": "",
+   "price": 27.0,
+   "priceDisplay": "from ₹27 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 6N135?",
+     "a": "The 6N135 is a high-speed diode-transistor optocoupler. Separate connections for the photodiode bias and the transistor collector make it up to a hundred times faster than a conventional phototransistor coupler, for data rates of 1 Mb/s."
+    },
+    {
+     "q": "What is the 6N135 used for?",
+     "a": "Typical uses include line receivers, video signal isolation, feedback in switched-mode power supplies, high-speed logic ground isolation, analog signal ground isolation, and replacing pulse transformers and slow phototransistor isolators."
+    },
+    {
+     "q": "What is the 6N135 price in India?",
+     "a": "Mirai lists the 6N135 at ₹28 and the 6N136 at ₹27 per piece for 1–9 pieces, plus 18% GST. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "6N137 – 10 MBd Logic-Output Optocoupler",
+     "toPartNumber": "6N137",
+     "toSlug": "integrated-circuit/6n137",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-4504 – High-CMR High-Speed Optocoupler",
+     "toPartNumber": "HCPL-4504",
+     "toSlug": "integrated-circuit/hcpl-4504",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "6N138 – High-Gain Optocoupler",
+     "toPartNumber": "6N138",
+     "toSlug": "integrated-circuit/6n138",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "6N135/6, HCNW135/6, HCPL-2502/0500/0501 Single-Channel, High-Speed Optocouplers",
+      "docNumber": "AV02-0171EN",
+      "revision": "January 30, 2019",
+      "url": "https://docs.broadcom.com/doc/AV02-0171EN"
+     }
+    ]
+   },
+   "overview": [
+    "The 6N135 is a single-channel optocoupler in which an LED drives an integrated photodiode and a separate output transistor; the 6N136 is the higher-CTR version. Separate connections for the photodiode bias and the transistor collector make it up to a hundred times faster than a conventional phototransistor coupler, for data rates of 1 Mb/s.",
+    "The 6N135 has 7% minimum current transfer ratio (CTR) at 16 mA of LED current and suits TTL/CMOS, TTL/LSTTL and wide-bandwidth analog circuits. The 6N136 has 19% minimum CTR and is meant for TTL/TTL links: a standard 16 mA TTL sink current through its LED drives one TTL load with a 5.6 kΩ pull-up resistor. Both are UL 1577 recognized for 3750 Vrms for 1 minute.",
+    "Mirai stocks 6N135 (₹28) and 6N136 (DIP-8, ₹27); prices are per piece for 1–9 pieces, plus 18% GST. Specifications on this page come from the Broadcom datasheet for the 6N135 and 6N136. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 6N135 and 6N136 in stock carry the generic, JEDEC-registered part numbers without a maker prefix. Limits can differ between makers: the JEDEC registration for the 6N136 specifies 15% minimum CTR, while the Broadcom datasheet guarantees 19%, so check the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "6N135",
+     "package": "",
+     "price": 28.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "6N136",
+     "package": "DIP-8",
+     "price": 27.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "6n137",
+   "partNumber": "6N137",
+   "fullSlug": "integrated-circuit/6n137",
+   "name": "6N137 High-Speed TTL-Compatible Logic-Gate Optocoupler",
+   "h1": "6N137 High-Speed TTL-Compatible Logic-Gate Optocoupler (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "4.5 V to 5.5 V",
+   "currentOutput": "",
+   "applications": "Isolated line receivers, Computer-peripheral and microprocessor interfaces, Digital isolation for A/D and D/A conversion, Switching power supplies, Ground loop elimination, Pulse transformer replacement",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/6N137-HCNW137-2601-2611-HCPL-0600-0601-0611-0630-0631-0661-2601-2611-2630-2631-4661-High-CMR-High-Speed-TTL-Compatible-Optocouplers-DS",
+   "priority": "Medium",
+   "shortDescription": "6N137 high-speed TTL-compatible logic-gate optocoupler, DIP-8. In stock in India at ₹27 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Data rate": "10 MBd typical",
+    "Output": "Open-collector, Schottky-clamped transistor with an enable (strobe) input",
+    "Input current (LED on)": "5 mA to 15 mA (recommended)",
+    "Propagation delay": "48 ns (tPLH) and 50 ns (tPHL) typical; 75 ns maximum at 25 °C, 100 ns over −40 °C to +85 °C",
+    "Common-mode transient immunity": "1,000 V/µs minimum, 10,000 V/µs typical (|VCM| = 10 V)",
+    "Fan-out": "5 TTL loads (RL = 1 kΩ)",
+    "Supply": "4.5 V to 5.5 V; 7 V absolute maximum",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute; 5000 Vrms with Option 020",
+    "Temperature range": "−40 °C to +85 °C",
+    "Package": "8-pin DIP (300 mil)",
+    "Package in stock": "DIP-8",
+    "Reference part": "6N137 (Broadcom)"
+   },
+   "metaTitle": "6N137 10 MBd Logic-Output Optocoupler, DIP-8 | Buy in India",
+   "metaDescription": "6N137 high-speed TTL-compatible logic-gate optocoupler, DIP-8. In stock at ₹27 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "6N137 optocoupler",
+   "lsiKeywords": "6N137 price India, buy 6N137 online, 6N137 datasheet, 10 mbd logic-output optocoupler",
+   "h2Tags": "",
+   "price": 27.0,
+   "priceDisplay": "₹27 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 6N137?",
+     "a": "The 6N137 is a high-speed TTL-compatible logic-gate optocoupler. It runs at 10 MBd typical and has an enable input that lets the output be strobed."
+    },
+    {
+     "q": "What is the 6N137 used for?",
+     "a": "Typical uses include isolated line receivers, computer-peripheral and microprocessor interfaces, digital isolation for A/D and D/A conversion, switching power supplies, ground loop elimination, and pulse transformer replacement."
+    },
+    {
+     "q": "What supply voltage does the 6N137 need?",
+     "a": "The Broadcom datasheet for the 6N137 gives a supply range of 4.5 V to 5.5 V."
+    },
+    {
+     "q": "What is the 6N137 price in India?",
+     "a": "Mirai lists the 6N137 at ₹27 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "6N135 – 1 Mb/s Transistor Optocoupler",
+     "toPartNumber": "6N135",
+     "toSlug": "integrated-circuit/6n135",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "6N138 – High-Gain Optocoupler",
+     "toPartNumber": "6N138",
+     "toSlug": "integrated-circuit/6n138",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-4504 – High-CMR High-Speed Optocoupler",
+     "toPartNumber": "HCPL-4504",
+     "toSlug": "integrated-circuit/hcpl-4504",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "6N137, HCNW137, HCNW2601, HCNW2611, HCPL-0600, HCPL-0601, HCPL-0611, HCPL-0630, HCPL-0631, HCPL-0661, HCPL-2601, HCPL-2611, HCPL-2630, HCPL-2631, HCPL-4661 High CMR, High Speed TTL Compatible Optocouplers",
+      "docNumber": "AV02-0940EN",
+      "revision": "March 9, 2021",
+      "url": "https://docs.broadcom.com/doc/6N137-HCNW137-2601-2611-HCPL-0600-0601-0611-0630-0631-0661-2601-2611-2630-2631-4661-High-CMR-High-Speed-TTL-Compatible-Optocouplers-DS"
+     }
+    ]
+   },
+   "overview": [
+    "The 6N137 is a single-channel optocoupler with a logic-gate output: a GaAsP LED drives an integrated high-gain photodetector, and the output is an open-collector, Schottky-clamped transistor. It runs at 10 MBd typical and has an enable input that lets the output be strobed.",
+    "Broadcom specifies 75 ns maximum propagation delay at 25 °C (48 ns and 50 ns typical) with 7.5 mA of LED current, an on-state input current of 5 mA to 15 mA and a 4.5 V to 5.5 V supply. The internal shield gives at least 1,000 V/µs of common-mode transient immunity at 10 V, and the part is UL 1577 recognized for 3750 Vrms for 1 minute.",
+    "Mirai stocks 6N137 (DIP-8) at ₹27 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Broadcom datasheet for the 6N137. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 6N137 in stock carries the generic, JEDEC-registered part number without a maker prefix. Limits can differ between makers: Broadcom guarantees a 10 mA maximum high-level supply current where the JEDEC registration allows 15 mA, so check the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "6N137",
+     "package": "DIP-8",
+     "price": 27.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "6n138",
+   "partNumber": "6N138",
+   "fullSlug": "integrated-circuit/6n138",
+   "name": "6N138 / 6N139 Low-Input-Current, High-Gain Optocoupler",
+   "h1": "6N138 / 6N139 Low-Input-Current, High-Gain Optocoupler (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "",
+   "supplyVoltage": "4.5 V minimum; 7 V absolute maximum (6N138), 18 V (6N139)",
+   "currentOutput": "",
+   "applications": "Ground isolation between logic families, Low input current line receivers, EIA RS-232C line receivers, Telephone ring detectors, AC line voltage status indicators, Low-power systems",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/AV02-1359EN",
+   "priority": "Medium",
+   "shortDescription": "6N138 / 6N139 low-input-current, high-gain optocoupler, DIP-8. In stock in India from ₹31 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Current transfer ratio (6N138)": "300% minimum, 1600% typical at IF = 1.6 mA",
+    "Current transfer ratio (6N139)": "400% minimum at IF = 0.5 mA; 500% minimum at IF = 1.6 mA",
+    "Input current (LED on)": "0.5 mA to 12 mA (recommended)",
+    "Output": "High-gain photodetector with base access (pin 7); 60 mA maximum output current",
+    "Logic-low output voltage": "0.1 V typical",
+    "Propagation delay (6N138)": "10 µs to logic low and 35 µs to logic high, maximum at 25 °C (IF = 1.6 mA, RL = 2.2 kΩ)",
+    "Common-mode transient immunity": "1,000 V/µs minimum, 10,000 V/µs typical (|VCM| = 10 Vp-p)",
+    "Supply": "4.5 V minimum; 7 V absolute maximum (6N138), 18 V (6N139)",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute",
+    "Specified temperature range": "0 °C to 70 °C",
+    "Package": "8-pin DIP",
+    "Package in stock": "DIP-8",
+    "Reference part": "6N138 and 6N139 (Broadcom)"
+   },
+   "metaTitle": "6N138 / 6N139 High-Gain Optocoupler, DIP-8 | Buy in India",
+   "metaDescription": "6N138 / 6N139 low-input-current, high-gain optocoupler, DIP-8. In stock from ₹31 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "6N138 optocoupler",
+   "lsiKeywords": "6N138 price India, 6N139 price India, buy 6N138 online, 6N138 datasheet, high-gain optocoupler",
+   "h2Tags": "",
+   "price": 31.0,
+   "priceDisplay": "from ₹31 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 6N138?",
+     "a": "The 6N138 is a low-input-current, high-gain optocoupler. Separate pins for the photodiode and the output stage keep the output saturation voltage TTL compatible, and a base pin allows the gain-bandwidth to be adjusted."
+    },
+    {
+     "q": "What is the 6N138 used for?",
+     "a": "Typical uses include ground isolation between logic families, low input current line receivers, EIA RS-232C line receivers, telephone ring detectors, AC line voltage status indicators and low-power systems."
+    },
+    {
+     "q": "What supply voltage does the 6N138 need?",
+     "a": "The Broadcom datasheet gives a 4.5 V minimum supply. The absolute maximum is 7 V for the 6N138, which is meant mainly for TTL, and 18 V for the 6N139, which is meant for CMOS, LSTTL and other low-power logic."
+    },
+    {
+     "q": "What is the 6N138 price in India?",
+     "a": "Mirai lists the 6N138 at ₹34 and the 6N139 at ₹31 per piece for 1–9 pieces, plus 18% GST. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "6N135 – 1 Mb/s Transistor Optocoupler",
+     "toPartNumber": "6N135",
+     "toSlug": "integrated-circuit/6n135",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "6N137 – 10 MBd Logic-Output Optocoupler",
+     "toPartNumber": "6N137",
+     "toSlug": "integrated-circuit/6n137",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "4N35 – Phototransistor Optocoupler",
+     "toPartNumber": "4N35",
+     "toSlug": "integrated-circuit/4n35",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "HCPL-0700, HCPL-0701, HCNW138, HCNW139, 6N139, 6N138 Low Input Current, High Gain Optocouplers",
+      "docNumber": "AV02-1359EN",
+      "revision": "February 27, 2025",
+      "url": "https://docs.broadcom.com/doc/AV02-1359EN"
+     }
+    ]
+   },
+   "overview": [
+    "The 6N138 and 6N139 pair an LED with an integrated high-gain photodetector, which gives a very high current transfer ratio (CTR) from very little input current. Separate pins for the photodiode and the output stage keep the output saturation voltage TTL compatible, and a base pin allows the gain-bandwidth to be adjusted.",
+    "The 6N138 is meant mainly for TTL: it guarantees 300% minimum CTR at 1.6 mA of LED current (one TTL unit load), enough to drive one TTL load with a 2.2 kΩ pull-up resistor. The 6N139 is meant for CMOS, LSTTL and other low-power logic and guarantees 400% minimum CTR at just 0.5 mA. Both are specified from 0 °C to 70 °C and UL 1577 recognized for 3750 Vrms for 1 minute.",
+    "Mirai stocks 6N138 (DIP-8, ₹34) and 6N139 (₹31); prices are per piece for 1–9 pieces, plus 18% GST. Specifications on this page come from the Broadcom datasheet for the 6N138 and 6N139. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The 6N138 and 6N139 in stock carry the generic, JEDEC-registered part numbers without a maker prefix. Current transfer ratio, speed and supply limits can differ between makers, so check them against the datasheet of the maker you receive."
+   ],
+   "stockItems": [
+    {
+     "pn": "6N138",
+     "package": "DIP-8",
+     "price": 34.0,
+     "gst": 18.0
+    },
+    {
+     "pn": "6N139",
+     "package": "",
+     "price": 31.0,
      "gst": 18.0
     }
    ],
@@ -33078,6 +33496,265 @@
      "pn": "H11A1",
      "package": "DIP-6",
      "price": 35.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "hcpl-3700",
+   "partNumber": "HCPL-3700",
+   "fullSlug": "integrated-circuit/hcpl-3700",
+   "name": "HCPL-3700 Isolated AC/DC Voltage and Current Threshold Detector",
+   "h1": "HCPL-3700 Isolated AC/DC Voltage and Current Threshold Detector",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "2 V to 18 V",
+   "currentOutput": "",
+   "applications": "Limit switch sensing, AC mains and DC link voltage detection, Relay contact and coil voltage monitoring, Low-voltage detection, Current sensing, Microprocessor interfacing",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/AV02-2107EN",
+   "priority": "Medium",
+   "shortDescription": "HCPL-3700 isolated AC/DC voltage and current threshold detector. In stock in India at ₹135 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Input": "AC or DC, through an internal diode bridge with clamp diodes",
+    "Turn-on threshold (DC input)": "2.5 mA and 3.7 V typical",
+    "Turn-off threshold (DC input)": "1.3 mA and 2.6 V typical",
+    "Thresholds (AC input)": "4.9 V on, 3.7 V off (typical)",
+    "Hysteresis": "1.2 mA typical",
+    "Sense voltage": "Set with one external resistor",
+    "Output": "Open collector; 0.4 V maximum logic-low voltage at 4.2 mA",
+    "Supply": "2 V to 18 V (recommended); 20 V absolute maximum",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute",
+    "Operating temperature": "0 °C to 70 °C (recommended)",
+    "Package": "8-pin DIP (300 mil); the SO-8 version is the HCPL-0370",
+    "Package in stock": "On request",
+    "Reference part": "HCPL-3700 (Broadcom)"
+   },
+   "metaTitle": "HCPL-3700 AC/DC Threshold Detector Optocoupler | Mirai",
+   "metaDescription": "HCPL-3700 isolated AC/DC voltage and current threshold detector. In stock at ₹135 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "HCPL-3700 optocoupler",
+   "lsiKeywords": "HCPL-3700 price India, buy HCPL-3700 online, HCPL-3700 datasheet, ac/dc threshold detector optocoupler",
+   "h2Tags": "",
+   "price": 135.0,
+   "priceDisplay": "₹135 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HCPL-3700?",
+     "a": "The HCPL-3700 is an isolated AC/DC voltage and current threshold detector. A threshold-sensing input buffer with hysteresis drives the LED, and a single external resistor sets the sense voltage over a wide range of inputs."
+    },
+    {
+     "q": "What is the HCPL-3700 used for?",
+     "a": "Typical uses include limit switch sensing, AC mains and DC link voltage detection, relay contact and coil voltage monitoring, low-voltage detection, current sensing, and microprocessor interfacing."
+    },
+    {
+     "q": "What supply voltage does the HCPL-3700 need?",
+     "a": "The Broadcom datasheet for the HCPL-3700 gives a supply range of 2 V to 18 V."
+    },
+    {
+     "q": "What is the HCPL-3700 price in India?",
+     "a": "Mirai lists the HCPL-3700 at ₹135 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "6N138 – High-Gain Optocoupler",
+     "toPartNumber": "6N138",
+     "toSlug": "integrated-circuit/6n138",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "4N35 – Phototransistor Optocoupler",
+     "toPartNumber": "4N35",
+     "toSlug": "integrated-circuit/4n35",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "H11A1 – Phototransistor Optocoupler",
+     "toPartNumber": "H11A1",
+     "toSlug": "integrated-circuit/h11a1",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "HCPL-0370, HCPL-3700, HCPL-3760 Isolated Voltage/Current Detectors (Avago datasheet)",
+      "docNumber": "AV02-2107EN",
+      "revision": "September 2, 2009",
+      "url": "https://docs.broadcom.com/doc/AV02-2107EN"
+     }
+    ]
+   },
+   "overview": [
+    "The HCPL-3700 detects whether an AC or DC voltage or current is above a set threshold and reports it across an isolation barrier. A threshold-sensing input buffer with hysteresis drives the LED, and a single external resistor sets the sense voltage over a wide range of inputs.",
+    "Because the threshold is sensed before the LED, variations in optical coupling do not shift it. The input has a diode bridge for AC signals and clamp diodes against over-voltage and over-current transients; the nominal turn-on point is 2.5 mA and 3.7 V. The open-collector output gives TTL-compatible saturation voltages and CMOS-compatible breakdown voltages, and the part is UL 1577 recognized for 3750 Vrms for 1 minute.",
+    "Mirai stocks HCPL-3700 (package on request) at ₹135 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Broadcom datasheet for the HCPL-3700. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "HCPL-3700",
+     "package": "",
+     "price": 135.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "hcpl-4504",
+   "partNumber": "HCPL-4504",
+   "fullSlug": "integrated-circuit/hcpl-4504",
+   "name": "HCPL-4504 High-CMR, High-Speed Optocoupler",
+   "h1": "HCPL-4504 High-CMR, High-Speed Optocoupler (DIP-8)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8",
+   "pins": "8",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Inverter and intelligent power module (IPM) interfaces, Line receivers, High-speed logic ground isolation, Pulse transformer replacement, Analog signal ground isolation",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/AV02-0867EN",
+   "priority": "Medium",
+   "shortDescription": "HCPL-4504 high-CMR, high-speed optocoupler, DIP-8. In stock in India at ₹95 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Common-mode transient immunity": "15 kV/µs minimum, 30 kV/µs typical at VCM = 1500 V",
+    "Current transfer ratio": "25% minimum, 32% typical at IF = 16 mA (25 °C)",
+    "Propagation delay, TTL load": "0.3 µs (tPHL) and 0.5 µs (tPLH) maximum at 25 °C; IF = 16 mA, RL = 1.9 kΩ",
+    "Propagation delay, IPM drive": "0.7 µs (tPHL) and 1.1 µs (tPLH) maximum at 25 °C; IF = 12 mA, VCC = 15 V, RL = 20 kΩ",
+    "Delay difference between parts": "−0.4 µs to 0.9 µs (tPLH − tPHL, IPM conditions, 25 °C)",
+    "Output": "Open collector; 8 mA average, 16 mA peak",
+    "Supply voltage": "30 V absolute maximum",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute; 5000 Vrms with Option 020",
+    "Specified temperature range": "0 °C to 70 °C",
+    "Package": "8-pin DIP; the SO-8 version is the HCPL-0454",
+    "Package in stock": "DIP-8",
+    "Reference part": "HCPL-4504 (Broadcom)"
+   },
+   "metaTitle": "HCPL-4504 High-CMR High-Speed Optocoupler | Buy in India",
+   "metaDescription": "HCPL-4504 high-CMR, high-speed optocoupler, DIP-8. In stock at ₹95 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "HCPL-4504 optocoupler",
+   "lsiKeywords": "HCPL-4504 price India, buy HCPL-4504 online, HCPL-4504 datasheet, high-cmr high-speed optocoupler",
+   "h2Tags": "",
+   "price": 95.0,
+   "priceDisplay": "₹95 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HCPL-4504?",
+     "a": "The HCPL-4504 is a high-CMR, high-speed optocoupler. Separate connections for the photodiode bias and the output-transistor collector make it up to a hundred times faster than a conventional phototransistor coupler."
+    },
+    {
+     "q": "What is the HCPL-4504 used for?",
+     "a": "Typical uses include inverter and intelligent power module (IPM) interfaces, line receivers, high-speed logic ground isolation, pulse transformer replacement, and analog signal ground isolation."
+    },
+    {
+     "q": "What is the HCPL-4504 price in India?",
+     "a": "Mirai lists the HCPL-4504 at ₹95 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HCNW4506 – IPM Gate-Drive Interface Optocoupler",
+     "toPartNumber": "HCNW4506",
+     "toSlug": "integrated-circuit/hcnw4506",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "6N135 – 1 Mb/s Transistor Optocoupler",
+     "toPartNumber": "6N135",
+     "toSlug": "integrated-circuit/6n135",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-3150 – IGBT Gate-Drive Optocoupler",
+     "toPartNumber": "HCPL-3150",
+     "toSlug": "integrated-circuit/hcpl-3150",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "HCPL-4504/J454/0454, HCNW4504 High CMR, High-Speed Optocouplers",
+      "docNumber": "AV02-0867EN",
+      "revision": "June 24, 2021",
+      "url": "https://docs.broadcom.com/doc/AV02-0867EN"
+     }
+    ]
+   },
+   "overview": [
+    "The HCPL-4504 couples a GaAsP LED to an integrated high-gain photodetector with an open-collector output. Separate connections for the photodiode bias and the output-transistor collector make it up to a hundred times faster than a conventional phototransistor coupler.",
+    "It combines short propagation delays and high current transfer ratio with at least 15 kV/µs of common-mode transient immunity at 1500 V, and its propagation delay difference between parts (tPLH − tPHL) is guaranteed. That suits it to setting inverter dead time when driving intelligent power modules (IPMs); CTR, delay and immunity are specified for both TTL and IPM conditions.",
+    "Mirai stocks HCPL-4504 (DIP-8) at ₹95 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Broadcom datasheet for the HCPL-4504. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "HCPL-4504",
+     "package": "DIP-8",
+     "price": 95.0,
      "gst": 18.0
     }
    ],
@@ -33562,6 +34239,135 @@
      "pn": "MOC3083",
      "package": "",
      "price": 34.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "hcpl-7840",
+   "partNumber": "HCPL-7840",
+   "fullSlug": "integrated-circuit/hcpl-7840",
+   "name": "HCPL-7840 (A7840) Isolation Amplifier for Current Sensing",
+   "h1": "HCPL-7840 (A7840) Isolation Amplifier for Current Sensing",
+   "category": "integrated-circuit",
+   "categoryLabel": "Isolation Amplifier",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.5 V to 5.5 V on each side (VDD1 and VDD2)",
+   "currentOutput": "",
+   "applications": "Motor phase and rail current sensing, Inverter current sensing, Switched-mode power supply signal isolation, General-purpose current sensing and monitoring, General-purpose analog signal isolation",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/AV02-1289EN",
+   "priority": "Medium",
+   "shortDescription": "HCPL-7840 (A7840) isolation amplifier for current sensing. In stock in India at ₹260 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Gain": "8.00 V/V typical, ±5% tolerance (7.6 to 8.4 V/V at 25 °C)",
+    "Input range": "±200 mV for accurate, linear operation",
+    "Input offset voltage": "0.3 mV typical, ±2.0 mV maximum at 25 °C",
+    "Nonlinearity": "0.0037% typical, 0.35% maximum (±200 mV input)",
+    "Gain drift": "0.00025 V/V/°C",
+    "Bandwidth": "100 kHz typical (−3 dB)",
+    "Common-mode transient immunity": "15 kV/µs typical, 10 kV/µs minimum at VCM = 1 kV",
+    "Output": "Differential, 2.545 V typical common-mode voltage",
+    "Supply": "4.5 V to 5.5 V on each side",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute",
+    "Temperature range": "−40 °C to +85 °C",
+    "Package": "8-pin DIP, with a gull-wing surface-mount option",
+    "Package marking": "A 7840, above the date code",
+    "Package in stock": "On request",
+    "Reference part": "HCPL-7840 (Broadcom)"
+   },
+   "metaTitle": "HCPL-7840 (A7840) Isolation Amplifier | Buy in India",
+   "metaDescription": "HCPL-7840 (A7840) isolation amplifier for current sensing. In stock at ₹260 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "HCPL-7840 isolation amplifier",
+   "lsiKeywords": "HCPL-7840 price India, A7840 price India, buy HCPL-7840 online, HCPL-7840 datasheet, isolation amplifier",
+   "h2Tags": "",
+   "price": 260.0,
+   "priceDisplay": "₹260 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HCPL-7840?",
+     "a": "The HCPL-7840 is an isolation amplifier for current sensing. Its gain is 8 V/V with a ±5% tolerance, for an input range of ±200 mV."
+    },
+    {
+     "q": "What is the HCPL-7840 used for?",
+     "a": "Typical uses include motor phase and rail current sensing, inverter current sensing, switched-mode power supply signal isolation, general-purpose current sensing and monitoring, and general-purpose analog signal isolation."
+    },
+    {
+     "q": "What supply voltage does the HCPL-7840 need?",
+     "a": "The Broadcom datasheet for the HCPL-7840 gives a supply range of 4.5 V to 5.5 V on each side (VDD1 and VDD2)."
+    },
+    {
+     "q": "What is the HCPL-7840 price in India?",
+     "a": "Mirai lists the HCPL-7840 at ₹260 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HCPL-7800 – Isolation Amplifier",
+     "toPartNumber": "HCPL-7800",
+     "toSlug": "integrated-circuit/hcpl-7800",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-3150 – IGBT Gate-Drive Optocoupler",
+     "toPartNumber": "HCPL-3150",
+     "toSlug": "integrated-circuit/hcpl-3150",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "HCPL-7840 Isolation Amplifier",
+      "docNumber": "AV02-1289EN",
+      "revision": "May 24, 2021",
+      "url": "https://docs.broadcom.com/doc/AV02-1289EN"
+     }
+    ]
+   },
+   "overview": [
+    "The HCPL-7840 senses the voltage across a current-sense resistor, for example in a motor drive, and creates a proportional differential output voltage on the other side of an optical isolation barrier. Its gain is 8 V/V with a ±5% tolerance, for an input range of ±200 mV.",
+    "A sigma-delta A/D converter, chopper-stabilized amplifiers and a fully differential circuit give 0.3 mV typical input offset, 0.0037% typical nonlinearity and 100 kHz bandwidth. It is designed to ignore common-mode transients of at least 10 kV/µs, which are common in switching inverter drives, and is UL 1577 recognized for 3750 Vrms for 1 minute. An op-amp can convert its differential output to a single-ended signal.",
+    "Mirai stocks A7840 (package on request) at ₹260 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Broadcom datasheet for the HCPL-7840. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "Our stock list names this part A7840, the marking that Broadcom's package drawing shows on top of the HCPL-7840, above the date code."
+   ],
+   "stockItems": [
+    {
+     "pn": "A7840",
+     "package": "",
+     "price": 260.0,
      "gst": 18.0
     }
    ],
@@ -34443,6 +35249,396 @@
      "pn": "DG408D",
      "package": "",
      "price": 145.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "hcnw4506",
+   "partNumber": "HCNW4506",
+   "fullSlug": "integrated-circuit/hcnw4506",
+   "name": "HCNW4506 Intelligent Power Module (IPM) and Gate-Drive Interface Optocoupler",
+   "h1": "HCNW4506 Intelligent Power Module (IPM) and Gate-Drive Interface Optocoupler (SMD)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "SMD",
+   "pins": "",
+   "supplyVoltage": "4.5 V to 30 V",
+   "currentOutput": "",
+   "applications": "IPM isolation, Isolated IGBT and MOSFET gate drive, AC and brushless DC motor drives, Industrial inverters",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/HCPL-4506-HCPL-J456-HCPL-0466-HCNW4506-DS",
+   "priority": "Medium",
+   "shortDescription": "HCNW4506 intelligent power module (IPM) and gate-drive interface optocoupler, SMD. In stock in India at ₹275 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "LED": "AlGaAs",
+    "Maximum propagation delay": "480 ns (tPHL) and 550 ns (tPLH)",
+    "Pulse width distortion": "450 ns maximum",
+    "Common-mode transient immunity": "15 kV/µs minimum at VCM = 1500 V",
+    "Current transfer ratio": "44% minimum at IF = 10 mA",
+    "Input current (LED on)": "10 mA to 20 mA (recommended)",
+    "Output": "Open collector, with an on-chip 20 kΩ pull-up enabled by shorting pins 6 and 7",
+    "Supply": "4.5 V to 30 V",
+    "Isolation": "5000 Vrms for 1 minute (UL 1577); VIORM 1414 Vpeak (IEC/EN/DIN EN 60747-5-5)",
+    "Temperature range": "−40 °C to +100 °C",
+    "Package": "8-pin widebody DIP (400 mil)",
+    "Package in stock": "SMD",
+    "Reference part": "HCNW4506 (Broadcom)"
+   },
+   "metaTitle": "HCNW4506 IPM Gate-Drive Interface Optocoupler | Buy in India",
+   "metaDescription": "HCNW4506 intelligent power module (IPM) and gate-drive interface optocoupler, SMD. In stock at ₹275 + 18% GST (1–9 pcs). Datasheet-checked specs.",
+   "primaryKeyword": "HCNW4506 optocoupler",
+   "lsiKeywords": "HCNW4506 price India, buy HCNW4506 online, HCNW4506 datasheet, ipm gate-drive interface optocoupler",
+   "h2Tags": "",
+   "price": 275.0,
+   "priceDisplay": "₹275 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HCNW4506?",
+     "a": "The HCNW4506 is an intelligent power module (IPM) and gate-drive interface optocoupler. The propagation delay difference between devices is kept small, which lets inverter designs use shorter switching dead time and run more efficiently."
+    },
+    {
+     "q": "What is the HCNW4506 used for?",
+     "a": "Typical uses include IPM isolation, isolated IGBT and MOSFET gate drive, AC and brushless DC motor drives, and industrial inverters."
+    },
+    {
+     "q": "What supply voltage does the HCNW4506 need?",
+     "a": "The Broadcom datasheet for the HCNW4506 gives a supply range of 4.5 V to 30 V."
+    },
+    {
+     "q": "What is the HCNW4506 price in India?",
+     "a": "Mirai lists the HCNW4506 at ₹275 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HCPL-4504 – High-CMR High-Speed Optocoupler",
+     "toPartNumber": "HCPL-4504",
+     "toSlug": "integrated-circuit/hcpl-4504",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-3150 – IGBT Gate-Drive Optocoupler",
+     "toPartNumber": "HCPL-3150",
+     "toSlug": "integrated-circuit/hcpl-3150",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "IR2110 / IR2113 high- and low-side gate driver",
+     "toPartNumber": "IR2110",
+     "toSlug": "integrated-circuit/ir2110",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "HCPL-4506/J456/0466, HCNW4506 Intelligent Power Module and Gate Drive Interface Optocouplers",
+      "docNumber": "AV02-1360EN",
+      "revision": "May 21, 2025",
+      "url": "https://docs.broadcom.com/doc/HCPL-4506-HCPL-J456-HCPL-0466-HCNW4506-DS"
+     }
+    ]
+   },
+   "overview": [
+    "The HCNW4506 couples an AlGaAs LED to an integrated high-gain photodetector and is made for the link between a controller and an intelligent power module (IPM) or gate driver. The propagation delay difference between devices is kept small, which lets inverter designs use shorter switching dead time and run more efficiently.",
+    "An on-chip 20 kΩ pull-up resistor is enabled by shorting output pins 6 and 7, so common IPM circuits need no external pull-up. It guarantees at least 15 kV/µs of common-mode transient immunity at 1500 V and 44% minimum CTR at 10 mA, and works from −40 °C to +100 °C. The HCNW4506 is the 400 mil widebody member of the HCPL-4506 family and is UL 1577 recognized for 5000 Vrms for 1 minute.",
+    "Mirai stocks HCNW4506 (SMD) at ₹275 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Broadcom datasheet for the HCNW4506. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "HCNW4506",
+     "package": "SMD",
+     "price": 275.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "hcpl-3150",
+   "partNumber": "HCPL-3150",
+   "fullSlug": "integrated-circuit/hcpl-3150",
+   "name": "HCPL-3150 0.5 A IGBT Gate-Drive Optocoupler",
+   "h1": "HCPL-3150 0.5 A IGBT Gate-Drive Optocoupler (SMD)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Optocoupler",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "SMD",
+   "pins": "",
+   "supplyVoltage": "15 V to 30 V",
+   "currentOutput": "",
+   "applications": "Isolated IGBT and MOSFET gate drive, AC and brushless DC motor drives, Industrial inverters, Switch-mode power supplies, Uninterruptible power supplies",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/AV02-0164EN",
+   "priority": "Medium",
+   "shortDescription": "HCPL-3150 0.5 A IGBT gate-drive optocoupler, SMD. In stock in India at ₹125 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Peak output current": "0.5 A minimum, 0.6 A maximum",
+    "Common-mode transient immunity": "15 kV/µs minimum at VCM = 1500 V",
+    "Low-level output voltage": "1.0 V maximum, so no negative gate drive is needed",
+    "Propagation delay": "0.5 µs maximum; ±0.35 µs maximum difference between devices",
+    "Under-voltage lockout": "With hysteresis: 12.3 V on, 10.7 V off (typical)",
+    "Input current (LED on)": "7 mA to 16 mA (recommended)",
+    "Supply current": "5 mA maximum",
+    "Supply": "15 V to 30 V",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute",
+    "Temperature range": "−40 °C to +100 °C",
+    "Package": "8-pin DIP (300 mil), with a gull-wing surface-mount option",
+    "Package in stock": "SMD",
+    "Reference part": "HCPL-3150 (Broadcom)"
+   },
+   "metaTitle": "HCPL-3150 IGBT Gate-Drive Optocoupler, SMD | Buy in India",
+   "metaDescription": "HCPL-3150 0.5 A IGBT gate-drive optocoupler, SMD. In stock at ₹125 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "HCPL-3150 optocoupler",
+   "lsiKeywords": "HCPL-3150 price India, buy HCPL-3150 online, HCPL-3150 datasheet, igbt gate-drive optocoupler",
+   "h2Tags": "",
+   "price": 125.0,
+   "priceDisplay": "₹125 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HCPL-3150?",
+     "a": "The HCPL-3150 is a 0.5 A IGBT gate-drive optocoupler. It drives IGBTs rated up to 1200 V/50 A directly; for larger IGBTs it can drive a discrete power stage that drives the gate."
+    },
+    {
+     "q": "What is the HCPL-3150 used for?",
+     "a": "Typical uses include isolated IGBT and MOSFET gate drive, AC and brushless DC motor drives, industrial inverters, switch-mode power supplies, and uninterruptible power supplies."
+    },
+    {
+     "q": "What supply voltage does the HCPL-3150 need?",
+     "a": "The Broadcom datasheet for the HCPL-3150 gives a supply range of 15 V to 30 V."
+    },
+    {
+     "q": "What is the HCPL-3150 price in India?",
+     "a": "Mirai lists the HCPL-3150 at ₹125 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HCNW4506 – IPM Gate-Drive Interface Optocoupler",
+     "toPartNumber": "HCNW4506",
+     "toSlug": "integrated-circuit/hcnw4506",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "IR2110 / IR2113 high- and low-side gate driver",
+     "toPartNumber": "IR2110",
+     "toSlug": "integrated-circuit/ir2110",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MC33153 – IGBT Gate Driver",
+     "toPartNumber": "MC33153",
+     "toSlug": "integrated-circuit/mc33153",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "HCPL-3150 (Single Channel), HCPL-315J (Dual Channel) 0.5 Amp Output Current IGBT Gate Drive Optocoupler",
+      "docNumber": "AV02-0164EN",
+      "revision": "October 20, 2017",
+      "url": "https://docs.broadcom.com/doc/AV02-0164EN"
+     }
+    ]
+   },
+   "overview": [
+    "The HCPL-3150 couples an LED to an integrated circuit with a power output stage, so it can drive the gate of an IGBT or power MOSFET across an isolation barrier. It drives IGBTs rated up to 1200 V/50 A directly; for larger IGBTs it can drive a discrete power stage that drives the gate.",
+    "Its output delivers 0.5 A minimum peak current and pulls down to 1.0 V maximum, which removes the need for a negative gate drive. It has under-voltage lockout (UVLO) with hysteresis, runs from a 15 V to 30 V supply, switches in 0.5 µs maximum and withstands common-mode transients of at least 15 kV/µs at 1500 V. It is rated from −40 °C to +100 °C and UL 1577 recognized for 3750 Vrms for 1 minute.",
+    "Mirai stocks HCPL-3150 (SMD) at ₹125 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Broadcom datasheet for the HCPL-3150. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "HCPL-3150",
+     "package": "SMD",
+     "price": 125.0,
+     "gst": 18.0
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "hcpl-7800",
+   "partNumber": "HCPL-7800",
+   "fullSlug": "integrated-circuit/hcpl-7800",
+   "name": "HCPL-7800 Isolation Amplifier for Current Sensing",
+   "h1": "HCPL-7800 Isolation Amplifier for Current Sensing (SMD)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Isolation Amplifier",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "SMD",
+   "pins": "",
+   "supplyVoltage": "4.5 V to 5.5 V on each side (VDD1 and VDD2)",
+   "currentOutput": "",
+   "applications": "Motor phase and rail current sensing, Inverter current sensing, Switched-mode power supply signal isolation, General-purpose current sensing and monitoring, General-purpose analog signal isolation",
+   "alternatives": "",
+   "datasheetUrl": "https://docs.broadcom.com/doc/HCPL-7800-7800A-Isolation-Amplifier-DS",
+   "priority": "Medium",
+   "shortDescription": "HCPL-7800 isolation amplifier for current sensing, SMD. In stock in India at ₹285 + 18% GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Gain": "8.00 V/V typical, ±3% tolerance (7.76 to 8.24 V/V at 25 °C)",
+    "Input range": "±200 mV for accurate, linear operation",
+    "Input offset voltage": "0.3 mV typical, ±2.0 mV maximum at 25 °C",
+    "Nonlinearity": "0.0037% typical, 0.35% maximum (±200 mV input)",
+    "Gain drift": "0.00025 V/V/°C",
+    "Bandwidth": "100 kHz typical (−3 dB)",
+    "Common-mode transient immunity": "15 kV/µs typical, 10 kV/µs minimum at VCM = 1 kV",
+    "Supply": "4.5 V to 5.5 V on each side",
+    "Isolation (UL 1577)": "3750 Vrms for 1 minute",
+    "Temperature range": "−40 °C to +85 °C",
+    "Package": "8-pin DIP, with a gull-wing surface-mount option",
+    "Package in stock": "SMD",
+    "Reference part": "HCPL-7800 (Broadcom)"
+   },
+   "metaTitle": "HCPL-7800 Isolation Amplifier, SMD | Buy in India",
+   "metaDescription": "HCPL-7800 isolation amplifier for current sensing, SMD. In stock at ₹285 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "HCPL-7800 isolation amplifier",
+   "lsiKeywords": "HCPL-7800 price India, buy HCPL-7800 online, HCPL-7800 datasheet, isolation amplifier",
+   "h2Tags": "",
+   "price": 285.0,
+   "priceDisplay": "₹285 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HCPL-7800?",
+     "a": "The HCPL-7800 is an isolation amplifier for current sensing. Broadcom recommends it for general applications, with a ±3% gain tolerance; the HCPL-7800A version has ±1% part-to-part gain tolerance for precision work."
+    },
+    {
+     "q": "What is the HCPL-7800 used for?",
+     "a": "Typical uses include motor phase and rail current sensing, inverter current sensing, switched-mode power supply signal isolation, general-purpose current sensing and monitoring, and general-purpose analog signal isolation."
+    },
+    {
+     "q": "What supply voltage does the HCPL-7800 need?",
+     "a": "The Broadcom datasheet for the HCPL-7800 gives a supply range of 4.5 V to 5.5 V on each side (VDD1 and VDD2)."
+    },
+    {
+     "q": "What is the HCPL-7800 price in India?",
+     "a": "Mirai lists the HCPL-7800 at ₹285 + 18% GST per piece for 1–9 pieces. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HCPL-7840 – Isolation Amplifier",
+     "toPartNumber": "HCPL-7840",
+     "toSlug": "integrated-circuit/hcpl-7840",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HCPL-3150 – IGBT Gate-Drive Optocoupler",
+     "toPartNumber": "HCPL-3150",
+     "toSlug": "integrated-circuit/hcpl-3150",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-18",
+    "sources": [
+     {
+      "maker": "Broadcom",
+      "title": "HCPL-7800A/HCPL-7800 Isolation Amplifier",
+      "docNumber": "AV02-0410EN",
+      "revision": "November 19, 2020",
+      "url": "https://docs.broadcom.com/doc/HCPL-7800-7800A-Isolation-Amplifier-DS"
+     }
+    ]
+   },
+   "overview": [
+    "The HCPL-7800 is built for current sensing in electronic motor drives: motor current flows through an external resistor, and the HCPL-7800 turns the voltage drop into a proportional differential output on the other side of its optical isolation barrier. Broadcom recommends it for general applications, with a ±3% gain tolerance; the HCPL-7800A version has ±1% part-to-part gain tolerance for precision work.",
+    "A sigma-delta A/D converter, chopper-stabilized amplifiers and a fully differential circuit give 0.3 mV typical input offset, 0.00025 V/V/°C gain drift, 0.0037% typical nonlinearity and 100 kHz bandwidth. It is designed to ignore common-mode transients of at least 10 kV/µs, runs from 4.5 V to 5.5 V supplies on each side, and is UL 1577 recognized for 3750 Vrms for 1 minute.",
+    "Mirai stocks HCPL-7800 (SMD) at ₹285 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Broadcom datasheet for the HCPL-7800. Ask for the brand and date code with your quote if your design calls for a specific maker."
+   ],
+   "stockItems": [
+    {
+     "pn": "HCPL-7800",
+     "package": "SMD",
+     "price": 285.0,
      "gst": 18.0
     }
    ],
