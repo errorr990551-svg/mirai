@@ -135,7 +135,7 @@ const ORG_SCHEMA = {
   "description": "Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "401, Aditya Residency, Chunabhatti Lane, Lamington Road",
+    "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
     "addressLocality": "Mumbai",
     "addressRegion": "Maharashtra",
     "postalCode": "400007",
@@ -176,7 +176,7 @@ const LOCAL_BUSINESS_SCHEMA = {
   "priceRange": "$$",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "401, Aditya Residency, Chunabhatti Lane, Lamington Road",
+    "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
     "addressLocality": "Mumbai",
     "addressRegion": "Maharashtra",
     "postalCode": "400007",
@@ -501,7 +501,7 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
             <a href="/market-area">View all cities &rarr;</a>
           </p>
         </div>
-        <p>&copy; 2026 Mirai Technologies. All rights reserved. 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007.</p>
+        <p>&copy; 2026 Mirai Technologies. All rights reserved. 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007.</p>
       </footer>
     </div>
   `;
@@ -775,7 +775,7 @@ const homeBody = `
     <p>Planning a production run? Send your RFQ, BOM or part number list and we'll respond within 24 hours.</p>
     <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
     <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
-    <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
+    <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
     <p style="margin-top: 20px;"><a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold;">Get a Quote</a></p>
   </section>
@@ -973,7 +973,7 @@ const aboutBody = `
     <p>Send your RFQ, BOM or part number list. We'll respond within 24 hours.</p>
     <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
     <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
-    <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
+    <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
     <p style="margin-top: 20px;">
       <a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; margin-right: 10px;">Get a Quote</a>
@@ -997,7 +997,7 @@ const contactBody = `
   <p><strong>Email Address:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
   
   <h2>Corporate & Shipping Addresses</h2>
-  <p><strong>Office / Shipping:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
+  <p><strong>Office / Shipping:</strong> 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007</p>
   <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
 `;
 prerenderPage('/contact', {

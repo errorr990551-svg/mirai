@@ -94,7 +94,7 @@ const HomeContactSection = () => {
                 <div>
                   <span className="font-bold text-white block mb-1">Office / Shipping Address:</span>
                   <p className="text-slate-400">
-                    401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007
+                    401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007
                   </p>
                 </div>
                 <div>

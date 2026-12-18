@@ -377,7 +377,7 @@ cityPages = cityPages.map(page => {
     if (!page.faqs.some(f => f.q.includes('collect parts in Mumbai'))) {
       page.faqs.push({
         q: "Can I collect parts in Mumbai?",
-        a: "Yes. You can collect confirmed orders directly from our trade counter at 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007, or choose courier dispatch across Mumbai and Navi Mumbai."
+        a: "Yes. You can collect confirmed orders directly from our trade counter at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007, or choose courier dispatch across Mumbai and Navi Mumbai."
       });
     }
   }

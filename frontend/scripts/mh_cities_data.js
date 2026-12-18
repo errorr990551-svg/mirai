@@ -30,7 +30,7 @@ export const mhCitiesData = [
       "h2": "Who We Are in Mumbai",
       "content": [
         "Mumbai has more places to buy electronic components than any other Indian city, and that is the problem. Anyone can sell you a part across a counter. Fewer can tell you where it came from.",
-        "Mirai Technologies has supplied active and passive components from Mumbai since 1999. Our office is at 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007, in the middle of the city's electronics market. We source from manufacturers or authorized franchise lines, so when your quality team, your customer or your auditor asks where a lot came from, you have a document to show.",
+        "Mirai Technologies has supplied active and passive components from Mumbai since 1999. Our office is at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007, in the middle of the city's electronics market. We source from manufacturers or authorized franchise lines, so when your quality team, your customer or your auditor asks where a lot came from, you have a document to show.",
         "OEMs, EMS companies, R&D labs and defence units have relied on us for more than 25 years."
       ]
     },
@@ -274,7 +274,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -659,7 +659,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -1044,7 +1044,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -1430,7 +1430,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -1817,7 +1817,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -2200,7 +2200,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -2592,7 +2592,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -2983,7 +2983,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -3374,7 +3374,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [
@@ -3771,7 +3771,7 @@ export const mhCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "internalLinks": [

@@ -223,7 +223,7 @@ const Contact = () => {
                     <div>
                       <div className="text-xs font-bold tracking-wider text-slate-500 uppercase mb-1">Shipping Address</div>
                       <p className="font-medium text-slate-800 leading-relaxed">
-                        401, Aditya Residency, Chunabhatti Lane,<br/>
+                        401, Aditya Residency, Chunam Lane,<br/>
                         Lamington Road, Mumbai 400 007
                       </p>
                     </div>
@@ -342,7 +342,7 @@ const Contact = () => {
       <section className="w-full h-[450px] relative overflow-hidden border-t border-slate-100 shadow-inner">
         <iframe 
           title="Mirai Technologies Office Location Map"
-          src="https://maps.google.com/maps?q=Aditya%20Residency%2C%20Chunabhatti%20Lane%2C%20Lamington%20Road%2C%20Mumbai%20400007&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+          src="https://maps.google.com/maps?q=Aditya%20Residency%2C%20Chunam%20Lane%2C%20Lamington%20Road%2C%20Mumbai%20400007&t=&z=16&ie=UTF8&iwloc=&output=embed" 
           width="100%" 
           height="100%" 
           style={{ border: 0 }} 
@@ -361,7 +361,7 @@ const Contact = () => {
             <div>
               <h4 className="text-xs font-black text-slate-900 tracking-wide uppercase">Mirai Technologies</h4>
               <p className="text-[11px] text-slate-500 font-medium leading-normal mt-0.5">
-                401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007
+                401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007
               </p>
             </div>
           </div>

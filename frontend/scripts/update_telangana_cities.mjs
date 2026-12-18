@@ -22,7 +22,7 @@ function createCitySchema(c) {
     "email": "sales@miraitechnologies.net",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "401, Aditya Residency, Chunabhatti Lane, Lamington Road",
+      "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
       "addressLocality": "Mumbai",
       "postalCode": "400007",
       "addressRegion": "Maharashtra",

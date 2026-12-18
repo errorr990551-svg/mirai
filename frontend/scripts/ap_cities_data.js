@@ -253,7 +253,7 @@ export const apCitiesData = [
         "One quote for the whole spares list or BOM: MOSFETs, ICs, diodes, capacitors, relays and connectors",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Visakhapatnam Areas We Serve",
@@ -275,7 +275,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -586,7 +586,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Vijayawada Areas We Serve",
@@ -608,7 +608,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -918,7 +918,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Guntur Areas We Serve",
@@ -940,7 +940,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -1253,7 +1253,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, ICs, diodes, capacitors, relays and connectors",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Tirupati-Sri City Areas We Serve",
@@ -1275,7 +1275,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -1581,7 +1581,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Nellore Areas We Serve",
@@ -1603,7 +1603,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -1910,7 +1910,7 @@ export const apCitiesData = [
         "One quote for the whole spares list or BOM: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Kakinada Areas We Serve",
@@ -1932,7 +1932,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -2240,7 +2240,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Rajahmundry Areas We Serve",
@@ -2262,7 +2262,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -2572,7 +2572,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Kurnool Areas We Serve",
@@ -2594,7 +2594,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -2909,7 +2909,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, ICs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Anantapur Areas We Serve",
@@ -2931,7 +2931,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -3241,7 +3241,7 @@ export const apCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Ongole Areas We Serve",
@@ -3263,7 +3263,7 @@ export const apCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [

@@ -2118,7 +2118,7 @@ function createCitySchema(city) {
         "telephone": "+91-93213-98188",
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "401, Aditya Residency, Chunabhatti Lane, Lamington Road",
+          "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
           "addressLocality": "Mumbai",
           "addressRegion": "Maharashtra",
           "postalCode": "400007",

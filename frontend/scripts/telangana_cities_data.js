@@ -334,7 +334,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -687,7 +687,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -1040,7 +1040,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -1394,7 +1394,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -1752,7 +1752,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -2115,7 +2115,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -2473,7 +2473,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -2832,7 +2832,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -3191,7 +3191,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [
@@ -3553,7 +3553,7 @@ export const telanganaCitiesData = [
     ],
     contactInfo: {
       phones: ["+91 93213 98188", "+91 98201 22744", "+91 91368 10360"],
-      office: "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      office: "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       registered: "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     internalLinks: [

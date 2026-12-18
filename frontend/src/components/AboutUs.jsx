@@ -34,7 +34,7 @@ const AboutUs = () => {
       "description": "Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "401, Aditya Residency, Chunabhatti Lane, Lamington Road",
+        "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
         "addressLocality": "Mumbai",
         "addressRegion": "Maharashtra",
         "postalCode": "400007",
@@ -104,7 +104,7 @@ const AboutUs = () => {
           "name": "Where are you located?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Our office and shipping address is 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+            "text": "Our office and shipping address is 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
           }
         }
       ]
@@ -690,7 +690,7 @@ const AboutUs = () => {
               <div className="text-xs sm:text-sm text-slate-300 space-y-3">
                 <div>
                   <span className="font-bold text-white block">Office / Shipping:</span>
-                  401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007
+                  401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007
                 </div>
                 <div>
                   <span className="font-bold text-white block">Registered Address:</span>

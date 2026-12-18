@@ -102,7 +102,7 @@ const Footer = () => {
                  <li>
                    <span className="block text-slate-600 text-xs mb-1">Office / Trade Counter</span>
                    <span className="text-slate-300 block leading-relaxed text-xs">
-                     401, Aditya Residency, Chunabhatti Lane,<br/>
+                     401, Aditya Residency, Chunam Lane,<br/>
                      Lamington Road, Mumbai 400 007
                    </span>
                  </li>

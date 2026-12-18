@@ -697,7 +697,7 @@ const DetailedCityBlueprint = ({
                   <div className="flex items-center gap-2 text-slate-900 font-bold mb-1">
                     <Building2 className="w-4 h-4 text-mirai-primary" /> Office &amp; Shipping
                   </div>
-                  <p className="text-xs text-slate-700">{page.contactInfo.office || "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007"}</p>
+                  <p className="text-xs text-slate-700">{page.contactInfo.office || "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007"}</p>
                 </div>
                 <div className="p-4 bg-slate-50 rounded-2xl">
                   <div className="flex items-center gap-2 text-slate-900 font-bold mb-1">

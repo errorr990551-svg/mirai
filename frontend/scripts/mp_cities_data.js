@@ -241,7 +241,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, ICs, diodes, capacitors, relays and connectors",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Mirai Technologies supplies active and passive components with full manufacturer traceability and GST invoicing. Registered Office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Indore Areas We Serve",
@@ -263,7 +263,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -579,7 +579,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, ICs, diodes, capacitors, relays and connectors",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Supplying defence, medical and heavy-electrical vendor establishments with full audit compliance since 1999. Registered Address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Supplying defence, medical and heavy-electrical vendor establishments with full audit compliance since 1999. Registered Address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central Dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Bhopal Areas We Serve",
@@ -601,7 +601,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -917,7 +917,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, ICs, diodes, capacitors, relays and connectors",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Approved supplier for defence vendors, railway workshops, and industrial engineering units. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central shipping: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Approved supplier for defence vendors, railway workshops, and industrial engineering units. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central shipping: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Jabalpur Areas We Serve",
@@ -939,7 +939,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -1255,7 +1255,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Supply desk for Malanpur, Banmore, and Chambal engineering firms. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Supply desk for Malanpur, Banmore, and Chambal engineering firms. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Gwalior Areas We Serve",
@@ -1277,7 +1277,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -1582,7 +1582,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or spares list: MOSFETs, ICs, diodes, capacitors, relays and connectors",
         "Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Serving Pithampur's automotive Tier-1/2 lines and Dhar's agro-processing plants. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Serving Pithampur's automotive Tier-1/2 lines and Dhar's agro-processing plants. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Pithampur-Dhar Areas We Serve",
@@ -1604,7 +1604,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -1917,7 +1917,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Supply partner for foundries, pressing plants and soybean solvent extraction plants. Registered office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Supply partner for foundries, pressing plants and soybean solvent extraction plants. Registered office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Dewas Areas We Serve",
@@ -1939,7 +1939,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -2253,7 +2253,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Supplying Bina refinery vendors, agricultural pump installers, and university laboratories. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Supplying Bina refinery vendors, agricultural pump installers, and university laboratories. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Sagar Areas We Serve",
@@ -2275,7 +2275,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -2593,7 +2593,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Component partner for railway division workshops, sev/namkeen automated lines, and tri-state border traders. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Component partner for railway division workshops, sev/namkeen automated lines, and tri-state border traders. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Ratlam Areas We Serve",
@@ -2615,7 +2615,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -2931,7 +2931,7 @@ export const mpCitiesData = [
         "One quote for the whole spares list or BOM: MOSFETs, diodes, capacitors, relays and terminals",
         "Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Approved supplier for limestone quarries, cement manufacturing plants, and rail siding yards. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Approved supplier for limestone quarries, cement manufacturing plants, and rail siding yards. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Satna Areas We Serve",
@@ -2953,7 +2953,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
@@ -3262,7 +3262,7 @@ export const mpCitiesData = [
         "One quote for the whole BOM or repair list: MOSFETs, diodes, capacitors, relays and terminals",
         "Institutions should share billing details and purchase-order requirements with the RFQ so the invoice is right the first time. Your design team decides what your product needs. We supply genuine parts with the paperwork to support it."
       ],
-      "registeredAddressNote": "Component supplier for Mahakal corridor lighting, event sound contractors, and Nagda chemical process equipment. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007."
+      "registeredAddressNote": "Component supplier for Mahakal corridor lighting, event sound contractors, and Nagda chemical process equipment. Registered address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Central dispatch: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007."
     },
     "serviceAreas": {
       "h2": "Ujjain Areas We Serve",
@@ -3284,7 +3284,7 @@ export const mpCitiesData = [
         "+91 98201 22744",
         "+91 91368 10360"
       ],
-      "office": "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007",
+      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
       "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
     },
     "faqs": [
