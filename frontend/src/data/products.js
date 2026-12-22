@@ -3008,13 +3008,13 @@ export const products = [
       "title": "Buy IRFP460 Online India"
     },
     "pinoutImage": {
-      "filename": "irfp460-pinout-diagram.webp",
-      "alt": "irfp460-pinout-diagram.webp",
+      "filename": "irfp460-pinout-diagram-v2.webp",
+      "alt": "irfp460-pinout-diagram-v2.webp",
       "title": "IRFP460 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "irfp460-application-circuit.webp",
-      "alt": "irfp460-application-circuit.webp",
+      "filename": "irfp460-application-circuit-v2.webp",
+      "alt": "irfp460-application-circuit-v2.webp",
       "title": "IRFP460 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3381,8 +3381,8 @@ export const products = [
       "title": "Buy 16TTS12 Online India"
     },
     "pinoutImage": {
-      "filename": "16tts12-pinout-diagram.webp",
-      "alt": "16tts12-pinout-diagram.webp",
+      "filename": "16tts12-pinout-diagram-v2.webp",
+      "alt": "16tts12-pinout-diagram-v2.webp",
       "title": "16TTS12 Pinout Diagram"
     },
     "appCircuitImage": {
@@ -3507,8 +3507,8 @@ export const products = [
       "title": "Buy 40TPS12 Online India"
     },
     "pinoutImage": {
-      "filename": "40tps12-pinout-diagram.webp",
-      "alt": "40tps12-pinout-diagram.webp",
+      "filename": "40tps12-pinout-diagram-v2.webp",
+      "alt": "40tps12-pinout-diagram-v2.webp",
       "title": "40TPS12 Pinout Diagram"
     },
     "appCircuitImage": {
@@ -4149,8 +4149,8 @@ export const products = [
       "title": "Buy IRF9Z24N Online India"
     },
     "pinoutImage": {
-      "filename": "irf9z24n-pinout-diagram.webp",
-      "alt": "irf9z24n-pinout-diagram.webp",
+      "filename": "irf9z24n-pinout-diagram-v2.webp",
+      "alt": "irf9z24n-pinout-diagram-v2.webp",
       "title": "IRF9Z24N Pinout Diagram"
     },
     "appCircuitImage": {
@@ -4253,13 +4253,13 @@ export const products = [
       "title": "Buy IRFZ24N Online India"
     },
     "pinoutImage": {
-      "filename": "irfz24n-pinout-diagram.webp",
-      "alt": "irfz24n-pinout-diagram.webp",
+      "filename": "irfz24n-pinout-diagram-v2.webp",
+      "alt": "irfz24n-pinout-diagram-v2.webp",
       "title": "IRFZ24N Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "irfz24n-application-circuit.webp",
-      "alt": "irfz24n-application-circuit.webp",
+      "filename": "irfz24n-application-circuit-v2.webp",
+      "alt": "irfz24n-application-circuit-v2.webp",
       "title": "IRFZ24N Application Circuit"
     },
     "alternativesLinks": [],

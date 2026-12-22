@@ -1,5 +1,5 @@
 {
- "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json). \"related\" adds links under \"See Also\": [{ part, label, slug }].",
+ "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json). \"related\" adds links under \"See Also\": [{ part, label, slug }]. A replaced picture gets a new file name (-v2), because Cloudflare and browsers keep the old file for 7 days.",
  "SN74LS06N": {
   "checked": "2026-12-17",
   "verified": true,
@@ -973,7 +973,9 @@
    "FAQ A1": "The IRFZ24N is a general-purpose 55V switch for DC motor H-bridges, 12V and 24V load switching, LED dimmers and low-voltage DC-DC converters, driven from a 10V gate supply. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
    "FAQ Q2": "Is IRFZ24N a logic-level MOSFET?",
    "FAQ A2": "No. The IRFZ24N gate threshold is 2.0V to 4.0V and its RDS(on) (0.07Ω max) is specified only at VGS 10V, so it needs a 10V gate drive. For direct drive from a 5V pin, choose a logic-level MOSFET whose RDS(on) is specified at 4.5V or 5V.",
-   "Alternatives": "IRLZ44N, IRLB8721"
+   "Alternatives": "IRLZ44N, IRLB8721",
+   "Pinout Image Filename": "irfz24n-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "irfz24n-application-circuit-v2.webp"
   },
   "related": [
    {
@@ -1011,7 +1013,8 @@
    "FAQ A2": "Its RDS(on) (0.175Ω max) is specified at VGS -10V, with the gate 10V below the source, and the gate-to-source limit is ±20V. On a 12V high-side switch, pulling the gate to 0V gives -12V, inside that limit; on rails above 20V, clamp the gate-source voltage.",
    "Alternatives": "IRF9640, BSS84",
    "App Circuit Image Filename": "",
-   "Hero Image Filename": ""
+   "Hero Image Filename": "",
+   "Pinout Image Filename": "irf9z24n-pinout-diagram-v2.webp"
   },
   "related": [
    {
@@ -1049,7 +1052,8 @@
    "FAQ Q2": "Is 16TTS12 rated 16A or 10A?",
    "FAQ A2": "Both figures are right; they measure different things. 16A is the maximum RMS current, and 10A is the maximum average current over a 180° half sine wave at a case temperature of 98°C. Check your circuit against both limits.",
    "Package": "TO-220AB",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Pinout Image Filename": "16tts12-pinout-diagram-v2.webp"
   },
   "moreFaqs": [
    {
@@ -1102,7 +1106,8 @@
    "FAQ Q2": "Is 40TPS12 a 40A SCR?",
    "FAQ A2": "40A is the nominal rating in Vishay's part number. The datasheet limits are 55A RMS and 35A average, the average figure for a 180° half sine wave at a case temperature of 79°C. Check your circuit against both limits.",
    "Package": "TO-247AC",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Pinout Image Filename": "40tps12-pinout-diagram-v2.webp"
   },
   "moreFaqs": [
    {
@@ -1149,7 +1154,9 @@
    "Alternatives": "",
    "FAQ A1": "The IRFP460 suits off-line power supplies, motor speed controllers, inverters and uninterruptible power supplies that run from rectified 230V AC mains. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
    "FAQ Q2": "What is the voltage rating of IRFP460?",
-   "FAQ A2": "The IRFP460 is rated for 500V drain-to-source (VDS) and ±20V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal."
+   "FAQ A2": "The IRFP460 is rated for 500V drain-to-source (VDS) and ±20V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal.",
+   "Pinout Image Filename": "irfp460-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "irfp460-application-circuit-v2.webp"
   },
   "moreFaqs": [
    {
