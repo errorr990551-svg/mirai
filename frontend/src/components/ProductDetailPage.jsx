@@ -85,12 +85,14 @@ function ImagePanel({ product }) {
             <span className="text-xs uppercase tracking-widest text-slate-400 font-black mt-3">Product Image</span>
           </>
         )}
-        {/* Image type badge */}
-        <div className="absolute top-3 left-3 z-20">
-          <span className="bg-white/90 backdrop-blur-sm text-xs font-bold text-slate-600 px-2 py-0.5 rounded-full border border-slate-200/60 shadow-sm">
-            {current?.label}
-          </span>
-        </div>
+        {/* Image type badge, only when there is a picture to label */}
+        {current && (
+          <div className="absolute top-3 left-3 z-20">
+            <span className="bg-white/90 backdrop-blur-sm text-xs font-bold text-slate-600 px-2 py-0.5 rounded-full border border-slate-200/60 shadow-sm">
+              {current.label}
+            </span>
+          </div>
+        )}
       </div>
 
       {/* Thumbnails */}
