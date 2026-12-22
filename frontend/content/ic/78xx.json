@@ -18,16 +18,20 @@
   "MC7805",
   "78xx regulator",
   "7805 pinout",
-  "voltage regulator IC India"
+  "voltage regulator IC India",
+  "KA7805",
+  "KA7812",
+  "KA7824",
+  "L7810CV"
  ],
- "summary": "The 78xx series are three-terminal linear regulators with a fixed positive output: the last two digits give the voltage, so a 7805 delivers 5 V and a 7812 delivers 12 V. They supply over 1 A with a heat sink and protect themselves with current limiting and thermal shutdown. This guide compares STMicroelectronics, onsemi and Texas Instruments versions using their datasheets: voltage options, input limits, accuracy grades, pinout and order codes.",
+ "summary": "The 78xx series are three-terminal linear regulators with a fixed positive output: the last two digits give the voltage, so a 7805 delivers 5 V and a 7812 delivers 12 V. They supply over 1 A with a heat sink and protect themselves with current limiting and thermal shutdown. This guide compares the STMicroelectronics, onsemi, Texas Instruments and Fairchild (KA78xx) versions using their datasheets: voltage options, input limits, accuracy grades, pinout and order codes.",
  "published": "2026-12-09",
- "lastReviewed": "2026-12-09",
+ "lastReviewed": "2026-12-22",
  "replaces": [
   "/product/mosfet-transistor/l7824cv"
  ],
  "searchQuery": "7805",
- "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])",
+ "partRegex": "^(L78(05|06|08|85|09|10|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|(KA|LM)78(05|06|08|09|10|12|15|18|24)|LM340)(?![0-9])",
  "related": [
   "tl431",
   "lm358",
@@ -65,6 +69,14 @@
    "docNumber": "SNOSBT0L",
    "revision": "revised September 2016",
    "url": "https://www.ti.com/lit/ds/symlink/lm340.pdf"
+  },
+  {
+   "id": "fairchild",
+   "maker": "onsemi",
+   "title": "KA78XXE / KA78XXAE 3-Terminal 1 A Positive Voltage Regulator (Fairchild Semiconductor)",
+   "docNumber": "KA78XXE",
+   "revision": "Rev. 1.9, April 2015",
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/ka7824e-d.pdf"
   }
  ],
  "keyFacts": [
@@ -80,12 +92,13 @@
   },
   {
    "label": "Output voltages",
-   "value": "ST and onsemi: 5, 6, 8, 9, 12, 15, 18 and 24 V (ST also 8.5 V); TI µA78: 5, 8, 10, 12, 15 and 24 V; TI LM340 / LM78: 5, 12 and 15 V",
+   "value": "ST and onsemi: 5, 6, 8, 9, 12, 15, 18 and 24 V (ST also 8.5 V); TI µA78: 5, 8, 10, 12, 15 and 24 V; TI LM340 / LM78: 5, 12 and 15 V; Fairchild KA78xx: 5, 6, 8, 9, 10, 12, 15, 18 and 24 V",
    "sources": [
     "st",
     "onsemi",
     "ti78",
-    "ti340"
+    "ti340",
+    "fairchild"
    ]
   },
   {
@@ -148,11 +161,12 @@
   },
   {
    "label": "Junction temperature range",
-   "value": "0 to 125 °C for C and AC grades; −40 to 125 °C for ST AB and onsemi B / AB grades",
+   "value": "0 to 125 °C for C and AC grades; −40 to 125 °C for ST AB, onsemi B / AB and Fairchild KA78xxE",
    "sources": [
     "st",
     "onsemi",
-    "ti78"
+    "ti78",
+    "fairchild"
    ]
   },
   {
@@ -409,6 +423,77 @@
   },
   {
    "type": "table",
+   "title": "KA7805 to KA7824: the Fairchild versions",
+   "sources": [
+    "fairchild"
+   ],
+   "intro": "KA78xx is Fairchild's part number for this series. Fairchild is now part of onsemi, which publishes the KA78xxE datasheet. The TO-220 leads are in the usual order: input, ground, output. The input range is the one over which the datasheet specifies the output at 5 mA to 1 A.",
+   "columns": [
+    "Part",
+    "Output at 25 °C",
+    "Input range",
+    "Absolute maximum input"
+   ],
+   "rows": [
+    [
+     "KA7805E",
+     "4.8 V to 5.2 V",
+     "7 V to 20 V",
+     "35 V"
+    ],
+    [
+     "KA7806E",
+     "5.75 V to 6.25 V",
+     "8 V to 21 V",
+     "35 V"
+    ],
+    [
+     "KA7808E",
+     "7.7 V to 8.3 V",
+     "10.5 V to 23 V",
+     "35 V"
+    ],
+    [
+     "KA7809E",
+     "8.65 V to 9.35 V",
+     "11.5 V to 24 V",
+     "35 V"
+    ],
+    [
+     "KA7810E",
+     "9.6 V to 10.4 V",
+     "12.5 V to 25 V",
+     "35 V"
+    ],
+    [
+     "KA7812E",
+     "11.5 V to 12.5 V",
+     "14.5 V to 27 V",
+     "35 V"
+    ],
+    [
+     "KA7815E",
+     "14.4 V to 15.6 V",
+     "17.5 V to 30 V",
+     "35 V"
+    ],
+    [
+     "KA7818E",
+     "17.3 V to 18.7 V",
+     "21 V to 33 V",
+     "35 V"
+    ],
+    [
+     "KA7824E",
+     "23 V to 25 V",
+     "27 V to 38 V",
+     "40 V"
+    ]
+   ],
+   "note": "The E versions are ±4% parts for −40 to 125 °C. The AE versions, made for 5, 9, 10, 12, 15 and 24 V, are ±2% parts for 0 to 125 °C. The KA78xx is quoted on request: send the full part number and the quantity."
+  },
+  {
+   "type": "table",
    "title": "Reading the order codes",
    "sources": [
     "st",
@@ -571,6 +656,25 @@
     "ti340"
    ],
    "a": "The lead order matches (input, ground, output, with ground on the tab) and the core ratings are similar, but tolerance grades, temperature ranges, quiescent current and packages differ. Compare the grade letters in the order code using the tables on this page."
+  },
+  {
+   "q": "Is the KA7805 the same as the LM7805 or L7805CV?",
+   "sources": [
+    "fairchild",
+    "st",
+    "ti340"
+   ],
+   "a": "All three are 5 V regulators with the same TO-220 lead order: input, ground, output. KA7805 is Fairchild's part number, L7805CV is ST's and LM7805 is TI's. Each gives 4.8 V to 5.2 V at 25 °C. The temperature range differs: the KA7805E is specified for −40 to 125 °C, and the L7805CV and LM7805 for 0 to 125 °C."
+  },
+  {
+   "q": "Is there a 10 V version, such as the L7810CV?",
+   "sources": [
+    "ti78",
+    "fairchild",
+    "st",
+    "onsemi"
+   ],
+   "a": "TI's µA7810 and Fairchild's KA7810 give 10 V. ST's L78 and onsemi's MC7800 datasheets have no 10 V type, so check a part marked L7810CV against its own datasheet."
   },
   {
    "q": "Does a 7805 need capacitors?",

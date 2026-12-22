@@ -38328,21 +38328,22 @@
    "longDescription": "",
    "keySpecsRaw": "",
    "specs": {
-    "Output current": "Up to 1.5 A (TI LM79XX, ST L79), 1.0 A (onsemi MC7900)",
-    "Output voltages": "−5, −12 and −15 V (TI LM79XX); −5, −8, −12 and −15 V (ST L79); −5, −5.2, −6, −8, −12, −15, −18 and −24 V (onsemi MC7900)",
+    "Output current": "Up to 1.5 A (TI LM79XX, ST L79), 1 A (onsemi MC7900, Fairchild LM79XX)",
+    "Output voltages": "−5, −12 and −15 V (TI LM79XX); −5, −8, −12 and −15 V (ST L79); −5, −5.2, −6, −8, −12, −15, −18 and −24 V (onsemi MC7900); −5, −6, −8, −9, −10, −12, −15, −18 and −24 V (Fairchild LM79XX)",
+    "LM7909 output": "−8.7 V to −9.3 V at 25 °C (Fairchild)",
     "Tolerance": "4% as standard; 2% for the A versions from ST and onsemi",
-    "Maximum input voltage": "−35 V for ST L79 and for onsemi MC7900 types up to −18 V (−40 V for the MC7924); TI rates the LM7905 for −25 V and the LM7912 and LM7915 for −35 V",
-    "Dropout voltage at 1 A": "1.1 V typical (TI LM7905), 1.3 V typical (onsemi MC7900), 1.4 V typical (ST L7905)",
+    "Maximum input voltage": "−35 V for ST L79, Fairchild LM79XX and onsemi MC7900 types up to −18 V (−40 V for the MC7924); TI rates the LM7905 for −25 V and the LM7912 and LM7915 for −35 V",
+    "Dropout voltage at 1 A": "1.1 V typical (TI LM7905), 1.3 V typical (onsemi MC7900), 1.4 V typical (ST L7905), 2 V typical (Fairchild LM79XX)",
     "TO-220 pinout": "Pin 1 ground, pin 2 input, pin 3 output, tab connected to the input",
     "Protection": "Thermal, short-circuit and safe-area",
-    "Packages": "TO-220 (all three makers), D²PAK (ST, onsemi), TO-220FP (ST)",
+    "Packages": "TO-220 (all makers), D²PAK (ST, onsemi), TO-220FP (ST)",
     "Package in stock": "On request",
-    "Reference part": "LM79XX series (Texas Instruments); L79 series (STMicroelectronics); MC7900 series (onsemi)"
+    "Reference part": "LM79XX series (Texas Instruments); L79 series (STMicroelectronics); MC7900 series (onsemi); LM79XX series (Fairchild, now onsemi)"
    },
    "metaTitle": "LM7905, LM7909, LM7912 Negative Voltage Regulator | Mirai",
    "metaDescription": "LM7905, LM7909 and LM7912: 1.5 A negative fixed-voltage regulators. In stock from ₹11 + GST (1–9 pcs). Datasheet-checked specs.",
    "primaryKeyword": "LM79xx regulator",
-   "lsiKeywords": "LM7905 price India, LM7909 price India, LM7912 price India, L7905CV price India, L7912CV price India, 7905 pinout, buy LM79xx online, LM79xx datasheet, negative voltage regulator",
+   "lsiKeywords": "LM7905 price India, LM7909 price India, LM7912 price India, L7905CV price India, L7912CV price India, KA7905 price India, KA7912 price India, 7905 pinout, buy LM79xx online, LM79xx datasheet, negative voltage regulator",
    "h2Tags": "",
    "price": 11.0,
    "priceDisplay": "from ₹11 + GST",
@@ -38368,6 +38369,14 @@
     {
      "q": "Is the L7905CV the same as the LM7905?",
      "a": "Both are −5 V regulators for up to 1.5 A with the same TO-220 pinout. L7905CV is ST's part number and LM7905 is the Texas Instruments one. The main difference in the ratings is the maximum input voltage: −35 V for the ST part and −25 V for the TI part."
+    },
+    {
+     "q": "What is the output voltage of the LM7909?",
+     "a": "The LM7909 is the −9 V version. Fairchild's datasheet gives −8.7 V to −9.3 V at 25 °C, a typical dropout of 2 V at 1 A and a maximum input of −35 V, and it specifies the line regulation for inputs from −11.5 V to −26 V."
+    },
+    {
+     "q": "Is the KA7905 the same as the LM7905?",
+     "a": "KA79xx is the label Fairchild uses in the application circuits of its LM79XX datasheet. A KA7905 is the −5 V regulator and a KA7912 the −12 V one, with the same TO-220 pinout as the LM7905: pin 1 ground, pin 2 input, pin 3 output. The KA79xx is quoted on request."
     },
     {
      "q": "What is the LM79xx price in India?",
@@ -38440,6 +38449,13 @@
       "docNumber": "MC7900/D",
       "revision": "Rev. 21, October 2021",
       "url": "https://www.onsemi.com/pdf/datasheet/mc7900-d.pdf"
+     },
+     {
+      "maker": "onsemi",
+      "title": "LM79XX 3-Terminal 1A Negative Voltage Regulator (Fairchild Semiconductor)",
+      "docNumber": "",
+      "revision": "Rev. 1.0.3, 2011",
+      "url": "https://www.onsemi.com/download/data-sheet/pdf/lm7918-d.pdf"
      }
     ]
    },
@@ -38447,9 +38463,9 @@
     "The LM79xx parts are three-terminal regulators for negative supply rails, the counterparts of the LM78xx positive regulators. Each part number gives one fixed output: the LM7905 is −5 V and the LM7912 is −12 V.",
     "They need only a compensation capacitor at the output and are protected against overheating and short circuits. Split ±12 V or ±5 V rails for op-amp circuits are the usual use.",
     "The pinout differs from the 78xx. In TO-220, pin 1 is ground, pin 2 the input and pin 3 the output, and the metal tab is connected to the input, so insulate it from a grounded heatsink. The input must stay typically 2 V more negative than the output, including the ripple.",
-    "ST makes the family as the L79 series: L7905CV, L7908CV, L7912CV and L7915CV in TO-220. onsemi's MC7900 series also covers −6 V, −18 V and −24 V. These versions are quoted on request: send the full part number and the quantity.",
-    "Mirai stocks LM7905 (₹11), LM7909 (₹21) and LM7912 (₹21); prices are per piece for 1–9 pieces, plus GST. Specifications on this page come from the Texas Instruments LM79XX, STMicroelectronics L79 and onsemi MC7900 datasheets. Ask for the brand and date code with your quote if your design calls for a specific maker.",
-    "None of these datasheets covers a −9 V version, and ST's current L79 datasheet has no −6 V or −24 V type. Check an LM7909, L7909CV, L7906CV or L7924CV against its own maker's datasheet."
+    "ST makes the family as the L79 series: L7905CV, L7908CV, L7912CV and L7915CV in TO-220. onsemi's MC7900 series also covers −6 V, −18 V and −24 V. Fairchild's LM79XX datasheet, now published by onsemi, adds −9 V and −10 V, and its application circuits label the parts KA79xx. The L79xx, MC79xx and KA79xx versions are quoted on request: send the full part number and the quantity.",
+    "Mirai stocks LM7905 (₹11), LM7909 (₹21) and LM7912 (₹21); prices are per piece for 1–9 pieces, plus GST. Specifications on this page come from the Texas Instruments LM79XX, STMicroelectronics L79, onsemi MC7900 and Fairchild LM79XX datasheets. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+    "The −9 V figures are Fairchild's. The TI, ST and onsemi MC7900 datasheets have no −9 V type, and ST's current L79 datasheet has no −6 V or −24 V type, so check an L7909CV, L7906CV or L7924CV against its own maker's datasheet."
    ],
    "stockItems": [
     {
@@ -51864,28 +51880,28 @@
    "pins": "",
    "supplyVoltage": "",
    "currentOutput": "",
-   "applications": "Low-power amplifier circuits, LM1458 designs that need less supply current",
+   "applications": "High-speed integrators, Fast D/A converters, Sample-and-hold circuits, LM1458 designs that need less supply current",
    "alternatives": "",
-   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf442qml.pdf",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf442-mil.pdf",
    "priority": "Medium",
    "shortDescription": "LF442 dual low-power JFET-input operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
    "longDescription": "",
    "keySpecsRaw": "",
    "specs": {
     "Amplifiers": "2",
-    "Supply current": "500 µA maximum",
-    "Input bias current": "50 pA typical, 0.1 nA maximum at 25 °C",
-    "Input offset voltage": "1 mV typical, 5.0 mV maximum at 25 °C",
+    "Supply current": "400 µA typical, 500 µA maximum",
+    "Input bias current": "10 pA typical, 100 pA maximum at 25 °C",
+    "Input offset voltage": "1 mV typical, 5 mV maximum at 25 °C",
     "Offset voltage drift": "7 µV/°C typical",
     "Gain bandwidth": "1 MHz typical, 0.6 MHz minimum",
     "Slew rate": "1 V/µs typical, 0.6 V/µs minimum",
     "Input noise voltage": "35 nV/√Hz typical",
     "Input impedance": "10¹² Ω",
-    "Supply voltage": "±18 V absolute maximum",
-    "Operating temperature": "−55 °C to 125 °C (LF442QML)",
+    "Supply voltage": "Up to ±15 V recommended, ±18 V absolute maximum",
+    "Operating temperature": "0 °C to 70 °C (C versions), −55 °C to 125 °C (M versions)",
     "Pinout": "Outputs on pins 1 and 7, inverting inputs on 2 and 6, non-inverting inputs on 3 and 5, negative supply on 4, positive supply on 8",
-    "Package in the TI datasheet": "8-pin TO-99 metal can",
-    "Reference part": "LF442QML (Texas Instruments)"
+    "Packages": "8-pin DIP, 8-pin TO-99 metal can",
+    "Reference part": "LF442-MIL (Texas Instruments); LF442QML (Texas Instruments)"
    },
    "metaTitle": "LF442 Dual Low-Power JFET Op-Amp IC | Buy in India",
    "metaDescription": "LF442 dual low-power JFET-input operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
@@ -51907,11 +51923,15 @@
     },
     {
      "q": "What is the LF442 used for?",
-     "a": "Typical uses include low-power amplifier circuits and LM1458 designs that need less supply current."
+     "a": "Typical uses include high-speed integrators, fast D/A converters, sample-and-hold circuits and LM1458 designs that need less supply current."
     },
     {
      "q": "Can the LF442 replace an LM1458?",
      "a": "TI describes the LF442 as pin compatible with the LM1458, with the same bandwidth, slew rate and gain into a 10 kΩ load, and about one tenth of the supply current."
+    },
+    {
+     "q": "What is the difference between the LF442CN and the LF442MH?",
+     "a": "The C version is specified for 0 °C to 70 °C and the M version for −55 °C to 125 °C. N is the 8-pin DIP and H the TO-99 metal can, and TI offers the M version only in the metal can. The pin numbers are the same in both packages."
     },
     {
      "q": "What is the LF442 price in India?",
@@ -51960,6 +51980,13 @@
     "sources": [
      {
       "maker": "Texas Instruments",
+      "title": "LF442-MIL Dual Low Power JFET Input Operational Amplifier",
+      "docNumber": "SNOSD59",
+      "revision": "June 2017",
+      "url": "https://www.ti.com/lit/ds/symlink/lf442-mil.pdf"
+     },
+     {
+      "maker": "Texas Instruments",
       "title": "LF442QML Dual Low Power JFET Input Operational Amplifier",
       "docNumber": "SNOSAO8A",
       "revision": "Rev. A, March 2013",
@@ -51976,9 +52003,9 @@
    },
    "overview": [
     "The LF442 is a dual JFET-input op-amp with the bandwidth, slew rate and gain of the industry-standard LM1458 at one tenth of its supply current. Its JFET inputs cut the input bias and offset currents by a factor of 10,000 compared with the LM1458.",
-    "It is pin compatible with the LM1458, so in many designs it can take its place to save power. TI gives 1 mV typical input offset voltage, 50 pA typical input bias current and 35 nV/√Hz noise, which is low for an amplifier that draws so little current.",
-    "Mirai supplies the LF442 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LF442QML.",
-    "The TI datasheet used here covers the military-temperature LF442 in the TO-99 metal can, and lists its LF442MH/883 order code as obsolete. It does not cover the LF442N and LF442CN in 8-pin DIP, so check those against their own maker's datasheet."
+    "It is pin compatible with the LM1458, so in many designs it can take its place to save power. TI gives 1 mV typical input offset voltage, 10 pA typical input bias current and 35 nV/√Hz noise, which is low for an amplifier that draws so little current.",
+    "Mirai supplies the LF442 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheets for the LF442-MIL and the LF442QML.",
+    "The letter before the package code sets the temperature range: C is 0 °C to 70 °C and M is −55 °C to 125 °C. TI offers the M version only in the metal can, so an LF442 in 8-pin DIP is a 0 °C to 70 °C part. TI's LF442QML datasheet lists the LF442MH/883 order code as obsolete."
    ],
    "stockItems": [],
    "specNote": "",

@@ -26,7 +26,7 @@ export const icFamilies = [
   "url": "/product/voltage-regulator/78xx",
   "name": "78xx (7805 to 7824)",
   "h1": "78xx Fixed Voltage Regulators (7805, 7812, 7815, 7824): Grades, Pinout and Order Codes",
-  "summary": "The 78xx series are three-terminal linear regulators with a fixed positive output: the last two digits give the voltage, so a 7805 delivers 5 V and a 7812 delivers 12 V. They supply over 1 A with a heat sink and protect themselves with current limiting and thermal shutdown. This guide compares STMicroelectronics, onsemi and Texas Instruments versions using their datasheets: voltage options, input limits, accuracy grades, pinout and order codes.",
+  "summary": "The 78xx series are three-terminal linear regulators with a fixed positive output: the last two digits give the voltage, so a 7805 delivers 5 V and a 7812 delivers 12 V. They supply over 1 A with a heat sink and protect themselves with current limiting and thermal shutdown. This guide compares the STMicroelectronics, onsemi, Texas Instruments and Fairchild (KA78xx) versions using their datasheets: voltage options, input limits, accuracy grades, pinout and order codes.",
   "category": "voltage-regulator",
   "categoryLabel": "Voltage Regulators",
   "subcategory": "Fixed positive linear regulator",
@@ -37,10 +37,10 @@ export const icFamilies = [
   ],
   "metaTitle": "7805, 7812 & 78xx Regulators: Pinout, Order Codes | Mirai",
   "metaDescription": "7805, 7809, 7812, 7815 and 7824 regulators from ST, onsemi and TI compared from their datasheets: input limits, 2% and 4% grades, pinout and order codes.",
-  "lastReviewed": "2026-12-09",
-  "partRegex": "^(L78(05|06|08|85|09|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|LM78(05|12|15)|LM340)(?![0-9])",
+  "lastReviewed": "2026-12-22",
+  "partRegex": "^(L78(05|06|08|85|09|10|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|(KA|LM)78(05|06|08|09|10|12|15|18|24)|LM340)(?![0-9])",
   "searchQuery": "7805",
-  "partCount": 470
+  "partCount": 559
  },
  {
   "id": "at24c02",
