@@ -21221,6 +21221,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/ad590</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/lm380</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -21262,6 +21267,16 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/mc33272</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/mc34002</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/mc34184</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -21521,6 +21536,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/4n38</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/6n135</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -21537,6 +21557,16 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/cny17</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/cny65b</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/cny74</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -21601,6 +21631,11 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/ps2501-4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/hcpl-7840</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -21632,6 +21667,11 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/microcontroller/atmega8535</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/dg201</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -22272,6 +22312,166 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/lf442</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf510</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf530</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf540</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf630</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf640</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf730</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf740</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf830</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf840</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfb11n50a</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp054</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp064</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp250</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp254</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp260</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp264</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp350</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp360</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp450</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfpe40</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf9520</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf9530</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf9540</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irf9620</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp9140</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/irfp9240</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/diode/30cpq045</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/diode/30cpq100</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/diode/30cpq150</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/diode/40cpq100</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/diode/hfa30pa60c</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/25tts12</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>

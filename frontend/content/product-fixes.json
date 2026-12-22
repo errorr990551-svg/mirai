@@ -1,5 +1,5 @@
 {
- "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json).",
+ "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json). \"related\" adds links under \"See Also\": [{ part, label, slug }].",
  "SN74LS06N": {
   "checked": "2026-12-17",
   "verified": true,
@@ -972,8 +972,21 @@
    "Applications": "DC motor H-bridges with a gate driver, Load switching on 12V and 24V rails, LED dimmers, Low-voltage DC-DC converters",
    "FAQ A1": "The IRFZ24N is a general-purpose 55V switch for DC motor H-bridges, 12V and 24V load switching, LED dimmers and low-voltage DC-DC converters, driven from a 10V gate supply. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
    "FAQ Q2": "Is IRFZ24N a logic-level MOSFET?",
-   "FAQ A2": "No. The IRFZ24N gate threshold is 2.0V to 4.0V and its RDS(on) (0.07Ω max) is specified only at VGS 10V, so it needs a 10V gate drive. For direct drive from a 5V pin, choose a logic-level MOSFET whose RDS(on) is specified at 4.5V or 5V."
-  }
+   "FAQ A2": "No. The IRFZ24N gate threshold is 2.0V to 4.0V and its RDS(on) (0.07Ω max) is specified only at VGS 10V, so it needs a 10V gate drive. For direct drive from a 5V pin, choose a logic-level MOSFET whose RDS(on) is specified at 4.5V or 5V.",
+   "Alternatives": "IRLZ44N, IRLB8721"
+  },
+  "related": [
+   {
+    "part": "IRF530",
+    "label": "IRF530 – 100 V, 14 A N-Channel MOSFET",
+    "slug": "mosfet-transistor/irf530"
+   },
+   {
+    "part": "IRF9Z24N",
+    "label": "IRF9Z24N – 55 V, 12 A P-Channel MOSFET",
+    "slug": "mosfet-transistor/irf9z24n"
+   }
+  ]
  },
  "IRF9Z24N": {
   "checked": "2026-12-17",
@@ -995,7 +1008,171 @@
    "Applications": "High-side load switches, Upper switches of H-bridges, Complementary stages with the IRFZ24N",
    "FAQ A1": "The IRF9Z24N is used as a high-side load switch and as the upper switch of H-bridges, often paired with the N-channel IRFZ24N. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
    "FAQ Q2": "What gate voltage does IRF9Z24N need?",
-   "FAQ A2": "Its RDS(on) (0.175Ω max) is specified at VGS -10V, with the gate 10V below the source, and the gate-to-source limit is ±20V. On a 12V high-side switch, pulling the gate to 0V gives -12V, inside that limit; on rails above 20V, clamp the gate-source voltage."
-  }
+   "FAQ A2": "Its RDS(on) (0.175Ω max) is specified at VGS -10V, with the gate 10V below the source, and the gate-to-source limit is ±20V. On a 12V high-side switch, pulling the gate to 0V gives -12V, inside that limit; on rails above 20V, clamp the gate-source voltage.",
+   "Alternatives": "IRF9640, BSS84",
+   "App Circuit Image Filename": "",
+   "Hero Image Filename": ""
+  },
+  "related": [
+   {
+    "part": "IRFZ24N",
+    "label": "IRFZ24N – 55 V, 17 A N-Channel MOSFET",
+    "slug": "mosfet-transistor/irfz24n"
+   },
+   {
+    "part": "IRF9530",
+    "label": "IRF9530 – 100 V, 12 A P-Channel MOSFET",
+    "slug": "mosfet-transistor/irf9530"
+   }
+  ]
+ },
+ "16TTS12": {
+  "checked": "2026-12-22",
+  "verified": true,
+  "source": {
+   "maker": "Vishay",
+   "title": "VS-16TTS08-M3, VS-16TTS12-M3 Thyristor High Voltage, Phase Control SCR, 16 A",
+   "docNumber": "Document Number 96287",
+   "revision": "26-Nov-2024",
+   "url": "https://www.vishay.com/docs/96287/vs-16tts08_12-m3.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "16TTS12 (Vishay order code VS-16TTS12-M3) is a 1200V phase-control SCR (thyristor) in TO-220AB. It is rated for 16A RMS, which corresponds to an average of 10A over a half sine wave. The gate needs up to 60mA and 2V at 25°C to trigger, and the on-state voltage is 1.4V maximum at 10A. Vishay lists it for input rectification, soft-start and crowbar circuits, and as an AC switch in motor controls, UPS, welding equipment and battery chargers.",
+   "Key Specifications": "• Vdrm / Vrrm: 1200V\n• It(RMS): 16A\n• It(AV): 10A at 98°C case, 180° half sine wave\n• Itsm: 170A for 10ms (rated voltage reapplied)\n• Vtm: 1.4V max at 10A, 25°C\n• Igt: 60mA max at 25°C\n• Vgt: 2.0V max at 25°C\n• Ih: 150mA max\n• dV/dt: 500V/µs\n• Rth(j-c): 1.3°C/W\n• Pinout: 1 cathode, 2 anode, 3 gate\n• Temp: -40°C to +125°C",
+   "Supply Voltage": "—",
+   "Current/Output": "16A RMS, 10A average",
+   "Meta Title (≤60 chars)": "16TTS12 – SCR Thyristor, 1200V, 16A, TO-220 | Buy India",
+   "Meta Description (≤160 chars)": "Buy 16TTS12 from Mirai Technologies Mumbai. 1200V SCR thyristor, 16A RMS (10A average), TO-220AB. ₹25/pc. GST invoice, pan-India delivery.",
+   "Applications": "Input rectification, Soft-start and crowbar circuits, AC switches in motor controls, UPS, Welding equipment, Battery chargers",
+   "Alternatives": "25TTS12",
+   "FAQ A1": "Vishay lists input rectification, soft-start and crowbar circuits, and AC switches in motor controls, UPS, welding equipment and battery chargers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "Is 16TTS12 rated 16A or 10A?",
+   "FAQ A2": "Both figures are right; they measure different things. 16A is the maximum RMS current, and 10A is the maximum average current over a 180° half sine wave at a case temperature of 98°C. Check your circuit against both limits.",
+   "Package": "TO-220AB",
+   "App Circuit Image Filename": ""
+  },
+  "moreFaqs": [
+   {
+    "q": "What gate current does 16TTS12 need?",
+    "a": "Up to 60mA and 2V at 25°C, and up to 35mA and 1V at 125°C. A cold junction needs more gate current than a warm one, so size the gate drive for the lowest temperature you expect."
+   },
+   {
+    "q": "Can 25TTS12 replace 16TTS12?",
+    "a": "The 25TTS12 is the next size up in the same Vishay range. It has the same 1200V rating, TO-220AB package and pinout, carries 25A RMS (16A average) and triggers with less gate current, 45mA against 60mA maximum. Compare both datasheets with your circuit before you substitute it."
+   }
+  ],
+  "related": [
+   {
+    "part": "25TTS12",
+    "label": "25TTS12 – 1200 V, 25 A SCR Thyristor",
+    "slug": "mosfet-transistor/25tts12"
+   },
+   {
+    "part": "40TPS12",
+    "label": "40TPS12 – 1200 V, 40 A SCR Thyristor",
+    "slug": "mosfet-transistor/40tps12"
+   },
+   {
+    "part": "BT139",
+    "label": "BT139 – 600 V, 16 A TRIAC",
+    "slug": "mosfet-transistor/bt139"
+   }
+  ]
+ },
+ "40TPS12": {
+  "checked": "2026-12-22",
+  "verified": true,
+  "source": {
+   "maker": "Vishay",
+   "title": "VS-40TPS...-M3 Series Thyristor High Voltage, Phase Control SCR, 40 A",
+   "docNumber": "Document Number 94388",
+   "revision": "26-Feb-2019",
+   "url": "https://www.vishay.com/docs/94388/vs-40tps-m3series.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "40TPS12 (Vishay order code VS-40TPS12-M3) is a 1200V phase-control SCR (thyristor) in TO-247AC. Vishay sells it as a 40A part; the datasheet limits are 55A RMS and 35A average over a half sine wave. The gate needs up to 150mA and 2.5V at 25°C to trigger, or up to 40mA for the 40TPS12A version. Vishay lists it for input rectification, soft-start and crowbar circuits, and as an AC switch in motor controls, UPS, welding equipment and battery chargers.",
+   "Key Specifications": "• Vdrm / Vrrm: 1200V\n• It(RMS): 55A\n• It(AV): 35A at 79°C case, 180° half sine wave\n• Itsm: 500A for 10ms (rated voltage reapplied)\n• Vtm: 1.85V max at 110A, 25°C\n• Igt: 150mA max at 25°C (40mA for 40TPS12A)\n• Vgt: 2.5V max at 25°C\n• Ih: 200mA max\n• dV/dt: 1000V/µs (500V/µs for 40TPS12A)\n• Rth(j-c): 0.6°C/W\n• Pinout: 1 cathode, 2 anode, 3 gate\n• Temp: -40°C to +125°C",
+   "Supply Voltage": "—",
+   "Current/Output": "55A RMS, 35A average",
+   "Meta Title (≤60 chars)": "40TPS12 – SCR Thyristor, 1200V, 40A, TO-247 | Buy India",
+   "Meta Description (≤160 chars)": "Buy 40TPS12 from Mirai Technologies Mumbai. 1200V SCR thyristor, 55A RMS (35A average), TO-247AC. ₹240/pc. GST invoice, pan-India delivery.",
+   "Applications": "Input rectification, Soft-start and crowbar circuits, AC switches in motor controls, UPS, Welding equipment, Battery chargers",
+   "Alternatives": "",
+   "FAQ A1": "Vishay lists input rectification, soft-start and crowbar circuits, and AC switches in motor controls, UPS, welding equipment and battery chargers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "Is 40TPS12 a 40A SCR?",
+   "FAQ A2": "40A is the nominal rating in Vishay's part number. The datasheet limits are 55A RMS and 35A average, the average figure for a 180° half sine wave at a case temperature of 79°C. Check your circuit against both limits.",
+   "Package": "TO-247AC",
+   "App Circuit Image Filename": ""
+  },
+  "moreFaqs": [
+   {
+    "q": "What is the difference between 40TPS12 and 40TPS12A?",
+    "a": "The 40TPS12A is selected for low gate current: it triggers with up to 40mA at 25°C, against up to 150mA for the 40TPS12. In exchange its dV/dt rating is lower, 500V/µs against 1000V/µs, so it tolerates a less steep voltage rise while it is off. Give the exact number when you order."
+   },
+   {
+    "q": "Is there a smaller 1200V SCR than 40TPS12?",
+    "a": "Yes. The 25TTS12 is rated 25A RMS (16A average) and the 16TTS12 16A RMS (10A average). Both come in the smaller TO-220AB package."
+   }
+  ],
+  "related": [
+   {
+    "part": "25TTS12",
+    "label": "25TTS12 – 1200 V, 25 A SCR Thyristor",
+    "slug": "mosfet-transistor/25tts12"
+   },
+   {
+    "part": "16TTS12",
+    "label": "16TTS12 – 1200 V, 16 A SCR Thyristor",
+    "slug": "mosfet-transistor/16tts12"
+   },
+   {
+    "part": "BT139",
+    "label": "BT139 – 600 V, 16 A TRIAC",
+    "slug": "mosfet-transistor/bt139"
+   }
+  ]
+ },
+ "IRFP460": {
+  "checked": "2026-12-22",
+  "verified": true,
+  "source": {
+   "maker": "Vishay",
+   "title": "IRFP460 Power MOSFET",
+   "docNumber": "Document Number 91237",
+   "revision": "S22-0058-Rev. B, 31-Jan-2022",
+   "url": "https://www.vishay.com/docs/91237/91237.pdf"
+  },
+  "set": {
+   "Short Description (50-80 words)": "IRFP460 (Vishay order code IRFP460PbF) is a 500V/20A N-channel power MOSFET in TO-247 with 0.27Ω maximum RDS(on) at VGS 10V. The 500V rating leaves margin on rectified 230V AC mains, which is about 325V DC. It carries 20A at a 25°C case temperature and 13A at 100°C, and dissipates up to 280W. Total gate charge is up to 210nC, so give it a strong gate driver.",
+   "Key Specifications": "• Vds: 500V\n• Id: 20A at 25°C case (13A at 100°C)\n• Rds(on): 0.27Ω max at VGS 10V, ID 12A\n• Vgs: ±20V\n• Vgs(th): 2.0V to 4.0V\n• Qg: 210nC max\n• Eas: 960mJ single pulse\n• Pd: 280W at 25°C case\n• Temp: -55°C to +150°C",
+   "Applications": "Off-line switching power supplies, Motor speed controllers, High-voltage inverters, Uninterruptible power supplies",
+   "Alternatives": "",
+   "FAQ A1": "The IRFP460 suits off-line power supplies, motor speed controllers, inverters and uninterruptible power supplies that run from rectified 230V AC mains. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "What is the voltage rating of IRFP460?",
+   "FAQ A2": "The IRFP460 is rated for 500V drain-to-source (VDS) and ±20V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal."
+  },
+  "moreFaqs": [
+   {
+    "q": "What is the difference between IRFP460 and IRFP450?",
+    "a": "Both are 500V N-channel MOSFETs in TO-247. The IRFP460 carries 20A with 0.27Ω maximum RDS(on), against 14A and 0.40Ω for the IRFP450. The IRFP460 needs more gate charge, up to 210nC against 150nC."
+   }
+  ],
+  "related": [
+   {
+    "part": "IRFP450",
+    "label": "IRFP450 – 500 V, 14 A N-Channel MOSFET",
+    "slug": "mosfet-transistor/irfp450"
+   },
+   {
+    "part": "IRFP360",
+    "label": "IRFP360 – 400 V, 23 A N-Channel MOSFET",
+    "slug": "mosfet-transistor/irfp360"
+   },
+   {
+    "part": "IRF840",
+    "label": "IRF840 – 500 V, 8 A N-Channel MOSFET",
+    "slug": "mosfet-transistor/irf840"
+   }
+  ]
  }
 }

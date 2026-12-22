@@ -274,6 +274,10 @@ const masterProducts = masterData.map(raw => {
 
   const alternativesLinks = resolvedLinks.filter(l => l.location === 'Alternatives table');
   const relatedLinks      = resolvedLinks.filter(l => l.location === 'Related Products' || l.location === 'See Also');
+  // Related parts named in content/product-fixes.json ("related"); step 6 checks that their pages exist.
+  for (const r of raw.__fix?.related || []) {
+    relatedLinks.push({ anchorText: r.label, toPartNumber: r.part, toSlug: r.slug, location: 'Related Products' });
+  }
   const fbtLinks          = resolvedLinks.filter(l => l.location === 'Frequently Bought Together');
 
   return {
@@ -698,6 +702,16 @@ fs.writeFileSync(path.join(ROOT, 'src', 'data', 'icFamilyStock.json'), JSON.stri
 const icReplacedPath = path.join(ROOT, 'scripts', 'data', 'ic_replaced_slugs.json');
 const icReplaced = new Set(fs.existsSync(icReplacedPath) ? JSON.parse(fs.readFileSync(icReplacedPath, 'utf8')) : []);
 const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
+
+// A related link must lead to a product page or an IC family page; any other target stops the build.
+{
+  const slugs = new Set([...products.map(p => p.fullSlug), ...icReplaced]);
+  for (const p of products) {
+    for (const l of p.relatedLinks || []) {
+      if (!slugs.has(l.toSlug)) throw new Error(`related link on ${p.fullSlug} leads to ${l.toSlug}, which is not a page`);
+    }
+  }
+}
 
 // Reference sections from makers' datasheets on generic TVS pages (scripts/product_guides.mjs).
 {
