@@ -370747,18 +370747,21 @@ export const products = [
     "longDescription": "",
     "keySpecsRaw": "",
     "specs": {
-      "Output current": "1.5 A",
-      "Output voltages (TI LM79XX)": "−5 V, −12 V and −15 V",
-      "Tolerance": "4% on the preset output voltage",
+      "Output current": "Up to 1.5 A (TI LM79XX, ST L79), 1.0 A (onsemi MC7900)",
+      "Output voltages": "−5, −12 and −15 V (TI LM79XX); −5, −8, −12 and −15 V (ST L79); −5, −5.2, −6, −8, −12, −15, −18 and −24 V (onsemi MC7900)",
+      "Tolerance": "4% as standard; 2% for the A versions from ST and onsemi",
+      "Maximum input voltage": "−35 V for ST L79 and for onsemi MC7900 types up to −18 V (−40 V for the MC7924); TI rates the LM7905 for −25 V and the LM7912 and LM7915 for −35 V",
+      "Dropout voltage at 1 A": "1.1 V typical (TI LM7905), 1.3 V typical (onsemi MC7900), 1.4 V typical (ST L7905)",
+      "TO-220 pinout": "Pin 1 ground, pin 2 input, pin 3 output, tab connected to the input",
       "Protection": "Thermal, short-circuit and safe-area",
-      "Package (TI)": "TO-220",
+      "Packages": "TO-220 (all three makers), D²PAK (ST, onsemi), TO-220FP (ST)",
       "Package in stock": "On request",
-      "Reference part": "LM79XX series (Texas Instruments)"
+      "Reference part": "LM79XX series (Texas Instruments); L79 series (STMicroelectronics); MC7900 series (onsemi)"
     },
     "metaTitle": "LM7905, LM7909, LM7912 Negative Voltage Regulator | Mirai",
     "metaDescription": "LM7905, LM7909 and LM7912: 1.5 A negative fixed-voltage regulators. In stock from ₹11 + GST (1–9 pcs). Datasheet-checked specs.",
     "primaryKeyword": "LM79xx regulator",
-    "lsiKeywords": "LM7905 price India, LM7909 price India, LM7912 price India, buy LM79xx online, LM79xx datasheet, negative voltage regulator",
+    "lsiKeywords": "LM7905 price India, LM7909 price India, LM7912 price India, L7905CV price India, L7912CV price India, 7905 pinout, buy LM79xx online, LM79xx datasheet, negative voltage regulator",
     "h2Tags": "",
     "price": 11,
     "priceDisplay": "from ₹11 + GST",
@@ -370776,6 +370779,14 @@ export const products = [
       {
         "q": "What are the LM79xx regulators used for?",
         "a": "Typical uses include negative rails for op-amp circuits, split ±5 V and ±12 V supplies, and audio and instrumentation power."
+      },
+      {
+        "q": "What is the LM7905 pinout?",
+        "a": "In the TO-220 package, pin 1 is ground, pin 2 the input and pin 3 the output, and the tab is connected to the input. The LM7912 and the ST L7905CV and L7912CV use the same pinout. The positive LM7805 is different: its pin 1 is the input and pin 2 is ground."
+      },
+      {
+        "q": "Is the L7905CV the same as the LM7905?",
+        "a": "Both are −5 V regulators for up to 1.5 A with the same TO-220 pinout. L7905CV is ST's part number and LM7905 is the Texas Instruments one. The main difference in the ratings is the maximum input voltage: −35 V for the ST part and −25 V for the TI part."
       },
       {
         "q": "What is the LM79xx price in India?",
@@ -370826,7 +370837,7 @@ export const products = [
     ],
     "fbtLinks": [],
     "specCheck": {
-      "checked": "2026-12-18",
+      "checked": "2026-12-22",
       "sources": [
         {
           "maker": "Texas Instruments",
@@ -370834,14 +370845,30 @@ export const products = [
           "docNumber": "",
           "revision": "Rev. C",
           "url": "https://www.ti.com/lit/ds/symlink/lm79.pdf"
+        },
+        {
+          "maker": "STMicroelectronics",
+          "title": "L79 Negative voltage regulators",
+          "docNumber": "DS0428",
+          "revision": "Rev 24, January 2019",
+          "url": "https://www.st.com/resource/en/datasheet/l79.pdf"
+        },
+        {
+          "maker": "onsemi",
+          "title": "MC7900 Series Negative Voltage Regulators, 1.0 A",
+          "docNumber": "MC7900/D",
+          "revision": "Rev. 21, October 2021",
+          "url": "https://www.onsemi.com/pdf/datasheet/mc7900-d.pdf"
         }
       ]
     },
     "overview": [
       "The LM79xx parts are three-terminal regulators for negative supply rails, the counterparts of the LM78xx positive regulators. Each part number gives one fixed output: the LM7905 is −5 V and the LM7912 is −12 V.",
       "They need only a compensation capacitor at the output and are protected against overheating and short circuits. Split ±12 V or ±5 V rails for op-amp circuits are the usual use.",
-      "Mirai stocks LM7905 (₹11), LM7909 (₹21) and LM7912 (₹21); prices are per piece for 1–9 pieces, plus GST. Specifications on this page come from the Texas Instruments datasheet for the LM79XX series. Ask for the brand and date code with your quote if your design calls for a specific maker.",
-      "The Texas Instruments LM79XX datasheet used for this page covers the −5 V, −12 V and −15 V versions; check the −9 V LM7909 against its own maker's datasheet."
+      "The pinout differs from the 78xx. In TO-220, pin 1 is ground, pin 2 the input and pin 3 the output, and the metal tab is connected to the input, so insulate it from a grounded heatsink. The input must stay typically 2 V more negative than the output, including the ripple.",
+      "ST makes the family as the L79 series: L7905CV, L7908CV, L7912CV and L7915CV in TO-220. onsemi's MC7900 series also covers −6 V, −18 V and −24 V. These versions are quoted on request: send the full part number and the quantity.",
+      "Mirai stocks LM7905 (₹11), LM7909 (₹21) and LM7912 (₹21); prices are per piece for 1–9 pieces, plus GST. Specifications on this page come from the Texas Instruments LM79XX, STMicroelectronics L79 and onsemi MC7900 datasheets. Ask for the brand and date code with your quote if your design calls for a specific maker.",
+      "None of these datasheets covers a −9 V version, and ST's current L79 datasheet has no −6 V or −24 V type. Check an LM7909, L7909CV, L7906CV or L7924CV against its own maker's datasheet."
     ],
     "stockItems": [
       {
@@ -380141,6 +380168,12 @@ export const products = [
         "toPartNumber": "FQP7N80C",
         "toSlug": "mosfet-transistor/fqp7n80c",
         "location": "Related Products"
+      },
+      {
+        "anchorText": "STP9NK90Z – 900 V, 8 A N-Channel MOSFET",
+        "toPartNumber": "STP9NK90Z",
+        "toSlug": "mosfet-transistor/stp9nk90z",
+        "location": "Related Products"
       }
     ],
     "fbtLinks": [],
@@ -380266,6 +380299,12 @@ export const products = [
         "anchorText": "FQP8N80C – 800 V, 8 A N-Channel MOSFET",
         "toPartNumber": "FQP8N80C",
         "toSlug": "mosfet-transistor/fqp8n80c",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP9NK90Z – 900 V, 8 A N-Channel MOSFET",
+        "toPartNumber": "STP9NK90Z",
+        "toSlug": "mosfet-transistor/stp9nk90z",
         "location": "Related Products"
       }
     ],
@@ -381628,6 +381667,12 @@ export const products = [
         "toPartNumber": "MJE2955T",
         "toSlug": "transistor/mje2955t",
         "location": "Related Products"
+      },
+      {
+        "anchorText": "BU931 – 400 V, 15 A NPN Darlington Transistor",
+        "toPartNumber": "BU931",
+        "toSlug": "transistor/bu931",
+        "location": "Related Products"
       }
     ],
     "fbtLinks": [],
@@ -381739,6 +381784,12 @@ export const products = [
         "anchorText": "MJE2955T – PNP Power Transistor",
         "toPartNumber": "MJE2955T",
         "toSlug": "transistor/mje2955t",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "BU931 – 400 V, 15 A NPN Darlington Transistor",
+        "toPartNumber": "BU931",
+        "toSlug": "transistor/bu931",
         "location": "Related Products"
       }
     ],
@@ -382026,6 +382077,1602 @@ export const products = [
       "Thermal shutdown and internal current limiting make them rugged, and in most applications no external components are required. They suit on-card regulation wherever a negative voltage at a modest current is needed, and ST notes that replacing a zener diode and resistor with an L79L improves output impedance by typically two orders of magnitude, with lower quiescent current and lower noise.",
       "Mirai supplies the 79Lxx on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the L79L series and the onsemi datasheet for the MC79L00A series.",
       "In the TO-92 package (bottom view), pin 1 is ground, pin 2 the input and pin 3 the output, which differs from the positive 78Lxx parts. onsemi notes that the input must stay typically 2 V beyond (more negative than) the output, even at the low point of the ripple."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp60nf06",
+    "partNumber": "STP60NF06",
+    "fullSlug": "mosfet-transistor/stp60nf06",
+    "name": "STP60NF06 (P60NF06) 60 V, 60 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP60NF06 (P60NF06) 60 V, 60 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Isolated DC–DC converters, Telecom and computer power supplies, Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp60nf06.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP60NF06 (P60NF06) 60 V, 60 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P60NF06",
+      "Drain-source voltage": "60 V",
+      "Continuous drain current": "60 A at TC = 25 °C, 42 A at TC = 100 °C",
+      "Pulsed drain current": "240 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "16 mΩ maximum, 14 mΩ typical (VGS = 10 V, ID = 30 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "54 nC typical, 73 nC maximum",
+      "Input capacitance (Ciss)": "1660 pF typical",
+      "Single-pulse avalanche energy": "370 mJ",
+      "Power dissipation (TC = 25 °C)": "110 W",
+      "Thermal resistance, junction to case": "1.36 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP60NF06 (STMicroelectronics)"
+    },
+    "metaTitle": "STP60NF06 (P60NF06) 60 V, 60 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP60NF06 (P60NF06) 60 V, 60 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP60NF06 MOSFET",
+    "lsiKeywords": "STP60NF06 price India, P60NF06 price India, P60NF06 MOSFET, buy STP60NF06 online, STP60NF06 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP60NF06?",
+        "a": "The STP60NF06 is a 60 V, 60 A N-channel STripFET II power MOSFET. Its on-resistance is 16 mΩ maximum at a 10 V gate drive, and total gate charge is 54 nC typical."
+      },
+      {
+        "q": "What is the STP60NF06 used for?",
+        "a": "Typical uses include isolated DC–DC converters, telecom and computer power supplies, and switching applications."
+      },
+      {
+        "q": "Can the STP60NF06 be driven from 5 V logic?",
+        "a": "ST specifies its on-resistance only at a 10 V gate drive, and the gate threshold can be as high as 4 V, so a 5 V signal is not guaranteed to turn it fully on. Use a gate driver that supplies about 10 V, and keep the gate within ±20 V."
+      },
+      {
+        "q": "What is the difference between the P60NF06 and the P55NF06?",
+        "a": "Both are 60 V STripFET II MOSFETs in TO-220, rated for 110 W. The STP60NF06 is rated 60 A with 16 mΩ maximum on-resistance; the STP55NF06 is rated 50 A with 18 mΩ maximum."
+      },
+      {
+        "q": "What is the STP60NF06 price in India?",
+        "a": "The STP60NF06 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "P55NF06 – ST N-Channel Power MOSFET 60V",
+        "toPartNumber": "P55NF06",
+        "toSlug": "mosfet-transistor/p55nf06",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP65NF06 – 60 V, 60 A N-Channel MOSFET",
+        "toPartNumber": "STP65NF06",
+        "toSlug": "mosfet-transistor/stp65nf06",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP75NF75 – 75 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP75NF75",
+        "toSlug": "mosfet-transistor/stp75nf75",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STP60NF06 N-channel 60 V, 0.014 Ω, 60 A TO-220 STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 6, March 2007",
+          "url": "https://www.st.com/resource/en/datasheet/stp60nf06.pdf"
+        },
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB55NF06, STP55NF06, STP55NF06FP N-channel 60 V, 0.015 Ω, 50 A STripFET II Power MOSFET",
+          "docNumber": "Doc ID 7544",
+          "revision": "Rev 11, May 2012",
+          "url": "https://www.st.com/resource/en/datasheet/stp55nf06.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP60NF06 is a 60 V, 60 A N-channel power MOSFET from the STripFET II range of STMicroelectronics (ST), in a TO-220 package marked P60NF06. Its on-resistance is 16 mΩ maximum at a 10 V gate drive, and total gate charge is 54 nC typical.",
+      "ST describes it as a primary switch for high-efficiency isolated DC–DC converters in telecom and computer equipment, and for other designs that need a low gate charge. Continuous drain current is 60 A at a 25 °C case temperature and 42 A at 100 °C. Every device is avalanche tested, with a 370 mJ single-pulse rating.",
+      "Mirai supplies the STP60NF06 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP60NF06."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp65nf06",
+    "partNumber": "STP65NF06",
+    "fullSlug": "mosfet-transistor/stp65nf06",
+    "name": "STP65NF06 (P65NF06) 60 V, 60 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP65NF06 (P65NF06) 60 V, 60 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp65nf06.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP65NF06 (P65NF06) 60 V, 60 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P65NF06",
+      "Drain-source voltage": "60 V",
+      "Continuous drain current": "60 A at TC = 25 °C, 42 A at TC = 100 °C",
+      "Pulsed drain current": "240 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "14 mΩ maximum, 11.5 mΩ typical (VGS = 10 V, ID = 30 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "54 nC typical, 75 nC maximum",
+      "Input capacitance (Ciss)": "1700 pF typical",
+      "Single-pulse avalanche energy": "390 mJ",
+      "Power dissipation (TC = 25 °C)": "110 W",
+      "Thermal resistance, junction to case": "1.36 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 3 source, drain on the tab",
+      "Package": "TO-220",
+      "Reference part": "STP65NF06 (STMicroelectronics)"
+    },
+    "metaTitle": "STP65NF06 (P65NF06) 60 V, 60 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP65NF06 (P65NF06) 60 V, 60 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP65NF06 MOSFET",
+    "lsiKeywords": "STP65NF06 price India, P65NF06 price India, P65NF06 MOSFET, buy STP65NF06 online, STP65NF06 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP65NF06?",
+        "a": "The STP65NF06 is a 60 V, 60 A N-channel STripFET II power MOSFET. Its on-resistance is 14 mΩ maximum and 11.5 mΩ typical at a 10 V gate drive."
+      },
+      {
+        "q": "What is the STP65NF06 used for?",
+        "a": "ST lists the STP65NF06 for switching applications. It needs a gate drive of about 10 V, and its low on-resistance (14 mΩ maximum) keeps conduction losses down at high current."
+      },
+      {
+        "q": "What is the difference between the P65NF06 and the P60NF06?",
+        "a": "Both are 60 V, 60 A STripFET II MOSFETs in TO-220, rated for 110 W and with the same typical gate charge of 54 nC. The STP65NF06 has the lower on-resistance: 14 mΩ maximum against 16 mΩ for the STP60NF06."
+      },
+      {
+        "q": "What is the STP65NF06 price in India?",
+        "a": "The STP65NF06 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP60NF06 – 60 V, 60 A N-Channel MOSFET",
+        "toPartNumber": "STP60NF06",
+        "toSlug": "mosfet-transistor/stp60nf06",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "P55NF06 – ST N-Channel Power MOSFET 60V",
+        "toPartNumber": "P55NF06",
+        "toSlug": "mosfet-transistor/p55nf06",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP80NF55 – 55 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF55",
+        "toSlug": "mosfet-transistor/stp80nf55",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STD65NF06, STP65NF06 N-channel 60 V, 11.5 mΩ, 60 A, DPAK, TO-220 STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 1, July 2006",
+          "url": "https://www.st.com/resource/en/datasheet/stp65nf06.pdf"
+        },
+        {
+          "maker": "STMicroelectronics",
+          "title": "STP60NF06 N-channel 60 V, 0.014 Ω, 60 A TO-220 STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 6, March 2007",
+          "url": "https://www.st.com/resource/en/datasheet/stp60nf06.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP65NF06 is a 60 V, 60 A N-channel power MOSFET from the STripFET II range of STMicroelectronics (ST), in a TO-220 package marked P65NF06. Its on-resistance is 14 mΩ maximum and 11.5 mΩ typical at a 10 V gate drive.",
+      "ST lists it with a standard-level gate drive, so plan for a gate voltage of about 10 V. Continuous drain current is 60 A at a 25 °C case temperature and 42 A at 100 °C, with pulses up to 240 A. Total gate charge is 54 nC typical, and every device is avalanche tested, with a 390 mJ single-pulse rating.",
+      "Mirai supplies the STP65NF06 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP65NF06.",
+      "The same ST datasheet covers the STD65NF06, the surface-mount DPAK version with the same voltage, current and on-resistance ratings."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp75nf75",
+    "partNumber": "STP75NF75",
+    "fullSlug": "mosfet-transistor/stp75nf75",
+    "name": "STP75NF75 (P75NF75) 75 V, 80 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP75NF75 (P75NF75) 75 V, 80 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "High-frequency isolated DC–DC converters, Telecom and computer power supplies, Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp75nf75.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP75NF75 (P75NF75) 75 V, 80 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P75NF75",
+      "Drain-source voltage": "75 V",
+      "Continuous drain current": "80 A at TC = 25 °C, 70 A at TC = 100 °C (limited by the package)",
+      "Pulsed drain current": "320 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "11 mΩ maximum, 9.5 mΩ typical (VGS = 10 V, ID = 40 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "117 nC typical, 160 nC maximum",
+      "Input capacitance (Ciss)": "3700 pF typical",
+      "Single-pulse avalanche energy": "700 mJ",
+      "Power dissipation (TC = 25 °C)": "300 W",
+      "Thermal resistance, junction to case": "0.5 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 and tab drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP75NF75 (STMicroelectronics)"
+    },
+    "metaTitle": "STP75NF75 (P75NF75) 75 V, 80 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP75NF75 (P75NF75) 75 V, 80 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP75NF75 MOSFET",
+    "lsiKeywords": "STP75NF75 price India, P75NF75 price India, P75NF75 MOSFET, buy STP75NF75 online, STP75NF75 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP75NF75?",
+        "a": "The STP75NF75 is a 75 V, 80 A N-channel STripFET II power MOSFET. Its on-resistance is 11 mΩ maximum at a 10 V gate drive, and total gate charge is 117 nC typical."
+      },
+      {
+        "q": "What is the STP75NF75 used for?",
+        "a": "Typical uses include high-frequency isolated DC–DC converters, telecom and computer power supplies, and switching applications."
+      },
+      {
+        "q": "How do I tell the STP75NF75 from the STP75NF75FP?",
+        "a": "ST marks both parts P75NF75, so check the package. The STP75NF75 is a standard TO-220 that dissipates up to 300 W at a 25 °C case temperature. The STP75NF75FP is an insulated TO-220FP that dissipates up to 45 W and withstands 2000 V RMS for 1 s between its leads and the heatsink. Tell us which package you need when you ask for a quote."
+      },
+      {
+        "q": "What is the STP75NF75 price in India?",
+        "a": "The STP75NF75 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP80NF10 – 100 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF10",
+        "toSlug": "mosfet-transistor/stp80nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP60NF06 – 60 V, 60 A N-Channel MOSFET",
+        "toPartNumber": "STP60NF06",
+        "toSlug": "mosfet-transistor/stp60nf06",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP80NF55 – 55 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF55",
+        "toSlug": "mosfet-transistor/stp80nf55",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB75NF75, STP75NF75, STP75NF75FP N-channel 75 V, 0.0095 Ω, 80 A, TO-220, TO-220FP, D²PAK STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 8, February 2007",
+          "url": "https://www.st.com/resource/en/datasheet/stp75nf75.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP75NF75 is a 75 V, 80 A N-channel power MOSFET from the STripFET II range of STMicroelectronics (ST), in a TO-220 package marked P75NF75. Its on-resistance is 11 mΩ maximum at a 10 V gate drive, and total gate charge is 117 nC typical.",
+      "Continuous drain current is 80 A at a 25 °C case temperature and 70 A at 100 °C, limited by the package, with pulses up to 320 A. Every device is avalanche tested, with a 700 mJ single-pulse rating. ST describes it as a primary switch for high-frequency isolated DC–DC converters in telecom and computer equipment.",
+      "Mirai supplies the STP75NF75 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP75NF75.",
+      "The same ST datasheet covers the STB75NF75 in D²PAK, with the same ratings, and the STP75NF75FP in the insulated TO-220FP package."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp30nf10",
+    "partNumber": "STP30NF10",
+    "fullSlug": "mosfet-transistor/stp30nf10",
+    "name": "STP30NF10 (P30NF10) 100 V, 35 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP30NF10 (P30NF10) 100 V, 35 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp30nf10.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP30NF10 (P30NF10) 100 V, 35 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P30NF10",
+      "Drain-source voltage": "100 V",
+      "Continuous drain current": "35 A at TC = 25 °C, 25 A at TC = 100 °C",
+      "Pulsed drain current": "140 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "45 mΩ maximum, 38 mΩ typical (VGS = 10 V, ID = 15 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "40 nC typical, 55 nC maximum",
+      "Input capacitance (Ciss)": "1180 pF typical",
+      "Single-pulse avalanche energy": "275 mJ",
+      "Power dissipation (TC = 25 °C)": "115 W",
+      "Thermal resistance, junction to case": "1.30 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 3 source, drain on the tab",
+      "Package": "TO-220",
+      "Reference part": "STP30NF10 (STMicroelectronics)"
+    },
+    "metaTitle": "STP30NF10 (P30NF10) 100 V, 35 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP30NF10 (P30NF10) 100 V, 35 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP30NF10 MOSFET",
+    "lsiKeywords": "STP30NF10 price India, P30NF10 price India, P30NF10 MOSFET, buy STP30NF10 online, STP30NF10 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP30NF10?",
+        "a": "The STP30NF10 is a 100 V, 35 A N-channel STripFET II power MOSFET. It belongs to the low gate charge STripFET II range: total gate charge is 40 nC typical, and on-resistance is 45 mΩ maximum at a 10 V gate drive."
+      },
+      {
+        "q": "What is the STP30NF10 used for?",
+        "a": "ST lists the STP30NF10 for switching applications. Its gate charge is low, 40 nC typical, which eases the demand on the gate driver."
+      },
+      {
+        "q": "What is the difference between the STP30NF10 and the STP30NF10FP?",
+        "a": "Both are 100 V parts with 45 mΩ maximum on-resistance. The STP30NF10FP comes in the insulated TO-220FP package, which withstands 2500 V DC, so its ratings are lower: 18 A and 30 W, against 35 A and 115 W for the TO-220 STP30NF10."
+      },
+      {
+        "q": "What is the STP30NF10 price in India?",
+        "a": "The STP30NF10 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP60NF10 – 100 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP60NF10",
+        "toSlug": "mosfet-transistor/stp60nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP80NF10 – 100 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF10",
+        "toSlug": "mosfet-transistor/stp80nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP80NF12 – 120 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF12",
+        "toSlug": "mosfet-transistor/stp80nf12",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB30NF10, STP30NF10, STP30NF10FP N-channel 100 V, 0.038 Ω, 35 A, D²PAK, TO-220, TO-220FP low gate charge STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 2, June 2006",
+          "url": "https://www.st.com/resource/en/datasheet/stp30nf10.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP30NF10 is a 100 V, 35 A N-channel power MOSFET from STMicroelectronics (ST), in a TO-220 package marked P30NF10. It belongs to the low gate charge STripFET II range: total gate charge is 40 nC typical, and on-resistance is 45 mΩ maximum at a 10 V gate drive.",
+      "Continuous drain current is 35 A at a 25 °C case temperature and 25 A at 100 °C, with pulses up to 140 A. The part dissipates up to 115 W at a 25 °C case temperature, and every device is avalanche tested, with a 275 mJ single-pulse rating.",
+      "Mirai supplies the STP30NF10 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP30NF10.",
+      "The same ST datasheet covers the STB30NF10, the D²PAK version with the same ratings, and the STP30NF10FP in the insulated TO-220FP package."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp60nf10",
+    "partNumber": "STP60NF10",
+    "fullSlug": "mosfet-transistor/stp60nf10",
+    "name": "STP60NF10 (P60NF10) 100 V, 80 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP60NF10 (P60NF10) 100 V, 80 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "High-frequency isolated DC–DC converters, Telecom and computer power supplies, Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp60nf10.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP60NF10 (P60NF10) 100 V, 80 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P60NF10",
+      "Drain-source voltage": "100 V",
+      "Continuous drain current": "80 A at TC = 25 °C (limited by the package), 66 A at TC = 100 °C",
+      "Pulsed drain current": "320 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "23 mΩ maximum, 19 mΩ typical (VGS = 10 V, ID = 40 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "104 nC typical",
+      "Input capacitance (Ciss)": "4270 pF typical",
+      "Power dissipation (TC = 25 °C)": "300 W",
+      "Thermal resistance, junction to case": "0.5 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 and tab drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP60NF10 (STMicroelectronics)"
+    },
+    "metaTitle": "STP60NF10 (P60NF10) 100 V, 80 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP60NF10 (P60NF10) 100 V, 80 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP60NF10 MOSFET",
+    "lsiKeywords": "STP60NF10 price India, P60NF10 price India, P60NF10 MOSFET, buy STP60NF10 online, STP60NF10 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP60NF10?",
+        "a": "The STP60NF10 is a 100 V, 80 A N-channel STripFET II power MOSFET. Its on-resistance is 23 mΩ maximum at a 10 V gate drive, and total gate charge is 104 nC typical."
+      },
+      {
+        "q": "What is the STP60NF10 used for?",
+        "a": "Typical uses include high-frequency isolated DC–DC converters, telecom and computer power supplies, and switching applications."
+      },
+      {
+        "q": "Is the P60NF10 rated for 60 A or 80 A?",
+        "a": "ST rates the STP60NF10 for 80 A at a 25 °C case temperature, which is the limit of the package, and for 66 A at 100 °C. The pulsed rating is 320 A. The 60 in the part number is not its current rating."
+      },
+      {
+        "q": "What is the STP60NF10 price in India?",
+        "a": "The STP60NF10 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP80NF10 – 100 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF10",
+        "toSlug": "mosfet-transistor/stp80nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP30NF10 – 100 V, 35 A N-Channel MOSFET",
+        "toPartNumber": "STP30NF10",
+        "toSlug": "mosfet-transistor/stp30nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP80NF12 – 120 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF12",
+        "toSlug": "mosfet-transistor/stp80nf12",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB60NF10, STB60NF10-1, STP60NF10 N-channel 100 V, 0.019 Ω, 80 A, TO-220, D²PAK, I²PAK STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 4, September 2006",
+          "url": "https://www.st.com/resource/en/datasheet/stp60nf10.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP60NF10 is a 100 V N-channel power MOSFET from the STripFET II range of STMicroelectronics (ST), in a TO-220 package marked P60NF10. Its on-resistance is 23 mΩ maximum at a 10 V gate drive, and total gate charge is 104 nC typical.",
+      "ST describes it as a primary switch for high-frequency isolated DC–DC converters in telecom and computer equipment, and for other designs with low gate-drive requirements. Continuous drain current is 80 A at a 25 °C case temperature, where the package sets the limit, and 66 A at 100 °C. Every device is avalanche tested.",
+      "Mirai supplies the STP60NF10 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP60NF10.",
+      "The same ST datasheet covers the STB60NF10 in D²PAK and the STB60NF10-1 in I²PAK, with the same ratings."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp80nf10",
+    "partNumber": "STP80NF10",
+    "fullSlug": "mosfet-transistor/stp80nf10",
+    "name": "STP80NF10 (P80NF10) 100 V, 80 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP80NF10 (P80NF10) 100 V, 80 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Isolated DC–DC converters, Telecom and computer power supplies, Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp80nf10.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP80NF10 (P80NF10) 100 V, 80 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P80NF10",
+      "Drain-source voltage": "100 V",
+      "Continuous drain current": "80 A at TC = 25 °C and at TC = 100 °C (limited by the package)",
+      "Pulsed drain current": "320 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "15 mΩ maximum, 12 mΩ typical (VGS = 10 V, ID = 40 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "135 nC typical, 182 nC maximum",
+      "Input capacitance (Ciss)": "5500 pF typical",
+      "Single-pulse avalanche energy": "350 mJ",
+      "Power dissipation (TC = 25 °C)": "300 W",
+      "Thermal resistance, junction to case": "0.5 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP80NF10 (STMicroelectronics)"
+    },
+    "metaTitle": "STP80NF10 (P80NF10) 100 V, 80 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP80NF10 (P80NF10) 100 V, 80 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP80NF10 MOSFET",
+    "lsiKeywords": "STP80NF10 price India, P80NF10 price India, P80NF10 MOSFET, buy STP80NF10 online, STP80NF10 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP80NF10?",
+        "a": "The STP80NF10 is a 100 V, 80 A N-channel STripFET II power MOSFET. It belongs to the low gate charge STripFET II range, with an on-resistance of 15 mΩ maximum and 12 mΩ typical at a 10 V gate drive."
+      },
+      {
+        "q": "What is the STP80NF10 used for?",
+        "a": "Typical uses include isolated DC–DC converters, telecom and computer power supplies, and switching applications."
+      },
+      {
+        "q": "What is the difference between the P80NF10 and the P60NF10?",
+        "a": "Both are 100 V STripFET II MOSFETs in TO-220, rated for 300 W. The STP80NF10 has the lower on-resistance, 15 mΩ maximum against 23 mΩ, and keeps its 80 A rating at a 100 °C case temperature, where the STP60NF10 is rated 66 A. The STP60NF10 needs less gate charge: 104 nC typical against 135 nC."
+      },
+      {
+        "q": "What is the STP80NF10 price in India?",
+        "a": "The STP80NF10 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP60NF10 – 100 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP60NF10",
+        "toSlug": "mosfet-transistor/stp60nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP80NF12 – 120 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF12",
+        "toSlug": "mosfet-transistor/stp80nf12",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP75NF75 – 75 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP75NF75",
+        "toSlug": "mosfet-transistor/stp75nf75",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB80NF10, STP80NF10 N-channel 100 V, 0.012 Ω, 80 A, TO-220, D²PAK low gate charge STripFET II Power MOSFET",
+          "docNumber": "Doc ID 6958",
+          "revision": "Rev 18, April 2009",
+          "url": "https://www.st.com/resource/en/datasheet/stp80nf10.pdf"
+        },
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB60NF10, STB60NF10-1, STP60NF10 N-channel 100 V, 0.019 Ω, 80 A, TO-220, D²PAK, I²PAK STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 4, September 2006",
+          "url": "https://www.st.com/resource/en/datasheet/stp60nf10.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP80NF10 is a 100 V, 80 A N-channel power MOSFET from STMicroelectronics (ST), in a TO-220 package marked P80NF10. It belongs to the low gate charge STripFET II range, with an on-resistance of 15 mΩ maximum and 12 mΩ typical at a 10 V gate drive.",
+      "The package sets the 80 A continuous rating, which holds at both 25 °C and 100 °C case temperature. Total gate charge is 135 nC typical, and every device is avalanche tested, with a 350 mJ single-pulse rating. ST describes it as a primary switch for isolated DC–DC converters in telecom and computer equipment.",
+      "Mirai supplies the STP80NF10 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP80NF10.",
+      "The same ST datasheet covers the STB80NF10, the D²PAK version with the same ratings."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp80nf12",
+    "partNumber": "STP80NF12",
+    "fullSlug": "mosfet-transistor/stp80nf12",
+    "name": "STP80NF12 (P80NF12) 120 V, 80 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP80NF12 (P80NF12) 120 V, 80 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "High-frequency isolated DC–DC converters, Telecom and computer power supplies, Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp80nf12.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP80NF12 (P80NF12) 120 V, 80 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P80NF12",
+      "Drain-source voltage": "120 V",
+      "Continuous drain current": "80 A at TC = 25 °C (limited by the package), 60 A at TC = 100 °C",
+      "Pulsed drain current": "320 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "18 mΩ maximum, 13 mΩ typical (VGS = 10 V, ID = 40 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "140 nC typical, 189 nC maximum",
+      "Input capacitance (Ciss)": "4300 pF typical",
+      "Single-pulse avalanche energy": "350 mJ",
+      "Power dissipation (TC = 25 °C)": "300 W",
+      "Thermal resistance, junction to case": "0.5 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 and tab drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP80NF12 (STMicroelectronics)"
+    },
+    "metaTitle": "STP80NF12 (P80NF12) 120 V, 80 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP80NF12 (P80NF12) 120 V, 80 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP80NF12 MOSFET",
+    "lsiKeywords": "STP80NF12 price India, P80NF12 price India, P80NF12 MOSFET, buy STP80NF12 online, STP80NF12 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP80NF12?",
+        "a": "The STP80NF12 is a 120 V, 80 A N-channel STripFET II power MOSFET. Its on-resistance is 18 mΩ maximum and 13 mΩ typical at a 10 V gate drive."
+      },
+      {
+        "q": "What is the STP80NF12 used for?",
+        "a": "Typical uses include high-frequency isolated DC–DC converters, telecom and computer power supplies, and switching applications."
+      },
+      {
+        "q": "What is the difference between the P80NF12 and the P80NF10?",
+        "a": "The STP80NF12 is rated for 120 V and the STP80NF10 for 100 V; both are in TO-220 with a 300 W power rating. The higher voltage rating comes with a higher on-resistance, 18 mΩ maximum against 15 mΩ, and less current at a 100 °C case temperature: 60 A against 80 A."
+      },
+      {
+        "q": "What is the STP80NF12 price in India?",
+        "a": "The STP80NF12 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP80NF10 – 100 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF10",
+        "toSlug": "mosfet-transistor/stp80nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP60NF10 – 100 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP60NF10",
+        "toSlug": "mosfet-transistor/stp60nf10",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP75NF75 – 75 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP75NF75",
+        "toSlug": "mosfet-transistor/stp75nf75",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STP80NF12 N-channel 120 V, 0.013 Ω typ., 80 A STripFET II Power MOSFET in a TO-220 package",
+          "docNumber": "DocID9204",
+          "revision": "Rev 8, February 2014",
+          "url": "https://www.st.com/resource/en/datasheet/stp80nf12.pdf"
+        },
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB80NF10, STP80NF10 N-channel 100 V, 0.012 Ω, 80 A, TO-220, D²PAK low gate charge STripFET II Power MOSFET",
+          "docNumber": "Doc ID 6958",
+          "revision": "Rev 18, April 2009",
+          "url": "https://www.st.com/resource/en/datasheet/stp80nf10.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP80NF12 is a 120 V, 80 A N-channel power MOSFET from the STripFET II range of STMicroelectronics (ST), in a TO-220 package marked P80NF12. Its on-resistance is 18 mΩ maximum and 13 mΩ typical at a 10 V gate drive.",
+      "Continuous drain current is 80 A at a 25 °C case temperature, where the package sets the limit, and 60 A at 100 °C. Total gate charge is 140 nC typical, and the single-pulse avalanche energy rating is 350 mJ. ST describes it as a primary switch for high-frequency isolated DC–DC converters in telecom and computer equipment.",
+      "Mirai supplies the STP80NF12 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP80NF12."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp90nf03l",
+    "partNumber": "STP90NF03L",
+    "fullSlug": "mosfet-transistor/stp90nf03l",
+    "name": "STP90NF03L (P90NF03L) 30 V, 90 A N-Channel STripFET Power MOSFET",
+    "h1": "STP90NF03L (P90NF03L) 30 V, 90 A N-Channel STripFET Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Buck regulators (high-side and low-side switches), Motherboard power supplies, Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp90nf03l.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP90NF03L (P90NF03L) 30 V, 90 A N-channel STripFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET power MOSFET",
+      "Marking": "P90NF03L",
+      "Drain-source voltage": "30 V",
+      "Continuous drain current": "90 A at TC = 25 °C, 65 A at TC = 100 °C",
+      "Pulsed drain current": "360 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "6.5 mΩ maximum, 5.6 mΩ typical at VGS = 10 V; 12 mΩ maximum, 7 mΩ typical at VGS = 5 V (ID = 45 A)",
+      "Gate threshold voltage": "1 V to 2.5 V",
+      "Total gate charge": "35 nC typical, 47 nC maximum (VGS = 5 V)",
+      "Input capacitance (Ciss)": "2700 pF typical",
+      "Power dissipation (TC = 25 °C)": "150 W",
+      "Thermal resistance, junction to case": "1 °C/W maximum",
+      "Junction temperature range": "−65 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP90NF03L (STMicroelectronics)"
+    },
+    "metaTitle": "STP90NF03L (P90NF03L) 30 V, 90 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP90NF03L (P90NF03L) 30 V, 90 A N-channel STripFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP90NF03L MOSFET",
+    "lsiKeywords": "STP90NF03L price India, P90NF03L price India, P90NF03L MOSFET, buy STP90NF03L online, STP90NF03L datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP90NF03L?",
+        "a": "The STP90NF03L is a 30 V, 90 A N-channel STripFET power MOSFET. Its on-resistance is 6.5 mΩ maximum at a 10 V gate drive and 12 mΩ maximum at 5 V."
+      },
+      {
+        "q": "What is the STP90NF03L used for?",
+        "a": "Typical uses include buck regulators (high-side and low-side switches), motherboard power supplies, and switching applications."
+      },
+      {
+        "q": "Can the STP90NF03L be driven from 5 V?",
+        "a": "Yes. ST specifies its on-resistance at a 5 V gate drive, 12 mΩ maximum at 45 A, as well as at 10 V, where it is 6.5 mΩ maximum. The gate threshold is 2.5 V at most."
+      },
+      {
+        "q": "Is the P90NF03 the same part as the STP90NF03L?",
+        "a": "This page covers the STP90NF03L, which ST marks P90NF03L. If your list or sample says only P90NF03, send us the full marking and we confirm the match before quoting."
+      },
+      {
+        "q": "What is the STP90NF03L price in India?",
+        "a": "The STP90NF03L is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP80NF55 – 55 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF55",
+        "toSlug": "mosfet-transistor/stp80nf55",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP60NF06 – 60 V, 60 A N-Channel MOSFET",
+        "toPartNumber": "STP60NF06",
+        "toSlug": "mosfet-transistor/stp60nf06",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP140NF55 – 55 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP140NF55",
+        "toSlug": "mosfet-transistor/stp140nf55",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STP90NF03L, STB90NF03L-1 N-channel 30 V, 0.0056 Ω, 90 A TO-220, I²PAK low gate charge STripFET Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 5, September 2006",
+          "url": "https://www.st.com/resource/en/datasheet/stp90nf03l.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP90NF03L, marked P90NF03L, is a 30 V, 90 A N-channel power MOSFET in a TO-220 package, from the low gate charge STripFET range of STMicroelectronics (ST). Its on-resistance is 6.5 mΩ maximum at a 10 V gate drive and 12 mΩ maximum at 5 V.",
+      "ST designed it for buck regulators, as the high-side and the low-side switch, and names motherboards as a typical use. The gate threshold is 1 V to 2.5 V, and total gate charge is 35 nC typical at 5 V. Continuous drain current is 90 A at a 25 °C case temperature and 65 A at 100 °C, with pulses up to 360 A.",
+      "Mirai supplies the STP90NF03L on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP90NF03L.",
+      "The same ST datasheet covers the STB90NF03L-1, the I²PAK version."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp140nf55",
+    "partNumber": "STP140NF55",
+    "fullSlug": "mosfet-transistor/stp140nf55",
+    "name": "STP140NF55 (P140NF55) 55 V, 80 A N-Channel STripFET II Power MOSFET",
+    "h1": "STP140NF55 (P140NF55) 55 V, 80 A N-Channel STripFET II Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Motor control, High-current switching, Isolated DC–DC converters",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp140nf55.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP140NF55 (P140NF55) 55 V, 80 A N-channel STripFET II power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET II power MOSFET",
+      "Marking": "P140NF55",
+      "Drain-source voltage": "55 V",
+      "Continuous drain current": "80 A at TC = 25 °C and at TC = 100 °C (limited by the package)",
+      "Pulsed drain current": "320 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance (RDS(on))": "8 mΩ maximum, 6.5 mΩ typical (VGS = 10 V, ID = 40 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "142 nC typical",
+      "Input capacitance (Ciss)": "5300 pF typical",
+      "Single-pulse avalanche energy": "1.3 J",
+      "Power dissipation (TC = 25 °C)": "300 W",
+      "Thermal resistance, junction to case": "0.5 °C/W",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 and tab drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP140NF55 (STMicroelectronics)"
+    },
+    "metaTitle": "STP140NF55 (P140NF55) 55 V, 80 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP140NF55 (P140NF55) 55 V, 80 A N-channel STripFET II power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP140NF55 MOSFET",
+    "lsiKeywords": "STP140NF55 price India, P140NF55 price India, P140NF55 MOSFET, buy STP140NF55 online, STP140NF55 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP140NF55?",
+        "a": "The STP140NF55 is a 55 V, 80 A N-channel STripFET II power MOSFET. Its on-resistance is 8 mΩ maximum and 6.5 mΩ typical at a 10 V gate drive."
+      },
+      {
+        "q": "What is the STP140NF55 used for?",
+        "a": "Typical uses include motor control, high-current switching and isolated DC–DC converters."
+      },
+      {
+        "q": "Is the P140NF55 a 140 A MOSFET?",
+        "a": "No. ST's October 2026 datasheet limits its continuous drain current to 80 A because of the package, at both 25 °C and 100 °C case temperature. The pulsed rating is 320 A."
+      },
+      {
+        "q": "What is the STP140NF55 price in India?",
+        "a": "The STP140NF55 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP80NF55 – 55 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP80NF55",
+        "toSlug": "mosfet-transistor/stp80nf55",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP75NF75 – 75 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP75NF75",
+        "toSlug": "mosfet-transistor/stp75nf75",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP65NF06 – 60 V, 60 A N-Channel MOSFET",
+        "toPartNumber": "STP65NF06",
+        "toSlug": "mosfet-transistor/stp65nf06",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STP140NF55 N-channel 55 V, 6.5 mΩ typ., 80 A STripFET II Power MOSFET in a TO-220 package",
+          "docNumber": "DS4145",
+          "revision": "Rev 5, October 2026",
+          "url": "https://www.st.com/resource/en/datasheet/stp140nf55.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP140NF55 is a 55 V N-channel power MOSFET from the STripFET II range of STMicroelectronics (ST), in a TO-220 package marked P140NF55. Its on-resistance is 8 mΩ maximum and 6.5 mΩ typical at a 10 V gate drive.",
+      "ST names motor control and high-current switching as its uses, and also describes it as a primary switch for isolated DC–DC converters. Continuous drain current is 80 A at both 25 °C and 100 °C case temperature, limited by the package, with pulses up to 320 A. Every device is avalanche tested, with a 1.3 J single-pulse rating.",
+      "Mirai supplies the STP140NF55 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP140NF55."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp80nf55",
+    "partNumber": "STP80NF55",
+    "fullSlug": "mosfet-transistor/stp80nf55",
+    "name": "STP80NF55 55 V, 80 A N-Channel STripFET Power MOSFET (STP80NF55-06, STP80NF55-08)",
+    "h1": "STP80NF55 55 V, 80 A N-Channel STripFET Power MOSFET (STP80NF55-06, STP80NF55-08)",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp80nf55-06.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP80NF55-06 and STP80NF55-08: 55 V, 80 A N-channel STripFET power MOSFETs. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel STripFET power MOSFET",
+      "Markings": "P80NF55-06, P80NF55-08",
+      "Drain-source voltage": "55 V",
+      "Continuous drain current": "80 A at TC = 25 °C and at TC = 100 °C (limited by the package)",
+      "Pulsed drain current": "320 A",
+      "Gate-source voltage": "±20 V",
+      "On-resistance, STP80NF55-06": "6.5 mΩ maximum, 5 mΩ typical (VGS = 10 V, ID = 40 A)",
+      "On-resistance, STP80NF55-08": "8 mΩ maximum, 6.5 mΩ typical (VGS = 10 V, ID = 40 A)",
+      "Gate threshold voltage": "2 V to 4 V",
+      "Total gate charge": "142 nC typical, 189 nC maximum (-06); 112 nC typical, 155 nC maximum (-08)",
+      "Input capacitance (Ciss)": "4400 pF typical (-06), 3740 pF typical (-08)",
+      "Single-pulse avalanche energy": "1.3 J (-06), 1000 mJ (-08)",
+      "Power dissipation (TC = 25 °C)": "300 W",
+      "Thermal resistance, junction to case": "0.5 °C/W maximum",
+      "Junction temperature range": "−55 °C to 175 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 and tab drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP80NF55-06 (STMicroelectronics); STP80NF55-08 (STMicroelectronics)"
+    },
+    "metaTitle": "STP80NF55-06 / -08 55 V, 80 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP80NF55-06 and STP80NF55-08: 55 V, 80 A N-channel STripFET power MOSFETs. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP80NF55 MOSFET",
+    "lsiKeywords": "P80NF55 price India, STP80NF55-06 price India, STP80NF55-08 price India, P80NF55-06 MOSFET, buy STP80NF55 online, STP80NF55 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What are the STP80NF55 MOSFETs?",
+        "a": "The STP80NF55-06 and STP80NF55-08 are 55 V, 80 A N-channel STripFET power MOSFETs. The suffix sets the on-resistance: the STP80NF55-06 is 6.5 mΩ maximum and the STP80NF55-08 is 8 mΩ maximum, each at a 10 V gate drive."
+      },
+      {
+        "q": "What are the STP80NF55 MOSFETs used for?",
+        "a": "ST lists both parts for switching applications. They need a gate drive of about 10 V: on-resistance is specified only at 10 V, and the gate threshold can be as high as 4 V."
+      },
+      {
+        "q": "What is the difference between the STP80NF55-06 and the STP80NF55-08?",
+        "a": "The STP80NF55-06 has the lower on-resistance, 6.5 mΩ maximum against 8 mΩ, so it loses less power at high current. The STP80NF55-08 needs less gate charge, 112 nC typical against 142 nC, so it is easier to drive. Both are 55 V, 80 A parts in TO-220, rated for 300 W."
+      },
+      {
+        "q": "What is the STP80NF55 price in India?",
+        "a": "The STP80NF55 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "STP140NF55 – 55 V, 80 A N-Channel MOSFET",
+        "toPartNumber": "STP140NF55",
+        "toSlug": "mosfet-transistor/stp140nf55",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STP65NF06 – 60 V, 60 A N-Channel MOSFET",
+        "toPartNumber": "STP65NF06",
+        "toSlug": "mosfet-transistor/stp65nf06",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "P55NF06 – ST N-Channel Power MOSFET 60V",
+        "toPartNumber": "P55NF06",
+        "toSlug": "mosfet-transistor/p55nf06",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB80NF55-06, STB80NF55-06-1, STP80NF55-06, STP80NF55-06FP N-channel 55 V, 0.005 Ω, 80 A, TO-220/FP, I²PAK, D²PAK STripFET II Power MOSFET",
+          "docNumber": "",
+          "revision": "Rev 8, October 2006",
+          "url": "https://www.st.com/resource/en/datasheet/stp80nf55-06.pdf"
+        },
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB80NF55-08T4, STP80NF55-08, STW80NF55-08 N-channel 55 V, 0.0065 Ω, 80 A, TO-220, D²PAK, TO-247 STripFET Power MOSFET",
+          "docNumber": "Doc ID 14511",
+          "revision": "Rev 2, April 2009",
+          "url": "https://www.st.com/resource/en/datasheet/stp80nf55-08.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP80NF55 name covers two 55 V, 80 A N-channel power MOSFETs from STMicroelectronics (ST), both in TO-220 packages. The suffix sets the on-resistance: the STP80NF55-06 is 6.5 mΩ maximum and the STP80NF55-08 is 8 mΩ maximum, each at a 10 V gate drive.",
+      "Both carry 80 A continuously at 25 °C and at 100 °C case temperature, a limit set by the package, and pulses up to 320 A. They are marked P80NF55-06 and P80NF55-08, so send the full part number with its suffix when you ask for a quote.",
+      "Mirai supplies the STP80NF55 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheets for the STP80NF55-06 and the STP80NF55-08.",
+      "ST also makes the -06 in D²PAK, I²PAK and the insulated TO-220FP package, and the -08 in D²PAK and TO-247."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "stp9nk90z",
+    "partNumber": "STP9NK90Z",
+    "fullSlug": "mosfet-transistor/stp9nk90z",
+    "name": "STP9NK90Z (P9NK90Z) 900 V, 8 A N-Channel SuperMESH Power MOSFET",
+    "h1": "STP9NK90Z (P9NK90Z) 900 V, 8 A N-Channel SuperMESH Power MOSFET",
+    "category": "mosfet-transistor",
+    "categoryLabel": "MOSFET Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "High-voltage switching applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/stp9nk90z.pdf",
+    "priority": "Medium",
+    "shortDescription": "STP9NK90Z (P9NK90Z) 900 V, 8 A N-channel SuperMESH power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "N-channel SuperMESH power MOSFET",
+      "Marking": "P9NK90Z",
+      "Drain-source voltage": "900 V",
+      "Continuous drain current": "8 A at TC = 25 °C, 5 A at TC = 100 °C",
+      "Pulsed drain current": "32 A",
+      "Gate-source voltage": "±30 V",
+      "On-resistance (RDS(on))": "1.3 Ω maximum, 1.1 Ω typical (VGS = 10 V, ID = 3.6 A)",
+      "Gate threshold voltage": "3 V to 4.5 V",
+      "Total gate charge": "72 nC typical",
+      "Input capacitance (Ciss)": "2115 pF typical",
+      "Single-pulse avalanche energy": "300 mJ",
+      "Power dissipation (TC = 25 °C)": "160 W",
+      "Thermal resistance, junction to case": "0.78 °C/W",
+      "Junction temperature range": "−55 °C to 150 °C",
+      "TO-220 pinout": "Pin 1 gate, pin 2 and tab drain, pin 3 source",
+      "Package": "TO-220",
+      "Reference part": "STP9NK90Z (STMicroelectronics)"
+    },
+    "metaTitle": "STP9NK90Z (P9NK90Z) 900 V, 8 A N-Channel MOSFET | Mirai",
+    "metaDescription": "STP9NK90Z (P9NK90Z) 900 V, 8 A N-channel SuperMESH power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "STP9NK90Z MOSFET",
+    "lsiKeywords": "STP9NK90Z price India, P9NK90Z price India, P9NK90Z MOSFET, buy STP9NK90Z online, STP9NK90Z datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the STP9NK90Z?",
+        "a": "The STP9NK90Z is a 900 V, 8 A N-channel SuperMESH power MOSFET. Its on-resistance is 1.3 Ω maximum at a 10 V gate drive, and total gate charge is 72 nC typical."
+      },
+      {
+        "q": "What is the STP9NK90Z used for?",
+        "a": "ST lists the STP9NK90Z for switching applications. Its 900 V rating, Zener protection and high dv/dt capability suit high-voltage switching circuits."
+      },
+      {
+        "q": "What is the difference between the STP9NK90Z, STF9NK90Z and STW9NK90Z?",
+        "a": "All three are 900 V, 8 A parts with 1.3 Ω maximum on-resistance; the package sets the power rating. The TO-220 STP9NK90Z and the TO-247 STW9NK90Z dissipate up to 160 W at a 25 °C case temperature, and the insulated TO-220FP STF9NK90Z up to 40 W."
+      },
+      {
+        "q": "What is the STP9NK90Z price in India?",
+        "a": "The STP9NK90Z is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "FQP9N90C – 900 V, 8 A N-Channel MOSFET",
+        "toPartNumber": "FQP9N90C",
+        "toSlug": "mosfet-transistor/fqp9n90c",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "FQPF6N90C – 900 V, 6 A N-Channel MOSFET",
+        "toPartNumber": "FQPF6N90C",
+        "toSlug": "mosfet-transistor/fqpf6n90c",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "STW4N150 – Ultra-High Voltage MOSFET 1500V",
+        "toPartNumber": "STW4N150",
+        "toSlug": "mosfet-transistor/stw4n150",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "STB9NK90Z, STF9NK90Z, STP9NK90Z, STW9NK90Z N-channel 900 V, 1.1 Ω typ., 8 A SuperMESH Power MOSFETs",
+          "docNumber": "DS3287",
+          "revision": "Rev 8, December 2025",
+          "url": "https://www.st.com/resource/en/datasheet/stp9nk90z.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The STP9NK90Z, marked P9NK90Z, is a 900 V, 8 A N-channel power MOSFET in a TO-220 package, from the SuperMESH range of STMicroelectronics (ST). Its on-resistance is 1.3 Ω maximum at a 10 V gate drive, and total gate charge is 72 nC typical.",
+      "The device is Zener-protected, with a gate-source ESD rating of 4 kV (human body model), and every device is avalanche tested, with a 300 mJ single-pulse rating. Continuous drain current is 8 A at a 25 °C case temperature and 5 A at 100 °C. ST designs the range for a high dv/dt capability in demanding switching applications.",
+      "Mirai supplies the STP9NK90Z on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the STP9NK90Z.",
+      "The same ST datasheet covers the STF9NK90Z in the insulated TO-220FP package, the STB9NK90Z in D²PAK and the STW9NK90Z in TO-247."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "bu931",
+    "partNumber": "BU931",
+    "fullSlug": "transistor/bu931",
+    "name": "BU931 400 V, 15 A NPN Darlington Power Transistor",
+    "h1": "BU931 400 V, 15 A NPN Darlington Power Transistor",
+    "category": "transistor",
+    "categoryLabel": "Transistor",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Electronic ignition systems, Automotive ignition coil drivers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/bu931.pdf",
+    "priority": "Medium",
+    "shortDescription": "BU931 400 V, 15 A NPN Darlington power transistor. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Type": "NPN power Darlington, automotive grade (AEC-Q101)",
+      "Collector-emitter voltage": "400 V with the base open (VCEO), 500 V with VBE = 0 (VCES)",
+      "Emitter-base voltage": "5 V",
+      "Collector current": "15 A continuous, 30 A peak",
+      "Base current": "1 A continuous, 5 A peak",
+      "DC current gain (hFE)": "300 minimum at IC = 5 A, VCE = 10 V",
+      "Collector-emitter saturation voltage": "1.6 V maximum at IC = 7 A, IB = 70 mA; 1.8 V maximum at IC = 10 A, IB = 250 mA",
+      "Diode forward voltage": "2.5 V maximum at IF = 10 A",
+      "Power dissipation": "175 W at TC = 25 °C",
+      "Thermal resistance, junction to case": "1 °C/W",
+      "Junction temperature range": "−65 °C to 200 °C",
+      "TO-3 pinout": "Pin 1 base, pin 2 emitter, case collector",
+      "Package": "TO-3",
+      "Reference part": "BU931 (STMicroelectronics)"
+    },
+    "metaTitle": "BU931 400 V, 15 A NPN Darlington Transistor | Buy in India",
+    "metaDescription": "BU931 400 V, 15 A NPN Darlington power transistor. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "BU931 transistor",
+    "lsiKeywords": "BU931 price India, BU931 transistor, BU931 ignition driver, buy BU931 online, BU931 datasheet",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the BU931?",
+        "a": "The BU931 is a 400 V, 15 A NPN Darlington power transistor. It comes in a TO-3 metal package, is rated for 400 V with the base open and 500 V with the base shorted to the emitter, and carries 15 A continuously or 30 A peak."
+      },
+      {
+        "q": "What is the BU931 used for?",
+        "a": "Typical uses include electronic ignition systems and automotive ignition coil drivers."
+      },
+      {
+        "q": "Is the BU931 still in production?",
+        "a": "No. ST's October 2017 datasheet marks the BU931 as an obsolete, discontinued product. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+      },
+      {
+        "q": "What is the BU931 price in India?",
+        "a": "The BU931 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "2N6052 – 100 V, 12 A PNP Darlington Transistor",
+        "toPartNumber": "2N6052",
+        "toSlug": "transistor/2n6052",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "2N6286 – 80 V, 20 A PNP Darlington Transistor",
+        "toPartNumber": "2N6286",
+        "toSlug": "transistor/2n6286",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "MJE2955T – PNP Power Transistor",
+        "toPartNumber": "MJE2955T",
+        "toSlug": "transistor/mje2955t",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "BU931 Automotive-grade high voltage ignition coil driver NPN power Darlington transistor",
+          "docNumber": "DocID031170",
+          "revision": "Rev 1, October 2017",
+          "url": "https://www.st.com/resource/en/datasheet/bu931.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The BU931 is an automotive-grade NPN power Darlington from STMicroelectronics (ST), designed to drive ignition coils. It comes in a TO-3 metal package, is rated for 400 V with the base open and 500 V with the base shorted to the emitter, and carries 15 A continuously or 30 A peak.",
+      "DC current gain is at least 300 at 5 A, so a small base current controls the coil: with 100 mA into the base, the collector-emitter saturation voltage is 1.8 V maximum at 8 A. It dissipates up to 175 W at a 25 °C case temperature, and the junction is rated from −65 °C to 200 °C.",
+      "Mirai supplies the BU931 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the BU931.",
+      "ST's October 2017 datasheet marks the BU931 as an obsolete, discontinued product."
     ],
     "stockItems": [],
     "specNote": "",
