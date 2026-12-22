@@ -228,7 +228,7 @@ export function injectProductSchema(product, categorySlug) {
         "priceCurrency": "INR",
         "price": Number(product.price),
         "itemCondition": "https://schema.org/NewCondition",
-        "availability": product.stockStatus === 'Out of Stock' ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
+        "availability": product.stockStatus === 'In Stock' ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
         "seller": {
           "@type": "Organization",
           "name": "Mirai Technologies",

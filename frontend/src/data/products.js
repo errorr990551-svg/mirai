@@ -370978,6 +370978,6327 @@ export const products = [
     ],
     "specNote": "",
     "origin": "stock-sheet-2026-12"
+  },
+  {
+    "id": "lm10",
+    "partNumber": "LM10",
+    "fullSlug": "integrated-circuit/lm10",
+    "name": "LM10 Operational Amplifier with a Built-in Voltage Reference",
+    "h1": "LM10 Operational Amplifier with a Built-in Voltage Reference",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "1.1 V to 40 V",
+    "currentOutput": "",
+    "applications": "Remote amplifiers, Battery-level indicators, Thermocouple transmitters, Voltage and current regulators",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm10.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM10 operational amplifier with a built-in voltage reference. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Supply voltage": "1.1 V to 40 V total supply",
+      "Supply current": "270 µA",
+      "Input offset voltage": "2 mV maximum",
+      "Input bias current": "20 nA maximum",
+      "Input offset current": "0.7 nA maximum",
+      "Offset voltage drift": "2 µV/°C",
+      "Reference regulation": "0.1% maximum",
+      "Reference drift": "0.002%/°C",
+      "Output": "Swings within 15 mV of the supply terminals, or delivers ±20 mA with ±0.4 V saturation",
+      "Reference part": "LM10 (Texas Instruments)"
+    },
+    "metaTitle": "LM10 Op-Amp and Voltage Reference IC | Buy in India",
+    "metaDescription": "LM10 operational amplifier with a built-in voltage reference. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM10 IC",
+    "lsiKeywords": "LM10 price India, buy LM10 online, LM10 datasheet, op-amp and voltage reference",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM10?",
+        "a": "The LM10 is an operational amplifier with a built-in voltage reference. It runs from a total supply as low as 1.1 V or as high as 40 V and draws only 270 µA, so it can work from a single cell."
+      },
+      {
+        "q": "What is the LM10 used for?",
+        "a": "Typical uses include remote amplifiers, battery-level indicators, thermocouple transmitters, and voltage and current regulators."
+      },
+      {
+        "q": "What supply voltage does the LM10 need?",
+        "a": "The Texas Instruments datasheet for the LM10 gives a supply range of 1.1 V to 40 V."
+      },
+      {
+        "q": "What is the LM10 price in India?",
+        "a": "The LM10 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM392 – Op-Amp and Comparator",
+        "toPartNumber": "LM392",
+        "toSlug": "integrated-circuit/lm392",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM358 / LM2904 dual op-amp",
+        "toPartNumber": "LM358",
+        "toSlug": "integrated-circuit/lm358",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM10 Operational Amplifier and Voltage Reference",
+          "docNumber": "SNOSBH4E",
+          "revision": "Rev. E, October 2015",
+          "url": "https://www.ti.com/lit/ds/symlink/lm10.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM10 combines a precision voltage reference, an adjustable reference buffer and an independent op-amp on one chip. It runs from a total supply as low as 1.1 V or as high as 40 V and draws only 270 µA, so it can work from a single cell.",
+      "TI specifies 2 mV maximum input offset voltage and 20 nA maximum input bias current. The output swings within 15 mV of the supply terminals or delivers ±20 mA, and the reference output can be set as low as 200 mV. The LM10 can also run floating, powered from the same line that carries its signal, as a remote amplifier or transmitter. Besides the three standard temperature grades, a low-voltage version carries the L suffix.",
+      "Mirai supplies the LM10 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM10."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm337",
+    "partNumber": "LM337",
+    "fullSlug": "voltage-regulator/lm337",
+    "name": "LM337 / LM137 3-Terminal Adjustable Negative Voltage Regulator",
+    "h1": "LM337 / LM137 3-Terminal Adjustable Negative Voltage Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Linear Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Industrial power supplies, Factory automation systems, PLC systems, Instrumentation, IGBT drive negative gate supplies",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm337-n.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM337 / LM137 3-terminal adjustable negative voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output voltage": "−1.25 V to −37 V, set by two resistors",
+      "Output current": "1.5 A",
+      "Line regulation": "0.01%/V typical",
+      "Load regulation": "0.3% typical",
+      "Ripple rejection": "77 dB",
+      "Temperature coefficient": "50 ppm/°C",
+      "Protection": "Internal current limiting, thermal shutdown and safe-area compensation",
+      "Reference part": "LM337-N (Texas Instruments)"
+    },
+    "metaTitle": "LM337 / LM137 Adjustable Negative Regulator | Buy in India",
+    "metaDescription": "LM337 / LM137 3-terminal adjustable negative voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM337 regulator",
+    "lsiKeywords": "LM337 price India, LM137 price India, buy LM337 online, LM337 datasheet, adjustable negative regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM337?",
+        "a": "The LM337 is a 3-terminal adjustable negative voltage regulator. It is the negative counterpart of the LM317 adjustable positive regulator."
+      },
+      {
+        "q": "What is the LM337 used for?",
+        "a": "Typical uses include industrial power supplies, factory automation systems, PLC systems, instrumentation and IGBT drive negative gate supplies."
+      },
+      {
+        "q": "What is the LM337 price in India?",
+        "a": "The LM337 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM317 adjustable regulator",
+        "toPartNumber": "LM317",
+        "toSlug": "voltage-regulator/lm317",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM120 – Negative Fixed Voltage Regulator",
+        "toPartNumber": "LM120",
+        "toSlug": "voltage-regulator/lm120",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM79xx – 1.5 A Negative Fixed-Voltage Regulator Series (LM7905, LM7909, LM7912)",
+        "toPartNumber": "LM79xx",
+        "toSlug": "voltage-regulator/79xx",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM137, LM337-N 3-Terminal Adjustable Negative Regulators",
+          "docNumber": "SNVS778F",
+          "revision": "Rev. F, May 2026",
+          "url": "https://www.ti.com/lit/ds/symlink/lm337-n.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM337 is a 3-terminal adjustable negative regulator: two external resistors set its output anywhere from −1.25 V to −37 V, and it supplies 1.5 A or more. It is the negative counterpart of the LM317 adjustable positive regulator.",
+      "TI specifies 0.01%/V typical line regulation, 0.3% typical load regulation and 77 dB ripple rejection. Internal current limiting, thermal shutdown and safe-area compensation protect it against overloads. The LM137 is the same regulator with a wider operating temperature range, also offered in military and space-qualified versions.",
+      "Mirai supplies the LM337 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM337-N."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm392",
+    "partNumber": "LM392",
+    "fullSlug": "integrated-circuit/lm392",
+    "name": "LM392 Low-Power Operational Amplifier and Voltage Comparator",
+    "h1": "LM392 Low-Power Operational Amplifier and Voltage Comparator",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "3 V to 32 V single or ±1.5 V to ±16 V dual",
+    "currentOutput": "",
+    "applications": "Transducer amplifiers with pulse shapers, DC gain blocks with level detectors, VCOs, Portable equipment",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm392.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM392 low-power operational amplifier and voltage comparator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Supply voltage": "3 V to 32 V single, ±1.5 V to ±16 V dual",
+      "Supply current": "600 µA, essentially independent of supply voltage",
+      "Input offset voltage": "2 mV",
+      "Input bias current": "50 nA",
+      "Input offset current": "5 nA",
+      "Op-amp gain and bandwidth": "100 dB DC voltage gain, 1 MHz unity-gain bandwidth",
+      "Op-amp output swing": "0 V to V+ − 1.5 V",
+      "Comparator output saturation": "250 mV at 4 mA",
+      "Packages (TI)": "8-pin PDIP (P), SOIC (D) and VSSOP (DGK)",
+      "Reference part": "LM392 (Texas Instruments)"
+    },
+    "metaTitle": "LM392 Op-Amp and Comparator IC | Buy in India",
+    "metaDescription": "LM392 low-power operational amplifier and voltage comparator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM392 IC",
+    "lsiKeywords": "LM392 price India, buy LM392 online, LM392 datasheet, op-amp and comparator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM392?",
+        "a": "The LM392 is a low-power operational amplifier and voltage comparator. Both run from a single supply of 3 V to 32 V, and both have input ranges that include ground."
+      },
+      {
+        "q": "What is the LM392 used for?",
+        "a": "Typical uses include transducer amplifiers with pulse shapers, DC gain blocks with level detectors, VCOs and portable equipment."
+      },
+      {
+        "q": "What supply voltage does the LM392 need?",
+        "a": "The Texas Instruments datasheet for the LM392 gives a supply range of 3 V to 32 V single or ±1.5 V to ±16 V dual."
+      },
+      {
+        "q": "What is the LM392 price in India?",
+        "a": "The LM392 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM358 / LM2904 dual op-amp",
+        "toPartNumber": "LM358",
+        "toSlug": "integrated-circuit/lm358",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM393 / LM2903 dual comparator",
+        "toPartNumber": "LM393",
+        "toSlug": "integrated-circuit/lm393",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM10 – Op-Amp and Voltage Reference",
+        "toPartNumber": "LM10",
+        "toSlug": "integrated-circuit/lm10",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM392 Low-Power Operational Amplifier and Voltage Comparator",
+          "docNumber": "SLOS466",
+          "revision": "January 2006",
+          "url": "https://www.ti.com/lit/ds/symlink/lm392.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM392 puts two independent building blocks in one 8-pin package: an internally compensated op-amp and a precision voltage comparator. Both run from a single supply of 3 V to 32 V, and both have input ranges that include ground.",
+      "Supply current is about 600 µA and stays nearly the same across the supply range, which suits battery equipment. The op-amp has 100 dB of DC gain and 1 MHz unity-gain bandwidth; the comparator output saturates at 250 mV at 4 mA and drives TTL or CMOS logic directly from a 5 V supply.",
+      "Mirai supplies the LM392 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM392."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm1084",
+    "partNumber": "LM1084",
+    "fullSlug": "voltage-regulator/lm1084",
+    "name": "LM1084 5 A Low-Dropout Positive Regulator",
+    "h1": "LM1084 5 A Low-Dropout Positive Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "LDO Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Post regulators for switching DC/DC converters, High-efficiency linear regulators, Battery chargers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm1084.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM1084 5 A low-dropout positive regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "5 A",
+      "Dropout voltage": "1.5 V maximum at 5 A",
+      "Versions": "3.3 V, 5.0 V and adjustable",
+      "Line regulation": "0.015% typical",
+      "Load regulation": "0.1% typical",
+      "Protection": "Current limiting and thermal shutdown",
+      "Operating temperature": "−40 °C to 125 °C",
+      "Packages (TI)": "TO-220 (NDE) and TO-263 (KTT)",
+      "Reference part": "LM1084 (Texas Instruments)"
+    },
+    "metaTitle": "LM1084 5A Low-Dropout Regulator | Buy in India",
+    "metaDescription": "LM1084 5 A low-dropout positive regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM1084 regulator",
+    "lsiKeywords": "LM1084 price India, buy LM1084 online, LM1084 datasheet, 5a low-dropout regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM1084?",
+        "a": "The LM1084 is a 5 A low-dropout positive regulator. It comes in fixed 3.3 V and 5.0 V versions and an adjustable version, which sets its output with two resistors and shares the pinout of the LM317."
+      },
+      {
+        "q": "What is the LM1084 used for?",
+        "a": "Typical uses include post regulators for switching DC/DC converters, high-efficiency linear regulators and battery chargers."
+      },
+      {
+        "q": "What is the LM1084 price in India?",
+        "a": "The LM1084 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM1085 – 3 A Low-Dropout Positive Regulator",
+        "toPartNumber": "LM1085",
+        "toSlug": "voltage-regulator/lm1085",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM1086 – 1.5 A Low-Dropout Positive Regulator",
+        "toPartNumber": "LM1086",
+        "toSlug": "voltage-regulator/lm1086",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM317 adjustable regulator",
+        "toPartNumber": "LM317",
+        "toSlug": "voltage-regulator/lm317",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM1084 5A Low Dropout Positive Regulators",
+          "docNumber": "SNVS037H",
+          "revision": "Rev. H, March 2024",
+          "url": "https://www.ti.com/lit/ds/symlink/lm1084.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM1084 is a 5 A positive regulator with a maximum dropout of 1.5 V at full load. It comes in fixed 3.3 V and 5.0 V versions and an adjustable version, which sets its output with two resistors and shares the pinout of the LM317.",
+      "TI specifies 0.015% typical line regulation and 0.1% typical load regulation, with current limiting and thermal shutdown built in, over an industrial temperature range of −40 °C to 125 °C. The LM1085 is the 3 A version and the LM1086 the 1.5 A version.",
+      "Mirai supplies the LM1084 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM1084."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm1458",
+    "partNumber": "LM1458",
+    "fullSlug": "integrated-circuit/lm1458",
+    "name": "LM1458 / LM1558 General-Purpose Dual Operational Amplifier",
+    "h1": "LM1458 / LM1558 General-Purpose Dual Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to ±18 V",
+    "currentOutput": "",
+    "applications": "General-purpose amplifier circuits",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm1458.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM1458 / LM1558 general-purpose dual operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Supply voltage": "±18 V maximum (LM1458), ±22 V maximum (LM1558)",
+      "Input offset voltage": "1.0 mV typical, 6.0 mV maximum (LM1458, 25 °C)",
+      "Input bias current": "200 nA typical, 500 nA maximum",
+      "Large-signal voltage gain": "160 V/mV typical",
+      "Output swing": "±14 V typical into 10 kΩ at ±15 V",
+      "Supply current": "3.0 mA typical for both amplifiers",
+      "Compensation": "Internal; no frequency compensation needed",
+      "Operating temperature": "0 °C to +70 °C (LM1458), −55 °C to +125 °C (LM1558)",
+      "Packages (TI)": "8-lead TO-99 metal can and 8-lead PDIP",
+      "Reference part": "LM1458 (Texas Instruments)"
+    },
+    "metaTitle": "LM1458 / LM1558 Dual Op-Amp IC | Buy in India",
+    "metaDescription": "LM1458 / LM1558 general-purpose dual operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM1458 IC",
+    "lsiKeywords": "LM1458 price India, LM1558 price India, buy LM1458 online, LM1458 datasheet, dual op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM1458?",
+        "a": "The LM1458 is a general-purpose dual operational amplifier. Its two amplifiers share a bias network and supply pins but otherwise work independently, and neither needs external frequency compensation."
+      },
+      {
+        "q": "What is the LM1458 used for?",
+        "a": "Typical uses include general-purpose amplifier circuits."
+      },
+      {
+        "q": "What supply voltage does the LM1458 need?",
+        "a": "The Texas Instruments datasheet for the LM1458 gives a supply range of up to ±18 V."
+      },
+      {
+        "q": "What is the LM1458 price in India?",
+        "a": "The LM1458 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "UA741CP – General Purpose Op-Amp",
+        "toPartNumber": "UA741CP",
+        "toSlug": "integrated-circuit/ua741cp",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM358 / LM2904 dual op-amp",
+        "toPartNumber": "LM358",
+        "toSlug": "integrated-circuit/lm358",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM747 – Dual Op-Amp",
+        "toPartNumber": "LM747",
+        "toSlug": "integrated-circuit/lm747",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM1458/LM1558 Dual Operational Amplifier",
+          "docNumber": "SNOSBU4D",
+          "revision": "Rev. D, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm1458.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM1458 is a general-purpose dual op-amp. Its two amplifiers share a bias network and supply pins but otherwise work independently, and neither needs external frequency compensation. The outputs are short-circuit protected, and the inputs do not latch up when their common-mode range is exceeded.",
+      "TI specifies 1.0 mV typical input offset voltage, 160 V/mV typical gain and ±14 V typical output swing into 10 kΩ on ±15 V supplies. The LM1558 is the same part specified from −55 °C to +125 °C; the LM1458 covers 0 °C to +70 °C.",
+      "Mirai supplies the LM1458 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM1458."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm318",
+    "partNumber": "LM318",
+    "fullSlug": "integrated-circuit/lm318",
+    "name": "LM318 High-Speed Operational Amplifier",
+    "h1": "LM318 High-Speed Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "±5 V to ±20 V",
+    "currentOutput": "",
+    "applications": "A/D converters, Oscillators, Active filters, Sample-and-hold circuits, General-purpose amplifiers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm318-n.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM318 high-speed operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Small-signal bandwidth": "15 MHz",
+      "Slew rate": "50 V/µs guaranteed; over 150 V/µs with feedforward compensation",
+      "Input bias current": "250 nA maximum",
+      "Supply voltage": "±5 V to ±20 V",
+      "Compensation": "Internal unity-gain compensation; external compensation can be added",
+      "Settling time": "Under 1 µs to 0.1% with one added capacitor",
+      "Protection": "Input and output overload protected",
+      "Operating temperature": "0 °C to +70 °C (LM318-N)",
+      "Reference part": "LM318-N (Texas Instruments)"
+    },
+    "metaTitle": "LM318 High-Speed Op-Amp IC | Buy in India",
+    "metaDescription": "LM318 high-speed operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM318 IC",
+    "lsiKeywords": "LM318 price India, buy LM318 online, LM318 datasheet, high-speed op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM318?",
+        "a": "The LM318 is a high-speed operational amplifier. It is internally compensated for unity gain, so it needs no external components, yet external compensation can still be added to tune it."
+      },
+      {
+        "q": "What is the LM318 used for?",
+        "a": "Typical uses include A/D converters, oscillators, active filters, sample-and-hold circuits and general-purpose amplifiers."
+      },
+      {
+        "q": "What supply voltage does the LM318 need?",
+        "a": "The Texas Instruments datasheet for the LM318-N gives a supply range of ±5 V to ±20 V."
+      },
+      {
+        "q": "What is the LM318 price in India?",
+        "a": "The LM318 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LF356 – JFET-Input Operational Amplifier",
+        "toPartNumber": "LF356",
+        "toSlug": "integrated-circuit/lf356",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LF411 – FET-Input Op-Amp",
+        "toPartNumber": "LF411",
+        "toSlug": "integrated-circuit/lf411",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM301A – General-Purpose Op-Amp",
+        "toPartNumber": "LM301A",
+        "toSlug": "integrated-circuit/lm301a",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM118-N/LM218-N/LM318-N Operational Amplifiers",
+          "docNumber": "SNOSBS8C",
+          "revision": "Rev. C, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm318-n.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM318 is a precision high-speed op-amp, about ten times faster than general-purpose parts without giving up DC performance. It is internally compensated for unity gain, so it needs no external components, yet external compensation can still be added to tune it.",
+      "TI guarantees a 50 V/µs slew rate and specifies 15 MHz small-signal bandwidth and 250 nA maximum bias current, on supplies from ±5 V to ±20 V. In inverting circuits, feedforward compensation lifts the slew rate above 150 V/µs, and a single capacitor brings 0.1% settling under 1 µs. The LM118 and LM218 are the same amplifier in wider temperature grades.",
+      "Mirai supplies the LM318 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM318-N."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm395",
+    "partNumber": "LM395",
+    "fullSlug": "integrated-circuit/lm395",
+    "name": "LM395 Protected Power Transistor IC",
+    "h1": "LM395 Protected Power Transistor IC",
+    "category": "integrated-circuit",
+    "categoryLabel": "Power Transistor IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Switching regulators, Lamp drivers, Solenoid drivers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm395.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM395 protected power transistor IC. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "Greater than 1.0 A",
+      "Base current": "3.0 µA typical",
+      "Switching time": "500 ns",
+      "Saturation voltage": "2.0 V",
+      "Base drive": "Up to 40 V without damage; interfaces directly with CMOS or TTL",
+      "Protection": "Current limiting, power limiting and thermal overload protection on the chip",
+      "Operating temperature": "0 °C to +125 °C (LM395)",
+      "Packages (TI)": "TO-3, TO-5 and TO-220",
+      "Reference part": "LM395 (Texas Instruments)"
+    },
+    "metaTitle": "LM395 Protected Power Transistor IC | Buy in India",
+    "metaDescription": "LM395 protected power transistor IC. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM395 IC",
+    "lsiKeywords": "LM395 price India, buy LM395 online, LM395 datasheet, protected power transistor",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM395?",
+        "a": "The LM395 is a protected power transistor IC. Excess dissipation or poor heat sinking makes it turn itself off instead of failing."
+      },
+      {
+        "q": "What is the LM395 used for?",
+        "a": "Typical uses include switching regulators, lamp drivers and solenoid drivers."
+      },
+      {
+        "q": "What is the LM395 price in India?",
+        "a": "The LM395 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "ULN2003 Darlington array",
+        "toPartNumber": "ULN2003",
+        "toSlug": "integrated-circuit/uln2003",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75468 – 7-Channel 100V Darlington Array",
+        "toPartNumber": "SN75468",
+        "toSlug": "integrated-circuit/sn75468",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM195/LM395 Ultra Reliable Power Transistors",
+          "docNumber": "SNOSBO4C",
+          "revision": "Rev. C, April 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm395.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM395 is a monolithic power IC that acts as a high-gain power transistor with complete overload protection: current limiting, power limiting and thermal shutdown are all on the chip. Excess dissipation or poor heat sinking makes it turn itself off instead of failing.",
+      "It switches more than 1.0 A, needs only about 3.0 µA of base current and switches 40 V in 500 ns, so CMOS or TTL logic can drive it directly. The LM195 is the same device rated from −55 °C to +150 °C; the LM395 covers 0 °C to +125 °C.",
+      "Mirai supplies the LM395 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM395."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2676",
+    "partNumber": "LM2676",
+    "fullSlug": "voltage-regulator/lm2676",
+    "name": "LM2676 3 A Step-Down Switching Regulator",
+    "h1": "LM2676 3 A Step-Down Switching Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Switching Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "8 V to 40 V",
+    "currentOutput": "",
+    "applications": "Communication modules, Electricity meters, Motor drives",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2676.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2676 3 A step-down switching regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "3 A",
+      "Input voltage": "8 V to 40 V",
+      "Output versions": "3.3 V, 5 V and 12 V fixed; adjustable from 1.2 V to 37 V",
+      "Output switch": "150 mΩ DMOS",
+      "Efficiency": "Up to 94%",
+      "Switching frequency": "260 kHz fixed",
+      "Output tolerance": "±2% maximum over full line and load",
+      "Standby current": "50 µA when switched off",
+      "Operating junction temperature": "−40 °C to 125 °C",
+      "Packages (TI)": "7-pin TO-220 (NDZ) and TO-263 (KTW), 14-pin VSON (NHM)",
+      "Reference part": "LM2676 (Texas Instruments)"
+    },
+    "metaTitle": "LM2676 3A Step-Down Switching Regulator | Buy in India",
+    "metaDescription": "LM2676 3 A step-down switching regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2676 regulator",
+    "lsiKeywords": "LM2676 price India, buy LM2676 online, LM2676 datasheet, 3a step-down switching regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2676?",
+        "a": "The LM2676 is a 3 A step-down switching regulator."
+      },
+      {
+        "q": "What is the LM2676 used for?",
+        "a": "Typical uses include communication modules, electricity meters and motor drives."
+      },
+      {
+        "q": "What supply voltage does the LM2676 need?",
+        "a": "The Texas Instruments datasheet for the LM2676 gives a supply range of 8 V to 40 V."
+      },
+      {
+        "q": "What is the LM2676 price in India?",
+        "a": "The LM2676 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2678 – 5A Step-Down Switching Regulator",
+        "toPartNumber": "LM2678",
+        "toSlug": "voltage-regulator/lm2678",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2575 – 1A Step-Down Switching Regulator",
+        "toPartNumber": "LM2575",
+        "toSlug": "voltage-regulator/lm2575",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2596 step-down switching regulator",
+        "toPartNumber": "LM2596",
+        "toSlug": "voltage-regulator/lm2596",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2676 SIMPLE SWITCHER Power Converter, High Efficiency, 3A, Step-Down Voltage Regulator",
+          "docNumber": "SNVS031N",
+          "revision": "Rev. N, June 2025",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2676.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2676 is a SIMPLE SWITCHER step-down (buck) regulator for loads up to 3 A. It contains all the active functions of the converter, including a low on-resistance DMOS switch, so efficiency reaches up to 94% and a complete design needs only a few standard external parts.",
+      "It runs from 8 V to 40 V at a fixed 260 kHz, in fixed 3.3 V, 5 V and 12 V versions and an adjustable version for 1.2 V to 37 V, with ±2% maximum output tolerance over full line and load. Thermal shutdown, current limiting and an ON/OFF input that drops the standby current to 50 µA are built in.",
+      "Mirai supplies the LM2676 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2676."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2678",
+    "partNumber": "LM2678",
+    "fullSlug": "voltage-regulator/lm2678",
+    "name": "LM2678 5 A Step-Down Switching Regulator",
+    "h1": "LM2678 5 A Step-Down Switching Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Switching Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "8 V to 40 V",
+    "currentOutput": "",
+    "applications": "High-efficiency step-down switching regulators, Preregulators for linear regulators, Battery chargers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2678.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2678 5 A step-down switching regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "5 A",
+      "Input voltage": "8 V to 40 V",
+      "Output versions": "3.3 V, 5 V and 12 V fixed; adjustable from 1.2 V to 37 V",
+      "Output switch": "120 mΩ DMOS",
+      "Efficiency": "Up to 92%",
+      "Switching frequency": "260 kHz fixed",
+      "Output tolerance": "±2% maximum over full line and load",
+      "Standby current": "50 µA when switched off",
+      "Operating junction temperature": "−40 °C to 125 °C",
+      "Packages (TI)": "7-pin TO-220 (NDZ) and TO-263 (KTW), 14-pin VSON (NHM)",
+      "Reference part": "LM2678 (Texas Instruments)"
+    },
+    "metaTitle": "LM2678 5A Step-Down Switching Regulator | Buy in India",
+    "metaDescription": "LM2678 5 A step-down switching regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2678 regulator",
+    "lsiKeywords": "LM2678 price India, buy LM2678 online, LM2678 datasheet, 5a step-down switching regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2678?",
+        "a": "The LM2678 is a 5 A step-down switching regulator."
+      },
+      {
+        "q": "What is the LM2678 used for?",
+        "a": "Typical uses include high-efficiency step-down switching regulators, preregulators for linear regulators and battery chargers."
+      },
+      {
+        "q": "What supply voltage does the LM2678 need?",
+        "a": "The Texas Instruments datasheet for the LM2678 gives a supply range of 8 V to 40 V."
+      },
+      {
+        "q": "What is the LM2678 price in India?",
+        "a": "The LM2678 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2676 – 3A Step-Down Switching Regulator",
+        "toPartNumber": "LM2676",
+        "toSlug": "voltage-regulator/lm2676",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2596 step-down switching regulator",
+        "toPartNumber": "LM2596",
+        "toSlug": "voltage-regulator/lm2596",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2575 – 1A Step-Down Switching Regulator",
+        "toPartNumber": "LM2575",
+        "toSlug": "voltage-regulator/lm2575",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2678 SIMPLE SWITCHER Power Converter, High-Efficiency, 5A, Step-Down Voltage Regulator",
+          "docNumber": "SNVS029L",
+          "revision": "Rev. L, June 2025",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2678.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2678 is a SIMPLE SWITCHER step-down (buck) regulator for loads up to 5 A. A 120 mΩ DMOS power switch on the chip keeps efficiency high, up to 92%, and a complete design needs only a few standard external parts.",
+      "It runs from 8 V to 40 V at a fixed 260 kHz, in fixed 3.3 V, 5 V and 12 V versions and an adjustable version for 1.2 V to 37 V, with ±2% maximum output tolerance over full line and load. Thermal shutdown, current limiting and an ON/OFF input that drops the standby current to 50 µA are built in. The LM2676 is the 3 A version.",
+      "Mirai supplies the LM2678 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2678."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lf411",
+    "partNumber": "LF411",
+    "fullSlug": "integrated-circuit/lf411",
+    "name": "LF411 FET-Input Operational Amplifier",
+    "h1": "LF411 FET-Input Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "±3.5 V to ±18 V",
+    "currentOutput": "",
+    "applications": "High-speed integrators, Fast digital-to-analog converters, Sample-and-hold circuits",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf411.pdf",
+    "priority": "Medium",
+    "shortDescription": "LF411 FET-input operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Input offset voltage": "0.8 mV typical, 2 mV maximum at 25 °C",
+      "Input bias current": "50 pA typical, 200 pA maximum at 25 °C",
+      "Input resistance": "10¹² Ω typical",
+      "Input noise current": "2 fA/√Hz typical",
+      "Supply current": "0.56 mA typical",
+      "Supply voltage": "±3.5 V to ±18 V",
+      "Operating temperature": "0 °C to 70 °C (LF411C), −40 °C to +85 °C (LF411I)",
+      "Packages (TI)": "8-pin SOIC (D) and PDIP (P)",
+      "Reference part": "LF411 (Texas Instruments)"
+    },
+    "metaTitle": "LF411 FET-Input Op-Amp IC | Buy in India",
+    "metaDescription": "LF411 FET-input operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LF411 IC",
+    "lsiKeywords": "LF411 price India, buy LF411 online, LF411 datasheet, fet-input op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LF411?",
+        "a": "The LF411 is a FET-input operational amplifier. Its matched high-voltage FET input stage keeps input bias and offset currents very low, typically 50 pA of bias current, while the amplifier draws about 0.56 mA."
+      },
+      {
+        "q": "What is the LF411 used for?",
+        "a": "Typical uses include high-speed integrators, fast digital-to-analog converters and sample-and-hold circuits."
+      },
+      {
+        "q": "What supply voltage does the LF411 need?",
+        "a": "The Texas Instruments datasheet for the LF411 gives a supply range of ±3.5 V to ±18 V."
+      },
+      {
+        "q": "What is the LF411 price in India?",
+        "a": "The LF411 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LF444 – Quad Low-Power JFET Op-Amp",
+        "toPartNumber": "LF444",
+        "toSlug": "integrated-circuit/lf444",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LF412 – Dual FET-Input Operational Amplifier",
+        "toPartNumber": "LF412",
+        "toSlug": "integrated-circuit/lf412",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LF353 – Wide-Bandwidth Dual JFET-Input Operational Amplifier",
+        "toPartNumber": "LF353",
+        "toSlug": "integrated-circuit/lf353",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LF411 FET-Input Operational Amplifier",
+          "docNumber": "SLOS011D",
+          "revision": "Rev. D, October 2025",
+          "url": "https://www.ti.com/lit/ds/symlink/lf411.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LF411 is a low-cost, high-speed FET-input op-amp with very low input offset voltage. Its matched high-voltage FET input stage keeps input bias and offset currents very low, typically 50 pA of bias current, while the amplifier draws about 0.56 mA.",
+      "TI specifies 2 mV maximum input offset voltage at 25 °C on supplies from ±3.5 V to ±18 V. The LF411C covers 0 °C to 70 °C and the LF411I −40 °C to +85 °C.",
+      "Mirai supplies the LF411 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LF411.",
+      "TI revised this datasheet in October 2025 and changed several typical figures, among them supply current, slew rate and bandwidth. Parts made earlier, such as National Semiconductor stock, follow the datasheet of their own date, so confirm the maker and date code with your quote."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm1881",
+    "partNumber": "LM1881",
+    "fullSlug": "integrated-circuit/lm1881",
+    "name": "LM1881 Video Sync Separator",
+    "h1": "LM1881 Video Sync Separator",
+    "category": "integrated-circuit",
+    "categoryLabel": "Video IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Video cameras and recorders, Broadcasting systems, Set-top boxes, Home entertainment, Computing and gaming applications",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm1881.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM1881 video sync separator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Video input": "AC-coupled composite video, 0.5 V to 2 V p-p, negative-going sync",
+      "Standards": "NTSC, PAL and SECAM",
+      "Outputs": "Composite sync, vertical sync, odd/even field, burst gate or back porch",
+      "Horizontal scan rate": "Up to 150 kHz",
+      "Input resistance": "Greater than 10 kΩ",
+      "Supply current": "5.2 mA typical at 5 V; under 10 mA",
+      "Supply voltage": "Characterized at 5 V and 12 V; 13.2 V absolute maximum",
+      "Packages (TI)": "8-pin SOIC and PDIP",
+      "Reference part": "LM1881 (Texas Instruments)"
+    },
+    "metaTitle": "LM1881 Video Sync Separator IC | Buy in India",
+    "metaDescription": "LM1881 video sync separator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM1881 IC",
+    "lsiKeywords": "LM1881 price India, buy LM1881 online, LM1881 datasheet, video sync separator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM1881?",
+        "a": "The LM1881 is a video sync separator. It accepts NTSC, PAL and SECAM video with negative-going sync and an amplitude from 0.5 V to 2 V p-p, AC-coupled to its input."
+      },
+      {
+        "q": "What is the LM1881 used for?",
+        "a": "Typical uses include video cameras and recorders, broadcasting systems, set-top boxes, home entertainment, and computing and gaming applications."
+      },
+      {
+        "q": "What is the LM1881 price in India?",
+        "a": "The LM1881 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "NE556 – Dual Timer IC",
+        "toPartNumber": "NE556",
+        "toSlug": "integrated-circuit/ne556",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM1881 Video Sync Separator",
+          "docNumber": "SNLS384G",
+          "revision": "Rev. G, June 2015",
+          "url": "https://www.ti.com/lit/ds/symlink/lm1881.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM1881 extracts the timing information from a standard video signal: composite sync, vertical sync, burst or back-porch timing and odd/even field. It accepts NTSC, PAL and SECAM video with negative-going sync and an amplitude from 0.5 V to 2 V p-p, AC-coupled to its input.",
+      "It also separates sync from non-standard video with horizontal rates up to 150 kHz. The vertical output fires on the first serration of the vertical sync period, and if that edge never comes, as with some non-standard signals, a default vertical output follows after an externally set delay.",
+      "Mirai supplies the LM1881 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM1881."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm1875",
+    "partNumber": "LM1875",
+    "fullSlug": "integrated-circuit/lm1875",
+    "name": "LM1875 20 W Audio Power Amplifier",
+    "h1": "LM1875 20 W Audio Power Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Audio Amplifier",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "16 V to 60 V",
+    "currentOutput": "",
+    "applications": "High-performance audio systems, Bridge amplifiers, Stereo phonographs, Servo amplifiers, Instrument systems",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm1875.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM1875 20 W audio power amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output power": "20 W into 4 Ω or 8 Ω on ±25 V; over 30 W into 8 Ω on ±30 V",
+      "Distortion": "0.015% at 1 kHz, 20 W",
+      "Open-loop gain": "90 dB typical",
+      "Power bandwidth": "70 kHz",
+      "Output current": "4 A",
+      "Supply voltage": "16 V to 60 V",
+      "Ripple rejection": "94 dB",
+      "Protection": "AC and DC short circuits to ground, thermal shutdown, internal output protection diodes",
+      "Stability": "Internally compensated, stable for gains of 10 or greater",
+      "Package": "5-lead TO-220 plastic power package",
+      "Reference part": "LM1875 (Texas Instruments)"
+    },
+    "metaTitle": "LM1875 20W Audio Power Amplifier IC | Buy in India",
+    "metaDescription": "LM1875 20 W audio power amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM1875 IC",
+    "lsiKeywords": "LM1875 price India, buy LM1875 online, LM1875 datasheet, 20w audio power amplifier",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM1875?",
+        "a": "The LM1875 is a 20 W audio power amplifier."
+      },
+      {
+        "q": "What is the LM1875 used for?",
+        "a": "Typical uses include high-performance audio systems, bridge amplifiers, stereo phonographs, servo amplifiers and instrument systems."
+      },
+      {
+        "q": "What supply voltage does the LM1875 need?",
+        "a": "The Texas Instruments datasheet for the LM1875 gives a supply range of 16 V to 60 V."
+      },
+      {
+        "q": "What is the LM1875 price in India?",
+        "a": "The LM1875 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM3886 – 68 W High-Performance Audio Power Amplifier with Mute",
+        "toPartNumber": "LM3886",
+        "toSlug": "integrated-circuit/lm3886",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "TDA2030 – 18 W Hi-Fi Audio Amplifier and 35 W Driver",
+        "toPartNumber": "TDA2030",
+        "toSlug": "integrated-circuit/tda2030",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM675 – Power Op-Amp",
+        "toPartNumber": "LM675",
+        "toSlug": "integrated-circuit/lm675",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM1875 20W Audio Power Amplifier",
+          "docNumber": "SNAS524A",
+          "revision": "Rev. A, May 2004",
+          "url": "https://www.ti.com/lit/ds/symlink/lm1875.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM1875 is a monolithic audio power amplifier that delivers 20 W into a 4 Ω or 8 Ω load on ±25 V supplies, and over 30 W into 8 Ω on ±30 V, with 0.015% distortion at 1 kHz and 20 W. It needs very few external parts.",
+      "It handles 4 A of output current over a 16 V to 60 V supply range, with 70 kHz power bandwidth and 94 dB ripple rejection. Internal current limiting and thermal shutdown protect it, including against AC and DC short circuits to ground, and it is internally compensated for gains of 10 or more.",
+      "Mirai supplies the LM1875 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM1875."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lf444",
+    "partNumber": "LF444",
+    "fullSlug": "integrated-circuit/lf444",
+    "name": "LF444 Quad Low-Power JFET-Input Operational Amplifier",
+    "h1": "LF444 Quad Low-Power JFET-Input Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Low-power amplifier circuits, LM148 designs that need a quarter of the supply current",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf444.pdf",
+    "priority": "Medium",
+    "shortDescription": "LF444 quad low-power JFET-input operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Supply current": "200 µA per amplifier maximum",
+      "Input bias current": "50 pA maximum",
+      "Gain bandwidth": "1 MHz",
+      "Slew rate": "1 V/µs",
+      "Input noise voltage": "35 nV/√Hz",
+      "Input noise current": "0.01 pA/√Hz",
+      "Input impedance": "10¹² Ω",
+      "Voltage gain": "50k minimum",
+      "Supply voltage": "±18 V absolute maximum",
+      "Pinout": "Same as the LM148 quad op-amp",
+      "Packages (TI)": "14-pin PDIP and SOIC",
+      "Reference part": "LF444 (Texas Instruments)"
+    },
+    "metaTitle": "LF444 Quad Low-Power JFET Op-Amp IC | Buy in India",
+    "metaDescription": "LF444 quad low-power JFET-input operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LF444 IC",
+    "lsiKeywords": "LF444 price India, buy LF444 online, LF444 datasheet, quad low-power jfet op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LF444?",
+        "a": "The LF444 is a quad low-power JFET-input operational amplifier. Its matched JFET inputs cut input bias and offset currents by a factor of 10,000 compared with the LM148."
+      },
+      {
+        "q": "What is the LF444 used for?",
+        "a": "Typical uses include low-power amplifier circuits and LM148 designs that need a quarter of the supply current."
+      },
+      {
+        "q": "What is the LF444 price in India?",
+        "a": "The LF444 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM148 – Quad 741 Op-Amp",
+        "toPartNumber": "LM148",
+        "toSlug": "integrated-circuit/lm148",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LF347 – Quad FET-Input Op-Amp",
+        "toPartNumber": "LF347",
+        "toSlug": "integrated-circuit/lf347",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "TL084 – Quad JFET-Input Operational Amplifier",
+        "toPartNumber": "TL084",
+        "toSlug": "integrated-circuit/tl084",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LF444 Quad Low Power JFET Input Operational Amplifier",
+          "docNumber": "SNOSC04D",
+          "revision": "Rev. D, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lf444.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LF444 is a quad JFET-input op-amp that matches the bandwidth, slew rate and gain of the industry-standard LM148 while drawing only a quarter of its supply current, at most 200 µA per amplifier. Its matched JFET inputs cut input bias and offset currents by a factor of 10,000 compared with the LM148.",
+      "TI specifies 50 pA maximum input bias current, 1 MHz gain bandwidth, 1 V/µs slew rate and low noise for a low-power amplifier. It is pin compatible with the LM148, so it can replace it directly where power drain matters.",
+      "Mirai supplies the LF444 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LF444."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2574",
+    "partNumber": "LM2574",
+    "fullSlug": "voltage-regulator/lm2574",
+    "name": "LM2574 0.5 A Step-Down Switching Regulator",
+    "h1": "LM2574 0.5 A Step-Down Switching Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Switching Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to 40 V (60 V for the LM2574HV)",
+    "currentOutput": "",
+    "applications": "Simple high-efficiency step-down regulators, Preregulators for linear regulators, On-card switching regulators, Positive-to-negative converters (buck-boost)",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2574.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2574 0.5 A step-down switching regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "0.5 A",
+      "Input voltage": "Up to 40 V; up to 60 V for the LM2574HV",
+      "Output versions": "3.3 V, 5 V, 12 V and 15 V fixed; adjustable from 1.23 V to 37 V (57 V for the HV version)",
+      "Output tolerance": "±4% maximum over line and load",
+      "Switching frequency": "52 kHz fixed",
+      "Standby current": "50 µA typical in shutdown",
+      "External components": "Four",
+      "Protection": "Cycle-by-cycle current limiting and thermal shutdown",
+      "Reference part": "LM2574 (Texas Instruments)"
+    },
+    "metaTitle": "LM2574 0.5A Step-Down Switching Regulator | Buy in India",
+    "metaDescription": "LM2574 0.5 A step-down switching regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2574 regulator",
+    "lsiKeywords": "LM2574 price India, buy LM2574 online, LM2574 datasheet, 0.5a step-down switching regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2574?",
+        "a": "The LM2574 is a 0.5 A step-down switching regulator. It needs only four external components, and because it runs efficiently, the copper traces of the PCB are normally the only heat sinking it needs."
+      },
+      {
+        "q": "What is the LM2574 used for?",
+        "a": "Typical uses include simple high-efficiency step-down regulators, preregulators for linear regulators, on-card switching regulators and positive-to-negative converters (buck-boost)."
+      },
+      {
+        "q": "What supply voltage does the LM2574 need?",
+        "a": "The Texas Instruments datasheet for the LM2574 gives a supply range of up to 40 V (60 V for the LM2574HV)."
+      },
+      {
+        "q": "What is the LM2574 price in India?",
+        "a": "The LM2574 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2575 – 1A Step-Down Switching Regulator",
+        "toPartNumber": "LM2575",
+        "toSlug": "voltage-regulator/lm2575",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2596 step-down switching regulator",
+        "toPartNumber": "LM2596",
+        "toSlug": "voltage-regulator/lm2596",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2576ADJ – LM2576T-ADJ Adjustable Step-Down Regulator",
+        "toPartNumber": "LM2576ADJ",
+        "toSlug": "voltage-regulator/lm2576adj",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2574x SIMPLE SWITCHER 0.5-A Step-Down Voltage Regulator",
+          "docNumber": "SNVS104F",
+          "revision": "Rev. F, May 2020",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2574.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2574 is a SIMPLE SWITCHER step-down (buck) regulator for loads up to 0.5 A, with internal frequency compensation and a fixed 52 kHz oscillator. It needs only four external components, and because it runs efficiently, the copper traces of the PCB are normally the only heat sinking it needs.",
+      "Fixed 3.3 V, 5 V, 12 V and 15 V versions are made, plus an adjustable version for 1.23 V to 37 V, with ±4% maximum output tolerance over line and load. The input range is up to 40 V, or 60 V for the LM2574HV. A TTL shutdown input drops the standby current to 50 µA typical, and the switch has cycle-by-cycle current limiting and thermal shutdown.",
+      "Mirai supplies the LM2574 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2574."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2907",
+    "partNumber": "LM2907",
+    "fullSlug": "integrated-circuit/lm2907",
+    "name": "LM2907 / LM2917 Frequency-to-Voltage Converter",
+    "h1": "LM2907 / LM2917 Frequency-to-Voltage Converter",
+    "category": "integrated-circuit",
+    "categoryLabel": "F/V Converter",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Over- and under-speed sensing, Tachometers, Speedometers, Speed governors, Cruise control, Touch or sound switches",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2907-n.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2907 / LM2917 frequency-to-voltage converter. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Linearity": "±0.3% typical",
+      "Transfer function": "VOUT = fIN × VCC × R1 × C1",
+      "Tachometer input": "Ground-referenced, with built-in hysteresis; connects directly to variable-reluctance magnetic pickups",
+      "Output": "Floating transistor that sinks or sources 50 mA",
+      "Collector voltage": "Up to 28 V, and may be taken above VCC",
+      "Supply voltage": "28 V absolute maximum",
+      "Zener regulator": "On chip in the LM2917",
+      "Versions": "8-pin and 14-pin",
+      "Reference part": "LM2907 and LM2917 (Texas Instruments)"
+    },
+    "metaTitle": "LM2907 / LM2917 Frequency-to-Voltage Converter IC | Mirai",
+    "metaDescription": "LM2907 / LM2917 frequency-to-voltage converter. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2907 IC",
+    "lsiKeywords": "LM2907 price India, LM2917 price India, buy LM2907 online, LM2907 datasheet, frequency-to-voltage converter",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2907?",
+        "a": "The LM2907 is a frequency-to-voltage converter. The tachometer input is ground-referenced, has built-in hysteresis and connects directly to a variable-reluctance magnetic pickup."
+      },
+      {
+        "q": "What is the LM2907 used for?",
+        "a": "Typical uses include over- and under-speed sensing, tachometers, speedometers, speed governors, cruise control, and touch or sound switches."
+      },
+      {
+        "q": "What is the LM2907 price in India?",
+        "a": "The LM2907 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM331 – Precision Voltage-to-Frequency Converter",
+        "toPartNumber": "LM331",
+        "toSlug": "integrated-circuit/lm331",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2907 and LM2917 Frequency to Voltage Converter",
+          "docNumber": "SNAS555D",
+          "revision": "Rev. D, December 2016",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2907-n.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2907 and LM2917 are frequency-to-voltage converters that pair a charge-pump tachometer with a high-gain op-amp, made to switch a relay, lamp or other load when the input frequency reaches a chosen rate. The tachometer input is ground-referenced, has built-in hysteresis and connects directly to a variable-reluctance magnetic pickup.",
+      "The output follows VOUT = fIN × VCC × R1 × C1 with ±0.3% typical linearity and swings to ground at zero frequency. The op-amp output is a floating transistor that sinks or sources 50 mA for relays, solenoids, meters or LEDs. The LM2917 adds an on-chip zener regulator for accurate, stable frequency-to-voltage or frequency-to-current conversion.",
+      "Mirai supplies the LM2907 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2907 and LM2917."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm109",
+    "partNumber": "LM109",
+    "fullSlug": "voltage-regulator/lm109",
+    "name": "LM109 / LM309 5 V Fixed Voltage Regulator",
+    "h1": "LM109 / LM309 5 V Fixed Voltage Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Linear Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "7.40 V to 25 V",
+    "currentOutput": "",
+    "applications": "Local regulation on digital logic cards, TTL and DTL logic supplies, Control element in precision regulators",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm109.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM109 / LM309 5 V fixed voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output voltage": "5.05 V typical; 4.7 V to 5.3 V (LM109), 4.8 V to 5.2 V (LM309) at 25 °C",
+      "Output current": "Over 200 mA in the TO-5 metal can (H); over 1 A in TO-3 (K)",
+      "Input voltage": "35 V absolute maximum",
+      "Line regulation": "4.0 mV typical, 50 mV maximum at 25 °C",
+      "Quiescent current": "5.2 mA typical, 10 mA maximum",
+      "Ripple rejection": "50 dB minimum",
+      "Protection": "Current limiting and thermal shutdown",
+      "Operating junction temperature": "−55 °C to +150 °C (LM109)",
+      "Reference part": "LM109 (Texas Instruments)"
+    },
+    "metaTitle": "LM109 / LM309 5V Fixed Voltage Regulator | Buy in India",
+    "metaDescription": "LM109 / LM309 5 V fixed voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM109 regulator",
+    "lsiKeywords": "LM109 price India, LM309 price India, buy LM109 online, LM109 datasheet, 5v fixed voltage regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM109?",
+        "a": "The LM109 is a 5 V fixed voltage regulator. In the TO-5 metal can it delivers over 200 mA with adequate heat sinking, and in the TO-3 power package over 1 A."
+      },
+      {
+        "q": "What is the LM109 used for?",
+        "a": "Typical uses include local regulation on digital logic cards, TTL and DTL logic supplies, and control element in precision regulators."
+      },
+      {
+        "q": "What supply voltage does the LM109 need?",
+        "a": "The TI datasheet for the LM109 specifies it with 7.40 V to 25 V at its input; 35 V is the absolute maximum."
+      },
+      {
+        "q": "What is the LM109 price in India?",
+        "a": "The LM109 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "78xx (7805 to 7824) positive regulators",
+        "toPartNumber": "78XX",
+        "toSlug": "voltage-regulator/78xx",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM120 – Negative Fixed Voltage Regulator",
+        "toPartNumber": "LM120",
+        "toSlug": "voltage-regulator/lm120",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "78Mxx – 500 mA Positive Fixed-Voltage Regulator Series (78M05–78M15)",
+        "toPartNumber": "78Mxx",
+        "toSlug": "voltage-regulator/78mxx",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM109/LM309 5-Volt Regulator",
+          "docNumber": "SNVS752A",
+          "revision": "Rev. A",
+          "url": "https://www.ti.com/lit/ds/symlink/lm109.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM109 is a complete 5 V regulator on one chip, made for local regulation on digital logic cards so that each card regulates its own supply. In the TO-5 metal can it delivers over 200 mA with adequate heat sinking, and in the TO-3 power package over 1 A.",
+      "It is essentially blowout-proof: current limiting holds the peak output current to a safe value, and thermal shutdown turns it off before it overheats. It needs no external components, and its output can be set above 5 V. The LM309 is the same regulator for a narrower temperature range; the LM109 is specified from −55 °C to +150 °C junction temperature.",
+      "Mirai supplies the LM109 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM109."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm148",
+    "partNumber": "LM148",
+    "fullSlug": "integrated-circuit/lm148",
+    "name": "LM148 Quad 741-Type Operational Amplifier",
+    "h1": "LM148 Quad 741-Type Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Circuits that use several 741 or 1558-type amplifiers, Designs that need matched amplifiers or high packing density",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm148-n.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM148 quad 741-type operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Amplifiers": "Four independent, internally compensated 741-type op-amps",
+      "Supply current": "0.6 mA per amplifier",
+      "Input offset voltage": "1 mV",
+      "Input offset current": "4 nA",
+      "Input bias current": "30 nA",
+      "Unity-gain bandwidth": "1.0 MHz",
+      "Slew rate": "0.5 V/µs",
+      "Isolation between amplifiers": "120 dB",
+      "Supply voltage": "±22 V absolute maximum (LM148)",
+      "Pinout": "Same as the LM124",
+      "Reference part": "LM148-N (Texas Instruments)"
+    },
+    "metaTitle": "LM148 Quad 741 Op-Amp IC | Buy in India",
+    "metaDescription": "LM148 quad 741-type operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM148 IC",
+    "lsiKeywords": "LM148 price India, buy LM148 online, LM148 datasheet, quad 741 op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM148?",
+        "a": "The LM148 is a quad 741-type operational amplifier. A class AB output stage avoids crossover distortion, and the inputs and outputs are overload protected."
+      },
+      {
+        "q": "What is the LM148 used for?",
+        "a": "Typical uses include circuits that use several 741 or 1558-type amplifiers and designs that need matched amplifiers or high packing density."
+      },
+      {
+        "q": "What is the LM148 price in India?",
+        "a": "The LM148 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LF444 – Quad Low-Power JFET Op-Amp",
+        "toPartNumber": "LF444",
+        "toSlug": "integrated-circuit/lf444",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM324 / LM2902 quad op-amp",
+        "toPartNumber": "LM324",
+        "toSlug": "integrated-circuit/lm324",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM1458 – Dual Op-Amp",
+        "toPartNumber": "LM1458",
+        "toSlug": "integrated-circuit/lm1458",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM148/LM248/LM348 Quad 741 Op Amps",
+          "docNumber": "SNOSBT2E",
+          "revision": "Rev. E, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm148-n.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM148 is a true quad 741: four independent, internally compensated op-amps with the familiar 741 characteristics, whose total supply current is about that of a single 741. A class AB output stage avoids crossover distortion, and the inputs and outputs are overload protected.",
+      "Its input offset and bias currents, typically 4 nA and 30 nA, are much lower than a standard 741's, and each amplifier is biased separately for 120 dB of isolation between channels. It is pin compatible with the LM124, and the LF444 is the lower-power JFET-input alternative. The LM248 and LM348 are the same amplifier in other temperature grades.",
+      "Mirai supplies the LM148 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM148-N."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm338",
+    "partNumber": "LM338",
+    "fullSlug": "voltage-regulator/lm338",
+    "name": "LM338 5 A Adjustable Positive Voltage Regulator",
+    "h1": "LM338 5 A Adjustable Positive Voltage Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Linear Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Adjustable power supplies, Constant-current regulators, Battery chargers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm338.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM338 5 A adjustable positive voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output voltage": "1.2 V to 32 V, set by two resistors",
+      "Output current": "5 A specified; 7 A peak",
+      "Transient current": "Up to 12 A for short periods (time-dependent current limit)",
+      "Protection": "Thermal overload and safe-area protection; output short-circuit protected",
+      "Operating junction temperature": "0 °C to 125 °C (LM338); −55 °C to 150 °C (LM138)",
+      "Packages": "TO-220 plastic (T suffix) and steel TO-CAN (K suffix)",
+      "Reference part": "LM338 (Texas Instruments)"
+    },
+    "metaTitle": "LM338 5A Adjustable Regulator | Buy in India",
+    "metaDescription": "LM338 5 A adjustable positive voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM338 regulator",
+    "lsiKeywords": "LM338 price India, buy LM338 online, LM338 datasheet, 5a adjustable regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM338?",
+        "a": "The LM338 is a 5 A adjustable positive voltage regulator. Its load and line regulation is comparable to many commercial power supplies."
+      },
+      {
+        "q": "What is the LM338 used for?",
+        "a": "Typical uses include adjustable power supplies, constant-current regulators and battery chargers."
+      },
+      {
+        "q": "What is the LM338 price in India?",
+        "a": "The LM338 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM317 adjustable regulator",
+        "toPartNumber": "LM317",
+        "toSlug": "voltage-regulator/lm317",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM350 – 3A Adjustable Regulator",
+        "toPartNumber": "LM350",
+        "toSlug": "voltage-regulator/lm350",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM337 – Adjustable Negative Regulator",
+        "toPartNumber": "LM337",
+        "toSlug": "voltage-regulator/lm337",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LMx38 5A Adjustable Regulators",
+          "docNumber": "SNVS771D",
+          "revision": "Rev. D, May 2025",
+          "url": "https://www.ti.com/lit/ds/symlink/lm338.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM338 is a 3-pin adjustable positive regulator that supplies more than 5 A over a 1.2 V to 32 V output range, set with just two resistors. Its load and line regulation is comparable to many commercial power supplies.",
+      "A time-dependent current limit lets it deliver up to 12 A for short periods, which helps with heavy transient loads and full-load start-up, then drops to a safe value under sustained load. Thermal overload and safe-area protection are on the chip and keep working even if the ADJ pin is accidentally disconnected. The LM138 is the same regulator rated for −55 °C to 150 °C.",
+      "Mirai supplies the LM338 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM338."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2937",
+    "partNumber": "LM2937",
+    "fullSlug": "voltage-regulator/lm2937",
+    "name": "LM2937 500 mA Low-Dropout Regulator",
+    "h1": "LM2937 500 mA Low-Dropout Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "LDO Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to 26 V",
+    "currentOutput": "",
+    "applications": "Automotive electronics, Industrial control, Point-of-load regulation",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2937.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2937 500 mA low-dropout regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "In excess of 500 mA",
+      "Dropout voltage": "0.5 V typical at 500 mA; 1 V maximum over temperature",
+      "Output versions": "2.5 V, 3.3 V, 5.0 V, 8.0 V, 10 V, 12 V and 15 V",
+      "Output tolerance": "5% under all operating conditions",
+      "Input voltage": "Up to 26 V continuous; 60 V input transient protection",
+      "Output capacitor": "Stable with any ESR below 3 Ω",
+      "Protection": "Reverse battery, 60 V/−50 V load dump, short circuit, thermal overload, mirror-image insertion",
+      "Operating temperature": "−40 °C to 125 °C",
+      "Packages (TI)": "TO-220 (ET), DDPAK/TO-263 (ES), SOT-223 (IMP)",
+      "Reference part": "LM2937 (Texas Instruments)"
+    },
+    "metaTitle": "LM2937 500mA Low-Dropout Regulator | Buy in India",
+    "metaDescription": "LM2937 500 mA low-dropout regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2937 regulator",
+    "lsiKeywords": "LM2937 price India, buy LM2937 online, LM2937 datasheet, 500ma low-dropout regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2937?",
+        "a": "The LM2937 is a 500 mA low-dropout regulator."
+      },
+      {
+        "q": "What is the LM2937 used for?",
+        "a": "Typical uses include automotive electronics, industrial control and point-of-load regulation."
+      },
+      {
+        "q": "What supply voltage does the LM2937 need?",
+        "a": "The TI datasheet for the LM2937 specifies inputs from VOUT + 1 V up to 26 V continuous, and the regulator withstands 60 V input transients."
+      },
+      {
+        "q": "What is the LM2937 price in India?",
+        "a": "The LM2937 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2940 – 1A Low-Dropout Regulator",
+        "toPartNumber": "LM2940",
+        "toSlug": "voltage-regulator/lm2940",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LP2950 – 100mA LDO Regulator",
+        "toPartNumber": "LP2950",
+        "toSlug": "voltage-regulator/lp2950",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2931 – 100mA LDO Regulator",
+        "toPartNumber": "LM2931",
+        "toSlug": "voltage-regulator/lm2931",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2937 500-mA Low Dropout Regulator",
+          "docNumber": "SNVS100F",
+          "revision": "Rev. F, July 2014",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2937.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2937 is a low-dropout positive regulator for loads up to 500 mA. Its PNP pass transistor keeps the dropout to about 0.5 V at full load, 1 V maximum over temperature, and it stays stable with any output capacitor ESR below 3 Ω, so low-ESR chip capacitors can be used.",
+      "It was designed with cars in mind: it protects itself and its load from reverse battery connections, two-battery jumps and 60 V/−50 V load-dump transients, with short-circuit and thermal protection built in. TI makes fixed versions from 2.5 V to 15 V, trimmed to 5% under all operating conditions and specified from −40 °C to 125 °C.",
+      "Mirai supplies the LM2937 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2937."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm120",
+    "partNumber": "LM120",
+    "fullSlug": "voltage-regulator/lm120",
+    "name": "LM120 / LM320 3-Terminal Negative Fixed Voltage Regulator",
+    "h1": "LM120 / LM320 3-Terminal Negative Fixed Voltage Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Linear Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Fixed −5 V, −12 V and −15 V supplies, Higher negative voltages set with a resistive divider",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm120.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM120 / LM320 3-terminal negative fixed voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output voltage": "−5 V, −12 V or −15 V fixed",
+      "Output voltage error": "Less than ±3% preset",
+      "Output current": "Up to 1.5 A in TO-3; 0.5 A in the small TO metal can",
+      "Input-output differential": "Operates down to 1 V",
+      "Protection": "Current limit independent of temperature, thermal shutdown",
+      "External components": "One output compensation capacitor",
+      "Packages": "TO-3 (20 W) and TO metal can (2 W); the LM320 also in TO-220 (15 W)",
+      "Reference part": "LM120 (Texas Instruments)"
+    },
+    "metaTitle": "LM120 / LM320 Negative Fixed Voltage Regulator | Mirai",
+    "metaDescription": "LM120 / LM320 3-terminal negative fixed voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM120 regulator",
+    "lsiKeywords": "LM120 price India, LM320 price India, buy LM120 online, LM120 datasheet, negative fixed voltage regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM120?",
+        "a": "The LM120 is a 3-terminal negative fixed voltage regulator. It needs only one external component, a compensation capacitor at the output, and keeps regulating with as little as 1 V between input and output."
+      },
+      {
+        "q": "What is the LM120 used for?",
+        "a": "Typical uses include fixed −5 V, −12 V and −15 V supplies, and higher negative voltages set with a resistive divider."
+      },
+      {
+        "q": "What is the LM120 price in India?",
+        "a": "The LM120 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM337 – Adjustable Negative Regulator",
+        "toPartNumber": "LM337",
+        "toSlug": "voltage-regulator/lm337",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM79xx – 1.5 A Negative Fixed-Voltage Regulator Series (LM7905, LM7909, LM7912)",
+        "toPartNumber": "LM79xx",
+        "toSlug": "voltage-regulator/79xx",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "79Mxx – 500 mA Negative Fixed-Voltage Regulator Series (79M12, 79M15)",
+        "toPartNumber": "79Mxx",
+        "toSlug": "voltage-regulator/79mxx",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM120/LM320-N Series 3-Terminal Negative Regulators",
+          "docNumber": "SNVS756C",
+          "revision": "Rev. C, April 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm120.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM120 is a 3-terminal negative regulator with a fixed output of −5 V, −12 V or −15 V and up to 1.5 A of load current. It needs only one external component, a compensation capacitor at the output, and keeps regulating with as little as 1 V between input and output.",
+      "Its current limit does not change with temperature and is backed by thermal shutdown, so it survives momentary faults and prolonged overloads. A simple resistive divider can program it for higher output voltages. In the TO-3 can it is rated for 1.5 A and 20 W, in the small TO metal can for 0.5 A and 2 W, and the LM320 also comes in TO-220.",
+      "Mirai supplies the LM120 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM120."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2575",
+    "partNumber": "LM2575",
+    "fullSlug": "voltage-regulator/lm2575",
+    "name": "LM2575 1 A Step-Down Switching Regulator",
+    "h1": "LM2575 1 A Step-Down Switching Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Switching Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to 40 V (60 V for the LM2575HV)",
+    "currentOutput": "",
+    "applications": "Simple high-efficiency step-down regulators, Preregulators for linear regulators, On-card switching regulators, Positive-to-negative converters (buck-boost)",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2575-n.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2575 1 A step-down switching regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "1 A",
+      "Input voltage": "Up to 40 V; up to 60 V for the LM2575HV",
+      "Output versions": "3.3 V, 5 V, 12 V and 15 V fixed; adjustable from 1.23 V to 37 V (57 V for the HV version)",
+      "Output tolerance": "±4% maximum over line and load",
+      "Switching frequency": "52 kHz fixed",
+      "Standby current": "50 µA typical in shutdown",
+      "External components": "Four",
+      "Protection": "Cycle-by-cycle current limiting and thermal shutdown",
+      "Reference part": "LM2575-N and LM2575HV (Texas Instruments)"
+    },
+    "metaTitle": "LM2575 1A Step-Down Switching Regulator | Buy in India",
+    "metaDescription": "LM2575 1 A step-down switching regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2575 regulator",
+    "lsiKeywords": "LM2575 price India, buy LM2575 online, LM2575 datasheet, 1a step-down switching regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2575?",
+        "a": "The LM2575 is a 1 A step-down switching regulator. It needs only four external components and can replace a three-terminal linear regulator with a much smaller heat sink, often with none."
+      },
+      {
+        "q": "What is the LM2575 used for?",
+        "a": "Typical uses include simple high-efficiency step-down regulators, preregulators for linear regulators, on-card switching regulators and positive-to-negative converters (buck-boost)."
+      },
+      {
+        "q": "What supply voltage does the LM2575 need?",
+        "a": "The Texas Instruments datasheet for the LM2575-N and LM2575HV gives a supply range of up to 40 V (60 V for the LM2575HV)."
+      },
+      {
+        "q": "What is the LM2575 price in India?",
+        "a": "The LM2575 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2574 – 0.5A Step-Down Switching Regulator",
+        "toPartNumber": "LM2574",
+        "toSlug": "voltage-regulator/lm2574",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2576ADJ – LM2576T-ADJ Adjustable Step-Down Regulator",
+        "toPartNumber": "LM2576ADJ",
+        "toSlug": "voltage-regulator/lm2576adj",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2596 step-down switching regulator",
+        "toPartNumber": "LM2596",
+        "toSlug": "voltage-regulator/lm2596",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM1575/LM2575/LM2575HV SIMPLE SWITCHER 1A Step-Down Voltage Regulator",
+          "docNumber": "SNVS106E",
+          "revision": "Rev. E, April 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2575-n.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2575 is a step-down (buck) switching regulator for loads up to 1 A, with internal frequency compensation and a fixed 52 kHz oscillator. It needs only four external components and can replace a three-terminal linear regulator with a much smaller heat sink, often with none.",
+      "Fixed 3.3 V, 5 V, 12 V and 15 V versions are made, plus an adjustable version for 1.23 V to 37 V, with ±4% maximum output tolerance over line and load. The input range is up to 40 V, or 60 V for the LM2575HV. A TTL shutdown input drops the standby current to 50 µA typical, and the switch has cycle-by-cycle current limiting and thermal shutdown.",
+      "Mirai supplies the LM2575 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2575-N and LM2575HV."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2940",
+    "partNumber": "LM2940",
+    "fullSlug": "voltage-regulator/lm2940",
+    "name": "LM2940 1 A Low-Dropout Regulator",
+    "h1": "LM2940 1 A Low-Dropout Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "LDO Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "6 V to 26 V",
+    "currentOutput": "",
+    "applications": "Post regulators for switching supplies, Logic power supplies, Industrial instrumentation",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2940-n.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2940 1 A low-dropout regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "In excess of 1 A",
+      "Dropout voltage": "0.5 V typical at 1 A; 1 V maximum over temperature",
+      "Input voltage": "6 V to 26 V",
+      "Output versions": "5.0 V, 8.0 V, 9.0 V, 10 V, 12 V and 15 V",
+      "Protection": "Reverse battery, load-dump shutdown, short-circuit current limit, thermal overload, mirror-image insertion",
+      "Packages (TI)": "TO-220, TO-263, SOT-223 and 8-pin WSON",
+      "Reference part": "LM2940-N and LM2940C (Texas Instruments)"
+    },
+    "metaTitle": "LM2940 1A Low-Dropout Regulator | Buy in India",
+    "metaDescription": "LM2940 1 A low-dropout regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2940 regulator",
+    "lsiKeywords": "LM2940 price India, buy LM2940 online, LM2940 datasheet, 1a low-dropout regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2940?",
+        "a": "The LM2940 is a 1 A low-dropout regulator. A quiescent-current reduction circuit cuts the ground current once the input is more than about 3 V above the output."
+      },
+      {
+        "q": "What is the LM2940 used for?",
+        "a": "Typical uses include post regulators for switching supplies, logic power supplies and industrial instrumentation."
+      },
+      {
+        "q": "What supply voltage does the LM2940 need?",
+        "a": "The Texas Instruments datasheet for the LM2940-N and LM2940C gives a supply range of 6 V to 26 V."
+      },
+      {
+        "q": "What is the LM2940 price in India?",
+        "a": "The LM2940 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2941 – 1A Adjustable LDO Regulator",
+        "toPartNumber": "LM2941",
+        "toSlug": "voltage-regulator/lm2941",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2937 – 500mA Low-Dropout Regulator",
+        "toPartNumber": "LM2937",
+        "toSlug": "voltage-regulator/lm2937",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM1117 / NCP1117 / LD1117 LDO regulators",
+        "toPartNumber": "LM1117",
+        "toSlug": "voltage-regulator/lm1117",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2940x 1-A Low Dropout Regulator",
+          "docNumber": "SNVS769J",
+          "revision": "Rev. J, December 2014",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2940-n.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2940 is a low-dropout positive regulator that sources 1 A with a dropout of typically 0.5 V, 1 V maximum over its whole temperature range. A quiescent-current reduction circuit cuts the ground current once the input is more than about 3 V above the output.",
+      "It is built for vehicles as well: it protects itself and its load from reverse battery installation and two-battery jumps, and during a load-dump transient it shuts down automatically. It cannot be harmed by temporary mirror-image insertion, and short-circuit and thermal overload protection are built in. TI makes fixed versions from 5 V to 15 V.",
+      "Mirai supplies the LM2940 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2940-N and LM2940C."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2941",
+    "partNumber": "LM2941",
+    "fullSlug": "voltage-regulator/lm2941",
+    "name": "LM2941 1 A Adjustable Low-Dropout Regulator",
+    "h1": "LM2941 1 A Adjustable Low-Dropout Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "LDO Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "6 V to 26 V",
+    "currentOutput": "",
+    "applications": "Industrial power supplies, Automotive electronics",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2941.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2941 1 A adjustable low-dropout regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output voltage": "Adjustable from 5 V to 20 V",
+      "Output current": "In excess of 1 A",
+      "Dropout voltage": "0.5 V typical at 1 A; 1 V maximum over temperature",
+      "Input voltage": "6 V to 26 V",
+      "Quiescent current": "30 mA at 1 A with a 5 V input-output differential",
+      "ON/OFF control": "TTL and CMOS compatible",
+      "Protection": "Reverse battery, load-dump shutdown, short-circuit current limit, thermal overload, mirror-image insertion",
+      "Packages (TI)": "5-pin TO-220 and TO-263, 8-pin WSON",
+      "Reference part": "LM2941 and LM2941C (Texas Instruments)"
+    },
+    "metaTitle": "LM2941 1A Adjustable LDO Regulator | Buy in India",
+    "metaDescription": "LM2941 1 A adjustable low-dropout regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2941 regulator",
+    "lsiKeywords": "LM2941 price India, buy LM2941 online, LM2941 datasheet, 1a adjustable ldo regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2941?",
+        "a": "The LM2941 is a 1 A adjustable low-dropout regulator."
+      },
+      {
+        "q": "What is the LM2941 used for?",
+        "a": "Typical uses include industrial power supplies and automotive electronics."
+      },
+      {
+        "q": "What supply voltage does the LM2941 need?",
+        "a": "The Texas Instruments datasheet for the LM2941 and LM2941C gives a supply range of 6 V to 26 V."
+      },
+      {
+        "q": "What is the LM2941 price in India?",
+        "a": "The LM2941 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2940 – 1A Low-Dropout Regulator",
+        "toPartNumber": "LM2940",
+        "toSlug": "voltage-regulator/lm2940",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2937 – 500mA Low-Dropout Regulator",
+        "toPartNumber": "LM2937",
+        "toSlug": "voltage-regulator/lm2937",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM317 adjustable regulator",
+        "toPartNumber": "LM317",
+        "toSlug": "voltage-regulator/lm317",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2941x 1-A Low Dropout Adjustable Regulator",
+          "docNumber": "SNVS770I",
+          "revision": "Rev. I, January 2015",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2941.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2941 is an adjustable low-dropout regulator that sources 1 A with a typical dropout of 0.5 V, 1 V maximum over temperature, and an output set anywhere from 5 V to 20 V. A quiescent-current reduction circuit keeps the ground current to 30 mA at 1 A once the input is 5 V above the output.",
+      "A TTL and CMOS compatible ON/OFF input switches the output. Designed also for vehicles, it protects itself and its load from reverse battery installation and two-battery jumps, and shuts down automatically during load-dump transients, with short-circuit and thermal protection built in.",
+      "Mirai supplies the LM2941 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2941 and LM2941C."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm301a",
+    "partNumber": "LM301A",
+    "fullSlug": "integrated-circuit/lm301a",
+    "name": "LM301A General-Purpose Operational Amplifier with External Compensation",
+    "h1": "LM301A General-Purpose Operational Amplifier with External Compensation",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to ±18 V",
+    "currentOutput": "",
+    "applications": "Long-interval integrators and timers, Sample-and-hold circuits, Low-frequency waveform generators, High-impedance circuits",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm101a-n.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM301A general-purpose operational amplifier with external compensation. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Input offset voltage": "2.0 mV typical, 7.5 mV maximum at 25 °C (LM301A)",
+      "Input bias current": "70 nA typical, 250 nA maximum at 25 °C (LM301A)",
+      "Input offset current": "3.0 nA typical, 50 nA maximum at 25 °C (LM301A)",
+      "Large-signal voltage gain": "160 V/mV typical",
+      "Slew rate": "10 V/µs as a summing amplifier",
+      "Compensation": "External, a single 30 pF capacitor",
+      "Supply voltage": "±18 V absolute maximum (LM301A), ±22 V (LM101A, LM201A)",
+      "Protection": "Input and output overload protection; no latch-up when the common-mode range is exceeded",
+      "Reference part": "LM301A-N (Texas Instruments)"
+    },
+    "metaTitle": "LM301A General-Purpose Op-Amp IC | Buy in India",
+    "metaDescription": "LM301A general-purpose operational amplifier with external compensation. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM301A IC",
+    "lsiKeywords": "LM301A price India, buy LM301A online, LM301A datasheet, general-purpose op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM301A?",
+        "a": "The LM301A is a general-purpose operational amplifier with external compensation. A single 30 pF capacitor compensates it, and because compensation is external it can be overcompensated for a wider stability margin in low-frequency circuits, or optimized for more than a tenfold improvement in high-frequency performance in most applications."
+      },
+      {
+        "q": "What is the LM301A used for?",
+        "a": "Typical uses include long-interval integrators and timers, sample-and-hold circuits, low-frequency waveform generators, and high-impedance circuits."
+      },
+      {
+        "q": "What supply voltage does the LM301A need?",
+        "a": "The Texas Instruments datasheet for the LM301A-N gives a supply range of up to ±18 V."
+      },
+      {
+        "q": "What is the LM301A price in India?",
+        "a": "The LM301A is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM318 – High-Speed Op-Amp",
+        "toPartNumber": "LM318",
+        "toSlug": "integrated-circuit/lm318",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "UA741CP – General Purpose Op-Amp",
+        "toPartNumber": "UA741CP",
+        "toSlug": "integrated-circuit/ua741cp",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM1458 – Dual Op-Amp",
+        "toPartNumber": "LM1458",
+        "toSlug": "integrated-circuit/lm1458",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM101A/LM201A/LM301A Operational Amplifiers",
+          "docNumber": "SNOSBS0D",
+          "revision": "Rev. D, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm101a-n.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM301A is a general-purpose op-amp with external frequency compensation and improved performance over industry standards such as the LM709. A single 30 pF capacitor compensates it, and because compensation is external it can be overcompensated for a wider stability margin in low-frequency circuits, or optimized for more than a tenfold improvement in high-frequency performance in most applications.",
+      "Its inputs and outputs are overload protected, and it does not latch up when the common-mode range is exceeded. Low input currents suit it to long-interval integrators and timers, sample-and-hold circuits and low-frequency waveform generators. The LM101A and LM201A are the same amplifier in wider temperature grades with tighter limits.",
+      "Mirai supplies the LM301A on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM301A-N.",
+      "Parts marked LM101, LM201 or LM301 without the A suffix are earlier versions that this TI datasheet does not cover, so check the datasheet of the maker you receive before relying on these limits."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm350",
+    "partNumber": "LM350",
+    "fullSlug": "voltage-regulator/lm350",
+    "name": "LM350 3 A Adjustable Positive Voltage Regulator",
+    "h1": "LM350 3 A Adjustable Positive Voltage Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Linear Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Adjustable power supplies, Constant-current regulators, Battery chargers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm350a.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM350 3 A adjustable positive voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output voltage": "1.2 V to 33 V, set by two resistors",
+      "Output current": "3 A guaranteed",
+      "Ripple rejection": "86 dB",
+      "Output tolerance": "1% (LM350A)",
+      "Line regulation": "0.01%/V maximum (LM350A)",
+      "Load regulation": "0.3% maximum (LM350A)",
+      "Protection": "Current limit constant with temperature, thermal overload and safe-area protection; output short-circuit protected",
+      "Reference part": "LM350-N and LM350A (Texas Instruments)"
+    },
+    "metaTitle": "LM350 3A Adjustable Regulator | Buy in India",
+    "metaDescription": "LM350 3 A adjustable positive voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM350 regulator",
+    "lsiKeywords": "LM350 price India, buy LM350 online, LM350 datasheet, 3a adjustable regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM350?",
+        "a": "The LM350 is a 3 A adjustable positive voltage regulator. Current limit, thermal overload and safe-area protection are on the chip and keep working even if the adjustment terminal is accidentally disconnected."
+      },
+      {
+        "q": "What is the LM350 used for?",
+        "a": "Typical uses include adjustable power supplies, constant-current regulators and battery chargers."
+      },
+      {
+        "q": "What is the LM350 price in India?",
+        "a": "The LM350 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM317 adjustable regulator",
+        "toPartNumber": "LM317",
+        "toSlug": "voltage-regulator/lm317",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM338 – 5A Adjustable Regulator",
+        "toPartNumber": "LM338",
+        "toSlug": "voltage-regulator/lm338",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM337 – Adjustable Negative Regulator",
+        "toPartNumber": "LM337",
+        "toSlug": "voltage-regulator/lm337",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM150/LM350A/LM350 3-Amp Adjustable Regulators",
+          "docNumber": "SNVS772B",
+          "revision": "Rev. B, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm350a.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM350 is an adjustable 3-terminal positive regulator that supplies more than 3 A over a 1.2 V to 33 V output range, set with two resistors. Current limit, thermal overload and safe-area protection are on the chip and keep working even if the adjustment terminal is accidentally disconnected.",
+      "Ripple rejection is 86 dB, and the LM350A version guarantees 1% output tolerance, 0.01%/V line regulation and 0.3% load regulation. Because the regulator floats and sees only the input-to-output differential, it can regulate supplies of several hundred volts, and with a fixed resistor from the adjustment pin to the output it becomes a precision current regulator.",
+      "Mirai supplies the LM350 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM350-N and LM350A."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lmc662",
+    "partNumber": "LMC662",
+    "fullSlug": "integrated-circuit/lmc662",
+    "name": "LMC662 CMOS Dual Operational Amplifier with Rail-to-Rail Output",
+    "h1": "LMC662 CMOS Dual Operational Amplifier with Rail-to-Rail Output",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "4.75 V to 15.5 V",
+    "currentOutput": "",
+    "applications": "High-impedance buffers and preamplifiers, Precision current-to-voltage converters, Long-term integrators, Peak detectors, Medical instrumentation, Industrial controls",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lmc662.pdf",
+    "priority": "Medium",
+    "shortDescription": "LMC662 CMOS dual operational amplifier with rail-to-rail output. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Supply voltage": "4.75 V to 15.5 V single supply",
+      "Input bias current": "2 fA",
+      "Input offset voltage": "3 mV",
+      "Offset voltage drift": "1.3 µV/°C",
+      "Voltage gain": "126 dB",
+      "Voltage noise": "22 nV/√Hz",
+      "Slew rate": "1.1 V/µs",
+      "Supply current": "400 µA per amplifier, independent of V+",
+      "Output": "Rail-to-rail swing, specified for 2 kΩ and 600 Ω loads",
+      "Input common-mode range": "Includes V−",
+      "Reference part": "LMC662 (Texas Instruments)"
+    },
+    "metaTitle": "LMC662 CMOS Dual Op-Amp IC | Buy in India",
+    "metaDescription": "LMC662 CMOS dual operational amplifier with rail-to-rail output. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LMC662 IC",
+    "lsiKeywords": "LMC662 price India, buy LMC662 online, LMC662 datasheet, cmos dual op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LMC662?",
+        "a": "The LMC662 is a CMOS dual operational amplifier with rail-to-rail output."
+      },
+      {
+        "q": "What is the LMC662 used for?",
+        "a": "Typical uses include high-impedance buffers and preamplifiers, precision current-to-voltage converters, long-term integrators, peak detectors, medical instrumentation, and industrial controls."
+      },
+      {
+        "q": "What supply voltage does the LMC662 need?",
+        "a": "The Texas Instruments datasheet for the LMC662 gives a supply range of 4.75 V to 15.5 V."
+      },
+      {
+        "q": "What is the LMC662 price in India?",
+        "a": "The LMC662 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LMC660 – Quad CMOS Operational Amplifier",
+        "toPartNumber": "LMC660",
+        "toSlug": "integrated-circuit/lmc660",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "CA3130 – 15 MHz BiMOS Operational Amplifier with MOSFET Inputs and CMOS Output",
+        "toPartNumber": "CA3130",
+        "toSlug": "integrated-circuit/ca3130",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LF411 – FET-Input Op-Amp",
+        "toPartNumber": "LF411",
+        "toSlug": "integrated-circuit/lf411",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LMC66x CMOS Dual Operational Amplifiers",
+          "docNumber": "SNOSC51D",
+          "revision": "Rev. D, February 2024",
+          "url": "https://www.ti.com/lit/ds/symlink/lmc662.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LMC662 is a dual CMOS op-amp built for single-supply operation from 5 V to 15 V. Its output swings rail to rail, its input common-mode range includes ground, and its input bias current is only about 2 fA.",
+      "TI specifies 3 mV input offset voltage, 1.3 µV/°C drift and 126 dB voltage gain; offset, drift, noise and gain into 2 kΩ and 600 Ω loads are equal to or better than those of widely used bipolar op-amps. Each amplifier draws 400 µA. The LMC660 is the quad version.",
+      "Mirai supplies the LMC662 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LMC662."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm285-1-2",
+    "partNumber": "LM285-1.2",
+    "fullSlug": "voltage-regulator/lm285-1-2",
+    "name": "LM285-1.2 1.235 V Micropower Voltage Reference",
+    "h1": "LM285-1.2 1.235 V Micropower Voltage Reference",
+    "category": "voltage-regulator",
+    "categoryLabel": "Voltage Reference",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Portable meter references, Portable test instruments, Battery-operated systems, Current-loop instrumentation, Panel meters",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm285-1.2.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM285-1.2 1.235 V micropower voltage reference. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Reference voltage": "1.235 V typical; 1.223 V to 1.247 V at 25 °C",
+      "Operating current": "10 µA to 20 mA",
+      "Temperature coefficient": "±20 ppm/°C typical",
+      "Reference impedance": "1.5 Ω maximum over the full temperature range",
+      "Type": "Two-terminal band-gap reference",
+      "Operating temperature": "−40 °C to 85 °C",
+      "Reference part": "LM285-1.2 (Texas Instruments)"
+    },
+    "metaTitle": "LM285-1.2 1.235V Micropower Voltage Reference | Buy in India",
+    "metaDescription": "LM285-1.2 1.235 V micropower voltage reference. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM285-1.2 voltage reference",
+    "lsiKeywords": "LM285-1.2 price India, buy LM285-1.2 online, LM285-1.2 datasheet, 1.235v micropower voltage reference",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM285-1.2?",
+        "a": "The LM285-1.2 is a 1.235 V micropower voltage reference."
+      },
+      {
+        "q": "What is the LM285-1.2 used for?",
+        "a": "Typical uses include portable meter references, portable test instruments, battery-operated systems, current-loop instrumentation and panel meters."
+      },
+      {
+        "q": "What is the LM285-1.2 price in India?",
+        "a": "The LM285-1.2 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM285-2.5 – 2.5V Micropower Voltage Reference",
+        "toPartNumber": "LM285-2.5",
+        "toSlug": "voltage-regulator/lm285-2-5",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM336-2.5 – 2.5V Shunt Voltage Reference",
+        "toPartNumber": "LM336-2.5",
+        "toSlug": "voltage-regulator/lm336-2-5",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "TL431 / TL432 adjustable shunt regulator",
+        "toPartNumber": "TL431",
+        "toSlug": "integrated-circuit/tl431",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LMx85-1.2, LM385B-1.2 Micropower Voltage References",
+          "docNumber": "SLVS075J",
+          "revision": "Rev. J, January 2015",
+          "url": "https://www.ti.com/lit/ds/symlink/lm285-1.2.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM285-1.2 is a two-terminal band-gap voltage reference of 1.235 V that works over a current range of 10 µA to 20 mA. On-chip trimming gives it a tight initial tolerance, and its dynamic impedance is very low, 1.5 Ω maximum over temperature.",
+      "It tolerates capacitive loading well, which makes it easy to apply, and it draws so little power that battery-powered meters and instruments can run for close to the battery's shelf life. The same TI datasheet covers the LM385-1.2 and LM385B-1.2; the LM285-1.2 is specified from −40 °C to 85 °C.",
+      "Mirai supplies the LM285-1.2 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM285-1.2."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm285-2-5",
+    "partNumber": "LM285-2.5",
+    "fullSlug": "voltage-regulator/lm285-2-5",
+    "name": "LM285-2.5 2.5 V Micropower Voltage Reference",
+    "h1": "LM285-2.5 2.5 V Micropower Voltage Reference",
+    "category": "voltage-regulator",
+    "categoryLabel": "Voltage Reference",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Portable meter references, Portable test instruments, Battery-operated systems, Current-loop instrumentation, Panel meters",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm285-2.5.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM285-2.5 2.5 V micropower voltage reference. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Reference voltage": "2.5 V typical; 2.462 V to 2.538 V",
+      "Operating current": "20 µA to 20 mA",
+      "Temperature coefficient": "±20 ppm/°C typical",
+      "Reference impedance": "1.5 Ω maximum over the full temperature range",
+      "Type": "Two-terminal band-gap reference",
+      "Operating temperature": "−40 °C to 85 °C",
+      "Reference part": "LM285-2.5 (Texas Instruments)"
+    },
+    "metaTitle": "LM285-2.5 2.5V Micropower Voltage Reference | Buy in India",
+    "metaDescription": "LM285-2.5 2.5 V micropower voltage reference. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM285-2.5 voltage reference",
+    "lsiKeywords": "LM285-2.5 price India, buy LM285-2.5 online, LM285-2.5 datasheet, 2.5v micropower voltage reference",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM285-2.5?",
+        "a": "The LM285-2.5 is a 2.5 V micropower voltage reference."
+      },
+      {
+        "q": "What is the LM285-2.5 used for?",
+        "a": "Typical uses include portable meter references, portable test instruments, battery-operated systems, current-loop instrumentation and panel meters."
+      },
+      {
+        "q": "What is the LM285-2.5 price in India?",
+        "a": "The LM285-2.5 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM285-1.2 – 1.235V Micropower Voltage Reference",
+        "toPartNumber": "LM285-1.2",
+        "toSlug": "voltage-regulator/lm285-1-2",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM336-2.5 – 2.5V Shunt Voltage Reference",
+        "toPartNumber": "LM336-2.5",
+        "toSlug": "voltage-regulator/lm336-2-5",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "TL431 / TL432 adjustable shunt regulator",
+        "toPartNumber": "TL431",
+        "toSlug": "integrated-circuit/tl431",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LMx85-2.5, LM385B-2.5 Micropower Voltage References",
+          "docNumber": "SLVS023L",
+          "revision": "Rev. L, February 2018",
+          "url": "https://www.ti.com/lit/ds/symlink/lm285-2.5.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM285-2.5 is a two-terminal band-gap voltage reference of 2.5 V that works over a current range of 20 µA to 20 mA. On-chip trimming gives it a tight initial tolerance, and its dynamic impedance is very low, 1.5 Ω maximum over temperature.",
+      "It tolerates capacitive loading well, which makes it easy to apply, and it draws so little power that battery-powered meters and instruments can run for close to the battery's shelf life. The same TI datasheet covers the LM385-2.5 and LM385B-2.5; the LM285-2.5 is specified from −40 °C to 85 °C.",
+      "Mirai supplies the LM285-2.5 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM285-2.5."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm675",
+    "partNumber": "LM675",
+    "fullSlug": "integrated-circuit/lm675",
+    "name": "LM675 Power Operational Amplifier",
+    "h1": "LM675 Power Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Power Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "16 V to 60 V",
+    "currentOutput": "",
+    "applications": "High-performance power op-amp circuits, Bridge amplifiers, Motor speed controls, Servo amplifiers, Instrument systems",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm675.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM675 power operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "3 A",
+      "Open-loop gain": "90 dB typical",
+      "Slew rate": "8 V/µs",
+      "Power bandwidth": "70 kHz",
+      "Input offset voltage": "1 mV typical",
+      "Supply voltage": "16 V to 60 V",
+      "Ripple rejection": "90 dB",
+      "Protection": "Short-circuit and thermal protection, internal output protection diodes",
+      "Package": "5-lead TO-220; the tab connects to pin 3 (−VEE)",
+      "Reference part": "LM675 (Texas Instruments)"
+    },
+    "metaTitle": "LM675 Power Op-Amp IC | Buy in India",
+    "metaDescription": "LM675 power operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM675 IC",
+    "lsiKeywords": "LM675 price India, buy LM675 online, LM675 datasheet, power op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM675?",
+        "a": "The LM675 is a power operational amplifier. Slew rate is 8 V/µs, power bandwidth 70 kHz and open-loop gain typically 90 dB."
+      },
+      {
+        "q": "What is the LM675 used for?",
+        "a": "Typical uses include high-performance power op-amp circuits, bridge amplifiers, motor speed controls, servo amplifiers and instrument systems."
+      },
+      {
+        "q": "What supply voltage does the LM675 need?",
+        "a": "The Texas Instruments datasheet for the LM675 gives a supply range of 16 V to 60 V."
+      },
+      {
+        "q": "What is the LM675 price in India?",
+        "a": "The LM675 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM1875 – 20W Audio Power Amplifier",
+        "toPartNumber": "LM1875",
+        "toSlug": "integrated-circuit/lm1875",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "L272 – Dual Power Operational Amplifier",
+        "toPartNumber": "L272",
+        "toSlug": "integrated-circuit/l272",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM675 Power Operational Amplifier",
+          "docNumber": "SNOSBP3E",
+          "revision": "Rev. E, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm675.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM675 is a monolithic power op-amp with 3 A of output current, wide bandwidth and low input offset voltage, which makes it equally suitable for AC and DC work. Slew rate is 8 V/µs, power bandwidth 70 kHz and open-loop gain typically 90 dB.",
+      "It runs from a 16 V to 60 V supply with 90 dB ripple rejection and 1 mV typical offset voltage. Short-circuit protection, thermal protection and internal output protection diodes are built in. It comes in a 5-lead TO-220 power package whose tab connects to pin 3, the negative supply.",
+      "Mirai supplies the LM675 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM675."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm723",
+    "partNumber": "LM723",
+    "fullSlug": "voltage-regulator/lm723",
+    "name": "LM723 Adjustable Voltage Regulator",
+    "h1": "LM723 Adjustable Voltage Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Linear Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to 40 V",
+    "currentOutput": "",
+    "applications": "Series voltage regulators, Switching regulators, Shunt regulators, Current regulators, Temperature controllers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm723.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM723 adjustable voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "150 mA without an external pass transistor; over 10 A with external transistors",
+      "Input voltage": "40 V maximum",
+      "Output voltage": "Adjustable from 2 V to 37 V",
+      "Current limiting": "Linear or foldback",
+      "Modes": "Linear or switching regulator",
+      "Operating temperature": "−55 °C to +125 °C (LM723); 0 °C to +70 °C (LM723C)",
+      "Packages (TI)": "14-pin CDIP and PDIP, 10-pin TO-100 metal can",
+      "Reference part": "LM723 (Texas Instruments)"
+    },
+    "metaTitle": "LM723 Adjustable Voltage Regulator | Buy in India",
+    "metaDescription": "LM723 adjustable voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM723 regulator",
+    "lsiKeywords": "LM723 price India, buy LM723 online, LM723 datasheet, adjustable voltage regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM723?",
+        "a": "The LM723 is an adjustable voltage regulator. On its own it supplies up to 150 mA, and external transistors raise that to any load current, over 10 A. The output is adjustable from 2 V to 37 V, with up to 40 V at the input."
+      },
+      {
+        "q": "What is the LM723 used for?",
+        "a": "Typical uses include series voltage regulators, switching regulators, shunt regulators, current regulators and temperature controllers."
+      },
+      {
+        "q": "What supply voltage does the LM723 need?",
+        "a": "The Texas Instruments datasheet for the LM723 gives a supply range of up to 40 V."
+      },
+      {
+        "q": "What is the LM723 price in India?",
+        "a": "The LM723 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM317 adjustable regulator",
+        "toPartNumber": "LM317",
+        "toSlug": "voltage-regulator/lm317",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM338 – 5A Adjustable Regulator",
+        "toPartNumber": "LM338",
+        "toSlug": "voltage-regulator/lm338",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "78xx (7805 to 7824) positive regulators",
+        "toPartNumber": "78XX",
+        "toSlug": "voltage-regulator/78xx",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM723/LM723C Voltage Regulator",
+          "docNumber": "SNVS765C",
+          "revision": "Rev. C, April 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm723.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM723 is a voltage regulator made mainly for series regulator circuits. On its own it supplies up to 150 mA, and external transistors raise that to any load current, over 10 A. The output is adjustable from 2 V to 37 V, with up to 40 V at the input.",
+      "Its standby current drain is very low, and it supports either linear or foldback current limiting. Besides series regulators it works as a switching regulator, shunt regulator, current regulator or temperature controller. The LM723C is the same part specified for 0 °C to +70 °C instead of −55 °C to +125 °C.",
+      "Mirai supplies the LM723 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM723."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "ua9636",
+    "partNumber": "UA9636",
+    "fullSlug": "integrated-circuit/ua9636",
+    "name": "UA9636 Dual Single-Ended Line Driver with Adjustable Slew Rate",
+    "h1": "UA9636 Dual Single-Ended Line Driver with Adjustable Slew Rate",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "±12 V",
+    "currentOutput": "",
+    "applications": "EIA/TIA-423-B and EIA/TIA-232-E data links, ITU V.10 and V.28 interfaces",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/ua9636a.pdf",
+    "priority": "Medium",
+    "shortDescription": "UA9636 dual single-ended line driver with adjustable slew rate. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "EIA/TIA-423-B and EIA/TIA-232-E; ITU V.10 and V.28",
+      "Channels": "Two single-ended drivers",
+      "Slew rate": "Set for both drivers by one external resistor from W-S to GND",
+      "Supply voltage": "±12 V",
+      "Inputs": "TTL and CMOS compatible, diode protected against negative transients",
+      "Outputs": "Short-circuit current limited",
+      "Operating temperature": "0 °C to 70 °C",
+      "Package": "8-pin PDIP (P) or SOIC (D)",
+      "Interchangeable with": "National DS9636A",
+      "Reference part": "uA9636AC (Texas Instruments)"
+    },
+    "metaTitle": "UA9636 Dual RS-423/RS-232 Line Driver IC | Buy in India",
+    "metaDescription": "UA9636 dual single-ended line driver with adjustable slew rate. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "UA9636 IC",
+    "lsiKeywords": "UA9636 price India, buy UA9636 online, UA9636 datasheet, dual rs-423/rs-232 line driver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the UA9636?",
+        "a": "The UA9636 is a dual single-ended line driver with adjustable slew rate. One external resistor, connected from its wave-shape control pin to ground, sets the slew rate of both drivers."
+      },
+      {
+        "q": "What is the UA9636 used for?",
+        "a": "Typical uses include EIA/TIA-423-B and EIA/TIA-232-E data links and ITU V.10 and V.28 interfaces."
+      },
+      {
+        "q": "What supply voltage does the UA9636 need?",
+        "a": "The Texas Instruments datasheet for the uA9636AC gives a supply range of ±12 V."
+      },
+      {
+        "q": "What is the UA9636 price in India?",
+        "a": "The UA9636 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "UA9637 – Dual Differential Line Receiver",
+        "toPartNumber": "UA9637",
+        "toSlug": "integrated-circuit/ua9637",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "UA9638 – Dual RS-422 Line Driver",
+        "toPartNumber": "UA9638",
+        "toSlug": "integrated-circuit/ua9638",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "MAX232 RS-232 transceivers",
+        "toPartNumber": "MAX232",
+        "toSlug": "integrated-circuit/max232",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "uA9636AC Dual Line Driver With Adjustable Slew Rate",
+          "docNumber": "SLLS110B",
+          "revision": "Rev. B, May 1995",
+          "url": "https://www.ti.com/lit/ds/symlink/ua9636a.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The UA9636 is a dual single-ended line driver for EIA/TIA-423-B and EIA/TIA-232-E links and ITU V.10 and V.28 interfaces. One external resistor, connected from its wave-shape control pin to ground, sets the slew rate of both drivers.",
+      "Its inputs accept TTL and CMOS levels and are diode protected against negative transients, and its outputs are current limited. It runs from ±12 V in an 8-pin package, is characterized for 0 °C to 70 °C, and is designed to be interchangeable with National's DS9636A.",
+      "Mirai supplies the UA9636 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the uA9636AC."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "ua9637",
+    "partNumber": "UA9637",
+    "fullSlug": "integrated-circuit/ua9637",
+    "name": "UA9637 Dual Differential Line Receiver",
+    "h1": "UA9637 Dual Differential Line Receiver",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "single 5 V",
+    "currentOutput": "",
+    "applications": "Factory automation, AC and servo motor drives",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/ua9637a.pdf",
+    "priority": "Medium",
+    "shortDescription": "UA9637 dual differential line receiver. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "EIA/TIA-422-B and EIA/TIA-423-B; ITU V.10 and V.11",
+      "Supply voltage": "Single 5 V",
+      "Inputs": "Single-ended or differential lines; high input impedance; ±7 V common-mode range",
+      "Outputs": "TTL-compatible, Schottky circuitry",
+      "Operating temperature": "0 °C to 70 °C",
+      "Packages (TI)": "8-pin PDIP (P) and SOIC (D)",
+      "Interchangeable with": "National DS9637A",
+      "Reference part": "uA9637A (Texas Instruments)"
+    },
+    "metaTitle": "UA9637 Dual Differential Line Receiver IC | Buy in India",
+    "metaDescription": "UA9637 dual differential line receiver. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "UA9637 IC",
+    "lsiKeywords": "UA9637 price India, buy UA9637 online, UA9637 datasheet, dual differential line receiver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the UA9637?",
+        "a": "The UA9637 is a dual differential line receiver. Its inputs work with either single-ended or differential lines, and its Schottky circuitry drives TTL-compatible outputs."
+      },
+      {
+        "q": "What is the UA9637 used for?",
+        "a": "Typical uses include factory automation and AC and servo motor drives."
+      },
+      {
+        "q": "What supply voltage does the UA9637 need?",
+        "a": "The Texas Instruments datasheet for the uA9637A gives a supply range of single 5 V."
+      },
+      {
+        "q": "What is the UA9637 price in India?",
+        "a": "The UA9637 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "UA9638 – Dual RS-422 Line Driver",
+        "toPartNumber": "UA9638",
+        "toSlug": "integrated-circuit/ua9638",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "UA9636 – Dual RS-423/RS-232 Line Driver",
+        "toPartNumber": "UA9636",
+        "toSlug": "integrated-circuit/ua9636",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "MC3486 – Quadruple Differential Line Receiver with 3-State Outputs",
+        "toPartNumber": "MC3486",
+        "toSlug": "integrated-circuit/mc3486",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "uA9637A Dual Differential Line Receiver",
+          "docNumber": "SLLS111C",
+          "revision": "Rev. C, January 2024",
+          "url": "https://www.ti.com/lit/ds/symlink/ua9637a.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The UA9637 is a dual differential line receiver for EIA/TIA-422-B and EIA/TIA-423-B links and ITU V.10 and V.11 interfaces. Its inputs work with either single-ended or differential lines, and its Schottky circuitry drives TTL-compatible outputs.",
+      "It runs from a single 5 V supply in an 8-pin DIP or small-outline package, is characterized for 0 °C to 70 °C, and is designed to be interchangeable with National's DS9637A. TI names it as the usual receiver for the uA9638 line driver.",
+      "Mirai supplies the UA9637 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the uA9637A."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "ua9638",
+    "partNumber": "UA9638",
+    "fullSlug": "integrated-circuit/ua9638",
+    "name": "UA9638 Dual High-Speed Differential Line Driver",
+    "h1": "UA9638 Dual High-Speed Differential Line Driver",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "single 5 V",
+    "currentOutput": "",
+    "applications": "Factory automation, ATM and cash counters, Smart grid, AC and servo motor drives",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/ua9638.pdf",
+    "priority": "Medium",
+    "shortDescription": "UA9638 dual high-speed differential line driver. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standard": "EIA/TIA-422-B",
+      "Data rate": "Up to 15 Mbps; drives loads as low as 50 Ω",
+      "Supply voltage": "Single 5 V",
+      "Inputs": "TTL and CMOS compatible, with clamp diodes",
+      "Outputs": "Short-circuit protected",
+      "Operating temperature": "0 °C to 70 °C",
+      "Package": "8-pin",
+      "Interchangeable with": "DS9638",
+      "Reference part": "uA9638C (Texas Instruments)"
+    },
+    "metaTitle": "UA9638 Dual RS-422 Line Driver IC | Buy in India",
+    "metaDescription": "UA9638 dual high-speed differential line driver. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "UA9638 IC",
+    "lsiKeywords": "UA9638 price India, buy UA9638 online, UA9638 datasheet, dual rs-422 line driver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the UA9638?",
+        "a": "The UA9638 is a dual high-speed differential line driver."
+      },
+      {
+        "q": "What is the UA9638 used for?",
+        "a": "Typical uses include factory automation, ATM and cash counters, smart grid, and AC and servo motor drives."
+      },
+      {
+        "q": "What supply voltage does the UA9638 need?",
+        "a": "The Texas Instruments datasheet for the uA9638C gives a supply range of single 5 V."
+      },
+      {
+        "q": "What is the UA9638 price in India?",
+        "a": "The UA9638 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "UA9637 – Dual Differential Line Receiver",
+        "toPartNumber": "UA9637",
+        "toSlug": "integrated-circuit/ua9637",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "AM26LV31 – Low-Voltage High-Speed Quadruple Differential Line Driver",
+        "toPartNumber": "AM26LV31",
+        "toSlug": "integrated-circuit/am26lv31",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75172 – Quad RS-485 Line Driver",
+        "toPartNumber": "SN75172",
+        "toSlug": "integrated-circuit/sn75172",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "uA9638C Dual High-Speed Differential Line Driver",
+          "docNumber": "SLLS112D",
+          "revision": "Rev. D, March 2024",
+          "url": "https://www.ti.com/lit/ds/symlink/ua9638.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The UA9638 is a dual high-speed differential line driver for EIA/TIA-422-B. It drives loads as low as 50 Ω at up to 15 Mbps, so with twisted-pair cable and a differential receiver it carries baseband data at 15 Mbps or more in a properly designed system.",
+      "Its TTL and CMOS compatible inputs have clamp diodes, Schottky-clamped transistors keep the propagation delay short, and the outputs are short-circuit protected. It runs from a single 5 V supply in an 8-pin package and is characterized for 0 °C to 70 °C. The uA9637A dual line receiver is its usual partner.",
+      "Mirai supplies the UA9638 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the uA9638C."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm361",
+    "partNumber": "LM361",
+    "fullSlug": "integrated-circuit/lm361",
+    "name": "LM361 High-Speed Differential Comparator with Complementary TTL Outputs",
+    "h1": "LM361 High-Speed Differential Comparator with Complementary TTL Outputs",
+    "category": "integrated-circuit",
+    "categoryLabel": "Comparator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "±15 V",
+    "currentOutput": "",
+    "applications": "High-speed analog-to-digital converters, Zero-crossing detectors",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm361.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM361 high-speed differential comparator with complementary TTL outputs. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Response time": "20 ns maximum",
+      "Outputs": "Complementary TTL, closely matched in delay",
+      "Strobes": "Independent, one per output",
+      "Supply voltage": "Op-amp supplies (±15 V), ±16 V absolute maximum, plus a +7 V maximum logic supply (VCC)",
+      "Delay variation": "About 3 ns for overdrive from 5 mV to 500 mV",
+      "Replaces": "SE529/NE529, pin for pin",
+      "Packages (TI)": "14-pin SOIC and PDIP, 10-pin TO-100",
+      "Reference part": "LM361 (Texas Instruments)"
+    },
+    "metaTitle": "LM361 High-Speed Comparator IC | Buy in India",
+    "metaDescription": "LM361 high-speed differential comparator with complementary TTL outputs. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM361 IC",
+    "lsiKeywords": "LM361 price India, buy LM361 online, LM361 datasheet, high-speed comparator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM361?",
+        "a": "The LM361 is a high-speed differential comparator with complementary TTL outputs. It is a pin-for-pin replacement for the SE529/NE529 with more speed and lower input offset voltage, and it runs from ordinary ±15 V op-amp supplies."
+      },
+      {
+        "q": "What is the LM361 used for?",
+        "a": "Typical uses include high-speed analog-to-digital converters and zero-crossing detectors."
+      },
+      {
+        "q": "What supply voltage does the LM361 need?",
+        "a": "The Texas Instruments datasheet for the LM361 gives a supply range of ±15 V."
+      },
+      {
+        "q": "What is the LM361 price in India?",
+        "a": "The LM361 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM360 – High-Speed Comparator",
+        "toPartNumber": "LM360",
+        "toSlug": "integrated-circuit/lm360",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM311 – Differential Voltage Comparator with Strobe",
+        "toPartNumber": "LM311",
+        "toSlug": "integrated-circuit/lm311",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM393 / LM2903 dual comparator",
+        "toPartNumber": "LM393",
+        "toSlug": "integrated-circuit/lm393",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM161/LM361 High Speed Differential Comparators",
+          "docNumber": "SNOSBJ5C",
+          "revision": "Rev. C, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm361.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM361 is a very fast differential comparator with complementary TTL outputs, guaranteed to respond within 20 ns. It is a pin-for-pin replacement for the SE529/NE529 with more speed and lower input offset voltage, and it runs from ordinary ±15 V op-amp supplies.",
+      "Its delay changes by only about 3 ns as the overdrive goes from 5 mV to 500 mV, the two outputs are closely matched in delay, and each output has its own strobe. Typical uses are high-speed analog-to-digital converters and zero-crossing detectors.",
+      "Mirai supplies the LM361 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM361."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm360",
+    "partNumber": "LM360",
+    "fullSlug": "integrated-circuit/lm360",
+    "name": "LM360 High-Speed Differential Comparator with Complementary TTL Outputs",
+    "h1": "LM360 High-Speed Differential Comparator with Complementary TTL Outputs",
+    "category": "integrated-circuit",
+    "categoryLabel": "Comparator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "±4.5 V to ±6.5 V",
+    "currentOutput": "",
+    "applications": "High-speed analog-to-digital converters, Zero-crossing detectors",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm360.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM360 high-speed differential comparator with complementary TTL outputs. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Response time": "20 ns maximum",
+      "Outputs": "Complementary TTL with minimum skew; fan-out of 4; 74-series TTL compatible",
+      "Supply voltage": "±4.5 V to ±6.5 V (±5 V typical)",
+      "Delay variation": "About 3 ns for overdrive from 5 mV to 400 mV",
+      "Replaces": "µA760/µA760C, pin for pin",
+      "Packages (TI)": "8-pin SOIC and PDIP, TO-99 metal can",
+      "Reference part": "LM360 (Texas Instruments)"
+    },
+    "metaTitle": "LM360 High-Speed Comparator IC | Buy in India",
+    "metaDescription": "LM360 high-speed differential comparator with complementary TTL outputs. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM360 IC",
+    "lsiKeywords": "LM360 price India, buy LM360 online, LM360 datasheet, high-speed comparator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM360?",
+        "a": "The LM360 is a high-speed differential comparator with complementary TTL outputs. It is a pin-for-pin replacement for the µA760/µA760C with more speed, input impedance and fan-out, and lower input offset voltage."
+      },
+      {
+        "q": "What is the LM360 used for?",
+        "a": "Typical uses include high-speed analog-to-digital converters and zero-crossing detectors."
+      },
+      {
+        "q": "What supply voltage does the LM360 need?",
+        "a": "The Texas Instruments datasheet for the LM360 gives a supply range of ±4.5 V to ±6.5 V."
+      },
+      {
+        "q": "What is the LM360 price in India?",
+        "a": "The LM360 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM361 – High-Speed Comparator",
+        "toPartNumber": "LM361",
+        "toSlug": "integrated-circuit/lm361",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM311 – Differential Voltage Comparator with Strobe",
+        "toPartNumber": "LM311",
+        "toSlug": "integrated-circuit/lm311",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM339 / LM2901 quad comparator",
+        "toPartNumber": "LM339",
+        "toSlug": "integrated-circuit/lm339",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM160/LM360 High Speed Differential Comparator",
+          "docNumber": "SNOSBJ4C",
+          "revision": "Rev. C, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm360.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM360 is a very fast differential comparator with complementary TTL outputs, guaranteed to respond within 20 ns. It is a pin-for-pin replacement for the µA760/µA760C with more speed, input impedance and fan-out, and lower input offset voltage.",
+      "Its delay changes by only about 3 ns as the overdrive goes from 5 mV to 400 mV, the two outputs have minimum skew, and each drives a fan-out of 4. It runs from ±5 V supplies. Typical uses are high-speed analog-to-digital converters and zero-crossing detectors.",
+      "Mirai supplies the LM360 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM360."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2577",
+    "partNumber": "LM2577",
+    "fullSlug": "voltage-regulator/lm2577",
+    "name": "LM2577 Step-Up (Boost) Switching Regulator",
+    "h1": "LM2577 Step-Up (Boost) Switching Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "Switching Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "3.5 V to 40 V",
+    "currentOutput": "",
+    "applications": "Simple boost regulators, Flyback and forward regulators, Multiple-output regulators",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2577.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2577 step-up (boost) switching regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output switch": "3.0 A NPN, stands off 65 V",
+      "Input voltage": "3.5 V to 40 V",
+      "Output versions": "12 V, 15 V and adjustable",
+      "Control": "Current mode",
+      "Oscillator": "52 kHz fixed, internal, no external components",
+      "Soft start": "Reduces in-rush current at start-up",
+      "Protection": "Current limit, undervoltage lockout and thermal shutdown",
+      "Packages (TI)": "5-lead TO-220 and TO-263 (DDPAK), among others",
+      "Reference part": "LM2577 (Texas Instruments)"
+    },
+    "metaTitle": "LM2577 Step-Up Switching Regulator | Buy in India",
+    "metaDescription": "LM2577 step-up (boost) switching regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2577 regulator",
+    "lsiKeywords": "LM2577 price India, buy LM2577 online, LM2577 datasheet, step-up switching regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2577?",
+        "a": "The LM2577 is a step-up (boost) switching regulator."
+      },
+      {
+        "q": "What is the LM2577 used for?",
+        "a": "Typical uses include simple boost regulators, flyback and forward regulators, and multiple-output regulators."
+      },
+      {
+        "q": "What supply voltage does the LM2577 need?",
+        "a": "The Texas Instruments datasheet for the LM2577 gives a supply range of 3.5 V to 40 V."
+      },
+      {
+        "q": "What is the LM2577 price in India?",
+        "a": "The LM2577 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2575 – 1A Step-Down Switching Regulator",
+        "toPartNumber": "LM2575",
+        "toSlug": "voltage-regulator/lm2575",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2578A – Switching Regulator",
+        "toPartNumber": "LM2578A",
+        "toSlug": "voltage-regulator/lm2578a",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2596 step-down switching regulator",
+        "toPartNumber": "LM2596",
+        "toSlug": "voltage-regulator/lm2596",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM1577/LM2577 SIMPLE SWITCHER Step-Up Voltage Regulator",
+          "docNumber": "SNOS658D",
+          "revision": "Rev. D, April 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2577.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2577 is a monolithic regulator that holds all the power and control functions for step-up (boost), flyback and forward converters. It is made in 12 V, 15 V and adjustable output versions and needs only a few external components, and the TI datasheet lists a family of standard inductors and flyback transformers designed to work with it.",
+      "On the chip is a 3.0 A NPN switch that stands off 65 V, protected by current limiting, thermal limiting and undervoltage lockout. A 52 kHz fixed-frequency oscillator needs no external parts, a soft-start mode cuts in-rush current at start-up, and current-mode control improves rejection of input-voltage and load transients. The input range is 3.5 V to 40 V.",
+      "Mirai supplies the LM2577 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2577."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2578a",
+    "partNumber": "LM2578A",
+    "fullSlug": "voltage-regulator/lm2578a",
+    "name": "LM2578A Switching Regulator for Buck, Boost and Inverting Converters",
+    "h1": "LM2578A Switching Regulator for Buck, Boost and Inverting Converters",
+    "category": "voltage-regulator",
+    "categoryLabel": "Switching Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "2 V to 40 V",
+    "currentOutput": "",
+    "applications": "Buck, boost, inverting and single-ended transformer switching regulators, Motor speed control, Lamp flashers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm2578a.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2578A switching regulator for buck, boost and inverting converters. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Feedback inputs": "Inverting and non-inverting, each with an internal 1.0 V reference",
+      "Supply voltage": "2 V to 40 V",
+      "Output switch": "Up to 750 mA with saturation under 0.9 V; collector and emitter on separate pins",
+      "Duty cycle": "Up to 90%",
+      "Oscillator": "Set by one external capacitor, from under 1 Hz to 100 kHz typical",
+      "Protection": "Current limit and thermal shutdown",
+      "Packages (TI)": "8-pin PDIP and SOIC",
+      "Reference part": "LM2578A (Texas Instruments)"
+    },
+    "metaTitle": "LM2578A Switching Regulator | Buy in India",
+    "metaDescription": "LM2578A switching regulator for buck, boost and inverting converters. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2578A regulator",
+    "lsiKeywords": "LM2578A price India, buy LM2578A online, LM2578A datasheet, switching regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2578A?",
+        "a": "The LM2578A is a switching regulator for buck, boost and inverting converters. Its comparator input stage has separate pins for the inverting and non-inverting inputs and gives each an internal 1.0 V reference, which simplifies circuit design and board layout."
+      },
+      {
+        "q": "What is the LM2578A used for?",
+        "a": "Typical uses include buck, boost, inverting and single-ended transformer switching regulators, motor speed control, and lamp flashers."
+      },
+      {
+        "q": "What supply voltage does the LM2578A need?",
+        "a": "The Texas Instruments datasheet for the LM2578A gives a supply range of 2 V to 40 V."
+      },
+      {
+        "q": "What is the LM2578A price in India?",
+        "a": "The LM2578A is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2577 – Step-Up Switching Regulator",
+        "toPartNumber": "LM2577",
+        "toSlug": "voltage-regulator/lm2577",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2575 – 1A Step-Down Switching Regulator",
+        "toPartNumber": "LM2575",
+        "toSlug": "voltage-regulator/lm2575",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "UC384x current-mode PWM controllers",
+        "toPartNumber": "UC384X",
+        "toSlug": "integrated-circuit/uc3842",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM2578A/LM3578A Switching Regulator",
+          "docNumber": "SNVS767E",
+          "revision": "Rev. E, April 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm2578a.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2578A is a switching regulator that is easily set up as a buck, boost or inverting DC-to-DC converter. Its comparator input stage has separate pins for the inverting and non-inverting inputs and gives each an internal 1.0 V reference, which simplifies circuit design and board layout.",
+      "The output transistor switches up to 750 mA with less than 0.9 V of saturation, and its collector and emitter have their own pins. An external current-limit terminal can be referenced to ground or to the input, and the on-board oscillator is set with one capacitor from under 1 Hz to about 100 kHz. It runs from 2 V to 40 V, with current limiting and thermal shutdown.",
+      "Mirai supplies the LM2578A on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM2578A.",
+      "TI describes the LM2578A as an improved version of the LM2578, with higher maximum ratings for the total supply voltage and the output transistor's emitter and collector voltages. Parts marked LM2578 without the A follow their own maker's datasheet, so confirm the version you need with your quote."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm747",
+    "partNumber": "LM747",
+    "fullSlug": "integrated-circuit/lm747",
+    "name": "LM747 Dual General-Purpose Operational Amplifier",
+    "h1": "LM747 Dual General-Purpose Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to ±22 V (LM747), ±18 V (LM747C)",
+    "currentOutput": "",
+    "applications": "General-purpose amplifier circuits",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm747.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM747 dual general-purpose operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Channels": "Two, sharing a bias network and supply leads",
+      "Input offset voltage": "2.0 mV typical, 6.0 mV maximum at 25 °C (LM747C)",
+      "Input bias current": "80 nA typical, 500 nA maximum at 25 °C (LM747C)",
+      "Large-signal voltage gain": "200 V/mV typical (LM747C, ±15 V)",
+      "Slew rate": "0.5 V/µs typical at unity gain (LM747, LM747C)",
+      "Supply current": "1.7 mA typical per amplifier (LM747, LM747C)",
+      "Supply voltage": "±22 V maximum (LM747, LM747A); ±18 V (LM747C, LM747E)",
+      "Features": "Internal frequency compensation, short-circuit protection, no latch-up, offset null",
+      "Packages": "14-pin DIP (LM747CN, LM747EN) and metal can (LM747H)",
+      "Reference part": "LM747 (Texas Instruments)"
+    },
+    "metaTitle": "LM747 Dual Op-Amp IC | Buy in India",
+    "metaDescription": "LM747 dual general-purpose operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM747 IC",
+    "lsiKeywords": "LM747 price India, buy LM747 online, LM747 datasheet, dual op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM747?",
+        "a": "The LM747 is a dual general-purpose operational amplifier. Its two amplifiers share a common bias network and power-supply leads but otherwise work completely independently."
+      },
+      {
+        "q": "What is the LM747 used for?",
+        "a": "Typical uses include general-purpose amplifier circuits."
+      },
+      {
+        "q": "What supply voltage does the LM747 need?",
+        "a": "The datasheet rates the LM747 and LM747A for supplies up to ±22 V, and the LM747C and LM747E for up to ±18 V."
+      },
+      {
+        "q": "What is the LM747 price in India?",
+        "a": "The LM747 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM1458 – Dual Op-Amp",
+        "toPartNumber": "LM1458",
+        "toSlug": "integrated-circuit/lm1458",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "UA741CP – General Purpose Op-Amp",
+        "toPartNumber": "UA741CP",
+        "toSlug": "integrated-circuit/ua741cp",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM358 / LM2904 dual op-amp",
+        "toPartNumber": "LM358",
+        "toSlug": "integrated-circuit/lm358",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM747 Dual Operational Amplifier",
+          "docNumber": "SNOS661",
+          "revision": "November 1994",
+          "url": "https://www.ti.com/lit/ds/symlink/lm747.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM747 is a general-purpose dual op-amp. Its two amplifiers share a common bias network and power-supply leads but otherwise work completely independently. It needs no frequency compensation, its outputs are short-circuit protected, and its common-mode and differential input voltage ranges are wide.",
+      "It does not latch up when the input common-mode range is exceeded, is free of oscillations and has balanced offset null. The LM747 and LM747A are specified from −55 °C to +125 °C; the LM747C and LM747E are the same parts specified from 0 °C to +70 °C.",
+      "Mirai supplies the LM747 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM747."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "ne556",
+    "partNumber": "NE556",
+    "fullSlug": "integrated-circuit/ne556",
+    "name": "NE556 Dual Precision Timer",
+    "h1": "NE556 Dual Precision Timer",
+    "category": "integrated-circuit",
+    "categoryLabel": "Timer IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "4.5 V to 16 V",
+    "currentOutput": "",
+    "applications": "Precision timers from microseconds to hours, Pulse-shaping circuits, Missing-pulse detectors, Pulse-width modulators, Pulse-position modulators, Sequential timers, Pulse generators, Frequency dividers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/ne556.pdf",
+    "priority": "Medium",
+    "shortDescription": "NE556 dual precision timer. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Timers": "Two independent timers of the NE555 type",
+      "Modes": "Astable or monostable, set by external resistors and capacitors",
+      "Output": "TTL compatible; sinks or sources up to 200 mA",
+      "Supply voltage": "4.5 V to 16 V (NE556)",
+      "Trigger and threshold": "About one-third and two-thirds of the supply; both set by the control-voltage pin",
+      "Operating temperature": "0 °C to 70 °C (NE556)",
+      "Packages (TI)": "14-pin PDIP and SOIC, among others",
+      "Reference part": "NE556 (Texas Instruments)"
+    },
+    "metaTitle": "NE556 Dual Timer IC | Buy in India",
+    "metaDescription": "NE556 dual precision timer. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "NE556 IC",
+    "lsiKeywords": "NE556 price India, buy NE556 online, NE556 datasheet, dual timer ic",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the NE556?",
+        "a": "The NE556 is a dual precision timer. Each runs in astable or monostable mode with external resistor-capacitor timing, and its TTL-compatible output can sink or source up to 200 mA."
+      },
+      {
+        "q": "What is the NE556 used for?",
+        "a": "Typical uses include precision timers from microseconds to hours, pulse-shaping circuits, missing-pulse detectors, pulse-width modulators, pulse-position modulators, sequential timers, pulse generators and frequency dividers."
+      },
+      {
+        "q": "What supply voltage does the NE556 need?",
+        "a": "The Texas Instruments datasheet for the NE556 gives a supply range of 4.5 V to 16 V."
+      },
+      {
+        "q": "What is the NE556 price in India?",
+        "a": "The NE556 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "NE555 timer",
+        "toPartNumber": "NE555",
+        "toSlug": "integrated-circuit/ne555",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM1881 – Video Sync Separator",
+        "toPartNumber": "LM1881",
+        "toSlug": "integrated-circuit/lm1881",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "Nx556, Sx556 Dual Precision Timers",
+          "docNumber": "SLFS023I",
+          "revision": "Rev. I, March 2025",
+          "url": "https://www.ti.com/lit/ds/symlink/ne556.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The NE556 holds two independent timers of the NE555 type in one 14-pin package. Each runs in astable or monostable mode with external resistor-capacitor timing, and its TTL-compatible output can sink or source up to 200 mA.",
+      "Each timer's output goes high when its trigger input falls below about one-third of the supply voltage, and low when its threshold input rises above about two-thirds; the control-voltage pin can change both levels. A reset input overrides all other inputs and starts a new timing cycle. TI specifies the NE556 for supplies from 4.5 V to 16 V and for 0 °C to 70 °C.",
+      "Mirai supplies the NE556 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the NE556."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lp2950",
+    "partNumber": "LP2950",
+    "fullSlug": "voltage-regulator/lp2950",
+    "name": "LP2950 100 mA Low-Dropout Voltage Regulator",
+    "h1": "LP2950 100 mA Low-Dropout Voltage Regulator",
+    "category": "voltage-regulator",
+    "categoryLabel": "LDO Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to 30 V",
+    "currentOutput": "",
+    "applications": "Grid infrastructure, Factory automation, Motor drives, Building automation",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lp2950.pdf",
+    "priority": "Medium",
+    "shortDescription": "LP2950 100 mA low-dropout voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "100 mA",
+      "Input voltage": "Up to 30 V",
+      "Output versions (TI)": "3.3 V and 5.0 V fixed; 3 V on the legacy chip only",
+      "Dropout at 100 mA": "380 mV typical, 450 mV maximum at 25 °C (legacy chip); 340 mV typical (new chip)",
+      "Ground current at 100 µA load": "75 µA typical (legacy chip); 50 µA typical (new chip)",
+      "Protection": "Output current limiting and thermal shutdown",
+      "Junction temperature": "−40 °C to 125 °C",
+      "Package (TI)": "3-pin TO-92",
+      "Reference part": "LP2950 (Texas Instruments)"
+    },
+    "metaTitle": "LP2950 100mA LDO Regulator | Buy in India",
+    "metaDescription": "LP2950 100 mA low-dropout voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LP2950 regulator",
+    "lsiKeywords": "LP2950 price India, buy LP2950 online, LP2950 datasheet, 100ma ldo regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LP2950?",
+        "a": "The LP2950 is a 100 mA low-dropout voltage regulator. It works from inputs up to 30 V, has output current limiting and thermal shutdown, and is specified for junction temperatures from −40 °C to 125 °C."
+      },
+      {
+        "q": "What is the LP2950 used for?",
+        "a": "Typical uses include grid infrastructure, factory automation, motor drives and building automation."
+      },
+      {
+        "q": "What supply voltage does the LP2950 need?",
+        "a": "The Texas Instruments datasheet for the LP2950 gives a supply range of up to 30 V."
+      },
+      {
+        "q": "What is the LP2950 price in India?",
+        "a": "The LP2950 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2931 – 100mA LDO Regulator",
+        "toPartNumber": "LM2931",
+        "toSlug": "voltage-regulator/lm2931",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2937 – 500mA Low-Dropout Regulator",
+        "toPartNumber": "LM2937",
+        "toSlug": "voltage-regulator/lm2937",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "78xx (7805 to 7824) positive regulators",
+        "toPartNumber": "78XX",
+        "toSlug": "voltage-regulator/78xx",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LP295x 100mA, 30V, Adjustable Voltage Regulator With Shutdown",
+          "docNumber": "SLVS582L",
+          "revision": "Rev. L, June 2026",
+          "url": "https://www.ti.com/lit/ds/symlink/lp2950.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LP2950 is a low-dropout regulator in a 3-pin TO-92 package with a fixed 3.3 V or 5.0 V output and up to 100 mA of load current. It works from inputs up to 30 V, has output current limiting and thermal shutdown, and is specified for junction temperatures from −40 °C to 125 °C.",
+      "TI now makes the LP2950 on a new chip as well as the original legacy chip and specifies the two separately. At a 100 mA load the legacy chip drops typically 380 mV and the new chip 340 mV, and with a 100 µA load the ground current is typically 75 µA on the legacy chip and 50 µA on the new one. The LP2951 in the same datasheet adds shutdown and error-flag pins and an adjustable output.",
+      "Mirai supplies the LP2950 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LP2950.",
+      "Figures differ between TI's legacy and new chips, and parts from other makers follow their own datasheets, so confirm the maker and date code with your quote."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lf347",
+    "partNumber": "LF347",
+    "fullSlug": "integrated-circuit/lf347",
+    "name": "LF347 Quad FET-Input Operational Amplifier",
+    "h1": "LF347 Quad FET-Input Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to ±18 V",
+    "currentOutput": "",
+    "applications": "High-speed integrators, Digital-to-analog converters, Sample-and-hold circuits, UPS systems, AC inverter and VF drives, Solar inverters, Pro audio mixers, Oscilloscopes",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf347.pdf",
+    "priority": "Medium",
+    "shortDescription": "LF347 quad FET-input operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Channels": "Four",
+      "Input type": "Matched high-voltage FET inputs with very low input bias and offset current",
+      "Input bias current": "1 pA typical, 200 pA maximum at 25 °C on TI's new die; 50 pA typical in the earlier revision",
+      "Slew rate": "20 V/µs typical on the new die; 13 V/µs in the earlier revision",
+      "Unity-gain bandwidth": "5.25 MHz typical on the new die; 3 MHz in the earlier revision",
+      "Supply current": "3.75 mA typical on the new die; 8 mA in the earlier revision",
+      "Supply voltage": "±18 V absolute maximum",
+      "Operating temperature": "0 °C to 70 °C",
+      "Packages (TI)": "14-pin PDIP (N) and SOIC (D)",
+      "Reference part": "LF347 and LF347B (Texas Instruments)"
+    },
+    "metaTitle": "LF347 Quad FET-Input Op-Amp IC | Buy in India",
+    "metaDescription": "LF347 quad FET-input operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LF347 IC",
+    "lsiKeywords": "LF347 price India, buy LF347 online, LF347 datasheet, quad fet-input op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LF347?",
+        "a": "The LF347 is a quad FET-input operational amplifier. It draws little supply current yet keeps a large gain-bandwidth product and a fast slew rate, and its matched high-voltage FET inputs give very low input bias and offset current."
+      },
+      {
+        "q": "What is the LF347 used for?",
+        "a": "Typical uses include high-speed integrators, digital-to-analog converters, sample-and-hold circuits, UPS systems, AC inverter and VF drives, solar inverters, pro audio mixers, and oscilloscopes."
+      },
+      {
+        "q": "What supply voltage does the LF347 need?",
+        "a": "The Texas Instruments datasheet for the LF347 and LF347B gives a supply range of up to ±18 V."
+      },
+      {
+        "q": "What is the LF347 price in India?",
+        "a": "The LF347 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LF444 – Quad Low-Power JFET Op-Amp",
+        "toPartNumber": "LF444",
+        "toSlug": "integrated-circuit/lf444",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "TL084 – Quad JFET-Input Operational Amplifier",
+        "toPartNumber": "TL084",
+        "toSlug": "integrated-circuit/tl084",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM324 / LM2902 quad op-amp",
+        "toPartNumber": "LM324",
+        "toSlug": "integrated-circuit/lm324",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LF347, LF347B FET-Input Quad Operational Amplifiers",
+          "docNumber": "SLOS013D",
+          "revision": "Rev. D, December 2026",
+          "url": "https://www.ti.com/lit/ds/symlink/lf347.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LF347 is a low-cost, high-speed quad op-amp with FET inputs. It draws little supply current yet keeps a large gain-bandwidth product and a fast slew rate, and its matched high-voltage FET inputs give very low input bias and offset current.",
+      "Typical uses are high-speed integrators, digital-to-analog converters and sample-and-hold circuits. The LF347B is the same quad op-amp with a tighter offset-voltage limit, 5 mV maximum against 10 mV at 25 °C. Both are specified for 0 °C to 70 °C and come in 14-pin DIP and SOIC packages.",
+      "Mirai supplies the LF347 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LF347 and LF347B.",
+      "TI revised this datasheet in December 2026 for a new die and changed many typical figures, among them input bias current, slew rate, bandwidth and supply current. Parts made earlier follow the datasheet of their own date, so confirm the maker and date code with your quote."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "rc4136",
+    "partNumber": "RC4136",
+    "fullSlug": "integrated-circuit/rc4136",
+    "name": "RC4136 Quad General-Purpose Operational Amplifier",
+    "h1": "RC4136 Quad General-Purpose Operational Amplifier",
+    "category": "integrated-circuit",
+    "categoryLabel": "Op-Amp",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "up to ±18 V",
+    "currentOutput": "",
+    "applications": "Voltage followers, General-purpose amplifier circuits",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/rc4136.pdf",
+    "priority": "Medium",
+    "shortDescription": "RC4136 quad general-purpose operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Channels": "Four, each electrically similar to the µA741 without offset null",
+      "Unity-gain bandwidth": "3 MHz typical",
+      "Noise": "8 nV/√Hz typical at 1 kHz",
+      "Compensation": "Internal; no external components needed",
+      "Protection": "Continuous short-circuit protection; no latch-up",
+      "Supply voltage": "18 V maximum per supply (RC4136)",
+      "Operating temperature": "0 °C to 70 °C (RC4136)",
+      "Packages (TI)": "14-pin SOIC (D) and PDIP (N)",
+      "Interchangeable with": "Raytheon RC4136",
+      "Reference part": "RC4136 (Texas Instruments)"
+    },
+    "metaTitle": "RC4136 Quad Op-Amp IC | Buy in India",
+    "metaDescription": "RC4136 quad general-purpose operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "RC4136 IC",
+    "lsiKeywords": "RC4136 price India, buy RC4136 online, RC4136 datasheet, quad op-amp",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the RC4136?",
+        "a": "The RC4136 is a quad general-purpose operational amplifier. Internal frequency compensation keeps it stable without external components, and it is short-circuit protected."
+      },
+      {
+        "q": "What is the RC4136 used for?",
+        "a": "Typical uses include voltage followers and general-purpose amplifier circuits."
+      },
+      {
+        "q": "What supply voltage does the RC4136 need?",
+        "a": "The Texas Instruments datasheet for the RC4136 gives a supply range of up to ±18 V."
+      },
+      {
+        "q": "What is the RC4136 price in India?",
+        "a": "The RC4136 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LF347 – Quad FET-Input Op-Amp",
+        "toPartNumber": "LF347",
+        "toSlug": "integrated-circuit/lf347",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM324 / LM2902 quad op-amp",
+        "toPartNumber": "LM324",
+        "toSlug": "integrated-circuit/lm324",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "UA741CP – General Purpose Op-Amp",
+        "toPartNumber": "UA741CP",
+        "toSlug": "integrated-circuit/ua741cp",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "RC4136, RM4136, RV4136 Quad General-Purpose Operational Amplifiers",
+          "docNumber": "SLOS072A",
+          "revision": "Rev. A, January 2002",
+          "url": "https://www.ti.com/lit/ds/symlink/rc4136.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The RC4136 is a quad general-purpose op-amp in which each amplifier is electrically similar to the µA741, except that offset null is not provided. Internal frequency compensation keeps it stable without external components, and it is short-circuit protected.",
+      "Its high common-mode input voltage range and freedom from latch-up make it well suited to voltage followers. Unity-gain bandwidth is typically 3 MHz and noise typically 8 nV/√Hz at 1 kHz, with gain and phase matched between the four amplifiers. The RC4136 is specified for 0 °C to 70 °C.",
+      "Mirai supplies the RC4136 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the RC4136."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn75176b",
+    "partNumber": "SN75176B",
+    "fullSlug": "integrated-circuit/sn75176b",
+    "name": "SN75176B / SN65176B Differential Bus Transceiver for RS-485 and RS-422",
+    "h1": "SN75176B / SN65176B Differential Bus Transceiver for RS-485 and RS-422",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "4.75 V to 5.25 V",
+    "currentOutput": "",
+    "applications": "Chemical and gas sensors, Digital signage, Human machine interfaces (HMI), Motor controls, TETRA base stations, Telecommunication towers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn75176b.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN75176B / SN65176B differential bus transceiver for RS-485 and RS-422. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "TIA/EIA-422-B and TIA/EIA-485-A; ITU V.11 and X.27",
+      "Configuration": "One 3-state driver and one 3-state receiver sharing the bus port",
+      "Enables": "Driver active high, receiver active low; can be tied together for direction control",
+      "Driver output": "±60 mA maximum, with positive and negative current limiting",
+      "Receiver": "±200 mV sensitivity, 50 mV typical hysteresis, 12 kΩ minimum input impedance",
+      "Bus voltage range": "−7 V to 12 V",
+      "Supply voltage": "5 V (4.75 V to 5.25 V)",
+      "Protection": "Thermal shutdown",
+      "Operating temperature": "0 °C to 70 °C (SN75176B); −40 °C to 105 °C (SN65176B)",
+      "Packages (TI)": "8-pin PDIP (P) and SOIC (D)",
+      "Reference part": "SN75176B (Texas Instruments)"
+    },
+    "metaTitle": "SN75176B / SN65176B RS-485 Bus Transceiver IC | Buy in India",
+    "metaDescription": "SN75176B / SN65176B differential bus transceiver for RS-485 and RS-422. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN75176B IC",
+    "lsiKeywords": "SN75176B price India, SN65176B price India, buy SN75176B online, SN75176B datasheet, rs-485 bus transceiver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN75176B?",
+        "a": "The SN75176B is a differential bus transceiver for RS-485 and RS-422. It combines a 3-state differential line driver and a differential-input line receiver, both running from a single 5 V supply."
+      },
+      {
+        "q": "What is the SN75176B used for?",
+        "a": "Typical uses include chemical and gas sensors, digital signage, human machine interfaces (HMI), motor controls, TETRA base stations, and telecommunication towers."
+      },
+      {
+        "q": "What supply voltage does the SN75176B need?",
+        "a": "The Texas Instruments datasheet for the SN75176B gives a supply range of 4.75 V to 5.25 V."
+      },
+      {
+        "q": "What is the SN75176B price in India?",
+        "a": "The SN75176B is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN65HVD3082E – Low-Power RS-485 Transceiver",
+        "toPartNumber": "SN65HVD3082E",
+        "toSlug": "integrated-circuit/sn65hvd3082e",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75179B – RS-485 Driver/Receiver Pair",
+        "toPartNumber": "SN75179B",
+        "toSlug": "integrated-circuit/sn75179b",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "MC3486 – Quadruple Differential Line Receiver with 3-State Outputs",
+        "toPartNumber": "MC3486",
+        "toSlug": "integrated-circuit/mc3486",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SNx5176B Differential Bus Transceivers",
+          "docNumber": "SLLS101I",
+          "revision": "Rev. I, August 2025",
+          "url": "https://www.ti.com/lit/ds/symlink/sn75176b.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN75176B is a differential bus transceiver for bidirectional data on multipoint bus lines, meeting TIA/EIA-422-B and TIA/EIA-485-A and ITU V.11 and X.27. It combines a 3-state differential line driver and a differential-input line receiver, both running from a single 5 V supply.",
+      "The driver enable is active high and the receiver enable active low, so the two can be tied together as one direction-control line. The driver outputs and receiver inputs are joined internally to form the bus port. The driver delivers up to ±60 mA with positive and negative current limiting and thermal shutdown; the receiver has ±200 mV sensitivity, 50 mV typical hysteresis and at least 12 kΩ input impedance.",
+      "Mirai supplies the SN75176B on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN75176B.",
+      "Parts marked SN75176 without the B suffix are not covered by this TI datasheet, so check the datasheet of the maker you receive."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn65hvd3082e",
+    "partNumber": "SN65HVD3082E",
+    "fullSlug": "integrated-circuit/sn65hvd3082e",
+    "name": "SN65HVD3082E Low-Power RS-485 Transceiver",
+    "h1": "SN65HVD3082E Low-Power RS-485 Transceiver",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "5 V",
+    "currentOutput": "",
+    "applications": "Energy meter networks, Motor control, Power inverters, Industrial automation, Building automation networks, Battery-powered applications, Telecommunications equipment",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN65HVD3082E low-power RS-485 transceiver. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standard": "TIA/EIA-485-A",
+      "Configuration": "Half duplex",
+      "Signaling rate": "Up to 200 kbps, with controlled transition times",
+      "Supply current": "0.3 mA typical active; about 1 nA in shutdown",
+      "Bus loading": "1/8 unit load, up to 256 nodes on a bus",
+      "ESD protection": "Bus pins up to 15 kV",
+      "Receiver": "Fail-safe for open, shorted and idle bus",
+      "Supply voltage": "5 V",
+      "Footprint": "Industry-standard SN75176",
+      "Operating temperature": "−40 °C to 85 °C; to 105 °C in the D package",
+      "Packages (TI)": "8-pin SOIC (D), VSSOP (DGK) and PDIP (P)",
+      "Reference part": "SN65HVD3082E (Texas Instruments)"
+    },
+    "metaTitle": "SN65HVD3082E Low-Power RS-485 Transceiver IC | Buy in India",
+    "metaDescription": "SN65HVD3082E low-power RS-485 transceiver. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN65HVD3082E IC",
+    "lsiKeywords": "SN65HVD3082E price India, buy SN65HVD3082E online, SN65HVD3082E datasheet, low-power rs-485 transceiver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN65HVD3082E?",
+        "a": "The SN65HVD3082E is a low-power RS-485 transceiver."
+      },
+      {
+        "q": "What is the SN65HVD3082E used for?",
+        "a": "Typical uses include energy meter networks, motor control, power inverters, industrial automation, building automation networks, battery-powered applications and telecommunications equipment."
+      },
+      {
+        "q": "What supply voltage does the SN65HVD3082E need?",
+        "a": "The Texas Instruments datasheet for the SN65HVD3082E gives a supply range of 5 V."
+      },
+      {
+        "q": "What is the SN65HVD3082E price in India?",
+        "a": "The SN65HVD3082E is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN75176B – RS-485 Bus Transceiver",
+        "toPartNumber": "SN75176B",
+        "toSlug": "integrated-circuit/sn75176b",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75179B – RS-485 Driver/Receiver Pair",
+        "toPartNumber": "SN75179B",
+        "toSlug": "integrated-circuit/sn75179b",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "MAX232 RS-232 transceivers",
+        "toPartNumber": "MAX232",
+        "toSlug": "integrated-circuit/max232",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SNx5HVD308xE Low-Power RS-485 Transceivers",
+          "docNumber": "SLLS562O",
+          "revision": "Rev. O, July 2023",
+          "url": "https://www.ti.com/lit/ds/symlink/sn65hvd3082e.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN65HVD3082E is a half-duplex transceiver for RS-485 data bus networks, powered by 5 V and fully compliant with TIA/EIA-485-A. Its controlled transition times suit it to data over long twisted-pair cables, it is optimized for signaling rates up to 200 kbps, and it matches the industry-standard SN75176 footprint.",
+      "It draws typically 0.3 mA apart from the load, and a few nanoamps in shutdown. As a 1/8 unit load it allows up to 256 nodes on one bus, its bus pins carry ESD protection up to 15 kV, and its receiver is fail-safe for an open, shorted or idle bus. Power-on reset holds the outputs at high impedance until the supply is stable, and thermal shutdown protects it from system faults.",
+      "Mirai supplies the SN65HVD3082E on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN65HVD3082E."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn75172",
+    "partNumber": "SN75172",
+    "fullSlug": "integrated-circuit/sn75172",
+    "name": "SN75172 Quadruple Differential Line Driver for RS-422 and RS-485",
+    "h1": "SN75172 Quadruple Differential Line Driver for RS-422 and RS-485",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "single 5 V",
+    "currentOutput": "",
+    "applications": "Chemical and gas sensors, Field transmitters for temperature and pressure, Brushless and brushed DC motor drives, Temperature sensors and controllers using Modbus",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn75172.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN75172 quadruple differential line driver for RS-422 and RS-485. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "EIA/TIA-422-B and RS-485; ITU V.11",
+      "Channels": "Four differential drivers",
+      "Data rate": "Up to 4 megabaud",
+      "Outputs": "3-state; common-mode output range −7 V to 12 V",
+      "Enables": "Active high and active low",
+      "Protection": "Positive and negative current limiting; thermal shutdown near 150 °C junction",
+      "Supply voltage": "Single 5 V",
+      "Operating temperature": "0 °C to 70 °C",
+      "Interchangeable with": "AM26LS31 (logic)",
+      "Packages (TI)": "16-pin PDIP (N) and 20-pin SOIC (DW)",
+      "Reference part": "SN75172 (Texas Instruments)"
+    },
+    "metaTitle": "SN75172 Quad RS-485 Line Driver IC | Buy in India",
+    "metaDescription": "SN75172 quadruple differential line driver for RS-422 and RS-485. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN75172 IC",
+    "lsiKeywords": "SN75172 price India, buy SN75172 online, SN75172 datasheet, quad rs-485 line driver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN75172?",
+        "a": "The SN75172 is a quadruple differential line driver for RS-422 and RS-485. It is optimized for balanced multipoint bus transmission at up to 4 megabaud, and each driver has wide positive and negative common-mode output ranges, which suits party-line use in noisy environments."
+      },
+      {
+        "q": "What is the SN75172 used for?",
+        "a": "Typical uses include chemical and gas sensors, field transmitters for temperature and pressure, brushless and brushed DC motor drives, and temperature sensors and controllers using Modbus."
+      },
+      {
+        "q": "What supply voltage does the SN75172 need?",
+        "a": "The Texas Instruments datasheet for the SN75172 gives a supply range of single 5 V."
+      },
+      {
+        "q": "What is the SN75172 price in India?",
+        "a": "The SN75172 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN75173 – Quad RS-485 Line Receiver",
+        "toPartNumber": "SN75173",
+        "toSlug": "integrated-circuit/sn75173",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75175 – Quad RS-485 Line Receiver",
+        "toPartNumber": "SN75175",
+        "toSlug": "integrated-circuit/sn75175",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "AM26LV31 – Low-Voltage High-Speed Quadruple Differential Line Driver",
+        "toPartNumber": "AM26LV31",
+        "toSlug": "integrated-circuit/am26lv31",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SN75172 Quadruple Differential Line Driver",
+          "docNumber": "SLLS038C",
+          "revision": "Rev. C, April 2024",
+          "url": "https://www.ti.com/lit/ds/symlink/sn75172.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN75172 holds four differential line drivers that meet EIA/TIA-422-B, RS-485 and ITU V.11. It is optimized for balanced multipoint bus transmission at up to 4 megabaud, and each driver has wide positive and negative common-mode output ranges, which suits party-line use in noisy environments.",
+      "Positive and negative current limiting and thermal shutdown at about 150 °C junction temperature protect it from line faults. It runs from a single 5 V supply, has active-high and active-low enables, is logically interchangeable with the AM26LS31, and works best with the SN75173 or SN75175 quad line receivers.",
+      "Mirai supplies the SN75172 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN75172."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn75173",
+    "partNumber": "SN75173",
+    "fullSlug": "integrated-circuit/sn75173",
+    "name": "SN75173 Quadruple Differential Line Receiver for RS-422 and RS-485",
+    "h1": "SN75173 Quadruple Differential Line Receiver for RS-422 and RS-485",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "single 5 V",
+    "currentOutput": "",
+    "applications": "Motor drives, Factory automation and control",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn75173.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN75173 quadruple differential line receiver for RS-422 and RS-485. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "TIA/EIA-422-B, TIA/EIA-423-B and TIA/EIA-485-A; ITU V.10, V.11, X.26 and X.27",
+      "Channels": "Four differential receivers",
+      "Data rate": "Up to 10 Mbps",
+      "Common-mode input range": "−12 V to 12 V",
+      "Input sensitivity": "±200 mV",
+      "Hysteresis": "50 mV typical",
+      "Input impedance": "12 kΩ minimum",
+      "Enables": "Two OR enables shared by all four, one active high and one active low",
+      "Fail-safe": "Outputs high when inputs are open",
+      "Supply voltage": "Single 5 V",
+      "Operating temperature": "0 °C to 70 °C",
+      "Replaces": "AM26LS32, pin for pin",
+      "Packages (TI)": "16-pin SOIC (D) and PDIP (N)",
+      "Reference part": "SN75173 (Texas Instruments)"
+    },
+    "metaTitle": "SN75173 Quad RS-485 Line Receiver IC | Buy in India",
+    "metaDescription": "SN75173 quadruple differential line receiver for RS-422 and RS-485. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN75173 IC",
+    "lsiKeywords": "SN75173 price India, buy SN75173 online, SN75173 datasheet, quad rs-485 line receiver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN75173?",
+        "a": "The SN75173 is a quadruple differential line receiver for RS-422 and RS-485. The four receivers share two OR enable inputs, one active high and the other active low."
+      },
+      {
+        "q": "What is the SN75173 used for?",
+        "a": "Typical uses include motor drives and factory automation and control."
+      },
+      {
+        "q": "What supply voltage does the SN75173 need?",
+        "a": "The Texas Instruments datasheet for the SN75173 gives a supply range of single 5 V."
+      },
+      {
+        "q": "What is the SN75173 price in India?",
+        "a": "The SN75173 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN75172 – Quad RS-485 Line Driver",
+        "toPartNumber": "SN75172",
+        "toSlug": "integrated-circuit/sn75172",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75175 – Quad RS-485 Line Receiver",
+        "toPartNumber": "SN75175",
+        "toSlug": "integrated-circuit/sn75175",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "MC3486 – Quadruple Differential Line Receiver with 3-State Outputs",
+        "toPartNumber": "MC3486",
+        "toSlug": "integrated-circuit/mc3486",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SNx5173 Quadruple Differential Line Receivers",
+          "docNumber": "SLLS144F",
+          "revision": "Rev. F, October 2023",
+          "url": "https://www.ti.com/lit/ds/symlink/sn75173.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN75173 holds four differential line receivers for balanced multipoint bus transmission at up to 10 megabits per second, meeting TIA/EIA-422-B, -423-B and -485-A and several ITU recommendations. The four receivers share two OR enable inputs, one active high and the other active low.",
+      "High input impedance, input hysteresis and ±200 mV sensitivity over a −12 V to 12 V common-mode range give it good noise immunity, and its fail-safe design keeps the outputs high when the inputs are open. It is a pin-for-pin replacement for the AM26LS32 and works best with the SN75172 or SN75174 quad line drivers.",
+      "Mirai supplies the SN75173 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN75173."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn75175",
+    "partNumber": "SN75175",
+    "fullSlug": "integrated-circuit/sn75175",
+    "name": "SN75175 / SN65175 Quadruple Differential Line Receiver with 3-State Outputs",
+    "h1": "SN75175 / SN65175 Quadruple Differential Line Receiver with 3-State Outputs",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "single 5 V",
+    "currentOutput": "",
+    "applications": "Motor drives, Factory automation and control",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn75175.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN75175 / SN65175 quadruple differential line receiver with 3-state outputs. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "EIA/TIA-422-B, RS-423-B and RS-485; ITU V.10, V.11, X.26 and X.27",
+      "Channels": "Four differential receivers",
+      "Data rate": "Up to 10 Mbps",
+      "Common-mode input range": "−12 V to 12 V",
+      "Input sensitivity": "±200 mV",
+      "Hysteresis": "50 mV typical",
+      "Input impedance": "12 kΩ minimum",
+      "Enables": "One active-high enable per pair of receivers",
+      "Supply voltage": "Single 5 V",
+      "Operating temperature": "0 °C to 70 °C (SN75175); −40 °C to 85 °C (SN65175)",
+      "Replaces": "MC3486, plug in",
+      "Packages (TI)": "16-pin PDIP (N), SOIC (D) and SOP (NS)",
+      "Reference part": "SN75175 (Texas Instruments)"
+    },
+    "metaTitle": "SN75175 / SN65175 Quad RS-485 Line Receiver IC | Mirai",
+    "metaDescription": "SN75175 / SN65175 quadruple differential line receiver with 3-state outputs. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN75175 IC",
+    "lsiKeywords": "SN75175 price India, SN65175 price India, buy SN75175 online, SN75175 datasheet, quad rs-485 line receiver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN75175?",
+        "a": "The SN75175 is a quadruple differential line receiver with 3-state outputs. Each of its two pairs of receivers has a common active-high enable."
+      },
+      {
+        "q": "What is the SN75175 used for?",
+        "a": "Typical uses include motor drives and factory automation and control."
+      },
+      {
+        "q": "What supply voltage does the SN75175 need?",
+        "a": "The Texas Instruments datasheet for the SN75175 gives a supply range of single 5 V."
+      },
+      {
+        "q": "What is the SN75175 price in India?",
+        "a": "The SN75175 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN75172 – Quad RS-485 Line Driver",
+        "toPartNumber": "SN75172",
+        "toSlug": "integrated-circuit/sn75172",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75173 – Quad RS-485 Line Receiver",
+        "toPartNumber": "SN75173",
+        "toSlug": "integrated-circuit/sn75173",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "MC3486 – Quadruple Differential Line Receiver with 3-State Outputs",
+        "toPartNumber": "MC3486",
+        "toSlug": "integrated-circuit/mc3486",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SNx5175 Quadruple Differential Line Receivers",
+          "docNumber": "SLLS145D",
+          "revision": "Rev. D, October 2023",
+          "url": "https://www.ti.com/lit/ds/symlink/sn75175.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN75175 holds four differential line receivers with 3-state outputs for balanced multipoint bus transmission at up to 10 megabits per second, meeting EIA/TIA-422-B, RS-423-B, RS-485 and several ITU recommendations. Each of its two pairs of receivers has a common active-high enable.",
+      "High input impedance, input hysteresis and ±200 mV sensitivity over a ±12 V common-mode range give it good noise immunity. It is a plug-in replacement for the MC3486 and works best with the SN75172 or SN75174 quad line drivers. The SN65175 is the same receiver specified for −40 °C to 85 °C.",
+      "Mirai supplies the SN75175 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN75175."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn751177",
+    "partNumber": "SN751177",
+    "fullSlug": "integrated-circuit/sn751177",
+    "name": "SN751177 / SN751178 Dual Differential Driver and Receiver",
+    "h1": "SN751177 / SN751178 Dual Differential Driver and Receiver",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "single 5 V",
+    "currentOutput": "",
+    "applications": "Motor drives, Factory automation, Building automation",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn751177.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN751177 / SN751178 dual differential driver and receiver. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "TIA/EIA-422-B and TIA/EIA-485-A; ITU V.10 and V.11",
+      "Channels": "Two drivers and two receivers",
+      "Data rate": "Up to 10 Mbps",
+      "Driver": "3-state outputs, positive and negative current limiting, thermal shutdown",
+      "Receiver": "±200 mV sensitivity over −12 V to 12 V, 50 mV typical hysteresis, 12 kΩ minimum input impedance; 3-state outputs on the SN751177 only",
+      "Supply voltage": "Single 5 V",
+      "Operating temperature": "−20 °C to 85 °C",
+      "Package (TI)": "16-pin PDIP (N)",
+      "Reference part": "SN751177 and SN751178 (Texas Instruments)"
+    },
+    "metaTitle": "SN751177 / SN751178 Dual RS-485 Driver/Receiver IC | Mirai",
+    "metaDescription": "SN751177 / SN751178 dual differential driver and receiver. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN751177 IC",
+    "lsiKeywords": "SN751177 price India, SN751178 price India, buy SN751177 online, SN751177 datasheet, dual rs-485 driver/receiver",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN751177?",
+        "a": "The SN751177 is a dual differential driver and receiver. They are designed to improve full-duplex data communication over long bus lines, and meet TIA/EIA-422-B, TIA/EIA-485-A and ITU V.10 and V.11."
+      },
+      {
+        "q": "What is the SN751177 used for?",
+        "a": "Typical uses include motor drives, factory automation and building automation."
+      },
+      {
+        "q": "What supply voltage does the SN751177 need?",
+        "a": "The Texas Instruments datasheet for the SN751177 and SN751178 gives a supply range of single 5 V."
+      },
+      {
+        "q": "What is the SN751177 price in India?",
+        "a": "The SN751177 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN75179B – RS-485 Driver/Receiver Pair",
+        "toPartNumber": "SN75179B",
+        "toSlug": "integrated-circuit/sn75179b",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75176B – RS-485 Bus Transceiver",
+        "toPartNumber": "SN75176B",
+        "toSlug": "integrated-circuit/sn75176b",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75172 – Quad RS-485 Line Driver",
+        "toPartNumber": "SN75172",
+        "toSlug": "integrated-circuit/sn75172",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SN751177, SN751178 Dual Differential Drivers and Receivers",
+          "docNumber": "SLLS059E",
+          "revision": "Rev. E, February 2024",
+          "url": "https://www.ti.com/lit/ds/symlink/sn751177.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN751177 and SN751178 each hold two differential drivers and two receivers for balanced multipoint bus transmission at up to 10 Mbit/s. They are designed to improve full-duplex data communication over long bus lines, and meet TIA/EIA-422-B, TIA/EIA-485-A and ITU V.10 and V.11.",
+      "The driver outputs limit both positive and negative currents and have thermal shutdown for line faults. The receivers have at least 12 kΩ input impedance, ±200 mV sensitivity over a −12 V to 12 V common-mode range and 50 mV typical hysteresis, and their fail-safe design keeps the outputs high when the inputs are open. Only the SN751177 has 3-state receiver outputs.",
+      "Mirai supplies the SN751177 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN751177 and SN751178."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn75179b",
+    "partNumber": "SN75179B",
+    "fullSlug": "integrated-circuit/sn75179b",
+    "name": "SN75179B Differential Driver and Receiver Pair for RS-422 and RS-485",
+    "h1": "SN75179B Differential Driver and Receiver Pair for RS-422 and RS-485",
+    "category": "integrated-circuit",
+    "categoryLabel": "Interface IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "single 5 V",
+    "currentOutput": "",
+    "applications": "Full-duplex RS-422 and RS-485 links, Long bus lines",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn75179b.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN75179B differential driver and receiver pair for RS-422 and RS-485. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Standards": "TIA/EIA-422-B and TIA/EIA-485-A; ITU V.11",
+      "Configuration": "One driver and one receiver, full duplex",
+      "Bus voltage range": "−7 V to 12 V",
+      "Driver output": "60 mA maximum, positive and negative current limiting",
+      "Driver protection": "Thermal shutdown near 150 °C junction",
+      "Receiver": "±200 mV sensitivity, 50 mV typical hysteresis, 12 kΩ minimum input impedance",
+      "Supply voltage": "Single 5 V",
+      "Operating temperature": "0 °C to 70 °C",
+      "Packages (TI)": "8-pin PDIP (P), SOIC (D) and SOP (PS)",
+      "Reference part": "SN75179B (Texas Instruments)"
+    },
+    "metaTitle": "SN75179B RS-485 Driver/Receiver Pair IC | Buy in India",
+    "metaDescription": "SN75179B differential driver and receiver pair for RS-422 and RS-485. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN75179B IC",
+    "lsiKeywords": "SN75179B price India, buy SN75179B online, SN75179B datasheet, rs-485 driver/receiver pair",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN75179B?",
+        "a": "The SN75179B is a differential driver and receiver pair for RS-422 and RS-485. It is designed to improve full-duplex data communication over long bus lines."
+      },
+      {
+        "q": "What is the SN75179B used for?",
+        "a": "Typical uses include full-duplex RS-422 and RS-485 links and long bus lines."
+      },
+      {
+        "q": "What supply voltage does the SN75179B need?",
+        "a": "The Texas Instruments datasheet for the SN75179B gives a supply range of single 5 V."
+      },
+      {
+        "q": "What is the SN75179B price in India?",
+        "a": "The SN75179B is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN75176B – RS-485 Bus Transceiver",
+        "toPartNumber": "SN75176B",
+        "toSlug": "integrated-circuit/sn75176b",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN751177 – Dual RS-485 Driver/Receiver",
+        "toPartNumber": "SN751177",
+        "toSlug": "integrated-circuit/sn751177",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN65HVD3082E – Low-Power RS-485 Transceiver",
+        "toPartNumber": "SN65HVD3082E",
+        "toSlug": "integrated-circuit/sn65hvd3082e",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SN75179B Differential Driver and Receiver Pair",
+          "docNumber": "SLLS003G",
+          "revision": "Rev. G, April 2025",
+          "url": "https://www.ti.com/lit/ds/symlink/sn75179b.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN75179B is a differential driver and receiver pair for balanced transmission lines, meeting TIA/EIA-422-B, TIA/EIA-485-A and ITU V.11. It is designed to improve full-duplex data communication over long bus lines.",
+      "The driver limits both positive and negative output currents, drives loads of up to 60 mA, and shuts down at a junction temperature of about 150 °C to protect against line faults. The receiver has high input impedance, input hysteresis and ±200 mV sensitivity over a −7 V to 12 V common-mode range. It runs from a single 5 V supply and is specified for 0 °C to 70 °C.",
+      "Mirai supplies the SN75179B on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN75179B.",
+      "Parts marked SN75179 without the B suffix are not covered by this TI datasheet, so check the datasheet of the maker you receive."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "sn75468",
+    "partNumber": "SN75468",
+    "fullSlug": "integrated-circuit/sn75468",
+    "name": "SN75468 / SN75469 High-Voltage Darlington Transistor Array",
+    "h1": "SN75468 / SN75469 High-Voltage Darlington Transistor Array",
+    "category": "integrated-circuit",
+    "categoryLabel": "Driver IC",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Relay drivers, Hammer drivers, Lamp drivers, Display drivers (LED and gas discharge), Line drivers, Logic buffers",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn75468.pdf",
+    "priority": "Medium",
+    "shortDescription": "SN75468 / SN75469 high-voltage Darlington transistor array. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Channels": "Seven NPN Darlington pairs",
+      "Collector current": "500 mA per pair; pairs can be paralleled",
+      "Output voltage": "100 V",
+      "Clamp diodes": "Common-cathode, for inductive loads",
+      "Input resistor": "2.7 kΩ for TTL and 5 V CMOS (SN75468); 10.5 kΩ for 6 V to 15 V CMOS and PMOS (SN75469)",
+      "Packages (TI)": "16-pin SOIC (D), PDIP (N) and SOP (NS)",
+      "Reference part": "SN75468 and SN75469 (Texas Instruments)"
+    },
+    "metaTitle": "SN75468 / SN75469 7-Channel 100V Darlington Array IC | Mirai",
+    "metaDescription": "SN75468 / SN75469 high-voltage Darlington transistor array. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "SN75468 IC",
+    "lsiKeywords": "SN75468 price India, SN75469 price India, buy SN75468 online, SN75468 datasheet, 7-channel 100v darlington array",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the SN75468?",
+        "a": "The SN75468 is a high-voltage Darlington transistor array. Each pair is rated for 500 mA, and pairs can be paralleled for more current."
+      },
+      {
+        "q": "What is the SN75468 used for?",
+        "a": "Typical uses include relay drivers, hammer drivers, lamp drivers, display drivers (LED and gas discharge), line drivers, and logic buffers."
+      },
+      {
+        "q": "What is the SN75468 price in India?",
+        "a": "The SN75468 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "ULN2003 Darlington array",
+        "toPartNumber": "ULN2003",
+        "toSlug": "integrated-circuit/uln2003",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM395 – Protected Power Transistor",
+        "toPartNumber": "LM395",
+        "toSlug": "integrated-circuit/lm395",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "SN7546x Darlington Transistor Arrays",
+          "docNumber": "SLRS023E",
+          "revision": "Rev. E, January 2015",
+          "url": "https://www.ti.com/lit/ds/symlink/sn75468.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The SN75468 and SN75469 are high-voltage, high-current Darlington arrays, each with seven NPN Darlington pairs whose outputs withstand 100 V and have common-cathode clamp diodes for switching inductive loads. Each pair is rated for 500 mA, and pairs can be paralleled for more current.",
+      "The SN75468 has a 2.7 kΩ series base resistor on each input so it works directly from TTL or 5 V CMOS; the SN75469 has 10.5 kΩ to work directly from CMOS or PMOS running at 6 V to 15 V, and needs less input current. TI describes them as higher-voltage versions of the ULN2003A and ULN2004A for the commercial temperature range.",
+      "Mirai supplies the SN75468 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN75468 and SN75469."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm336-2-5",
+    "partNumber": "LM336-2.5",
+    "fullSlug": "voltage-regulator/lm336-2-5",
+    "name": "LM336-2.5 2.5 V Shunt Voltage Reference",
+    "h1": "LM336-2.5 2.5 V Shunt Voltage Reference",
+    "category": "voltage-regulator",
+    "categoryLabel": "Voltage Reference",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Digital voltmeters, Power supplies, Op-amp circuits, References from 5 V logic supplies",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm336-2.5.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM336-2.5 2.5 V shunt voltage reference. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Reference voltage": "2.49 V typical at 1 mA, 25 °C; 2.39 V to 2.59 V (LM336-2.5), 2.44 V to 2.54 V (LM336B-2.5)",
+      "Operating current": "400 µA to 10 mA",
+      "Reference impedance": "0.2 Ω typical, 1 Ω maximum at 25 °C (LM336-2.5)",
+      "Adjust terminal": "Trims the reference voltage and temperature coefficient",
+      "Operating temperature": "0 °C to 70 °C",
+      "Packages (TI)": "8-pin SOIC (D) and TO-92 (LP)",
+      "Reference part": "LM336-2.5 and LM336B-2.5 (Texas Instruments)"
+    },
+    "metaTitle": "LM336-2.5 2.5V Shunt Voltage Reference | Buy in India",
+    "metaDescription": "LM336-2.5 2.5 V shunt voltage reference. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM336-2.5 voltage reference",
+    "lsiKeywords": "LM336-2.5 price India, buy LM336-2.5 online, LM336-2.5 datasheet, 2.5v shunt voltage reference",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM336-2.5?",
+        "a": "The LM336-2.5 is a 2.5 V shunt voltage reference."
+      },
+      {
+        "q": "What is the LM336-2.5 used for?",
+        "a": "Typical uses include digital voltmeters, power supplies, op-amp circuits and references from 5 V logic supplies."
+      },
+      {
+        "q": "What is the LM336-2.5 price in India?",
+        "a": "The LM336-2.5 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM285-2.5 – 2.5V Micropower Voltage Reference",
+        "toPartNumber": "LM285-2.5",
+        "toSlug": "voltage-regulator/lm285-2-5",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM336-5.0 – 5.0V Shunt Voltage Reference",
+        "toPartNumber": "LM336-5.0",
+        "toSlug": "voltage-regulator/lm336-5-0",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "TL431 / TL432 adjustable shunt regulator",
+        "toPartNumber": "TL431",
+        "toSlug": "integrated-circuit/tl431",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM236-2.5, LM336-2.5, LM336B-2.5 2.5-V Integrated Reference Circuits",
+          "docNumber": "SLVS063E",
+          "revision": "Rev. E, October 2003",
+          "url": "https://www.ti.com/lit/ds/symlink/lm336-2.5.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM336-2.5 is a precision 2.5 V shunt regulator diode that behaves like a low-temperature-coefficient 2.5 V zener with a dynamic impedance of about 0.2 Ω. A third terminal lets the reference voltage and its temperature coefficient be trimmed easily.",
+      "It is useful as a precision low-voltage reference for digital voltmeters, power supplies and op-amp circuits, and makes it easy to get a stable reference from a 5 V logic supply. As a shunt regulator it works as either a positive or a negative reference, over 400 µA to 10 mA of current. The LM336B-2.5 is the tighter-tolerance grade.",
+      "Mirai supplies the LM336-2.5 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM336-2.5 and LM336B-2.5."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm336-5-0",
+    "partNumber": "LM336-5.0",
+    "fullSlug": "voltage-regulator/lm336-5-0",
+    "name": "LM336-5.0 5.0 V Shunt Voltage Reference",
+    "h1": "LM336-5.0 5.0 V Shunt Voltage Reference",
+    "category": "voltage-regulator",
+    "categoryLabel": "Voltage Reference",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Digital voltmeters, Power supplies, Op-amp circuits",
+    "alternatives": "",
+    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm336-5.0.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM336-5.0 5.0 V shunt voltage reference. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Reference voltage": "5.00 V typical at 1 mA, 25 °C; 4.8 V to 5.2 V (LM336-5.0), 4.90 V to 5.1 V (LM336B-5.0)",
+      "Adjustment range": "4 V to 6 V",
+      "Operating current": "600 µA to 10 mA",
+      "Dynamic impedance": "0.6 Ω",
+      "Operating temperature": "0 °C to +70 °C (LM336-5.0)",
+      "Reference part": "LM336-5.0 and LM336B-5.0 (Texas Instruments)"
+    },
+    "metaTitle": "LM336-5.0 5.0V Shunt Voltage Reference | Buy in India",
+    "metaDescription": "LM336-5.0 5.0 V shunt voltage reference. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM336-5.0 voltage reference",
+    "lsiKeywords": "LM336-5.0 price India, buy LM336-5.0 online, LM336-5.0 datasheet, 5.0v shunt voltage reference",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM336-5.0?",
+        "a": "The LM336-5.0 is a 5.0 V shunt voltage reference. A third terminal lets the reference voltage and temperature coefficient be trimmed, over an adjustment range of 4 V to 6 V."
+      },
+      {
+        "q": "What is the LM336-5.0 used for?",
+        "a": "Typical uses include digital voltmeters, power supplies and op-amp circuits."
+      },
+      {
+        "q": "What is the LM336-5.0 price in India?",
+        "a": "The LM336-5.0 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM336-2.5 – 2.5V Shunt Voltage Reference",
+        "toPartNumber": "LM336-2.5",
+        "toSlug": "voltage-regulator/lm336-2-5",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM285-2.5 – 2.5V Micropower Voltage Reference",
+        "toPartNumber": "LM285-2.5",
+        "toSlug": "voltage-regulator/lm285-2-5",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "TL431 / TL432 adjustable shunt regulator",
+        "toPartNumber": "TL431",
+        "toSlug": "integrated-circuit/tl431",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "Texas Instruments",
+          "title": "LM136-5.0, LM236-5.0, LM336-5.0 5.0V Reference Diode",
+          "docNumber": "SNVS750D",
+          "revision": "Rev. D, March 2013",
+          "url": "https://www.ti.com/lit/ds/symlink/lm336-5.0.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM336-5.0 is a precision 5.0 V shunt regulator diode that works as a low-temperature-coefficient 5.0 V zener with 0.6 Ω dynamic impedance. A third terminal lets the reference voltage and temperature coefficient be trimmed, over an adjustment range of 4 V to 6 V.",
+      "It is useful as a precision 5.0 V reference for digital voltmeters, power supplies and op-amp circuits, and as a shunt regulator it works as either a positive or a negative reference, over 600 µA to 10 mA of current. TI rates the LM336-5.0 for 0 °C to +70 °C; the LM136-5.0 and LM236-5.0 in the same datasheet cover wider ranges.",
+      "Mirai supplies the LM336-5.0 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM336-5.0 and LM336B-5.0."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
+  },
+  {
+    "id": "lm2931",
+    "partNumber": "LM2931",
+    "fullSlug": "voltage-regulator/lm2931",
+    "name": "LM2931 100 mA Low-Dropout Regulator with Load-Dump Protection",
+    "h1": "LM2931 100 mA Low-Dropout Regulator with Load-Dump Protection",
+    "category": "voltage-regulator",
+    "categoryLabel": "LDO Regulator",
+    "categoryGroup": "Semiconductors",
+    "brand": "",
+    "package": "",
+    "pins": "",
+    "supplyVoltage": "6.0 V to 26 V (5.0 V version)",
+    "currentOutput": "",
+    "applications": "Battery-powered consumer products, Hand-held instruments, Camcorders and cameras, Automotive electronics",
+    "alternatives": "",
+    "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/lm2931-d.pdf",
+    "priority": "Medium",
+    "shortDescription": "LM2931 100 mA low-dropout regulator with load-dump protection. Price and availability on request, with the maker and date code confirmed on your quote.",
+    "longDescription": "",
+    "keySpecsRaw": "",
+    "specs": {
+      "Output current": "In excess of 100 mA",
+      "Dropout": "Input-output differential under 0.6 V at 100 mA",
+      "Bias current": "0.4 mA at 10 mA output",
+      "Output versions": "5.0 V fixed (LM2931-5.0, LM2931A-5.0); adjustable from 3.0 V to 24 V (C suffix, with output inhibit)",
+      "Output voltage, 5.0 V version": "4.75 V to 5.25 V at 25 °C (LM2931-5.0); 4.81 V to 5.19 V (LM2931A-5.0)",
+      "Input voltage": "40 V continuous maximum; 60 V load-dump transient; −50 V reverse transient",
+      "Protection": "Reverse battery, load dump, current limiting with thermal shutdown, temporary mirror-image insertion",
+      "Operating temperature": "−40 °C to +125 °C",
+      "Packages (onsemi)": "TO-92, TO-220, DPAK, D2PAK, SOT-223 and SOIC-8",
+      "Reference part": "LM2931 series (onsemi)"
+    },
+    "metaTitle": "LM2931 100mA LDO Regulator | Buy in India",
+    "metaDescription": "LM2931 100 mA low-dropout regulator with load-dump protection. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+    "primaryKeyword": "LM2931 regulator",
+    "lsiKeywords": "LM2931 price India, buy LM2931 online, LM2931 datasheet, 100ma ldo regulator",
+    "h2Tags": "",
+    "price": null,
+    "priceDisplay": null,
+    "moq": "",
+    "stockStatus": "On request",
+    "whatsappUrl": "",
+    "whatsappMsg": "",
+    "bulkNote": "Price and availability are quoted on request.",
+    "gstRate": "18% GST applicable",
+    "faqs": [
+      {
+        "q": "What is the LM2931?",
+        "a": "The LM2931 is a 100 mA low-dropout regulator with load-dump protection."
+      },
+      {
+        "q": "What is the LM2931 used for?",
+        "a": "Typical uses include battery-powered consumer products, hand-held instruments, camcorders and cameras, and automotive electronics."
+      },
+      {
+        "q": "What supply voltage does the LM2931 need?",
+        "a": "The onsemi datasheet rates the LM2931 input for 40 V continuous and 60 V load-dump transients, and specifies the 5.0 V version for inputs from 6.0 V to 26 V."
+      },
+      {
+        "q": "What is the LM2931 price in India?",
+        "a": "The LM2931 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+      }
+    ],
+    "heroImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "pinoutImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "appCircuitImage": {
+      "filename": "",
+      "alt": "",
+      "title": ""
+    },
+    "alternativesLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "LM2937 – 500mA Low-Dropout Regulator",
+        "toPartNumber": "LM2937",
+        "toSlug": "voltage-regulator/lm2937",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LP2950 – 100mA LDO Regulator",
+        "toPartNumber": "LP2950",
+        "toSlug": "voltage-regulator/lp2950",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "LM2940 – 1A Low-Dropout Regulator",
+        "toPartNumber": "LM2940",
+        "toSlug": "voltage-regulator/lm2940",
+        "location": "Related Products"
+      }
+    ],
+    "fbtLinks": [],
+    "specCheck": {
+      "checked": "2026-12-22",
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "LM2931, NCV2931 Series LDO Voltage Regulator - Adjustable Output, Load Dump Protection, 60 V, 100 mA",
+          "docNumber": "LM2931/D",
+          "revision": "Rev. 30, January 2024",
+          "url": "https://www.onsemi.com/pdf/datasheet/lm2931-d.pdf"
+        }
+      ]
+    },
+    "overview": [
+      "The LM2931 is a low-dropout positive regulator that supplies more than 100 mA and keeps regulating with less than 0.6 V between input and output at 100 mA. Its bias current is low, 0.4 mA at a 10 mA load, which suits battery-powered industrial and consumer equipment where battery life matters.",
+      "It was designed mainly for the harsh automotive environment: it protects the load from reverse battery connection, two-battery jump starts and load-dump transients up to 60 V, and withstands −50 V reverse transients. Current limiting, thermal shutdown and protection against temporary mirror-image insertion are built in. onsemi makes a fixed 5.0 V version and adjustable C-suffix versions with an output inhibit pin.",
+      "Mirai supplies the LM2931 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the LM2931 series."
+    ],
+    "stockItems": [],
+    "specNote": "",
+    "origin": "on-request-2026-12"
   }
 ];
 

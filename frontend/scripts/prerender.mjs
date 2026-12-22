@@ -1536,7 +1536,7 @@ products.forEach(product => {
     ${apps.length ? `<h2>Typical applications</h2><ul>${apps.map(a => `<li>${escH(a)}</li>`).join('')}</ul>` : ''}
 
     <h2>Pricing & Sourcing Status</h2>
-    <p><strong>Price:</strong> ${product.priceDisplay ? `${product.priceDisplay}${product.stockItems?.length ? ' per piece (1–9 pcs)' : ''}` : 'Request pricing for large orders'}</p>
+    <p><strong>Price:</strong> ${product.priceDisplay ? `${product.priceDisplay}${product.stockItems?.length ? ' per piece (1–9 pcs)' : ''}` : (product.stockStatus === 'On request' ? 'Quoted on request' : 'Request pricing for large orders')}</p>
     <p><strong>Stock Position:</strong> ${product.stockStatus}</p>
     <p><strong>GST Compliance:</strong> ${product.gstRate}</p>
 

@@ -55,7 +55,10 @@ function sortProducts(arr, sortBy) {
   const copy = [...arr];
   switch (sortBy) {
     case 'priority':
-      return copy.sort((a, b) => (PRIORITY_ORDER[a.priority] ?? 1) - (PRIORITY_ORDER[b.priority] ?? 1));
+      // Parts in stock come before parts quoted on request, then by priority.
+      return copy.sort((a, b) =>
+        ((a.stockStatus === 'In Stock' ? 0 : 1) - (b.stockStatus === 'In Stock' ? 0 : 1)) ||
+        ((PRIORITY_ORDER[a.priority] ?? 1) - (PRIORITY_ORDER[b.priority] ?? 1)));
     case 'price-asc':
       return copy.sort((a, b) => (a.price ?? 9999) - (b.price ?? 9999));
     case 'price-desc':
@@ -144,7 +147,7 @@ function FilterPanel({ filtered, allProducts, activeFilters, setActiveFilters })
         </button>
         {open.stock && (
           <div className="mt-2 space-y-1.5">
-            {['In Stock', 'Limited Stock', 'On Order'].map(v => (
+            {['In Stock', 'On request'].map(v => (
               <label key={v} className="flex items-center gap-2 cursor-pointer group">
                 <input
                   type="checkbox"
@@ -281,7 +284,7 @@ function ProductCard({ product, idx }) {
               ? 'bg-green-50 text-green-600 border-green-200'
               : 'bg-yellow-50 text-yellow-600 border-yellow-200'
           }`}>
-            {isInStock ? '● In Stock' : '◌ Limited'}
+            {isInStock ? '● In Stock' : `◌ ${product.stockStatus || 'On request'}`}
           </span>
         </div>
 
