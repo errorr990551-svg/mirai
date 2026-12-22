@@ -526,7 +526,7 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
         <div class="loading-bar-wrapper">
           <div class="loading-bar-progress"></div>
         </div>
-        <span class="loading-subtitle">Authorized Distributor Since 1999</span>
+        <span class="loading-subtitle">Supplying Components Since 1999</span>
       </div>
     </div>
   `;
