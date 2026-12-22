@@ -18,15 +18,17 @@
   "LM339A",
   "LM339B",
   "LM339 datasheet",
-  "LM339 price India"
+  "LM339 price India",
+  "HA17339",
+  "HA17339A"
  ],
- "summary": "The LM339 holds four voltage comparators with open-collector outputs that run from a single supply, with an input range that includes ground. The LM2901, LM239 and LM139 share its 14-pin pinout with different temperature ratings, and TI's LM339B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+ "summary": "The LM339 holds four voltage comparators with open-collector outputs that run from a single supply, with an input range that includes ground. The LM2901, LM239 and LM139 share its 14-pin pinout with different temperature ratings, and TI's LM339B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code. It also covers the HA17339, Hitachi's part with the same pin order, from the Renesas datasheet.",
  "published": "2026-12-09",
- "lastReviewed": "2026-12-09",
+ "lastReviewed": "2026-12-22",
  "replaces": [
   "/product/integrated-circuit/lm339ld14t"
  ],
- "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302)(?![0-9]|LV)",
+ "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302|HA17339)(?![0-9]|LV)",
  "related": [
   "lm393",
   "lm324",
@@ -56,6 +58,14 @@
    "docNumber": "DocID2159",
    "revision": "Rev 4, August 2014",
    "url": "https://www.st.com/resource/en/datasheet/lm339.pdf"
+  },
+  {
+   "id": "renesas",
+   "maker": "Renesas",
+   "title": "HA17339A Series Quadruple Comparators",
+   "docNumber": "REJ03D0675-0300",
+   "revision": "Rev.3.00, March 2006",
+   "url": "https://www.renesas.com/en/document/dst/ha17339a-series-datasheet"
   }
  ],
  "keyFacts": [
@@ -315,6 +325,70 @@
   },
   {
    "type": "table",
+   "title": "HA17339 and HA17339A compared with the LM339",
+   "sources": [
+    "renesas",
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "The HA17339 was sold under the Hitachi name, and Renesas now publishes the datasheet for the later HA17339A series. The pin order is the same as in the table below.",
+   "columns": [
+    "Parameter",
+    "HA17339A (Renesas)",
+    "LM339"
+   ],
+   "rows": [
+    [
+     "Supply range",
+     "2 V to 36 V",
+     "2 V to 30 V (TI), 3 V to 36 V (onsemi), 2 V to 32 V (ST)"
+    ],
+    [
+     "Operating temperature",
+     "−40 to 85 °C",
+     "0 to 70 °C"
+    ],
+    [
+     "Offset at 25 °C",
+     "2 mV typical, 7 mV maximum",
+     "5 mV maximum"
+    ],
+    [
+     "Bias current at 25 °C",
+     "25 nA typical, 250 nA maximum",
+     "25 nA typical, 250 nA maximum"
+    ],
+    [
+     "Supply current, all four comparators",
+     "0.8 mA typical, 2 mA maximum at 5 V",
+     "0.8 mA typical (TI, onsemi), 1.1 mA typical (ST), 2 mA maximum at 5 V"
+    ],
+    [
+     "Output sink current at 1.5 V",
+     "6 mA minimum, 16 mA typical",
+     "6 mA minimum, 16 mA typical"
+    ],
+    [
+     "Output low level, maximum",
+     "400 mV at 3 mA",
+     "400 mV at 4 mA"
+    ],
+    [
+     "Response time, 5 mV overdrive",
+     "1.3 µs (design value)",
+     "1.3 µs typical"
+    ],
+    [
+     "Packages",
+     "DIP-14 (HA17339A), SOP-14 (HA17339AF, HA17339ARP), TSSOP-14 (HA17339AT)",
+     "PDIP-14, SOIC-14, TSSOP-14"
+    ]
+   ],
+   "note": "Check a part marked HA17339 against its own datasheet. The HA17339 is quoted on request."
+  },
+  {
+   "type": "table",
    "title": "Pin connections (14-pin packages)",
    "sources": [
     "ti",
@@ -540,6 +614,14 @@
     "st"
    ],
    "a": "Yes, in the 14-pin packages: VCC is on pin 3, ground on pin 12, and the outputs on pins 1, 2, 13 and 14. Some datasheets swap the names of comparators 1 and 2, but the pins are the same. Check ESD rating and temperature range before you substitute."
+  },
+  {
+   "q": "Can an LM339 replace an HA17339?",
+   "sources": [
+    "renesas",
+    "ti"
+   ],
+   "a": "The 14 pins are in the same order, and the bias current, sink current and response time match. Compare the temperature range: Renesas specifies the HA17339A for −40 to 85 °C, while the plain LM339 is specified for 0 to 70 °C. TI's LM339B covers −40 to 85 °C. Check the supply too, because TI recommends no more than 30 V for the plain LM339 and Renesas allows the HA17339A up to 36 V."
   },
   {
    "q": "Is the LM339 the same as two LM393s?",

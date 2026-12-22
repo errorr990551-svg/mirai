@@ -18,13 +18,16 @@
   "LM317 datasheet",
   "LM317D2T",
   "LM317DCYR",
-  "LM317 price India"
+  "LM317 price India",
+  "LM117",
+  "LM117H",
+  "LM117K"
  ],
- "summary": "The LM317 is a three-terminal adjustable positive regulator: two resistors set its output anywhere from about 1.25 V to 37 V, and it supplies 1.5 A or more with internal current limiting and thermal protection. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets, gives resistor values for common outputs, and decodes the order codes.",
+ "summary": "The LM317 is a three-terminal adjustable positive regulator: two resistors set its output anywhere from about 1.25 V to 37 V, and it supplies 1.5 A or more with internal current limiting and thermal protection. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets, gives resistor values for common outputs, and decodes the order codes. It also covers TI's LM117, the version for −55 to 150 °C in TO-3 and TO-39 metal cans.",
  "published": "2026-12-09",
- "lastReviewed": "2026-12-09",
+ "lastReviewed": "2026-12-22",
  "replaces": [],
- "partRegex": "^(LM317|LM217|NCV317)(?![0-9]|L|M|HV|A)",
+ "partRegex": "^(LM[123]17|NCV317)(?![0-9]|L|M|HV|A)",
  "related": [
   "78xx",
   "tl431",
@@ -54,6 +57,14 @@
    "docNumber": "DS0433",
    "revision": "Rev 22, December 2021",
    "url": "https://www.st.com/resource/en/datasheet/lm317.pdf"
+  },
+  {
+   "id": "ti117",
+   "maker": "Texas Instruments",
+   "title": "LM117, LM317-N Wide Temperature Three-Pin Adjustable Regulator",
+   "docNumber": "SNVS774Q",
+   "revision": "revised June 2020",
+   "url": "https://www.ti.com/lit/ds/symlink/lm117.pdf"
   }
  ],
  "keyFacts": [
@@ -140,11 +151,12 @@
   },
   {
    "label": "Junction temperature range",
-   "value": "0 to 125 °C (LM317); −40 to 125 °C (LM317B from ST and onsemi); −25 to 150 °C (ST LM217); −55 to 150 °C (onsemi NCV317B)",
+   "value": "0 to 125 °C (LM317); −40 to 125 °C (LM317B from ST and onsemi); −25 to 150 °C (ST LM217); −55 to 150 °C (onsemi NCV317B, TI LM117)",
    "sources": [
     "ti",
     "onsemi",
-    "st"
+    "st",
+    "ti117"
    ]
   },
   {
@@ -330,6 +342,62 @@
   },
   {
    "type": "table",
+   "title": "LM117: the −55 to 150 °C version",
+   "sources": [
+    "ti117"
+   ],
+   "intro": "The LM117 works the same way as the LM317 and uses the same output formula. TI's LM117 datasheet covers two metal-can versions, which differ in output current and pin numbering.",
+   "columns": [
+    "Parameter",
+    "LM117K (TO-3)",
+    "LM117H (TO-39)"
+   ],
+   "rows": [
+    [
+     "Output voltage",
+     "1.25 V to 37 V",
+     "1.25 V to 37 V"
+    ],
+    [
+     "Rated output current",
+     "1.5 A",
+     "0.5 A"
+    ],
+    [
+     "Current limit, 15 V or less across the regulator",
+     "1.5 A minimum, 2.2 A typical",
+     "0.5 A minimum, 0.8 A typical"
+    ],
+    [
+     "Line regulation, maximum at 25 °C",
+     "0.02 %/V",
+     "0.02 %/V"
+    ],
+    [
+     "Load regulation, maximum at 25 °C",
+     "0.3 %",
+     "0.3 %"
+    ],
+    [
+     "Minimum load current, maximum at 40 V",
+     "5 mA",
+     "5 mA"
+    ],
+    [
+     "Pins",
+     "1 ADJUST, 2 INPUT, case OUTPUT",
+     "1 INPUT, 2 ADJUST, 3 and case OUTPUT"
+    ],
+    [
+     "TI order code",
+     "LM117K, 50 per tray",
+     "LM117H/NOPB, which TI lists as obsolete"
+    ]
+   ],
+   "note": "The military and space grades have their own TI datasheets, LM117QML and LM117JAN. The LM117 is quoted on request: tell us the package and the grade you need."
+  },
+  {
+   "type": "table",
    "title": "Reading the order codes",
    "sources": [
     "ti",
@@ -462,6 +530,14 @@
     "st"
    ],
    "a": "Mainly the temperature range. The LM317 is specified for a 0 to 125 °C junction temperature. The LM317B from ST and onsemi extends that to −40 to 125 °C, ST's LM217 to −25 to 150 °C, and onsemi's automotive NCV317B to −55 to 150 °C. ST's LM217 also has tighter limits: 0.02 %/V line regulation, 0.3 % load regulation and a 5 mA maximum minimum-load current, against 0.04 %/V, 0.5 % and 10 mA for the LM317."
+  },
+  {
+   "q": "What is the difference between the LM117 and the LM317?",
+   "sources": [
+    "ti",
+    "ti117"
+   ],
+   "a": "The temperature range, the limits and the package. TI specifies the LM117 for −55 to 150 °C and the LM317 for 0 to 125 °C. At 25 °C the LM117 is limited to 0.02 %/V line regulation and 0.3 % load regulation, against 0.04 %/V and 0.5 % for the LM317, and it needs at most 5 mA of load current instead of 10 mA. The LM117 comes in metal cans: the LM117K in TO-3 is rated for 1.5 A and the LM117H in TO-39 for 0.5 A."
   },
   {
    "q": "Can the LM317 be used as a constant-current source?",

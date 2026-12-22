@@ -18,15 +18,17 @@
   "LM324A",
   "LM324B",
   "LM324 datasheet",
-  "LM324 price India"
+  "LM324 price India",
+  "HA17324",
+  "HA17324A"
  ],
- "summary": "The LM324 is a quad op amp for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V to 30 V or more depending on the maker and version. The LM2902, LM224 and LM124 share its 14-pin pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+ "summary": "The LM324 is a quad op amp for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V to 30 V or more depending on the maker and version. The LM2902, LM224 and LM124 share its 14-pin pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code. It also covers the HA17324, Hitachi's part with the same pin order, from the Renesas datasheet.",
  "published": "2026-12-09",
- "lastReviewed": "2026-12-09",
+ "lastReviewed": "2026-12-22",
  "replaces": [
   "/product/integrated-circuit/lm2902dt"
  ],
- "partRegex": "^(LM[123]24|LM2902|NCV2902)(?![0-9]|LV)",
+ "partRegex": "^(LM[123]24|LM2902|NCV2902|HA17324)(?![0-9]|LV)",
  "related": [
   "lm358",
   "lm339",
@@ -72,6 +74,14 @@
    "docNumber": "LM358/D",
    "revision": "Rev. 36, September 2024",
    "url": "https://www.onsemi.com/pdf/datasheet/lm358-d.pdf"
+  },
+  {
+   "id": "renesas",
+   "maker": "Renesas",
+   "title": "HA17324A Series Quad Operational Amplifier",
+   "docNumber": "REJ03D0674-0400",
+   "revision": "Rev.4.00, March 2006",
+   "url": "https://www.renesas.com/en/document/dst/ha17324a-series-datasheet"
   }
  ],
  "keyFacts": [
@@ -347,6 +357,60 @@
   },
   {
    "type": "table",
+   "title": "HA17324 and HA17324A compared with the LM324",
+   "sources": [
+    "renesas",
+    "ti",
+    "onsemi",
+    "st"
+   ],
+   "intro": "The HA17324 was sold under the Hitachi name, and Renesas now publishes the datasheet for the later HA17324A series. The pin order is the same as in the table below.",
+   "columns": [
+    "Parameter",
+    "HA17324A (Renesas)",
+    "LM324"
+   ],
+   "rows": [
+    [
+     "Supply voltage, absolute maximum",
+     "32 V",
+     "32 V (TI, onsemi, ST)"
+    ],
+    [
+     "Operating temperature",
+     "−40 to 85 °C",
+     "0 to 70 °C"
+    ],
+    [
+     "Offset, maximum at 25 °C",
+     "7 mV",
+     "7 mV"
+    ],
+    [
+     "Bias current at 25 °C",
+     "30 nA typical, 500 nA maximum",
+     "250 nA maximum (TI, onsemi), 100 nA maximum (ST)"
+    ],
+    [
+     "Supply current, all four amplifiers",
+     "0.8 mA typical, 2 mA maximum at 15 V",
+     "0.7 mA typical, 1.2 mA maximum at 5 V"
+    ],
+    [
+     "Slew rate",
+     "0.19 V/µs typical",
+     "0.5 V/µs typical (TI), 0.4 V/µs typical (ST)"
+    ],
+    [
+     "Packages",
+     "DIP-14 (HA17324A), SOP-14 (HA17324AF, HA17324ARP), TSSOP-14 (HA17324AT)",
+     "PDIP-14, SOIC-14, TSSOP-14"
+    ]
+   ],
+   "note": "Renesas shows that radio interference shifts the output of the HA17324A less than that of the earlier HA17324. Check a part marked HA17324 against its own datasheet. The HA17324 is quoted on request."
+  },
+  {
+   "type": "table",
    "title": "Pin connections (14-pin packages)",
    "sources": [
     "ti",
@@ -579,6 +643,15 @@
     "st"
    ],
    "a": "Yes, in the 14-pin packages: the outputs are on pins 1, 7, 8 and 14, VCC on pin 4 and ground on pin 11. The electrical limits differ, so compare bias current, ESD rating and temperature range before you substitute; the 16-pin QFN versions have a different pin order."
+  },
+  {
+   "q": "Can an LM324 replace an HA17324?",
+   "sources": [
+    "renesas",
+    "ti",
+    "st"
+   ],
+   "a": "The 14 pins are in the same order, so it fits the same board. Compare the temperature range first: Renesas specifies the HA17324A for −40 to 85 °C, while the plain LM324 is specified for 0 to 70 °C. TI's LM324B covers −40 to 85 °C. The LM324 is also faster, with a typical slew rate of 0.4 to 0.5 V/µs against 0.19 V/µs, so check any circuit that relies on the slower response."
   },
   {
    "q": "Which LM324-family parts are qualified for automotive use?",

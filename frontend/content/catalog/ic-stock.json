@@ -31899,18 +31899,20 @@
    "longDescription": "",
    "keySpecsRaw": "",
    "specs": {
+    "Input offset voltage": "2 mV typical, 7.5 mV maximum at 25 °C",
     "Input bias current": "300 nA maximum",
     "Input offset current": "70 nA maximum",
     "Output": "Open-collector, switches up to 50 V at 50 mA",
     "Supply": "From a single 5 V supply up to ±15 V split supplies",
     "Extras": "Strobe input, offset balancing, wire-OR outputs",
+    "Operating temperature": "0 °C to 70 °C (LM311); −40 °C to 85 °C (LM211); −55 °C to 125 °C (LM111)",
     "Package in stock": "DIP-8",
     "Reference part": "LM311 (Texas Instruments)"
    },
    "metaTitle": "LM311 Voltage Comparator IC, DIP-8 | Buy in India",
    "metaDescription": "LM311 differential voltage comparator with strobe, DIP-8. In stock at ₹19 + 18% GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
    "primaryKeyword": "LM311 IC",
-   "lsiKeywords": "LM311 price India, buy LM311 online, LM311 datasheet, voltage comparator",
+   "lsiKeywords": "LM311 price India, LM111 price India, LM111H price India, LM211 price India, buy LM311 online, LM311 datasheet, voltage comparator",
    "h2Tags": "",
    "price": 19.0,
    "priceDisplay": "₹19 + GST",
@@ -31928,6 +31930,10 @@
     {
      "q": "What is the LM311 used for?",
      "a": "Typical uses include zero-crossing and level detectors, window comparators, relay and lamp drivers, and oscillators and pulse shaping."
+    },
+    {
+     "q": "What is the difference between the LM111, LM211 and LM311?",
+     "a": "Mainly the temperature range and the input limits. The LM311 is specified for 0 °C to 70 °C, the LM211 for −40 °C to 85 °C and the LM111 for −55 °C to 125 °C. At 25 °C the LM111 and LM211 also have a lower maximum offset voltage (3 mV against 7.5 mV) and bias current (100 nA against 250 nA)."
     },
     {
      "q": "What is the LM311 price in India?",
@@ -31966,7 +31972,7 @@
    ],
    "fbtLinks": [],
    "specCheck": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-22",
     "sources": [
      {
       "maker": "Texas Instruments",
@@ -31974,13 +31980,21 @@
       "docNumber": "SLCS007K",
       "revision": "Rev. K",
       "url": "https://www.ti.com/lit/ds/symlink/lm311.pdf"
+     },
+     {
+      "maker": "Texas Instruments",
+      "title": "LM111-N/LM211-N/LM311-N Voltage Comparator",
+      "docNumber": "SNOSBJ1E",
+      "revision": "Rev. E, March 2013",
+      "url": "https://www.ti.com/lit/ds/symlink/lm111-n.pdf"
      }
     ]
    },
    "overview": [
     "The LM311 is a single high-speed comparator whose output transistor can drive lamps or relays directly, switching up to 50 V at 50 mA. Inputs and outputs can be isolated from system ground, and outputs of several comparators can be wire-ORed.",
     "It works from ±15 V op-amp supplies or a single 5 V logic supply, so it is widely used for level detection, zero-crossing detectors, window comparators and relay drivers.",
-    "Mirai stocks LM311 (DIP-8) at ₹19 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the LM311. Ask for the brand and date code with your quote if your design calls for a specific maker."
+    "The LM111 is the same comparator for −55 °C to 125 °C, with tighter limits: 3 mV maximum offset voltage and 100 nA maximum bias current at 25 °C, against 7.5 mV and 250 nA for the LM311. TI makes it as the LM111H in a TO-99 metal can and the LM111J-8 in 8-pin ceramic DIP. The LM211 has the same limits for −40 °C to 85 °C (−25 °C to 85 °C for TI's LM211-N). The LM111 and LM211 are quoted on request.",
+    "Mirai stocks LM311 (DIP-8) at ₹19 + 18% GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheets for the LM311 and the LM111-N. Ask for the brand and date code with your quote if your design calls for a specific maker."
    ],
    "stockItems": [
     {
@@ -37954,7 +37968,7 @@
    "brand": "",
    "package": "",
    "pins": "",
-   "supplyVoltage": "",
+   "supplyVoltage": "4 V to 40 V",
    "currentOutput": "",
    "applications": "Low-cost A/D conversion, Isolated signal transmission, Frequency-to-voltage conversion, Tachometers",
    "alternatives": "",
@@ -37966,13 +37980,18 @@
    "specs": {
     "Linearity": "0.01% maximum",
     "Function": "Voltage-to-frequency and frequency-to-voltage conversion",
+    "Full-scale frequency": "1 Hz to 100 kHz",
+    "Gain (scale factor)": "0.9 to 1.1 kHz/V (LM331), 0.95 to 1.05 kHz/V (LM231)",
+    "Supply voltage": "4 V to 40 V",
+    "Output": "Open collector, needs a pull-up resistor",
+    "Operating temperature": "0 °C to 70 °C (LM331), −25 °C to 85 °C (LM231)",
     "Package in stock": "On request",
     "Reference part": "LM331 (Texas Instruments)"
    },
    "metaTitle": "LM331 Voltage-to-Frequency Converter IC | Buy in India",
    "metaDescription": "LM331 precision voltage-to-frequency converter. In stock at ₹42 + GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
    "primaryKeyword": "LM331 IC",
-   "lsiKeywords": "LM331 price India, buy LM331 online, LM331 datasheet, voltage-to-frequency converter",
+   "lsiKeywords": "LM331 price India, LM231 price India, KA331 price India, buy LM331 online, LM331 datasheet, voltage-to-frequency converter",
    "h2Tags": "",
    "price": 42.0,
    "priceDisplay": "₹42 + GST",
@@ -37990,6 +38009,14 @@
     {
      "q": "What is the LM331 used for?",
      "a": "Typical uses include low-cost A/D conversion, isolated signal transmission, frequency-to-voltage conversion and tachometers."
+    },
+    {
+     "q": "What supply voltage does the LM331 need?",
+     "a": "The Texas Instruments datasheet for the LM331 recommends a supply of 4 V to 40 V. It can run from a single 5 V supply."
+    },
+    {
+     "q": "What is the difference between the LM231 and the LM331?",
+     "a": "The LM231 is specified for −25 °C to 85 °C and the LM331 for 0 °C to 70 °C. The LM231 also has a tighter gain limit, 0.95 to 1.05 kHz/V against 0.9 to 1.1 kHz/V. The linearity error is 0.01% at most for both."
     },
     {
      "q": "What is the LM331 price in India?",
@@ -38028,7 +38055,7 @@
    ],
    "fbtLinks": [],
    "specCheck": {
-    "checked": "2026-12-18",
+    "checked": "2026-12-22",
     "sources": [
      {
       "maker": "Texas Instruments",
@@ -38036,13 +38063,21 @@
       "docNumber": "",
       "revision": "Rev. C",
       "url": "https://www.ti.com/lit/ds/symlink/lm331.pdf"
+     },
+     {
+      "maker": "onsemi",
+      "title": "KA331 V-F Converter (Fairchild Semiconductor)",
+      "docNumber": "",
+      "revision": "Rev. 1.0.0, 2001",
+      "url": "https://www.onsemi.com/pdf/datasheet/ka331-d.pdf"
      }
     ]
    },
    "overview": [
     "The LM331 converts an input voltage into a pulse train whose frequency is precisely proportional to it, with 0.01% maximum linearity error; wired the other way it converts frequency to voltage.",
     "It is used for simple, low-cost analog-to-digital conversion, isolated signal transmission over optocouplers, long-term integration and FM modulation and demodulation.",
-    "Mirai stocks LM331 (package on request) at ₹42 + GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the LM331. Ask for the brand and date code with your quote if your design calls for a specific maker."
+    "The LM231 is the same converter for −25 °C to 85 °C, with a tighter gain limit: 0.95 to 1.05 kHz/V against 0.9 to 1.1 kHz/V for the LM331. TI makes both in 8-pin plastic DIP. Fairchild's KA331 is an 8-pin DIP converter with the same 0.01% maximum linearity error, a 0 °C to 70 °C range and a supply of 4 V to 40 V. The LM231N and KA331 are quoted on request.",
+    "Mirai stocks LM331 (package on request) at ₹42 + GST per piece for 1–9 pieces. Specifications on this page come from the Texas Instruments datasheet for the LM231 and LM331 and the Fairchild (now onsemi) datasheet for the KA331. Ask for the brand and date code with your quote if your design calls for a specific maker."
    ],
    "stockItems": [
     {
@@ -39007,6 +39042,12 @@
      "toPartNumber": "LM317",
      "toSlug": "voltage-regulator/lm317",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "LM323 – 3A 5V Voltage Regulator",
+     "toPartNumber": "LM323",
+     "toSlug": "voltage-regulator/lm323",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -39128,6 +39169,18 @@
      "anchorText": "LM747 – Dual Op-Amp",
      "toPartNumber": "LM747",
      "toSlug": "integrated-circuit/lm747",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RC4558 – Dual Op-Amp",
+     "toPartNumber": "RC4558",
+     "toSlug": "integrated-circuit/rc4558",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LF442 – Dual Low-Power JFET Op-Amp",
+     "toPartNumber": "LF442",
+     "toSlug": "integrated-circuit/lf442",
      "location": "Related Products"
     }
    ],
@@ -40077,6 +40130,12 @@
      "toPartNumber": "TL084",
      "toSlug": "integrated-circuit/tl084",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "LF442 – Dual Low-Power JFET Op-Amp",
+     "toPartNumber": "LF442",
+     "toSlug": "integrated-circuit/lf442",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -40423,6 +40482,12 @@
      "anchorText": "78Mxx – 500 mA Positive Fixed-Voltage Regulator Series (78M05–78M15)",
      "toPartNumber": "78Mxx",
      "toSlug": "voltage-regulator/78mxx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM323 – 3A 5V Voltage Regulator",
+     "toPartNumber": "LM323",
+     "toSlug": "voltage-regulator/lm323",
      "location": "Related Products"
     }
    ],
@@ -40818,7 +40883,7 @@
    "pins": "",
    "supplyVoltage": "",
    "currentOutput": "",
-   "applications": "Fixed −5 V, −12 V and −15 V supplies, Higher negative voltages set with a resistive divider",
+   "applications": "Fixed negative supply rails, Higher negative voltages set with a resistive divider",
    "alternatives": "",
    "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm120.pdf",
    "priority": "Medium",
@@ -40855,7 +40920,7 @@
     },
     {
      "q": "What is the LM120 used for?",
-     "a": "Typical uses include fixed −5 V, −12 V and −15 V supplies, and higher negative voltages set with a resistive divider."
+     "a": "Typical uses include fixed negative supply rails and higher negative voltages set with a resistive divider."
     },
     {
      "q": "What is the LM120 price in India?",
@@ -40895,6 +40960,12 @@
      "anchorText": "79Mxx – 500 mA Negative Fixed-Voltage Regulator Series (79M12, 79M15)",
      "toPartNumber": "79Mxx",
      "toSlug": "voltage-regulator/79mxx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM140 – Fixed Positive Voltage Regulator",
+     "toPartNumber": "LM140",
+     "toSlug": "voltage-regulator/lm140",
      "location": "Related Products"
     }
    ],
@@ -43163,6 +43234,12 @@
      "anchorText": "LM1881 – Video Sync Separator",
      "toPartNumber": "LM1881",
      "toSlug": "integrated-circuit/lm1881",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "ICM7555 – CMOS Timer IC",
+     "toPartNumber": "ICM7555",
+     "toSlug": "integrated-circuit/icm7555",
      "location": "Related Products"
     }
    ],
@@ -51219,6 +51296,689 @@
     "DC current gain is at least 300 at 5 A, so a small base current controls the coil: with 100 mA into the base, the collector-emitter saturation voltage is 1.8 V maximum at 8 A. It dissipates up to 175 W at a 25 °C case temperature, and the junction is rated from −65 °C to 200 °C.",
     "Mirai supplies the BU931 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the BU931.",
     "ST's October 2017 datasheet marks the BU931 as an obsolete, discontinued product."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "lm323",
+   "partNumber": "LM323",
+   "fullSlug": "voltage-regulator/lm323",
+   "name": "LM323 3 A Fixed 5 V Positive Voltage Regulator",
+   "h1": "LM323 3 A Fixed 5 V Positive Voltage Regulator",
+   "category": "voltage-regulator",
+   "categoryLabel": "Linear Regulator",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "7.5 V to 15 V",
+   "currentOutput": "",
+   "applications": "5 V supplies for loads up to 3 A, Current regulators, Adjustable output regulators, Current-boosted supplies with a pass transistor",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/lm323-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "LM323 3 A fixed 5 V positive voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output voltage": "5 V fixed; 4.8 V to 5.2 V (LM323) or 4.9 V to 5.1 V (LM323A) at 25 °C",
+    "Output current": "Over 3.0 A",
+    "Input voltage": "20 V maximum; specified from 7.5 V to 15 V",
+    "Line regulation": "1.0 mV typical; 25 mV maximum (LM323), 15 mV (LM323A)",
+    "Load regulation, 0 to 3.0 A": "10 mV typical; 100 mV maximum (LM323), 50 mV (LM323A)",
+    "Quiescent current": "3.5 mA typical; 20 mA maximum (LM323), 10 mA (LM323A)",
+    "Ripple rejection at 120 Hz": "75 dB typical; 62 dB minimum (LM323), 66 dB (LM323A)",
+    "Short-circuit current limit": "4.5 A typical with 15 V at the input, 5.5 A with 7.5 V",
+    "Power dissipation": "Limited internally; specifications apply up to 25 W",
+    "Thermal resistance": "2.0 °C/W junction to case, 65 °C/W junction to ambient without a heatsink",
+    "Junction temperature": "0 °C to +125 °C",
+    "Pinout (plastic package)": "Pin 1 input, pin 2 ground, pin 3 output; heatsink surface connected to pin 2",
+    "Order codes (onsemi)": "LM323T (4% output tolerance), LM323AT (2%)",
+    "Reference part": "LM323 and LM323A (onsemi)"
+   },
+   "metaTitle": "LM323 3A 5V Voltage Regulator | Buy in India",
+   "metaDescription": "LM323 3 A fixed 5 V positive voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "LM323 regulator",
+   "lsiKeywords": "LM323 price India, LM323T price India, LM323K price India, buy LM323 online, LM323 datasheet, 5V 3A voltage regulator",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the LM323?",
+     "a": "The LM323 is a 3 A fixed 5 V positive voltage regulator. It needs no external components, and it protects itself with current limiting, thermal shutdown and safe-area compensation."
+    },
+    {
+     "q": "What is the LM323 used for?",
+     "a": "Typical uses include 5 V supplies for loads up to 3 A, current regulators, adjustable output regulators and current-boosted supplies with a pass transistor."
+    },
+    {
+     "q": "What supply voltage does the LM323 need?",
+     "a": "The onsemi datasheet specifies the LM323 with 7.5 V to 15 V at its input. The maximum rating is 20 V, and the input must stay about 2.5 V above the 5 V output."
+    },
+    {
+     "q": "What is the LM323T pinout?",
+     "a": "Pin 1 is the input, pin 2 is ground and pin 3 is the output. The heatsink surface is connected to pin 2, so it is at ground potential."
+    },
+    {
+     "q": "Can an LM323 replace a 7805?",
+     "a": "The pin order and the output voltage are the same, and onsemi rates the LM323 for more than 3 A where its MC7805 is rated for more than 1 A. Check the input voltage first: the LM323 allows 20 V at most, while the MC7805 allows 35 V."
+    },
+    {
+     "q": "What is the LM323 price in India?",
+     "a": "The LM323 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "78xx (7805 to 7824) positive regulators",
+     "toPartNumber": "78XX",
+     "toSlug": "voltage-regulator/78xx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM109 – 5V Fixed Voltage Regulator",
+     "toPartNumber": "LM109",
+     "toSlug": "voltage-regulator/lm109",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM1084 – 5A Low-Dropout Regulator",
+     "toPartNumber": "LM1084",
+     "toSlug": "voltage-regulator/lm1084",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "LM323, LM323A 3.0 A Positive Voltage Regulators",
+      "docNumber": "LM323/D",
+      "revision": "Rev. 2, January 2002",
+      "url": "https://www.onsemi.com/pdf/datasheet/lm323-d.pdf"
+     },
+     {
+      "maker": "onsemi",
+      "title": "Voltage Regulators – Positive 1.0 A MC7800, MC7800A, MC7800AE, NCV7800",
+      "docNumber": "MC7800/D",
+      "revision": "Rev. 29, November 2021",
+      "url": "https://www.onsemi.com/download/data-sheet/pdf/mc7800-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The LM323 is a three-terminal regulator with a fixed 5 V output that can drive loads of more than 3 A on its own. It needs no external components, and it protects itself with current limiting, thermal shutdown and safe-area compensation.",
+    "The standard LM323 keeps its output within 4% and the LM323A within 2%. The input must stay about 2.5 V above the output, including at the low point of the ripple. Add a 0.33 µF capacitor at the input if the regulator is far from the supply filter. An output capacitor is not needed for stability, but it improves the transient response.",
+    "With a series pass transistor the same regulator can supply up to 15 A at 5 V. External components can also set it up as a current regulator or for an adjustable output voltage.",
+    "Mirai supplies the LM323 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the LM323 and LM323A.",
+    "The onsemi datasheet covers the LM323T and LM323AT in the plastic power package. It does not cover the LM323K in the TO-3 metal can, so check an LM323K against its own maker's datasheet."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "lm140",
+   "partNumber": "LM140",
+   "fullSlug": "voltage-regulator/lm140",
+   "name": "LM140 Three-Terminal Fixed Positive Voltage Regulator",
+   "h1": "LM140 Three-Terminal Fixed Positive Voltage Regulator",
+   "category": "voltage-regulator",
+   "categoryLabel": "Linear Regulator",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "8 V to 20 V (5 V version)",
+   "currentOutput": "",
+   "applications": "Local on-card regulation, Fixed supplies over the full military temperature range, Adjustable voltages and currents with external components",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lm140qml.pdf",
+   "priority": "Medium",
+   "shortDescription": "LM140 three-terminal fixed positive voltage regulator. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output voltage": "5 V, 12 V or 15 V fixed",
+    "Output range at 25 °C": "4.80 V to 5.20 V (LM140H-5.0), 11.5 V to 12.5 V (LM140H-12), 14.40 V to 15.60 V (LM140H-15)",
+    "Output current": "Specified to 500 mA in TO-39 (H) and to 1.0 A in TO-3 (K)",
+    "Input voltage": "35 V absolute maximum",
+    "Dropout voltage": "2.5 V maximum at 25 °C (H versions)",
+    "Quiescent current": "7.0 mA maximum",
+    "Ripple rejection": "62 dB minimum (LM140H-5.0), 55 dB (LM140H-12), 54 dB (LM140H-15)",
+    "Protection": "Current limiting, thermal shutdown and safe-area compensation",
+    "Thermal resistance, junction to case": "15 °C/W (TO-39), 4 °C/W (TO-3)",
+    "Operating temperature": "−55 °C to +125 °C",
+    "TO-39 pinout": "Pin 1 input, pin 2 output, pin 3 and case ground",
+    "TO-3 connections": "Two pins for input and output, case ground",
+    "Order codes (TI)": "LM140H-5.0/883, LM140H-12/883 and LM140H-15/883 (TO-39); LM140K-12/883 (TO-3)",
+    "Reference part": "LM140QML (Texas Instruments)"
+   },
+   "metaTitle": "LM140 Fixed Positive Voltage Regulator | Buy in India",
+   "metaDescription": "LM140 three-terminal fixed positive voltage regulator. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "LM140 regulator",
+   "lsiKeywords": "LM140 price India, LM140H-5 price India, LM140H-12 price India, LM140K-12 price India, buy LM140 online, LM140 datasheet, TO-39 5V regulator",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the LM140?",
+     "a": "The LM140 is a three-terminal fixed positive voltage regulator. The part number gives the package and the voltage: LM140H-5.0 is the 5 V version in the TO-39 metal can, and LM140K-12 is the 12 V version in the larger TO-3 can."
+    },
+    {
+     "q": "What is the LM140 used for?",
+     "a": "Typical uses include local on-card regulation, fixed supplies over the full military temperature range, and adjustable voltages and currents with external components."
+    },
+    {
+     "q": "What supply voltage does the LM140 need?",
+     "a": "TI specifies the output of the 5 V version with 8 V to 20 V at the input, the 12 V version with 15.5 V to 27 V and the 15 V version with 18.5 V to 30 V. The absolute maximum is 35 V."
+    },
+    {
+     "q": "What do H and K mean in LM140 part numbers?",
+     "a": "They give the package. H is the 3-pin TO-39 metal can, specified for loads up to 500 mA, and K is the 2-pin TO-3 metal can, specified up to 1.0 A. In both, the case is connected to ground."
+    },
+    {
+     "q": "What is the LM140 price in India?",
+     "a": "The LM140 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "78xx (7805 to 7824) positive regulators",
+     "toPartNumber": "78XX",
+     "toSlug": "voltage-regulator/78xx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM120 – Negative Fixed Voltage Regulator",
+     "toPartNumber": "LM120",
+     "toSlug": "voltage-regulator/lm120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM109 – 5V Fixed Voltage Regulator",
+     "toPartNumber": "LM109",
+     "toSlug": "voltage-regulator/lm109",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "LM140QML Three Terminal Positive Regulators",
+      "docNumber": "SNVS382B",
+      "revision": "Rev. B, May 2013",
+      "url": "https://www.ti.com/lit/ds/symlink/lm140qml.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The LM140 is a three-terminal regulator for fixed 5 V, 12 V or 15 V rails, specified over the full −55 °C to +125 °C temperature range. The part number gives the package and the voltage: LM140H-5.0 is the 5 V version in the TO-39 metal can, and LM140K-12 is the 12 V version in the larger TO-3 can.",
+    "It needs no external components. The chip limits its own current, shuts down when it overheats and protects its output transistor. TI asks for an input bypass capacitor only when the regulator is far from the supply's filter capacitor. An output capacitor is optional and improves the transient response, and external parts can set the LM140 for adjustable voltages and currents.",
+    "Mirai supplies the LM140 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LM140QML.",
+    "The TI datasheet used here covers the /883 military-grade parts, such as the LM140H-5.0/883. If your part is marked only LM140H-5 or LM140H-12, check its own maker's datasheet before you rely on these limits."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "rc4558",
+   "partNumber": "RC4558",
+   "fullSlug": "integrated-circuit/rc4558",
+   "name": "RC4558 Dual General-Purpose Operational Amplifier",
+   "h1": "RC4558 Dual General-Purpose Operational Amplifier",
+   "category": "integrated-circuit",
+   "categoryLabel": "Op-Amp",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "±5 V to ±15 V",
+   "currentOutput": "",
+   "applications": "AV receivers, Professional audio mixers, Soundbars, Wireless speakers",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/rc4558.pdf",
+   "priority": "Medium",
+   "shortDescription": "RC4558 dual general-purpose operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Amplifiers": "2",
+    "Supply voltage": "±5 V to ±15 V recommended; ±18 V absolute maximum",
+    "Gain-bandwidth product": "4 MHz typical",
+    "Slew rate": "1.1 V/µs minimum, 2.2 V/µs typical",
+    "Input noise voltage": "6.5 nV/√Hz typical at 10 kHz",
+    "Distortion and noise (THD+N)": "0.0001% typical at 1 kHz",
+    "Input offset voltage": "0.3 mV typical, 6 mV maximum at 25 °C",
+    "Input bias current": "80 nA typical, 500 nA maximum at 25 °C",
+    "Common-mode input range": "±12 V minimum at ±15 V",
+    "Common-mode rejection": "70 dB minimum, 94 dB typical",
+    "Supply current, both amplifiers": "2.5 mA typical, 5.6 mA maximum",
+    "Operating temperature": "0 °C to 70 °C (RC4558), −40 °C to 85 °C (RC4558I)",
+    "Pinout": "Outputs on pins 1 and 7, inverting inputs on 2 and 6, non-inverting inputs on 3 and 5, negative supply on 4, positive supply on 8",
+    "Packages (TI)": "8-pin PDIP (RC4558P), SOIC (RC4558DR), VSSOP (RC4558DGKR), TSSOP (RC4558PWR) and SOP (RC4558PSR)",
+    "Reference part": "RC4558 (Texas Instruments)"
+   },
+   "metaTitle": "RC4558 Dual Op-Amp IC | Buy in India",
+   "metaDescription": "RC4558 dual general-purpose operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "RC4558 IC",
+   "lsiKeywords": "RC4558 price India, JRC4558 price India, 4558 IC price, buy RC4558 online, RC4558 datasheet, dual op-amp IC",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the RC4558?",
+     "a": "The RC4558 is a dual general-purpose operational amplifier. Both amplifiers are compensated internally, so they need no external parts for stability, and the inputs do not latch up."
+    },
+    {
+     "q": "What is the RC4558 used for?",
+     "a": "Typical uses include AV receivers, professional audio mixers, soundbars and wireless speakers."
+    },
+    {
+     "q": "What supply voltage does the RC4558 need?",
+     "a": "The Texas Instruments datasheet for the RC4558 gives a supply range of ±5 V to ±15 V."
+    },
+    {
+     "q": "Can the RC4558 replace an LM358?",
+     "a": "Only in split-supply circuits. The pin order is the same, but the LM358 accepts input signals down to ground on a single supply. The RC4558 needs at least 10 V in total, and on ±15 V supplies its specified input range is ±12 V."
+    },
+    {
+     "q": "Is the JRC4558 the same as the RC4558?",
+     "a": "Both are 4558-type dual op-amps, but they come from different makers. The RC4558 on this page is Texas Instruments' part. Tell us which marking you need, and compare the two datasheets before you use one in place of the other."
+    },
+    {
+     "q": "What is the RC4558 price in India?",
+     "a": "The RC4558 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "LM1458 – Dual Op-Amp",
+     "toPartNumber": "LM1458",
+     "toSlug": "integrated-circuit/lm1458",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM358 / LM2904 dual op-amp",
+     "toPartNumber": "LM358",
+     "toSlug": "integrated-circuit/lm358",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "NE5532 – Dual Low-Noise Operational Amplifier",
+     "toPartNumber": "NE5532",
+     "toSlug": "integrated-circuit/ne5532",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "RC4558 Dual General-Purpose Operational Amplifier",
+      "docNumber": "SLOS073H",
+      "revision": "Rev. H, October 2024",
+      "url": "https://www.ti.com/lit/ds/symlink/rc4558.pdf"
+     },
+     {
+      "maker": "Texas Instruments",
+      "title": "LM158, LM258, LM358, LM2904 (A, B, BA, V) Industry-Standard Dual Operational Amplifiers",
+      "docNumber": "SLOS068AB",
+      "revision": "Rev. AB, October 2024",
+      "url": "https://www.ti.com/lit/ds/symlink/lm358.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The RC4558 is a dual general-purpose op-amp whose low noise and low distortion suit audio circuits. Both amplifiers are compensated internally, so they need no external parts for stability, and the inputs do not latch up.",
+    "TI recommends split supplies from ±5 V to ±15 V, or 10 V to 30 V in total. The noise voltage is 6.5 nV/√Hz at 10 kHz, the total distortion and noise 0.0001% at 1 kHz and the gain-bandwidth product 4 MHz, all typical values. The RC4558I is the same amplifier for −40 °C to 85 °C.",
+    "The pin order is the same as that of the LM358 and LM1458, but the input range is not the same as the LM358's. The LM358 works with input signals down to ground on a single supply, while the RC4558 is specified for inputs up to ±12 V on ±15 V supplies.",
+    "Mirai supplies the RC4558 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the RC4558.",
+    "Several companies make 4558 op-amps. The figures here are for TI's RC4558. A part marked JRC4558 comes from another maker, so check it against that maker's datasheet."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "icm7555",
+   "partNumber": "ICM7555",
+   "fullSlug": "integrated-circuit/icm7555",
+   "name": "ICM7555 (7555) CMOS General-Purpose Timer",
+   "h1": "ICM7555 (7555) CMOS General-Purpose Timer",
+   "category": "integrated-circuit",
+   "categoryLabel": "Timer IC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "2 V to 18 V",
+   "currentOutput": "",
+   "applications": "Precision timing, Pulse generation, Sequential timing, Time delay generation, Pulse-width modulation, Pulse-position modulation, Missing-pulse detection",
+   "alternatives": "",
+   "datasheetUrl": "https://www.renesas.com/en/document/dst/icm7555-icm7556-datasheet",
+   "priority": "Medium",
+   "shortDescription": "ICM7555 (7555) CMOS general-purpose timer. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Supply voltage": "2 V to 18 V",
+    "Supply current": "40 µA typical, 200 µA maximum at 5 V; 60 µA typical, 300 µA maximum at 15 V",
+    "Trigger, threshold and reset currents": "10 nA maximum each at 15 V",
+    "Oscillator frequency": "1 MHz typical at 5 V",
+    "Modes": "Astable and monostable, adjustable duty cycle",
+    "Threshold and trigger levels": "67% and 32% of the supply, typical",
+    "Output drive": "At least two standard TTL loads at 4.5 V or more; 100 mA absolute maximum",
+    "Supply spikes when switching": "2 mA to 3 mA, against 300 mA to 400 mA for a bipolar 555",
+    "Operating temperature": "0 °C to 70 °C (ICM7555C), −25 °C to 85 °C (ICM7555I)",
+    "Pinout": "Pin 1 ground, 2 trigger, 3 output, 4 reset, 5 control voltage, 6 threshold, 7 discharge, 8 supply",
+    "Packages (Renesas)": "8-lead PDIP (ICM7555IPAZ) and SOIC (ICM7555CBAZ, ICM7555IBAZ)",
+    "Reference part": "ICM7555 (Renesas)"
+   },
+   "metaTitle": "ICM7555 (7555) CMOS Timer IC | Buy in India",
+   "metaDescription": "ICM7555 (7555) CMOS general-purpose timer. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "ICM7555 IC",
+   "lsiKeywords": "ICM7555 price India, 7555 IC price, buy ICM7555 online, ICM7555 datasheet, CMOS 555 timer",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the ICM7555?",
+     "a": "The ICM7555 is a CMOS general-purpose timer. It runs from 2 V to 18 V, draws only 40 µA typical at 5 V, and times from microseconds to hours with external resistors and a capacitor."
+    },
+    {
+     "q": "What is the ICM7555 used for?",
+     "a": "Typical uses include precision timing, pulse generation, sequential timing, time delay generation, pulse-width modulation, pulse-position modulation and missing-pulse detection."
+    },
+    {
+     "q": "What supply voltage does the ICM7555 need?",
+     "a": "The Renesas datasheet for the ICM7555 gives a supply range of 2 V to 18 V. 18 V is also the absolute maximum."
+    },
+    {
+     "q": "Can the ICM7555 replace an NE555?",
+     "a": "In most circuits, yes. Renesas calls it a direct replacement for the SE/NE555 in most applications, and the 8-pin pinout is the same. Check the load first: the NE555's output can sink or source up to 200 mA, while the absolute maximum output current of the ICM7555 is 100 mA."
+    },
+    {
+     "q": "What is the ICM7555 price in India?",
+     "a": "The ICM7555 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "NE555 timer",
+     "toPartNumber": "NE555",
+     "toSlug": "integrated-circuit/ne555",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "NE556 – Dual Timer IC",
+     "toPartNumber": "NE556",
+     "toSlug": "integrated-circuit/ne556",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Renesas",
+      "title": "ICM7555, ICM7556 General Purpose Timers",
+      "docNumber": "FN2867",
+      "revision": "Rev.10.01, March 2020",
+      "url": "https://www.renesas.com/en/document/dst/icm7555-icm7556-datasheet"
+     },
+     {
+      "maker": "Texas Instruments",
+      "title": "NA555, NE555, SA555, SE555 Precision Timers",
+      "docNumber": "SLFS022K",
+      "revision": "Rev. K, March 2026",
+      "url": "https://www.ti.com/lit/ds/symlink/ne555.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The ICM7555 is a CMOS timer that replaces the bipolar NE555 directly in most applications. It runs from 2 V to 18 V, draws only 40 µA typical at 5 V, and times from microseconds to hours with external resistors and a capacitor.",
+    "A bipolar 555 pulls a current spike of 300 mA to 400 mA from the supply each time its output switches. The ICM7555's spikes are only 2 mA to 3 mA, so it normally needs no decoupling capacitor on the supply, and in most circuits none on the control-voltage pin either. Its inputs take almost no current, which allows higher-value timing resistors and longer times from the same capacitor.",
+    "Its output is weaker than the NE555's. Renesas specifies at least two standard TTL loads at 4.5 V or more, while TI's NE555 can sink or source up to 200 mA. Check any circuit in which the timer drives a relay, lamp or buzzer directly.",
+    "Mirai supplies the ICM7555 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Renesas datasheet for the ICM7555.",
+    "Several companies make parts marked 7555. The figures here are for the Renesas ICM7555. A 7555 from another maker, such as NXP, can have a different supply range and temperature grade, so check it against that maker's datasheet."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "lf442",
+   "partNumber": "LF442",
+   "fullSlug": "integrated-circuit/lf442",
+   "name": "LF442 Dual Low-Power JFET-Input Operational Amplifier",
+   "h1": "LF442 Dual Low-Power JFET-Input Operational Amplifier",
+   "category": "integrated-circuit",
+   "categoryLabel": "Op-Amp",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Low-power amplifier circuits, LM1458 designs that need less supply current",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/lf442qml.pdf",
+   "priority": "Medium",
+   "shortDescription": "LF442 dual low-power JFET-input operational amplifier. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Amplifiers": "2",
+    "Supply current": "500 µA maximum",
+    "Input bias current": "50 pA typical, 0.1 nA maximum at 25 °C",
+    "Input offset voltage": "1 mV typical, 5.0 mV maximum at 25 °C",
+    "Offset voltage drift": "7 µV/°C typical",
+    "Gain bandwidth": "1 MHz typical, 0.6 MHz minimum",
+    "Slew rate": "1 V/µs typical, 0.6 V/µs minimum",
+    "Input noise voltage": "35 nV/√Hz typical",
+    "Input impedance": "10¹² Ω",
+    "Supply voltage": "±18 V absolute maximum",
+    "Operating temperature": "−55 °C to 125 °C (LF442QML)",
+    "Pinout": "Outputs on pins 1 and 7, inverting inputs on 2 and 6, non-inverting inputs on 3 and 5, negative supply on 4, positive supply on 8",
+    "Package in the TI datasheet": "8-pin TO-99 metal can",
+    "Reference part": "LF442QML (Texas Instruments)"
+   },
+   "metaTitle": "LF442 Dual Low-Power JFET Op-Amp IC | Buy in India",
+   "metaDescription": "LF442 dual low-power JFET-input operational amplifier. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "LF442 IC",
+   "lsiKeywords": "LF442 price India, LF442CN price India, LF442N price India, buy LF442 online, LF442 datasheet, low power JFET op-amp",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the LF442?",
+     "a": "The LF442 is a dual low-power JFET-input operational amplifier. Its JFET inputs cut the input bias and offset currents by a factor of 10,000 compared with the LM1458."
+    },
+    {
+     "q": "What is the LF442 used for?",
+     "a": "Typical uses include low-power amplifier circuits and LM1458 designs that need less supply current."
+    },
+    {
+     "q": "Can the LF442 replace an LM1458?",
+     "a": "TI describes the LF442 as pin compatible with the LM1458, with the same bandwidth, slew rate and gain into a 10 kΩ load, and about one tenth of the supply current."
+    },
+    {
+     "q": "What is the LF442 price in India?",
+     "a": "The LF442 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "LF444 – Quad Low-Power JFET Op-Amp",
+     "toPartNumber": "LF444",
+     "toSlug": "integrated-circuit/lf444",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM1458 – Dual Op-Amp",
+     "toPartNumber": "LM1458",
+     "toSlug": "integrated-circuit/lm1458",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LF412 – Dual FET-Input Operational Amplifier",
+     "toPartNumber": "LF412",
+     "toSlug": "integrated-circuit/lf412",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "LF442QML Dual Low Power JFET Input Operational Amplifier",
+      "docNumber": "SNOSAO8A",
+      "revision": "Rev. A, March 2013",
+      "url": "https://www.ti.com/lit/ds/symlink/lf442qml.pdf"
+     },
+     {
+      "maker": "Texas Instruments",
+      "title": "LM1458/LM1558 Dual Operational Amplifier",
+      "docNumber": "SNOSBU4D",
+      "revision": "Rev. D, March 2013",
+      "url": "https://www.ti.com/lit/ds/symlink/lm1458.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The LF442 is a dual JFET-input op-amp with the bandwidth, slew rate and gain of the industry-standard LM1458 at one tenth of its supply current. Its JFET inputs cut the input bias and offset currents by a factor of 10,000 compared with the LM1458.",
+    "It is pin compatible with the LM1458, so in many designs it can take its place to save power. TI gives 1 mV typical input offset voltage, 50 pA typical input bias current and 35 nV/√Hz noise, which is low for an amplifier that draws so little current.",
+    "Mirai supplies the LF442 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the LF442QML.",
+    "The TI datasheet used here covers the military-temperature LF442 in the TO-99 metal can, and lists its LF442MH/883 order code as obsolete. It does not cover the LF442N and LF442CN in 8-pin DIP, so check those against their own maker's datasheet."
    ],
    "stockItems": [],
    "specNote": "",

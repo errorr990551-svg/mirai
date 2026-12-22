@@ -22251,6 +22251,31 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://miraitechnologies.net/product/voltage-regulator/lm323</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/voltage-regulator/lm140</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/rc4558</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/icm7555</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/lf442</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/74hc595</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -22312,19 +22337,19 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/voltage-regulator/lm317</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/lm324</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/lm339</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

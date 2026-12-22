@@ -109,22 +109,32 @@
   ]
  },
  "UA741CP": {
-  "checked": "2026-12-17",
+  "checked": "2026-12-22",
   "verified": true,
-  "source": {
-   "maker": "Texas Instruments",
-   "title": "µA741 General-Purpose Operational Amplifiers",
-   "docNumber": "SLOS094H",
-   "revision": "revised February 2026",
-   "url": "https://www.ti.com/lit/ds/symlink/ua741.pdf"
-  },
+  "source": [
+   {
+    "maker": "Texas Instruments",
+    "title": "µA741 General-Purpose Operational Amplifiers",
+    "docNumber": "SLOS094H",
+    "revision": "revised February 2026",
+    "url": "https://www.ti.com/lit/ds/symlink/ua741.pdf"
+   },
+   {
+    "maker": "Texas Instruments",
+    "title": "LM741 Operational Amplifier",
+    "docNumber": "SNOSC25D",
+    "revision": "revised October 2015",
+    "url": "https://www.ti.com/lit/ds/symlink/lm741.pdf"
+   }
+  ],
   "set": {
    "Short Description (50-80 words)": "UA741CP is TI's µA741 general-purpose op-amp in an 8-pin PDIP: 0.5V/µs slew rate, ±15V operation, internal frequency compensation, short-circuit protection and no latch-up. A classic part for electronics teaching and simple analog circuits.",
    "Key Specifications": "• Package: DIP-8\n• Supply: ±5V to ±15V (±18V absolute max)\n• Slew: 0.5V/µs\n• Offset: 6mV max at 25°C\n• Bias: 500nA max at 25°C\n• Temp: 0°C to +70°C",
    "Supply Voltage": "±5V to ±15V",
    "FAQ A2": "The UA741CP has ±5V to ±15V supply voltage. See the official UA741CP datasheet for complete electrical specifications.",
    "Meta Title (≤60 chars)": "UA741CP – Classic 741 op-amp, ±15V supply | Buy India",
-   "Meta Description (≤160 chars)": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 0.5V/µs slew rate, ±15V supply. ₹3.75/pc. Authorized distributor. Fast pan-India delivery."
+   "Meta Description (≤160 chars)": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 0.5V/µs slew rate, ±15V supply. ₹3.75/pc. Authorized distributor. Fast pan-India delivery.",
+   "LSI Keywords": "UA741CP price India, LM741 price India, LM741CN price India, UA741CP datasheet, UA741CP distributor Mumbai, buy ua741cp online"
   },
   "guide": [
    {
@@ -195,6 +205,54 @@
     ]
    },
    {
+    "heading": "LM741 and UA741: what differs",
+    "paras": [
+     "TI makes both parts, each with its own datasheet. The signal and supply pins are the same: 2 inverting input, 3 non-inverting input, 4 negative supply, 6 output, 7 positive supply.",
+     "The difference that matters on a board is pins 1 and 5. TI's LM741 datasheet (SNOSC25D) lists them as offset null, with a typical adjustment range of ±15 mV, while the current UA741CP has no connection there. If your circuit trims the offset with a potentiometer, ask for the LM741."
+    ],
+    "rows": [
+     [
+      "Recommended supply",
+      "UA741CP: ±5 V to ±15 V. LM741C: ±10 V to ±18 V"
+     ],
+     [
+      "Absolute maximum supply",
+      "UA741CP and LM741C: ±18 V. LM741 and LM741A: ±22 V"
+     ],
+     [
+      "Input offset voltage at 25 °C",
+      "UA741CP and LM741C: 6 mV maximum"
+     ],
+     [
+      "Input bias current at 25 °C",
+      "UA741CP and LM741C: 500 nA maximum"
+     ],
+     [
+      "Slew rate",
+      "Both 0.5 V/µs typical"
+     ],
+     [
+      "Temperature range",
+      "UA741CP and LM741C: 0 °C to 70 °C. LM741 and LM741A: −55 °C to 125 °C"
+     ],
+     [
+      "TI order code in 8-pin DIP",
+      "UA741CP and LM741CN/NOPB"
+     ]
+    ],
+    "note": "LM741 parts in DIP-8 are listed with their price in the \"Also in stock\" table on this page. They are listed under the generic part number, so ask for TI's LM741CN if you need the offset-null pins.",
+    "links": [
+     {
+      "href": "/product/integrated-circuit/lm1458",
+      "label": "LM1458 dual op-amp"
+     },
+     {
+      "href": "/product/integrated-circuit/lm747",
+      "label": "LM747 dual op-amp"
+     }
+    ]
+   },
+   {
     "heading": "Where the 741 still fits",
     "paras": [
      "The µA741C is a split-supply amplifier: TI specifies it from ±5 V to ±15 V, and at ±15 V it guarantees a common-mode input range of ±12 V and an output swing of ±12 V into 10 kΩ. It is not specified as a rail-to-rail or single 5 V part.",
@@ -216,6 +274,14 @@
    {
     "q": "What is the maximum supply voltage of UA741CP?",
     "a": "±18 V absolute maximum. TI recommends operating it from ±5 V to ±15 V."
+   },
+   {
+    "q": "Is the LM741CN the same as the UA741CP?",
+    "a": "They do the same job in the same 8-pin DIP package, with the same signal and supply pins. They are still separate TI parts: the LM741 has offset null on pins 1 and 5, which the current UA741CP does not. TI recommends ±10 V to ±18 V for the LM741C and ±5 V to ±15 V for the UA741CP."
+   },
+   {
+    "q": "What is the LM741 price in India?",
+    "a": "The \"Also in stock\" table on this page lists the LM741 in DIP-8 with its price per piece, excluding GST. It is listed under the generic part number, so tell us if you need a specific maker, such as TI's LM741CN."
    }
   ]
  },
@@ -382,7 +448,7 @@
   }
  },
  "LM2576ADJ": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-22",
   "verified": true,
   "source": {
    "maker": "Texas Instruments",
@@ -396,8 +462,139 @@
    "Supply Voltage": "Up to 40V input",
    "FAQ A2": "The LM2576ADJ accepts up to 40V input. See the official LM2576ADJ datasheet for complete electrical specifications.",
    "Category": "Voltage Regulator",
-   "URL Slug": "voltage-regulator/lm2576adj"
-  }
+   "URL Slug": "voltage-regulator/lm2576adj",
+   "LSI Keywords": "LM2576ADJ price India, LM2576T-ADJ price India, LM2576T-5.0 price India, LM2576T-12 price India, LM2576HVT-ADJ price India, LM2576ADJ datasheet, LM2576ADJ distributor Mumbai, buy lm2576adj online"
+  },
+  "guide": [
+   {
+    "heading": "LM2576T-ADJ at a glance",
+    "paras": [
+     "Texas Instruments' datasheet (SNVS107G, revised March 2023) gives these values for the adjustable version:"
+    ],
+    "rows": [
+     [
+      "Input voltage",
+      "Up to 40 V; 45 V absolute maximum"
+     ],
+     [
+      "Output voltage",
+      "Adjustable from 1.23 V to 37 V with two resistors"
+     ],
+     [
+      "Output current",
+      "3 A"
+     ],
+     [
+      "Feedback voltage",
+      "1.23 V typical; 1.217 V to 1.243 V at 12 V in, 0.5 A and 25 °C"
+     ],
+     [
+      "Output tolerance",
+      "±4% maximum over line and load"
+     ],
+     [
+      "Switching frequency",
+      "52 kHz fixed; 47 kHz to 58 kHz at 25 °C"
+     ],
+     [
+      "Switch current limit",
+      "5.8 A typical; 4.2 A to 6.9 A at 25 °C"
+     ],
+     [
+      "Standby current",
+      "50 µA typical, 200 µA maximum"
+     ],
+     [
+      "Junction temperature",
+      "−40 °C to 125 °C"
+     ],
+     [
+      "Pinout (TO-220-5)",
+      "1 input, 2 output (switching node), 3 ground, 4 feedback, 5 ON/OFF; the tab is connected to ground"
+     ]
+    ]
+   },
+   {
+    "heading": "Fixed-voltage and HV versions of the LM2576",
+    "paras": [
+     "TI makes the same 3 A regulator with a fixed 3.3 V, 5 V, 12 V or 15 V output, and in an HV version for input voltages up to 60 V. The pinout and the 52 kHz switching frequency are the same for all of them. The input ranges below are the ones over which TI specifies the output voltage at 0.5 A to 3 A."
+    ],
+    "rows": [
+     [
+      "LM2576T-3.3",
+      "3.3 V fixed, 6 V to 40 V in"
+     ],
+     [
+      "LM2576T-5.0",
+      "5 V fixed, 8 V to 40 V in"
+     ],
+     [
+      "LM2576T-12",
+      "12 V fixed, 15 V to 40 V in"
+     ],
+     [
+      "LM2576T-15",
+      "15 V fixed, 18 V to 40 V in"
+     ],
+     [
+      "LM2576T-ADJ",
+      "1.23 V to 37 V adjustable, up to 40 V in"
+     ],
+     [
+      "LM2576HVT-5.0",
+      "5 V fixed, 8 V to 60 V in"
+     ],
+     [
+      "LM2576HVT-12",
+      "12 V fixed, 15 V to 60 V in"
+     ],
+     [
+      "LM2576HVT-15",
+      "15 V fixed, 18 V to 60 V in"
+     ],
+     [
+      "LM2576HVT-ADJ",
+      "1.23 V to 57 V adjustable, up to 60 V in"
+     ]
+    ],
+    "note": "T is the 5-pin TO-220 package; LM2576S and LM2576HVS are the surface-mount TO-263 (DDPAK) versions. The part on this page is the LM2576T-ADJ. The other versions are quoted on request.",
+    "links": [
+     {
+      "href": "/product/voltage-regulator/lm2575",
+      "label": "LM2575 1 A step-down regulator"
+     },
+     {
+      "href": "/product/voltage-regulator/lm2574",
+      "label": "LM2574 0.5 A step-down regulator"
+     },
+     {
+      "href": "/product/voltage-regulator/lm2596",
+      "label": "LM2596 step-down regulator"
+     }
+    ]
+   },
+   {
+    "heading": "Setting the output voltage",
+    "paras": [
+     "On the adjustable version, two resistors set the output: VOUT = 1.23 V × (1 + R2 ÷ R1). R1 goes from the feedback pin to ground and R2 from the output to the feedback pin. TI's datasheet allows 1 kΩ to 5 kΩ for R1. With R1 = 1 kΩ, a 5 V output needs about 3.07 kΩ for R2.",
+     "The fixed versions have this divider inside, so their feedback pin connects straight to the output capacitor. Every version also needs an input capacitor, a catch diode, an inductor and an output capacitor. Tie the ON/OFF pin to ground to keep the regulator on; do not leave it open."
+    ]
+   }
+  ],
+  "moreFaqs": [
+   {
+    "q": "What is the difference between the LM2576T-ADJ and the LM2576T-5.0?",
+    "a": "The LM2576T-5.0 gives a fixed 5 V and needs no feedback resistors. The LM2576T-ADJ is set from 1.23 V to 37 V with two resistors. Both supply up to 3 A from inputs up to 40 V."
+   },
+   {
+    "q": "What does HV mean in LM2576HVT?",
+    "a": "HV is the high-voltage version. It accepts inputs up to 60 V instead of 40 V, and the adjustable one can be set up to 57 V. The pinout and the 3 A output current stay the same."
+   },
+   {
+    "q": "How do I get a price for the LM2576T-5.0, LM2576T-12 or LM2576HVT-ADJ?",
+    "a": "Send us the full part number and the quantity you need. We quote the fixed-voltage and HV versions on request, with a GST invoice and pan-India delivery."
+   }
+  ]
  },
  "STM8S003F3P6TR": {
   "checked": "2026-12-10",

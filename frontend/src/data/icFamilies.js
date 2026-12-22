@@ -207,7 +207,7 @@ export const icFamilies = [
   "url": "/product/voltage-regulator/lm317",
   "name": "LM317 / LM317B / LM217",
   "h1": "LM317 Adjustable Voltage Regulator: Specs, Resistor Values and Order Codes",
-  "summary": "The LM317 is a three-terminal adjustable positive regulator: two resistors set its output anywhere from about 1.25 V to 37 V, and it supplies 1.5 A or more with internal current limiting and thermal protection. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets, gives resistor values for common outputs, and decodes the order codes.",
+  "summary": "The LM317 is a three-terminal adjustable positive regulator: two resistors set its output anywhere from about 1.25 V to 37 V, and it supplies 1.5 A or more with internal current limiting and thermal protection. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets, gives resistor values for common outputs, and decodes the order codes. It also covers TI's LM117, the version for −55 to 150 °C in TO-3 and TO-39 metal cans.",
   "category": "voltage-regulator",
   "categoryLabel": "Voltage Regulators",
   "subcategory": "Adjustable positive linear regulator",
@@ -218,52 +218,54 @@ export const icFamilies = [
   ],
   "metaTitle": "LM317 Adjustable Regulator: Specs & Order Codes | Mirai",
   "metaDescription": "LM317 from TI, onsemi and ST compared from their datasheets: 1.25 V to 37 V, 1.5 A, resistor values for common outputs, pinout, minimum load and order codes.",
-  "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM317|LM217|NCV317)(?![0-9]|L|M|HV|A)",
+  "lastReviewed": "2026-12-22",
+  "partRegex": "^(LM[123]17|NCV317)(?![0-9]|L|M|HV|A)",
   "searchQuery": "LM317",
-  "partCount": 69
+  "partCount": 80
  },
  {
   "id": "lm324",
   "url": "/product/integrated-circuit/lm324",
   "name": "LM324 / LM2902",
   "h1": "LM324 and LM2902 Quad Op-Amp: Versions, Specs and Order Codes",
-  "summary": "The LM324 is a quad op amp for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V to 30 V or more depending on the maker and version. The LM2902, LM224 and LM124 share its 14-pin pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+  "summary": "The LM324 is a quad op amp for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V to 30 V or more depending on the maker and version. The LM2902, LM224 and LM124 share its 14-pin pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code. It also covers the HA17324, Hitachi's part with the same pin order, from the Renesas datasheet.",
   "category": "integrated-circuit",
   "categoryLabel": "Integrated Circuits",
   "subcategory": "Quad operational amplifier",
   "makers": [
    "Texas Instruments",
    "onsemi",
-   "STMicroelectronics"
+   "STMicroelectronics",
+   "Renesas"
   ],
   "metaTitle": "LM324 / LM2902 Quad Op-Amp: Versions & Order Codes | Mirai",
   "metaDescription": "LM324, LM324A, LM324B and LM2902 from TI, onsemi and ST compared from their datasheets: supply, offset, ESD, temperature grades, pinout and order codes.",
-  "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM[123]24|LM2902|NCV2902)(?![0-9]|LV)",
+  "lastReviewed": "2026-12-22",
+  "partRegex": "^(LM[123]24|LM2902|NCV2902|HA17324)(?![0-9]|LV)",
   "searchQuery": "LM324",
-  "partCount": 383
+  "partCount": 384
  },
  {
   "id": "lm339",
   "url": "/product/integrated-circuit/lm339",
   "name": "LM339 / LM2901",
   "h1": "LM339 and LM2901 Quad Comparator: Versions, Specs and Order Codes",
-  "summary": "The LM339 holds four voltage comparators with open-collector outputs that run from a single supply, with an input range that includes ground. The LM2901, LM239 and LM139 share its 14-pin pinout with different temperature ratings, and TI's LM339B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
+  "summary": "The LM339 holds four voltage comparators with open-collector outputs that run from a single supply, with an input range that includes ground. The LM2901, LM239 and LM139 share its 14-pin pinout with different temperature ratings, and TI's LM339B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code. It also covers the HA17339, Hitachi's part with the same pin order, from the Renesas datasheet.",
   "category": "integrated-circuit",
   "categoryLabel": "Integrated Circuits",
   "subcategory": "Quad voltage comparator",
   "makers": [
    "Texas Instruments",
    "onsemi",
-   "STMicroelectronics"
+   "STMicroelectronics",
+   "Renesas"
   ],
   "metaTitle": "LM339 / LM2901 Quad Comparator: Specs & Order Codes | Mirai",
   "metaDescription": "LM339, LM339A, LM339B and LM2901 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
-  "lastReviewed": "2026-12-09",
-  "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302)(?![0-9]|LV)",
+  "lastReviewed": "2026-12-22",
+  "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302|HA17339)(?![0-9]|LV)",
   "searchQuery": "LM339",
-  "partCount": 327
+  "partCount": 329
  },
  {
   "id": "lm358",
