@@ -492,10 +492,10 @@ export const categories = [
 export const categoryCounts = {
   "integrated-circuit": 176,
   "logic-ic": 229,
-  "mosfet-transistor": 23,
-  "transistor": 4,
+  "mosfet-transistor": 39,
+  "transistor": 6,
   "microcontroller": 5,
-  "voltage-regulator": 34,
+  "voltage-regulator": 36,
   "smd-ceramic-capacitor": 384,
   "through-hole-resistor": 612,
   "smd-resistor": 714,
@@ -509,7 +509,7 @@ export const categoryCounts = {
   "zener-diode": 111,
   "rectifier-schottky-diode": 120,
   "tvs-diode": 258,
-  "diode": 489,
+  "diode": 495,
   "led": 108,
   "crystal-oscillator": 140,
   "pin-header": 120,
@@ -523,6 +523,6 @@ export const categoryCounts = {
   "electromechanical": 185
 };
 
-export const totalProducts = 4356;
+export const totalProducts = 4382;
 
 export const getCategoryById = (id) => categories.find(c => c.id === id || c.slug === id);

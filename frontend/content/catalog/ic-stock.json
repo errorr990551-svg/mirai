@@ -35447,6 +35447,12 @@
      "toPartNumber": "LM317",
      "toSlug": "voltage-regulator/lm317",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "78Lxx – 100 mA Positive Regulator",
+     "toPartNumber": "78Lxx",
+     "toSlug": "voltage-regulator/78lxx",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -35595,6 +35601,12 @@
      "anchorText": "78xx (7805 to 7824) positive regulators",
      "toPartNumber": "78XX",
      "toSlug": "voltage-regulator/78xx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "79Lxx – 100 mA Negative Regulator",
+     "toPartNumber": "79Lxx",
+     "toSlug": "voltage-regulator/79lxx",
      "location": "Related Products"
     }
    ],
@@ -38349,6 +38361,12 @@
      "anchorText": "79Mxx – 500mA Negative Regulator",
      "toPartNumber": "79Mxx",
      "toSlug": "voltage-regulator/79mxx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "79Lxx – 100 mA Negative Regulator",
+     "toPartNumber": "79Lxx",
+     "toSlug": "voltage-regulator/79lxx",
      "location": "Related Products"
     }
    ],
@@ -46305,6 +46323,3255 @@
     "The 74LS190 is a synchronous, reversible BCD (decade) counter. All flip-flops are clocked together, so the outputs change at the same time without the counting spikes of ripple counters. The down/up input sets the direction (low counts up, high counts down), and with the enable input low the counter advances on each low-to-high clock transition.",
     "The counter is fully programmable: a low on the load input presets the outputs to the data inputs regardless of the clock, so it can serve as a modulo-N divider. Ripple-clock and maximum/minimum count outputs make cascading easy, and the max/min output allows look-ahead for high-speed operation. TI gives a typical power dissipation of 100 mW; the SN74LS191 in the same datasheet is the 4-bit binary version.",
     "Mirai supplies the 74LS190 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN74LS190."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqpf2n60c",
+   "partNumber": "FQPF2N60C",
+   "fullSlug": "mosfet-transistor/fqpf2n60c",
+   "name": "FQPF2N60C / FQP2N60C 600 V, 2 A N-Channel QFET Power MOSFET",
+   "h1": "FQPF2N60C / FQP2N60C 600 V, 2 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf2n60c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQPF2N60C / FQP2N60C 600 V, 2 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "600 V",
+    "Continuous drain current": "2 A at TC = 25 °C, 1.35 A at TC = 100 °C",
+    "Pulsed drain current": "8 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "4.7 Ω maximum, 3.6 Ω typical (VGS = 10 V, ID = 1 A)",
+    "Gate threshold voltage": "2 V to 4 V",
+    "Total gate charge": "8.5 nC typical, 12 nC maximum",
+    "Reverse transfer capacitance (Crss)": "4.3 pF typical",
+    "Single-pulse avalanche energy": "120 mJ",
+    "Power dissipation (TC = 25 °C)": "54 W (FQP2N60C, TO-220), 23 W (FQPF2N60C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP2N60C), TO-220F (FQPF2N60C)",
+    "Reference part": "FQPF2N60C (onsemi)"
+   },
+   "metaTitle": "FQPF2N60C / FQP2N60C 600 V, 2 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQPF2N60C / FQP2N60C 600 V, 2 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQPF2N60C MOSFET",
+   "lsiKeywords": "FQPF2N60C price India, FQP2N60C price India, buy FQPF2N60C online, FQPF2N60C datasheet, 600 v, 2 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQPF2N60C?",
+     "a": "The FQPF2N60C is a 600 V, 2 A N-channel QFET power MOSFET. Its on-resistance is 4.7 Ω maximum at a 10 V gate drive, and total gate charge is 8.5 nC typical."
+    },
+    {
+     "q": "What is the FQPF2N60C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQPF2N60C and the FQP2N60C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 54 W for the TO-220 FQP2N60C and 23 W for the TO-220F FQPF2N60C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQPF2N60C price in India?",
+     "a": "The FQPF2N60C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF5N60C – 600 V, 4.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF5N60C",
+     "toSlug": "mosfet-transistor/fqpf5n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF6N60C – 600 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N60C",
+     "toSlug": "mosfet-transistor/fqpf6n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF8N60C – 600 V, 7.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF8N60C",
+     "toSlug": "mosfet-transistor/fqpf8n60c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP2N60C / FQPF2N60C N-Channel QFET MOSFET, 600 V, 2 A, 4.7 Ω",
+      "docNumber": "",
+      "revision": "Rev. C1",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf2n60c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQPF2N60C is a 600 V, 2 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220F package; the FQP2N60C is the TO-220 version. Its on-resistance is 4.7 Ω maximum at a 10 V gate drive, and total gate charge is 8.5 nC typical.",
+    "The gate threshold is 2 V to 4 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 120 mJ. Power dissipation is 54 W for the TO-220 FQP2N60C and 23 W for the TO-220F FQPF2N60C, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQPF2N60C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQPF2N60C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqpf5n60c",
+   "partNumber": "FQPF5N60C",
+   "fullSlug": "mosfet-transistor/fqpf5n60c",
+   "name": "FQPF5N60C / FQP5N60C 600 V, 4.5 A N-Channel QFET Power MOSFET",
+   "h1": "FQPF5N60C / FQP5N60C 600 V, 4.5 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf5n60c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQPF5N60C / FQP5N60C 600 V, 4.5 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "600 V",
+    "Continuous drain current": "4.5 A at TC = 25 °C, 2.6 A at TC = 100 °C",
+    "Pulsed drain current": "18 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "2.5 Ω maximum, 2.0 Ω typical (VGS = 10 V, ID = 2.25 A)",
+    "Gate threshold voltage": "2 V to 4 V",
+    "Total gate charge": "15 nC typical, 19 nC maximum",
+    "Reverse transfer capacitance (Crss)": "6.5 pF typical",
+    "Single-pulse avalanche energy": "210 mJ",
+    "Power dissipation (TC = 25 °C)": "100 W (FQP5N60C, TO-220), 33 W (FQPF5N60C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP5N60C), TO-220F (FQPF5N60C)",
+    "Reference part": "FQPF5N60C (onsemi)"
+   },
+   "metaTitle": "FQPF5N60C / FQP5N60C 600 V, 4.5 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQPF5N60C / FQP5N60C 600 V, 4.5 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQPF5N60C MOSFET",
+   "lsiKeywords": "FQPF5N60C price India, FQP5N60C price India, buy FQPF5N60C online, FQPF5N60C datasheet, 600 v, 4.5 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQPF5N60C?",
+     "a": "The FQPF5N60C is a 600 V, 4.5 A N-channel QFET power MOSFET. Its on-resistance is 2.5 Ω maximum at a 10 V gate drive, and total gate charge is 15 nC typical."
+    },
+    {
+     "q": "What is the FQPF5N60C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQPF5N60C and the FQP5N60C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 100 W for the TO-220 FQP5N60C and 33 W for the TO-220F FQPF5N60C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQPF5N60C price in India?",
+     "a": "The FQPF5N60C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF2N60C – 600 V, 2 A N-Channel MOSFET",
+     "toPartNumber": "FQPF2N60C",
+     "toSlug": "mosfet-transistor/fqpf2n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF6N60C – 600 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N60C",
+     "toSlug": "mosfet-transistor/fqpf6n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF8N60C – 600 V, 7.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF8N60C",
+     "toSlug": "mosfet-transistor/fqpf8n60c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP5N60C / FQPF5N60C N-Channel QFET MOSFET, 600 V, 4.5 A, 2.5 Ω",
+      "docNumber": "",
+      "revision": "Rev. C1",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf5n60c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQPF5N60C is a 600 V, 4.5 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220F package; the FQP5N60C is the TO-220 version. Its on-resistance is 2.5 Ω maximum at a 10 V gate drive, and total gate charge is 15 nC typical.",
+    "The gate threshold is 2 V to 4 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 210 mJ. Power dissipation is 100 W for the TO-220 FQP5N60C and 33 W for the TO-220F FQPF5N60C, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQPF5N60C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQPF5N60C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqpf6n60c",
+   "partNumber": "FQPF6N60C",
+   "fullSlug": "mosfet-transistor/fqpf6n60c",
+   "name": "FQPF6N60C / FQP6N60C 600 V, 5.5 A N-Channel QFET Power MOSFET",
+   "h1": "FQPF6N60C / FQP6N60C 600 V, 5.5 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "High-efficiency switched-mode power supplies, Active power factor correction (PFC), Half-bridge electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf6n60c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQPF6N60C / FQP6N60C 600 V, 5.5 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "600 V",
+    "Continuous drain current": "5.5 A at TC = 25 °C, 3.3 A at TC = 100 °C",
+    "Pulsed drain current": "22 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "2.0 Ω maximum, 1.7 Ω typical (VGS = 10 V, ID = 2.75 A)",
+    "Gate threshold voltage": "2 V to 4 V",
+    "Total gate charge": "16 nC typical, 20 nC maximum",
+    "Reverse transfer capacitance (Crss)": "7 pF typical",
+    "Single-pulse avalanche energy": "300 mJ",
+    "Power dissipation (TC = 25 °C)": "125 W (FQP6N60C, TO-220), 40 W (FQPF6N60C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP6N60C), TO-220F (FQPF6N60C)",
+    "Reference part": "FQPF6N60C (onsemi)"
+   },
+   "metaTitle": "FQPF6N60C / FQP6N60C 600 V, 5.5 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQPF6N60C / FQP6N60C 600 V, 5.5 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQPF6N60C MOSFET",
+   "lsiKeywords": "FQPF6N60C price India, FQP6N60C price India, buy FQPF6N60C online, FQPF6N60C datasheet, 600 v, 5.5 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQPF6N60C?",
+     "a": "The FQPF6N60C is a 600 V, 5.5 A N-channel QFET power MOSFET. Its on-resistance is 2.0 Ω maximum at a 10 V gate drive, and total gate charge is 16 nC typical."
+    },
+    {
+     "q": "What is the FQPF6N60C used for?",
+     "a": "Typical uses include high-efficiency switched-mode power supplies, active power factor correction (PFC) and half-bridge electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQPF6N60C and the FQP6N60C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 125 W for the TO-220 FQP6N60C and 40 W for the TO-220F FQPF6N60C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQPF6N60C price in India?",
+     "a": "The FQPF6N60C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF5N60C – 600 V, 4.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF5N60C",
+     "toSlug": "mosfet-transistor/fqpf5n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF8N60C – 600 V, 7.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF8N60C",
+     "toSlug": "mosfet-transistor/fqpf8n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP10N60C – 600 V, 9.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP10N60C",
+     "toSlug": "mosfet-transistor/fqp10n60c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP6N60C / FQPF6N60C 600 V N-Channel MOSFET (QFET)",
+      "docNumber": "",
+      "revision": "Rev. A, March 2004",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf6n60c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQPF6N60C is a 600 V, 5.5 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220F package; the FQP6N60C is the TO-220 version. Its on-resistance is 2.0 Ω maximum at a 10 V gate drive, and total gate charge is 16 nC typical.",
+    "The gate threshold is 2 V to 4 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 300 mJ. Power dissipation is 125 W for the TO-220 FQP6N60C and 40 W for the TO-220F FQPF6N60C, at a 25 °C case temperature. The datasheet names high-efficiency switched-mode power supplies, active power factor correction and electronic lamp ballasts based on a half-bridge topology as typical uses.",
+    "Mirai supplies the FQPF6N60C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQPF6N60C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqpf8n60c",
+   "partNumber": "FQPF8N60C",
+   "fullSlug": "mosfet-transistor/fqpf8n60c",
+   "name": "FQPF8N60C 600 V, 7.5 A N-Channel QFET Power MOSFET",
+   "h1": "FQPF8N60C 600 V, 7.5 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "High-efficiency switched-mode power supplies, Active power factor correction (PFC), Half-bridge electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf8n60c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQPF8N60C 600 V, 7.5 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "600 V",
+    "Continuous drain current": "7.5 A at TC = 25 °C, 4.6 A at TC = 100 °C",
+    "Pulsed drain current": "30 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "1.2 Ω maximum, 1.0 Ω typical (VGS = 10 V, ID = 3.75 A)",
+    "Gate threshold voltage": "2 V to 4 V",
+    "Total gate charge": "28 nC typical, 36 nC maximum",
+    "Reverse transfer capacitance (Crss)": "12 pF typical",
+    "Single-pulse avalanche energy": "230 mJ",
+    "Power dissipation (TC = 25 °C)": "48 W",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Package": "TO-220F",
+    "Reference part": "FQPF8N60C (onsemi)"
+   },
+   "metaTitle": "FQPF8N60C 600 V, 7.5 A N-Channel MOSFET | Buy in India",
+   "metaDescription": "FQPF8N60C 600 V, 7.5 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQPF8N60C MOSFET",
+   "lsiKeywords": "FQPF8N60C price India, buy FQPF8N60C online, FQPF8N60C datasheet, 600 v, 7.5 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQPF8N60C?",
+     "a": "The FQPF8N60C is a 600 V, 7.5 A N-channel QFET power MOSFET. Its on-resistance is 1.2 Ω maximum at a 10 V gate drive, and total gate charge is 28 nC typical."
+    },
+    {
+     "q": "What is the FQPF8N60C used for?",
+     "a": "Typical uses include high-efficiency switched-mode power supplies, active power factor correction (PFC) and half-bridge electronic lamp ballasts."
+    },
+    {
+     "q": "What is the FQPF8N60C price in India?",
+     "a": "The FQPF8N60C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF6N60C – 600 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N60C",
+     "toSlug": "mosfet-transistor/fqpf6n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP10N60C – 600 V, 9.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP10N60C",
+     "toSlug": "mosfet-transistor/fqp10n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF12N60C – 600 V, 12 A N-Channel MOSFET",
+     "toPartNumber": "FQPF12N60C",
+     "toSlug": "mosfet-transistor/fqpf12n60c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQPF8N60C N-Channel QFET MOSFET, 600 V, 7.5 A, 1.2 Ω",
+      "docNumber": "",
+      "revision": "Rev. C0",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf8n60c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQPF8N60C is a 600 V, 7.5 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220F package. Its on-resistance is 1.2 Ω maximum at a 10 V gate drive, and total gate charge is 28 nC typical.",
+    "The gate threshold is 2 V to 4 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 230 mJ. Power dissipation is 48 W at a 25 °C case temperature. The datasheet names high-efficiency switched-mode power supplies, active power factor correction and electronic lamp ballasts based on a half-bridge topology as typical uses.",
+    "Mirai supplies the FQPF8N60C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQPF8N60C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqp10n60c",
+   "partNumber": "FQP10N60C",
+   "fullSlug": "mosfet-transistor/fqp10n60c",
+   "name": "FQP10N60C / FQPF10N60C 600 V, 9.5 A N-Channel QFET Power MOSFET",
+   "h1": "FQP10N60C / FQPF10N60C 600 V, 9.5 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "High-efficiency switched-mode power supplies, Active power factor correction (PFC), Half-bridge electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqp10n60c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQP10N60C / FQPF10N60C 600 V, 9.5 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "600 V",
+    "Continuous drain current": "9.5 A at TC = 25 °C, 5.7 A at TC = 100 °C",
+    "Pulsed drain current": "38 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "0.73 Ω maximum, 0.6 Ω typical (VGS = 10 V, ID = 4.75 A)",
+    "Gate threshold voltage": "2 V to 4 V",
+    "Total gate charge": "44 nC typical, 57 nC maximum",
+    "Reverse transfer capacitance (Crss)": "18 pF typical",
+    "Single-pulse avalanche energy": "700 mJ",
+    "Power dissipation (TC = 25 °C)": "156 W (FQP10N60C, TO-220), 50 W (FQPF10N60C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP10N60C), TO-220F (FQPF10N60C)",
+    "Reference part": "FQP10N60C (onsemi)"
+   },
+   "metaTitle": "FQP10N60C / FQPF10N60C 600 V, 9.5 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQP10N60C / FQPF10N60C 600 V, 9.5 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQP10N60C MOSFET",
+   "lsiKeywords": "FQP10N60C price India, FQPF10N60C price India, buy FQP10N60C online, FQP10N60C datasheet, 600 v, 9.5 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQP10N60C?",
+     "a": "The FQP10N60C is a 600 V, 9.5 A N-channel QFET power MOSFET. Its on-resistance is 0.73 Ω maximum at a 10 V gate drive, and total gate charge is 44 nC typical."
+    },
+    {
+     "q": "What is the FQP10N60C used for?",
+     "a": "Typical uses include high-efficiency switched-mode power supplies, active power factor correction (PFC) and half-bridge electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQP10N60C and the FQPF10N60C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 156 W for the TO-220 FQP10N60C and 50 W for the TO-220F FQPF10N60C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQP10N60C price in India?",
+     "a": "The FQP10N60C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF8N60C – 600 V, 7.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF8N60C",
+     "toSlug": "mosfet-transistor/fqpf8n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF12N60C – 600 V, 12 A N-Channel MOSFET",
+     "toPartNumber": "FQPF12N60C",
+     "toSlug": "mosfet-transistor/fqpf12n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF6N60C – 600 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N60C",
+     "toSlug": "mosfet-transistor/fqpf6n60c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP10N60C / FQPF10N60C N-Channel QFET MOSFET, 600 V, 9.5 A, 730 mΩ",
+      "docNumber": "",
+      "revision": "Rev. C1",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqp10n60c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQP10N60C is a 600 V, 9.5 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220 package; the FQPF10N60C is the TO-220F version. Its on-resistance is 0.73 Ω maximum at a 10 V gate drive, and total gate charge is 44 nC typical.",
+    "The gate threshold is 2 V to 4 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 700 mJ. Power dissipation is 156 W for the TO-220 FQP10N60C and 50 W for the TO-220F FQPF10N60C, at a 25 °C case temperature. The datasheet names high-efficiency switched-mode power supplies, active power factor correction and electronic lamp ballasts based on a half-bridge topology as typical uses.",
+    "Mirai supplies the FQP10N60C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQP10N60C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqpf12n60c",
+   "partNumber": "FQPF12N60C",
+   "fullSlug": "mosfet-transistor/fqpf12n60c",
+   "name": "FQPF12N60C 600 V, 12 A N-Channel QFET Power MOSFET",
+   "h1": "FQPF12N60C 600 V, 12 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "High-efficiency switched-mode power supplies, Active power factor correction (PFC), Half-bridge electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf12n60c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQPF12N60C 600 V, 12 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "600 V",
+    "Continuous drain current": "12 A at TC = 25 °C, 7.4 A at TC = 100 °C",
+    "Pulsed drain current": "48 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "0.65 Ω maximum, 0.53 Ω typical (VGS = 10 V, ID = 6 A)",
+    "Gate threshold voltage": "2 V to 4 V",
+    "Total gate charge": "48 nC typical, 63 nC maximum",
+    "Reverse transfer capacitance (Crss)": "21 pF typical",
+    "Single-pulse avalanche energy": "870 mJ",
+    "Power dissipation (TC = 25 °C)": "51 W",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Package": "TO-220F",
+    "Reference part": "FQPF12N60C (onsemi)"
+   },
+   "metaTitle": "FQPF12N60C 600 V, 12 A N-Channel MOSFET | Buy in India",
+   "metaDescription": "FQPF12N60C 600 V, 12 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQPF12N60C MOSFET",
+   "lsiKeywords": "FQPF12N60C price India, buy FQPF12N60C online, FQPF12N60C datasheet, 600 v, 12 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQPF12N60C?",
+     "a": "The FQPF12N60C is a 600 V, 12 A N-channel QFET power MOSFET. Its on-resistance is 0.65 Ω maximum at a 10 V gate drive, and total gate charge is 48 nC typical."
+    },
+    {
+     "q": "What is the FQPF12N60C used for?",
+     "a": "Typical uses include high-efficiency switched-mode power supplies, active power factor correction (PFC) and half-bridge electronic lamp ballasts."
+    },
+    {
+     "q": "What is the FQPF12N60C price in India?",
+     "a": "The FQPF12N60C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQP10N60C – 600 V, 9.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP10N60C",
+     "toSlug": "mosfet-transistor/fqp10n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF8N60C – 600 V, 7.5 A N-Channel MOSFET",
+     "toPartNumber": "FQPF8N60C",
+     "toSlug": "mosfet-transistor/fqpf8n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQA38N30 – 300 V, 38.4 A N-Channel MOSFET",
+     "toPartNumber": "FQA38N30",
+     "toSlug": "mosfet-transistor/fqa38n30",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQPF12N60C N-Channel QFET MOSFET, 600 V, 12 A, 650 mΩ",
+      "docNumber": "",
+      "revision": "Rev. C0",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf12n60c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQPF12N60C is a 600 V, 12 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220F package. Its on-resistance is 0.65 Ω maximum at a 10 V gate drive, and total gate charge is 48 nC typical.",
+    "The gate threshold is 2 V to 4 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 870 mJ. Power dissipation is 51 W at a 25 °C case temperature. The datasheet names high-efficiency switched-mode power supplies, active power factor correction and electronic lamp ballasts based on a half-bridge topology as typical uses.",
+    "Mirai supplies the FQPF12N60C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQPF12N60C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqp6n80c",
+   "partNumber": "FQP6N80C",
+   "fullSlug": "mosfet-transistor/fqp6n80c",
+   "name": "FQP6N80C / FQPF6N80C 800 V, 5.5 A N-Channel QFET Power MOSFET",
+   "h1": "FQP6N80C / FQPF6N80C 800 V, 5.5 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf6n80c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQP6N80C / FQPF6N80C 800 V, 5.5 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "800 V",
+    "Continuous drain current": "5.5 A at TC = 25 °C, 3.2 A at TC = 100 °C",
+    "Pulsed drain current": "22 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "2.5 Ω maximum, 2.1 Ω typical (VGS = 10 V, ID = 2.75 A)",
+    "Gate threshold voltage": "3 V to 5 V",
+    "Total gate charge": "21 nC typical, 30 nC maximum",
+    "Reverse transfer capacitance (Crss)": "8 pF typical",
+    "Single-pulse avalanche energy": "680 mJ",
+    "Power dissipation (TC = 25 °C)": "158 W (FQP6N80C, TO-220), 51 W (FQPF6N80C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP6N80C), TO-220F (FQPF6N80C)",
+    "Reference part": "FQP6N80C (onsemi)"
+   },
+   "metaTitle": "FQP6N80C / FQPF6N80C 800 V, 5.5 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQP6N80C / FQPF6N80C 800 V, 5.5 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQP6N80C MOSFET",
+   "lsiKeywords": "FQP6N80C price India, FQPF6N80C price India, buy FQP6N80C online, FQP6N80C datasheet, 800 v, 5.5 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQP6N80C?",
+     "a": "The FQP6N80C is an 800 V, 5.5 A N-channel QFET power MOSFET. Its on-resistance is 2.5 Ω maximum at a 10 V gate drive, and total gate charge is 21 nC typical."
+    },
+    {
+     "q": "What is the FQP6N80C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQP6N80C and the FQPF6N80C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 158 W for the TO-220 FQP6N80C and 51 W for the TO-220F FQPF6N80C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQP6N80C price in India?",
+     "a": "The FQP6N80C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQP7N80C – 800 V, 6.6 A N-Channel MOSFET",
+     "toPartNumber": "FQP7N80C",
+     "toSlug": "mosfet-transistor/fqp7n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP8N80C – 800 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP8N80C",
+     "toSlug": "mosfet-transistor/fqp8n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF6N90C – 900 V, 6 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N90C",
+     "toSlug": "mosfet-transistor/fqpf6n90c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP6N80C / FQPF6N80C N-Channel QFET MOSFET, 800 V, 5.5 A, 2.5 Ω",
+      "docNumber": "",
+      "revision": "Rev. C1",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf6n80c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQP6N80C is an 800 V, 5.5 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220 package; the FQPF6N80C is the TO-220F version. Its on-resistance is 2.5 Ω maximum at a 10 V gate drive, and total gate charge is 21 nC typical.",
+    "The gate threshold is 3 V to 5 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 680 mJ. Power dissipation is 158 W for the TO-220 FQP6N80C and 51 W for the TO-220F FQPF6N80C, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQP6N80C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQP6N80C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqp7n80c",
+   "partNumber": "FQP7N80C",
+   "fullSlug": "mosfet-transistor/fqp7n80c",
+   "name": "FQP7N80C / FQPF7N80C 800 V, 6.6 A N-Channel QFET Power MOSFET",
+   "h1": "FQP7N80C / FQPF7N80C 800 V, 6.6 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf7n80c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQP7N80C / FQPF7N80C 800 V, 6.6 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "800 V",
+    "Continuous drain current": "6.6 A at TC = 25 °C, 4.2 A at TC = 100 °C",
+    "Pulsed drain current": "26.4 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "1.9 Ω maximum, 1.57 Ω typical (VGS = 10 V, ID = 3.3 A)",
+    "Gate threshold voltage": "3 V to 5 V",
+    "Total gate charge": "27 nC typical, 35 nC maximum",
+    "Reverse transfer capacitance (Crss)": "10 pF typical",
+    "Single-pulse avalanche energy": "580 mJ",
+    "Power dissipation (TC = 25 °C)": "167 W (FQP7N80C, TO-220), 56 W (FQPF7N80C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP7N80C), TO-220F (FQPF7N80C)",
+    "Reference part": "FQP7N80C (onsemi)"
+   },
+   "metaTitle": "FQP7N80C / FQPF7N80C 800 V, 6.6 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQP7N80C / FQPF7N80C 800 V, 6.6 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQP7N80C MOSFET",
+   "lsiKeywords": "FQP7N80C price India, FQPF7N80C price India, buy FQP7N80C online, FQP7N80C datasheet, 800 v, 6.6 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQP7N80C?",
+     "a": "The FQP7N80C is an 800 V, 6.6 A N-channel QFET power MOSFET. Its on-resistance is 1.9 Ω maximum at a 10 V gate drive, and total gate charge is 27 nC typical."
+    },
+    {
+     "q": "What is the FQP7N80C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQP7N80C and the FQPF7N80C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 167 W for the TO-220 FQP7N80C and 56 W for the TO-220F FQPF7N80C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQP7N80C price in India?",
+     "a": "The FQP7N80C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQP6N80C – 800 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP6N80C",
+     "toSlug": "mosfet-transistor/fqp6n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP8N80C – 800 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP8N80C",
+     "toSlug": "mosfet-transistor/fqp8n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF6N90C – 900 V, 6 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N90C",
+     "toSlug": "mosfet-transistor/fqpf6n90c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP7N80C / FQPF7N80C N-Channel QFET MOSFET, 800 V, 6.6 A, 1.9 Ω",
+      "docNumber": "",
+      "revision": "Rev. C1",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf7n80c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQP7N80C is an 800 V, 6.6 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220 package; the FQPF7N80C is the TO-220F version. Its on-resistance is 1.9 Ω maximum at a 10 V gate drive, and total gate charge is 27 nC typical.",
+    "The gate threshold is 3 V to 5 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 580 mJ. Power dissipation is 167 W for the TO-220 FQP7N80C and 56 W for the TO-220F FQPF7N80C, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQP7N80C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQP7N80C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqp8n80c",
+   "partNumber": "FQP8N80C",
+   "fullSlug": "mosfet-transistor/fqp8n80c",
+   "name": "FQP8N80C / FQPF8N80C 800 V, 8 A N-Channel QFET Power MOSFET",
+   "h1": "FQP8N80C / FQPF8N80C 800 V, 8 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf8n80c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQP8N80C / FQPF8N80C 800 V, 8 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "800 V",
+    "Continuous drain current": "8 A at TC = 25 °C, 5.1 A at TC = 100 °C",
+    "Pulsed drain current": "32 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "1.55 Ω maximum, 1.29 Ω typical (VGS = 10 V, ID = 4 A)",
+    "Gate threshold voltage": "3 V to 5 V",
+    "Total gate charge": "35 nC typical, 45 nC maximum",
+    "Reverse transfer capacitance (Crss)": "13 pF typical",
+    "Single-pulse avalanche energy": "850 mJ",
+    "Power dissipation (TC = 25 °C)": "178 W (FQP8N80C, TO-220), 59 W (FQPF8N80C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP8N80C), TO-220F (FQPF8N80C)",
+    "Reference part": "FQP8N80C (onsemi)"
+   },
+   "metaTitle": "FQP8N80C / FQPF8N80C 800 V, 8 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQP8N80C / FQPF8N80C 800 V, 8 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQP8N80C MOSFET",
+   "lsiKeywords": "FQP8N80C price India, FQPF8N80C price India, buy FQP8N80C online, FQP8N80C datasheet, 800 v, 8 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQP8N80C?",
+     "a": "The FQP8N80C is an 800 V, 8 A N-channel QFET power MOSFET. Its on-resistance is 1.55 Ω maximum at a 10 V gate drive, and total gate charge is 35 nC typical."
+    },
+    {
+     "q": "What is the FQP8N80C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQP8N80C and the FQPF8N80C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 178 W for the TO-220 FQP8N80C and 59 W for the TO-220F FQPF8N80C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQP8N80C price in India?",
+     "a": "The FQP8N80C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQP7N80C – 800 V, 6.6 A N-Channel MOSFET",
+     "toPartNumber": "FQP7N80C",
+     "toSlug": "mosfet-transistor/fqp7n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP6N80C – 800 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP6N80C",
+     "toSlug": "mosfet-transistor/fqp6n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP9N90C – 900 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP9N90C",
+     "toSlug": "mosfet-transistor/fqp9n90c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP8N80C / FQPF8N80C / FQPF8N80CYDTU N-Channel QFET MOSFET, 800 V, 8.0 A, 1.55 Ω",
+      "docNumber": "",
+      "revision": "Rev. C1",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf8n80c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQP8N80C is an 800 V, 8 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220 package; the FQPF8N80C is the TO-220F version. Its on-resistance is 1.55 Ω maximum at a 10 V gate drive, and total gate charge is 35 nC typical.",
+    "The gate threshold is 3 V to 5 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 850 mJ. Power dissipation is 178 W for the TO-220 FQP8N80C and 59 W for the TO-220F FQPF8N80C, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQP8N80C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQP8N80C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqpf4n90c",
+   "partNumber": "FQPF4N90C",
+   "fullSlug": "mosfet-transistor/fqpf4n90c",
+   "name": "FQPF4N90C / FQP4N90C 900 V, 4 A N-Channel QFET Power MOSFET",
+   "h1": "FQPF4N90C / FQP4N90C 900 V, 4 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf4n90c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQPF4N90C / FQP4N90C 900 V, 4 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "900 V",
+    "Continuous drain current": "4 A at TC = 25 °C, 2.3 A at TC = 100 °C",
+    "Pulsed drain current": "16 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "4.2 Ω maximum, 3.5 Ω typical (VGS = 10 V, ID = 2 A)",
+    "Gate threshold voltage": "3 V to 5 V",
+    "Total gate charge": "17 nC typical, 22 nC maximum",
+    "Reverse transfer capacitance (Crss)": "5.6 pF typical",
+    "Single-pulse avalanche energy": "570 mJ",
+    "Power dissipation (TC = 25 °C)": "140 W (FQP4N90C, TO-220), 47 W (FQPF4N90C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP4N90C), TO-220F (FQPF4N90C)",
+    "Reference part": "FQPF4N90C (onsemi)"
+   },
+   "metaTitle": "FQPF4N90C / FQP4N90C 900 V, 4 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQPF4N90C / FQP4N90C 900 V, 4 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQPF4N90C MOSFET",
+   "lsiKeywords": "FQPF4N90C price India, FQP4N90C price India, buy FQPF4N90C online, FQPF4N90C datasheet, 900 v, 4 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQPF4N90C?",
+     "a": "The FQPF4N90C is a 900 V, 4 A N-channel QFET power MOSFET. Its on-resistance is 4.2 Ω maximum at a 10 V gate drive, and total gate charge is 17 nC typical."
+    },
+    {
+     "q": "What is the FQPF4N90C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQPF4N90C and the FQP4N90C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 140 W for the TO-220 FQP4N90C and 47 W for the TO-220F FQPF4N90C, at a 25 °C case temperature."
+    },
+    {
+     "q": "Is the FQP4N90C still available?",
+     "a": "onsemi's July 2025 datasheet marks the TO-220 FQP4N90C as discontinued, while the TO-220F FQPF4N90C is not marked. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+    },
+    {
+     "q": "What is the FQPF4N90C price in India?",
+     "a": "The FQPF4N90C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF6N90C – 900 V, 6 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N90C",
+     "toSlug": "mosfet-transistor/fqpf6n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP9N90C – 900 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP9N90C",
+     "toSlug": "mosfet-transistor/fqp9n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP6N80C – 800 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP6N80C",
+     "toSlug": "mosfet-transistor/fqp6n80c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP4N90C, FQPF4N90C MOSFET – N-Channel, QFET, 900 V, 4.0 A, 4.2 Ω",
+      "docNumber": "FQPF4N90C/D",
+      "revision": "Rev. 4, July 2025",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf4n90c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQPF4N90C is a 900 V, 4 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220F package; the FQP4N90C is the TO-220 version. Its on-resistance is 4.2 Ω maximum at a 10 V gate drive, and total gate charge is 17 nC typical.",
+    "The gate threshold is 3 V to 5 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 570 mJ. Power dissipation is 140 W for the TO-220 FQP4N90C and 47 W for the TO-220F FQPF4N90C, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQPF4N90C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQPF4N90C.",
+    "In onsemi's July 2025 datasheet, the ordering table marks the TO-220 FQP4N90C as discontinued; the TO-220F FQPF4N90C is not marked."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqpf6n90c",
+   "partNumber": "FQPF6N90C",
+   "fullSlug": "mosfet-transistor/fqpf6n90c",
+   "name": "FQPF6N90C / FQP6N90C 900 V, 6 A N-Channel QFET Power MOSFET",
+   "h1": "FQPF6N90C / FQP6N90C 900 V, 6 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf6n90c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQPF6N90C / FQP6N90C 900 V, 6 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "900 V",
+    "Continuous drain current": "6 A at TC = 25 °C, 3.8 A at TC = 100 °C",
+    "Pulsed drain current": "24 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "2.3 Ω maximum, 1.93 Ω typical (VGS = 10 V, ID = 3 A)",
+    "Gate threshold voltage": "3 V to 5 V",
+    "Total gate charge": "30 nC typical, 40 nC maximum",
+    "Reverse transfer capacitance (Crss)": "11 pF typical",
+    "Single-pulse avalanche energy": "650 mJ",
+    "Power dissipation (TC = 25 °C)": "167 W (FQP6N90C, TO-220), 56 W (FQPF6N90C, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP6N90C), TO-220F (FQPF6N90C)",
+    "Reference part": "FQPF6N90C (onsemi)"
+   },
+   "metaTitle": "FQPF6N90C / FQP6N90C 900 V, 6 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQPF6N90C / FQP6N90C 900 V, 6 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQPF6N90C MOSFET",
+   "lsiKeywords": "FQPF6N90C price India, FQP6N90C price India, buy FQPF6N90C online, FQPF6N90C datasheet, 900 v, 6 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQPF6N90C?",
+     "a": "The FQPF6N90C is a 900 V, 6 A N-channel QFET power MOSFET. Its on-resistance is 2.3 Ω maximum at a 10 V gate drive, and total gate charge is 30 nC typical."
+    },
+    {
+     "q": "What is the FQPF6N90C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQPF6N90C and the FQP6N90C?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 167 W for the TO-220 FQP6N90C and 56 W for the TO-220F FQPF6N90C, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQPF6N90C price in India?",
+     "a": "The FQPF6N90C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF4N90C – 900 V, 4 A N-Channel MOSFET",
+     "toPartNumber": "FQPF4N90C",
+     "toSlug": "mosfet-transistor/fqpf4n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP9N90C – 900 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP9N90C",
+     "toSlug": "mosfet-transistor/fqp9n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP7N80C – 800 V, 6.6 A N-Channel MOSFET",
+     "toPartNumber": "FQP7N80C",
+     "toSlug": "mosfet-transistor/fqp7n80c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP6N90C / FQPF6N90C N-Channel QFET MOSFET, 900 V, 6.0 A, 2.3 Ω",
+      "docNumber": "",
+      "revision": "Rev. C1",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf6n90c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQPF6N90C is a 900 V, 6 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220F package; the FQP6N90C is the TO-220 version. Its on-resistance is 2.3 Ω maximum at a 10 V gate drive, and total gate charge is 30 nC typical.",
+    "The gate threshold is 3 V to 5 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 650 mJ. Power dissipation is 167 W for the TO-220 FQP6N90C and 56 W for the TO-220F FQPF6N90C, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQPF6N90C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQPF6N90C."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqp9n90c",
+   "partNumber": "FQP9N90C",
+   "fullSlug": "mosfet-transistor/fqp9n90c",
+   "name": "FQP9N90C / FQPF9N90CT 900 V, 8 A N-Channel QFET Power MOSFET",
+   "h1": "FQP9N90C / FQPF9N90CT 900 V, 8 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switched-mode power supplies, Active power factor correction (PFC), Electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqpf9n90c-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQP9N90C / FQPF9N90CT 900 V, 8 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "900 V",
+    "Continuous drain current": "8 A at TC = 25 °C",
+    "Pulsed drain current": "32 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "1.4 Ω maximum, 1.12 Ω typical (VGS = 10 V, ID = 4 A)",
+    "Gate threshold voltage": "3 V to 5 V",
+    "Total gate charge": "45 nC typical, 58 nC maximum",
+    "Reverse transfer capacitance (Crss)": "14 pF typical",
+    "Single-pulse avalanche energy": "900 mJ",
+    "Power dissipation (TC = 25 °C)": "205 W (FQP9N90C, TO-220), 68 W (FQPF9N90CT, TO-220F)",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-220 (FQP9N90C), TO-220F (FQPF9N90CT)",
+    "Reference part": "FQP9N90C (onsemi)"
+   },
+   "metaTitle": "FQP9N90C / FQPF9N90CT 900 V, 8 A N-Channel MOSFET | Mirai",
+   "metaDescription": "FQP9N90C / FQPF9N90CT 900 V, 8 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQP9N90C MOSFET",
+   "lsiKeywords": "FQP9N90C price India, FQPF9N90CT price India, buy FQP9N90C online, FQP9N90C datasheet, 900 v, 8 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQP9N90C?",
+     "a": "The FQP9N90C is a 900 V, 8 A N-channel QFET power MOSFET. Its on-resistance is 1.4 Ω maximum at a 10 V gate drive, and total gate charge is 45 nC typical."
+    },
+    {
+     "q": "What is the FQP9N90C used for?",
+     "a": "Typical uses include switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts."
+    },
+    {
+     "q": "What is the difference between the FQP9N90C and the FQPF9N90CT?",
+     "a": "The datasheet gives both the same voltage, current and on-resistance ratings; the difference is the package. Power dissipation is 205 W for the TO-220 FQP9N90C and 68 W for the TO-220F FQPF9N90CT, at a 25 °C case temperature."
+    },
+    {
+     "q": "What is the FQP9N90C price in India?",
+     "a": "The FQP9N90C is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF6N90C – 900 V, 6 A N-Channel MOSFET",
+     "toPartNumber": "FQPF6N90C",
+     "toSlug": "mosfet-transistor/fqpf6n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQPF4N90C – 900 V, 4 A N-Channel MOSFET",
+     "toPartNumber": "FQPF4N90C",
+     "toSlug": "mosfet-transistor/fqpf4n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP8N80C – 800 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP8N80C",
+     "toSlug": "mosfet-transistor/fqp8n80c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQP9N90C, FQPF9N90CT MOSFET – N-Channel, QFET, 900 V, 8.0 A, 1.4 Ω",
+      "docNumber": "FQPF9N90C/D",
+      "revision": "Rev. 4, November 2026",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqpf9n90c-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQP9N90C is a 900 V, 8 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-220 package; the FQPF9N90CT is the TO-220F version. Its on-resistance is 1.4 Ω maximum at a 10 V gate drive, and total gate charge is 45 nC typical.",
+    "The gate threshold is 3 V to 5 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 900 mJ. Power dissipation is 205 W for the TO-220 FQP9N90C and 68 W for the TO-220F FQPF9N90CT, at a 25 °C case temperature. The datasheet names switched-mode power supplies, active power factor correction (PFC) and electronic lamp ballasts as typical uses.",
+    "Mirai supplies the FQP9N90C on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQP9N90C.",
+    "onsemi's current datasheet names the TO-220F version FQPF9N90CT."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fqa38n30",
+   "partNumber": "FQA38N30",
+   "fullSlug": "mosfet-transistor/fqa38n30",
+   "name": "FQA38N30 300 V, 38.4 A N-Channel QFET Power MOSFET",
+   "h1": "FQA38N30 300 V, 38.4 A N-Channel QFET Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "High-efficiency switched-mode power supplies, Power factor correction, Half-bridge electronic lamp ballasts",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fqa38n30-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FQA38N30 300 V, 38.4 A N-channel QFET power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel enhancement-mode power MOSFET (QFET, planar stripe DMOS)",
+    "Drain-source voltage": "300 V",
+    "Continuous drain current": "38.4 A at TC = 25 °C, 24.3 A at TC = 100 °C",
+    "Pulsed drain current": "153.6 A",
+    "Gate-source voltage": "±30 V",
+    "On-resistance (RDS(on))": "0.085 Ω maximum, 0.065 Ω typical (VGS = 10 V, ID = 19.2 A)",
+    "Gate threshold voltage": "3 V to 5 V",
+    "Total gate charge": "90 nC typical, 120 nC maximum",
+    "Reverse transfer capacitance (Crss)": "70 pF typical",
+    "Single-pulse avalanche energy": "1500 mJ",
+    "Power dissipation (TC = 25 °C)": "290 W",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Package": "TO-3PN",
+    "Reference part": "FQA38N30 (onsemi)"
+   },
+   "metaTitle": "FQA38N30 300 V, 38.4 A N-Channel MOSFET | Buy in India",
+   "metaDescription": "FQA38N30 300 V, 38.4 A N-channel QFET power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FQA38N30 MOSFET",
+   "lsiKeywords": "FQA38N30 price India, buy FQA38N30 online, FQA38N30 datasheet, 300 v, 38.4 a n-channel mosfet",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FQA38N30?",
+     "a": "The FQA38N30 is a 300 V, 38.4 A N-channel QFET power MOSFET. Its on-resistance is 0.085 Ω maximum at a 10 V gate drive, and total gate charge is 90 nC typical."
+    },
+    {
+     "q": "What is the FQA38N30 used for?",
+     "a": "Typical uses include high-efficiency switched-mode power supplies, power factor correction and half-bridge electronic lamp ballasts."
+    },
+    {
+     "q": "What is the FQA38N30 price in India?",
+     "a": "The FQA38N30 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FQPF12N60C – 600 V, 12 A N-Channel MOSFET",
+     "toPartNumber": "FQPF12N60C",
+     "toSlug": "mosfet-transistor/fqpf12n60c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP10N60C – 600 V, 9.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP10N60C",
+     "toSlug": "mosfet-transistor/fqp10n60c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FQA38N30 N-Channel QFET MOSFET, 300 V, 38.4 A, 85 mΩ",
+      "docNumber": "",
+      "revision": "Rev. C0",
+      "url": "https://www.onsemi.com/pdf/datasheet/fqa38n30-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FQA38N30 is a 300 V, 38.4 A N-channel power MOSFET from Fairchild's QFET range, now part of onsemi, in a TO-3PN package. Its on-resistance is 0.085 Ω maximum at a 10 V gate drive, and total gate charge is 90 nC typical.",
+    "The gate threshold is 3 V to 5 V, and every device is 100% avalanche tested, with a single-pulse avalanche energy rating of 1500 mJ. Power dissipation is 290 W at a 25 °C case temperature, and the junction-to-case thermal resistance is 0.43 °C/W. The datasheet names high-efficiency switched-mode power supplies, power factor correction and electronic lamp ballasts based on a half-bridge topology as typical uses.",
+    "Mirai supplies the FQA38N30 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FQA38N30."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "hgtg10n120bnd",
+   "partNumber": "HGTG10N120BND",
+   "fullSlug": "mosfet-transistor/hgtg10n120bnd",
+   "name": "HGTG10N120BND 1200 V, 35 A NPT IGBT with an Anti-Parallel Hyperfast Diode",
+   "h1": "HGTG10N120BND 1200 V, 35 A NPT IGBT with an Anti-Parallel Hyperfast Diode",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "AC and DC motor controls, Power supplies, Drivers for solenoids and contactors",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/hgtg10n120bnd-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "HGTG10N120BND 1200 V, 35 A NPT IGBT with an anti-parallel hyperfast diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel non-punch-through (NPT) IGBT with anti-parallel hyperfast diode",
+    "Collector-emitter voltage": "1200 V",
+    "Collector current": "35 A at TC = 25 °C, 17 A at TC = 110 °C",
+    "Pulsed collector current": "80 A",
+    "Gate-emitter voltage": "±20 V continuous, ±30 V pulsed",
+    "Collector-emitter saturation voltage": "2.45 V typical, 2.7 V maximum (IC = 10 A, VGE = 15 V, TC = 25 °C)",
+    "Current fall time": "140 ns typical at TJ = 150 °C",
+    "Short-circuit withstand time": "8 µs at VGE = 15 V, 15 µs at VGE = 12 V",
+    "Switching safe operating area": "55 A at 1200 V (TJ = 150 °C)",
+    "Diode forward voltage": "2.55 V typical, 3.2 V maximum at 10 A",
+    "Power dissipation": "298 W at TC = 25 °C",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Package": "TO-247 (3-lead)",
+    "Reference part": "HGTG10N120BND (onsemi)"
+   },
+   "metaTitle": "HGTG10N120BND 1200 V, 35 A NPT IGBT with Diode | Mirai",
+   "metaDescription": "HGTG10N120BND 1200 V, 35 A NPT IGBT with an anti-parallel hyperfast diode. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "HGTG10N120BND IGBT",
+   "lsiKeywords": "HGTG10N120BND price India, buy HGTG10N120BND online, HGTG10N120BND datasheet, 1200 v, 35 a npt igbt with diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HGTG10N120BND?",
+     "a": "The HGTG10N120BND is a 1200 V, 35 A NPT IGBT with an anti-parallel hyperfast diode. It is rated for 35 A at a 25 °C case temperature and 17 A at 110 °C, with a typical saturation voltage of 2.45 V at 10 A."
+    },
+    {
+     "q": "What is the HGTG10N120BND used for?",
+     "a": "Typical uses include AC and DC motor controls, power supplies, and drivers for solenoids and contactors."
+    },
+    {
+     "q": "What is the HGTG10N120BND price in India?",
+     "a": "The HGTG10N120BND is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HGTG5N120BND – 1200 V, 21 A NPT IGBT with Diode",
+     "toPartNumber": "HGTG5N120BND",
+     "toSlug": "mosfet-transistor/hgtg5n120bnd",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FGA15N120ANTDTU – 1200 V, 15 A NPT Trench IGBT",
+     "toPartNumber": "FGA15N120ANTDTU",
+     "toSlug": "mosfet-transistor/fga15n120antdtu",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FGL60N100 – IGBT 1000V 60A",
+     "toPartNumber": "FGL60N100",
+     "toSlug": "mosfet-transistor/fgl60n100",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "HGTG10N120BND NPT Series N-Channel IGBT with Anti-Parallel Hyperfast Diode, 35 A, 1200 V",
+      "docNumber": "HGTG10N120BND/D",
+      "revision": "Rev. 2, December 2020",
+      "url": "https://www.onsemi.com/pdf/datasheet/hgtg10n120bnd-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The HGTG10N120BND is a 1200 V non-punch-through (NPT) IGBT with an anti-parallel hyperfast diode, in a TO-247 package. It is rated for 35 A at a 25 °C case temperature and 17 A at 110 °C, with a typical saturation voltage of 2.45 V at 10 A.",
+    "Like other IGBTs, it pairs the high input impedance of a MOSFET with the low on-state conduction loss of a bipolar transistor. onsemi aims it at high-voltage switching at moderate frequencies where low conduction loss matters, such as AC and DC motor controls, power supplies and drivers for solenoids, relays and contactors. It carries a short-circuit rating of 8 µs at a 15 V gate drive, and the typical fall time is 140 ns at a 150 °C junction temperature.",
+    "Mirai supplies the HGTG10N120BND on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the HGTG10N120BND."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "hgtg5n120bnd",
+   "partNumber": "HGTG5N120BND",
+   "fullSlug": "mosfet-transistor/hgtg5n120bnd",
+   "name": "HGTG5N120BND / HGTP5N120BND 1200 V, 21 A NPT IGBT with an Anti-Parallel Hyperfast Diode",
+   "h1": "HGTG5N120BND / HGTP5N120BND 1200 V, 21 A NPT IGBT with an Anti-Parallel Hyperfast Diode",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "AC and DC motor controls, Power supplies, Drivers for solenoids and contactors",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/hgtp5n120bnd-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "HGTG5N120BND / HGTP5N120BND 1200 V, 21 A NPT IGBT with an anti-parallel hyperfast diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel non-punch-through (NPT) IGBT with anti-parallel hyperfast diode",
+    "Collector-emitter voltage": "1200 V",
+    "Collector current": "21 A at TC = 25 °C, 10 A at TC = 110 °C",
+    "Pulsed collector current": "40 A",
+    "Gate-emitter voltage": "±20 V continuous, ±30 V pulsed",
+    "Collector-emitter saturation voltage": "2.45 V typical, 2.7 V maximum (IC = 5 A, TC = 25 °C)",
+    "Fall time": "175 ns typical at TJ = 150 °C",
+    "Short-circuit withstand time": "8 µs at VGE = 15 V, 15 µs at VGE = 12 V",
+    "Gate charge": "53 nC typical (IC = 5 A, VGE = 15 V)",
+    "Power dissipation": "167 W at TC = 25 °C",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Packages": "TO-247 (HGTG5N120BND), TO-220AB (HGTP5N120BND)",
+    "Reference part": "HGTG5N120BND (onsemi)"
+   },
+   "metaTitle": "HGTG5N120BND / HGTP5N120BND 1200 V, 21 A NPT IGBT with Diode",
+   "metaDescription": "HGTG5N120BND / HGTP5N120BND 1200 V, 21 A NPT IGBT with an anti-parallel hyperfast diode. Price on request. Datasheet-checked specs.",
+   "primaryKeyword": "HGTG5N120BND IGBT",
+   "lsiKeywords": "HGTG5N120BND price India, HGTP5N120BND price India, buy HGTG5N120BND online, HGTG5N120BND datasheet, 1200 v, 21 a npt igbt with diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the HGTG5N120BND?",
+     "a": "The HGTG5N120BND is a 1200 V, 21 A NPT IGBT with an anti-parallel hyperfast diode. It is rated for 21 A at a 25 °C case temperature and 10 A at 110 °C, with a typical saturation voltage of 2.45 V at 5 A."
+    },
+    {
+     "q": "What is the HGTG5N120BND used for?",
+     "a": "Typical uses include AC and DC motor controls, power supplies, and drivers for solenoids and contactors."
+    },
+    {
+     "q": "What is the HGTG5N120BND price in India?",
+     "a": "The HGTG5N120BND is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HGTG10N120BND – 1200 V, 35 A NPT IGBT with Diode",
+     "toPartNumber": "HGTG10N120BND",
+     "toSlug": "mosfet-transistor/hgtg10n120bnd",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FGA15N120ANTDTU – 1200 V, 15 A NPT Trench IGBT",
+     "toPartNumber": "FGA15N120ANTDTU",
+     "toSlug": "mosfet-transistor/fga15n120antdtu",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FGL60N100 – IGBT 1000V 60A",
+     "toPartNumber": "FGL60N100",
+     "toSlug": "mosfet-transistor/fgl60n100",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "HGTG5N120BND, HGTP5N120BND 21 A, 1200 V, NPT Series N-Channel IGBTs with Anti-Parallel Hyperfast Diodes",
+      "docNumber": "",
+      "revision": "Rev. B1",
+      "url": "https://www.onsemi.com/pdf/datasheet/hgtp5n120bnd-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The HGTG5N120BND is a 1200 V non-punch-through (NPT) IGBT with an anti-parallel hyperfast diode, in a TO-247 package; the HGTP5N120BND is the TO-220AB version. It is rated for 21 A at a 25 °C case temperature and 10 A at 110 °C, with a typical saturation voltage of 2.45 V at 5 A.",
+    "It combines the high input impedance of a MOSFET with the low on-state conduction loss of a bipolar transistor, and the datasheet aims it at high-voltage switching at moderate frequencies where low conduction loss matters: AC and DC motor controls, power supplies and drivers for solenoids, relays and contactors. It is short-circuit rated (8 µs at a 15 V gate drive), and the typical fall time is 175 ns at a 150 °C junction temperature.",
+    "Mirai supplies the HGTG5N120BND on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the HGTG5N120BND."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "fga15n120antdtu",
+   "partNumber": "FGA15N120ANTDTU",
+   "fullSlug": "mosfet-transistor/fga15n120antdtu",
+   "name": "FGA15N120ANTDTU 1200 V, 15 A NPT Trench IGBT",
+   "h1": "FGA15N120ANTDTU 1200 V, 15 A NPT Trench IGBT",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Induction heating, Microwave ovens, Resonant and soft-switching circuits",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/fga15n120antdtu-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "FGA15N120ANTDTU 1200 V, 15 A NPT trench IGBT. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "NPT trench IGBT with diode in the same package",
+    "Collector-emitter voltage": "1200 V",
+    "Collector current": "30 A at TC = 25 °C, 15 A at TC = 100 °C",
+    "Pulsed collector current": "45 A",
+    "Gate-emitter voltage": "±20 V",
+    "Collector-emitter saturation voltage": "1.9 V typical, 2.4 V maximum (IC = 15 A, VGE = 15 V)",
+    "Gate threshold voltage": "4.5 V to 8.5 V (6.5 V typical)",
+    "Turn-off switching loss": "0.6 mJ typical (IC = 15 A, TC = 25 °C)",
+    "Diode forward current": "30 A at TC = 25 °C, 15 A at TC = 100 °C",
+    "Power dissipation": "186 W at TC = 25 °C, 74 W at TC = 100 °C",
+    "Junction temperature range": "−55 °C to 150 °C",
+    "Package": "TO-3P",
+    "Reference part": "FGA15N120ANTDTU (onsemi)"
+   },
+   "metaTitle": "FGA15N120ANTDTU 1200 V, 15 A NPT Trench IGBT | Buy in India",
+   "metaDescription": "FGA15N120ANTDTU 1200 V, 15 A NPT trench IGBT. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "FGA15N120ANTDTU IGBT",
+   "lsiKeywords": "FGA15N120ANTDTU price India, buy FGA15N120ANTDTU online, FGA15N120ANTDTU datasheet, 1200 v, 15 a npt trench igbt",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the FGA15N120ANTDTU?",
+     "a": "The FGA15N120ANTDTU is a 1200 V, 15 A NPT trench IGBT. Its typical saturation voltage is 1.9 V at 15 A, and typical turn-off switching loss is 0.6 mJ."
+    },
+    {
+     "q": "What is the FGA15N120ANTDTU used for?",
+     "a": "Typical uses include induction heating, microwave ovens, and resonant and soft-switching circuits."
+    },
+    {
+     "q": "What is the FGA15N120ANTDTU price in India?",
+     "a": "The FGA15N120ANTDTU is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "HGTG10N120BND – 1200 V, 35 A NPT IGBT with Diode",
+     "toPartNumber": "HGTG10N120BND",
+     "toSlug": "mosfet-transistor/hgtg10n120bnd",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "HGTG5N120BND – 1200 V, 21 A NPT IGBT with Diode",
+     "toPartNumber": "HGTG5N120BND",
+     "toSlug": "mosfet-transistor/hgtg5n120bnd",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FGL60N100 – IGBT 1000V 60A",
+     "toPartNumber": "FGL60N100",
+     "toSlug": "mosfet-transistor/fgl60n100",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "FGA15N120ANTDTU 1200 V, 15 A NPT Trench IGBT",
+      "docNumber": "FGA15N120ANTDTU/D",
+      "revision": "Rev. 3, October 2017",
+      "url": "https://www.onsemi.com/pdf/datasheet/fga15n120antdtu-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The FGA15N120ANTDTU is a 1200 V, 15 A IGBT built with onsemi's NPT trench technology, with a diode in the same TO-3P package. Its typical saturation voltage is 1.9 V at 15 A, and typical turn-off switching loss is 0.6 mJ.",
+    "onsemi credits the trench design and NPT technology with strong conduction and switching performance, high avalanche ruggedness and easy parallel operation, and lists a positive temperature coefficient among its features. The datasheet names resonant and soft-switching applications such as induction heating and microwave ovens.",
+    "Mirai supplies the FGA15N120ANTDTU on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the FGA15N120ANTDTU."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "rhrp3060",
+   "partNumber": "RHRP3060",
+   "fullSlug": "diode/rhrp3060",
+   "name": "RHRP3060 / RHRG3060 600 V, 30 A Hyperfast Rectifier Diode",
+   "h1": "RHRP3060 / RHRG3060 600 V, 30 A Hyperfast Rectifier Diode",
+   "category": "diode",
+   "categoryLabel": "Rectifier Diode",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Freewheeling diodes, Clamping diodes, Switching power supplies, Power switching circuits",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/rhrp3060-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "RHRP3060 / RHRG3060 600 V, 30 A hyperfast rectifier diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "Hyperfast diode with soft recovery",
+    "Repetitive peak reverse voltage": "600 V",
+    "Average rectified forward current": "30 A at TC = 120 °C",
+    "Repetitive peak surge current": "70 A (square wave, 20 kHz)",
+    "Non-repetitive peak surge current": "325 A (half wave, 1 phase, 60 Hz)",
+    "Forward voltage": "2.1 V maximum at IF = 30 A, TC = 25 °C",
+    "Reverse recovery time": "45 ns at IF = 30 A; 40 ns maximum at IF = 1 A, dIF/dt = 200 A/µs",
+    "Avalanche energy": "20 mJ",
+    "Power dissipation": "125 W",
+    "Junction temperature range": "−65 °C to 175 °C",
+    "Packages": "TO-220AC 2-lead (RHRP3060), TO-247 2-lead (RHRG3060)",
+    "Reference part": "RHRP3060 (onsemi); RHRG3060 (onsemi)"
+   },
+   "metaTitle": "RHRP3060 / RHRG3060 600 V, 30 A Hyperfast Diode | Mirai",
+   "metaDescription": "RHRP3060 / RHRG3060 600 V, 30 A hyperfast rectifier diode. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "RHRP3060 diode",
+   "lsiKeywords": "RHRP3060 price India, RHRG3060 price India, buy RHRP3060 online, RHRP3060 datasheet, 600 v, 30 a hyperfast diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the RHRP3060?",
+     "a": "The RHRP3060 is a 600 V, 30 A hyperfast rectifier diode. Its recovery time is 45 ns at 30 A, about half that of an ultrafast diode, and its forward voltage is 2.1 V maximum at 30 A."
+    },
+    {
+     "q": "What is the RHRP3060 used for?",
+     "a": "Typical uses include freewheeling diodes, clamping diodes, switching power supplies and power switching circuits."
+    },
+    {
+     "q": "Is the RHRP3060 still in production?",
+     "a": "onsemi marks the RHRP3060 datasheet as discontinued and not recommended for new designs. The RHRG3060 (TO-247) datasheet carries no such mark. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+    },
+    {
+     "q": "What is the RHRP3060 price in India?",
+     "a": "The RHRP3060 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "RURG5060 – 600 V, 50 A Ultrafast Diode",
+     "toPartNumber": "RURG5060",
+     "toSlug": "diode/rurg5060",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP30120 – 1200 V, 30 A Hyperfast Diode",
+     "toPartNumber": "RHRP30120",
+     "toSlug": "diode/rhrp30120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP15120 – 1200 V, 15 A Hyperfast Diode",
+     "toPartNumber": "RHRP15120",
+     "toSlug": "diode/rhrp15120",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "RHRP3060 30 A, 600 V Hyperfast Diodes",
+      "docNumber": "RHRP3060/D",
+      "revision": "Rev. 3, November 2017",
+      "url": "https://www.onsemi.com/pdf/datasheet/rhrp3060-d.pdf"
+     },
+     {
+      "maker": "onsemi",
+      "title": "RHRG3040, RHRG3060 Hyperfast Diode, 30 A, 400 V – 600 V",
+      "docNumber": "RHRG3060/D",
+      "revision": "Rev. 3, March 2020",
+      "url": "https://www.onsemi.com/pdf/datasheet/rhrg3060-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The RHRP3060 is a 600 V, 30 A hyperfast diode with soft recovery in a two-lead TO-220AC package; the RHRG3060 has the same voltage and current ratings in a two-lead TO-247 package. Its recovery time is 45 ns at 30 A, about half that of an ultrafast diode, and its forward voltage is 2.1 V maximum at 30 A.",
+    "onsemi intends these diodes as freewheeling and clamping diodes in switching power supplies and other power switching circuits. Their low stored charge and hyperfast soft recovery reduce ringing and electrical noise, which cuts power loss in the switching transistors. Both versions handle a 325 A non-repetitive surge (half wave, 60 Hz) and are avalanche-energy rated at 20 mJ.",
+    "Mirai supplies the RHRP3060 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheets for the RHRP3060 and the RHRG3060.",
+    "onsemi's RHRP3060 datasheet is marked discontinued and not recommended for new designs; the RHRG3060 datasheet carries no such mark."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "rhrp30120",
+   "partNumber": "RHRP30120",
+   "fullSlug": "diode/rhrp30120",
+   "name": "RHRP30120 / RHRG30120 1200 V, 30 A Hyperfast Rectifier Diode",
+   "h1": "RHRP30120 / RHRG30120 1200 V, 30 A Hyperfast Rectifier Diode",
+   "category": "diode",
+   "categoryLabel": "Rectifier Diode",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Freewheeling diodes, Clamping diodes, Switching power supplies, Power switching circuits",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/rhrp30120-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "RHRP30120 / RHRG30120 1200 V, 30 A hyperfast rectifier diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "Hyperfast diode with soft recovery",
+    "Repetitive peak reverse voltage": "1200 V",
+    "Average rectified forward current": "30 A at TC = 78 °C (RHRP30120) or 80 °C (RHRG30120)",
+    "Repetitive peak surge current": "60 A (square wave, 20 kHz)",
+    "Non-repetitive peak surge current": "300 A (half wave, 1 phase, 60 Hz)",
+    "Forward voltage": "3.2 V maximum at IF = 30 A, TC = 25 °C",
+    "Reverse recovery time": "85 ns at IF = 30 A",
+    "Avalanche energy": "30 mJ",
+    "Power dissipation": "125 W",
+    "Junction temperature range": "−65 °C to 175 °C",
+    "Packages": "TO-220AC (RHRP30120), TO-247 2-lead (RHRG30120)",
+    "Reference part": "RHRP30120 (onsemi); RHRG30120 (onsemi)"
+   },
+   "metaTitle": "RHRP30120 / RHRG30120 1200 V, 30 A Hyperfast Diode | Mirai",
+   "metaDescription": "RHRP30120 / RHRG30120 1200 V, 30 A hyperfast rectifier diode. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "RHRP30120 diode",
+   "lsiKeywords": "RHRP30120 price India, RHRG30120 price India, buy RHRP30120 online, RHRP30120 datasheet, 1200 v, 30 a hyperfast diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the RHRP30120?",
+     "a": "The RHRP30120 is a 1200 V, 30 A hyperfast rectifier diode. Its recovery time is 85 ns at 30 A, and its forward voltage is 3.2 V maximum at 30 A."
+    },
+    {
+     "q": "What is the RHRP30120 used for?",
+     "a": "Typical uses include freewheeling diodes, clamping diodes, switching power supplies and power switching circuits."
+    },
+    {
+     "q": "Is the RHRP30120 still in production?",
+     "a": "onsemi marks both the RHRP30120 and the RHRG30120 datasheets as discontinued and not recommended for new designs. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+    },
+    {
+     "q": "What is the RHRP30120 price in India?",
+     "a": "The RHRP30120 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "RHRP15120 – 1200 V, 15 A Hyperfast Diode",
+     "toPartNumber": "RHRP15120",
+     "toSlug": "diode/rhrp15120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP8120 – 1200 V, 8 A Hyperfast Diode",
+     "toPartNumber": "RHRP8120",
+     "toSlug": "diode/rhrp8120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRG75120 – 1200 V, 75 A Hyperfast Diode",
+     "toPartNumber": "RHRG75120",
+     "toSlug": "diode/rhrg75120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP3060 – 600 V, 30 A Hyperfast Diode",
+     "toPartNumber": "RHRP3060",
+     "toSlug": "diode/rhrp3060",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "RHRP30120 30 A, 1200 V, Hyperfast Diode",
+      "docNumber": "RHRP30120/D",
+      "revision": "Rev. 4, August 2024",
+      "url": "https://www.onsemi.com/pdf/datasheet/rhrp30120-d.pdf"
+     },
+     {
+      "maker": "onsemi",
+      "title": "RHRG30120 Hyperfast Diode, 30 A, 1200 V",
+      "docNumber": "RHRG30120/D",
+      "revision": "Rev. 4, June 2024",
+      "url": "https://www.onsemi.com/pdf/datasheet/rhrg30120-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The RHRP30120 is a 1200 V, 30 A hyperfast diode with soft recovery in a TO-220AC package; the RHRG30120 is the two-lead TO-247 version. Its recovery time is 85 ns at 30 A, and its forward voltage is 3.2 V maximum at 30 A.",
+    "onsemi intends these diodes as freewheeling and clamping diodes in switching power supplies and other power switching circuits. Their low stored charge and hyperfast soft recovery reduce ringing and electrical noise, which cuts power loss in the switching transistors. They handle a 300 A non-repetitive surge (half wave, 60 Hz) and are avalanche-energy rated at 30 mJ.",
+    "Mirai supplies the RHRP30120 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheets for the RHRP30120 and the RHRG30120.",
+    "Both datasheets are marked discontinued: onsemi lists the RHRP30120 and RHRG30120 as not recommended for new designs."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "rhrp15120",
+   "partNumber": "RHRP15120",
+   "fullSlug": "diode/rhrp15120",
+   "name": "RHRP15120 1200 V, 15 A Hyperfast Rectifier Diode",
+   "h1": "RHRP15120 1200 V, 15 A Hyperfast Rectifier Diode",
+   "category": "diode",
+   "categoryLabel": "Rectifier Diode",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Freewheeling diodes, Clamping diodes, Switching power supplies, Power switching circuits",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/rhrp15120-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "RHRP15120 1200 V, 15 A hyperfast rectifier diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "Hyperfast diode with soft recovery",
+    "Repetitive peak reverse voltage": "1200 V",
+    "Average rectified forward current": "15 A at TC = 140 °C",
+    "Repetitive peak surge current": "30 A (square wave, 20 kHz)",
+    "Non-repetitive peak surge current": "200 A (half wave, 1 phase, 60 Hz)",
+    "Forward voltage": "3.2 V maximum at IF = 15 A, TC = 25 °C; 2.6 V maximum at TC = 150 °C",
+    "Reverse recovery time": "75 ns maximum at IF = 15 A; 65 ns maximum at IF = 1 A",
+    "Junction capacitance": "55 pF typical at VR = 10 V",
+    "Avalanche energy": "20 mJ",
+    "Power dissipation": "100 W",
+    "Junction temperature range": "−65 °C to 175 °C",
+    "Package": "TO-220AC",
+    "Reference part": "RHRP15120 (onsemi)"
+   },
+   "metaTitle": "RHRP15120 1200 V, 15 A Hyperfast Diode | Buy in India",
+   "metaDescription": "RHRP15120 1200 V, 15 A hyperfast rectifier diode. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "RHRP15120 diode",
+   "lsiKeywords": "RHRP15120 price India, buy RHRP15120 online, RHRP15120 datasheet, 1200 v, 15 a hyperfast diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the RHRP15120?",
+     "a": "The RHRP15120 is a 1200 V, 15 A hyperfast rectifier diode. Its recovery time is 75 ns maximum at 15 A, and its forward voltage is 3.2 V maximum at 15 A."
+    },
+    {
+     "q": "What is the RHRP15120 used for?",
+     "a": "Typical uses include freewheeling diodes, clamping diodes, switching power supplies and power switching circuits."
+    },
+    {
+     "q": "Is the RHRP15120 still in production?",
+     "a": "onsemi marks the RHRP15120 datasheet as discontinued and not recommended for new designs. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+    },
+    {
+     "q": "What is the RHRP15120 price in India?",
+     "a": "The RHRP15120 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "RHRP8120 – 1200 V, 8 A Hyperfast Diode",
+     "toPartNumber": "RHRP8120",
+     "toSlug": "diode/rhrp8120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP30120 – 1200 V, 30 A Hyperfast Diode",
+     "toPartNumber": "RHRP30120",
+     "toSlug": "diode/rhrp30120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRG75120 – 1200 V, 75 A Hyperfast Diode",
+     "toPartNumber": "RHRG75120",
+     "toSlug": "diode/rhrg75120",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "RHRP15120 15 A, 1200 V, Hyperfast Diode",
+      "docNumber": "RHRP15120/D",
+      "revision": "Rev. 4, August 2024",
+      "url": "https://www.onsemi.com/pdf/datasheet/rhrp15120-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The RHRP15120 is a 1200 V, 15 A hyperfast diode with soft recovery in a TO-220AC package. Its recovery time is 75 ns maximum at 15 A, and its forward voltage is 3.2 V maximum at 15 A.",
+    "onsemi intends this diode as freewheeling and clamping diodes in switching power supplies and other power switching circuits. Their low stored charge and hyperfast soft recovery reduce ringing and electrical noise, which cuts power loss in the switching transistors. It handles a 200 A non-repetitive surge (half wave, 60 Hz) and is avalanche-energy rated at 20 mJ.",
+    "Mirai supplies the RHRP15120 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the RHRP15120.",
+    "onsemi's RHRP15120 datasheet is marked discontinued and not recommended for new designs."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "rhrp8120",
+   "partNumber": "RHRP8120",
+   "fullSlug": "diode/rhrp8120",
+   "name": "RHRP8120 1200 V, 8 A Hyperfast Rectifier Diode",
+   "h1": "RHRP8120 1200 V, 8 A Hyperfast Rectifier Diode",
+   "category": "diode",
+   "categoryLabel": "Rectifier Diode",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Freewheeling diodes, Clamping diodes, Switching power supplies, Power switching circuits",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/rhrp8120-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "RHRP8120 1200 V, 8 A hyperfast rectifier diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "Hyperfast diode with soft recovery",
+    "Repetitive peak reverse voltage": "1200 V",
+    "Average rectified forward current": "8 A at TC = 140 °C",
+    "Repetitive peak surge current": "16 A (square wave, 20 kHz)",
+    "Non-repetitive peak surge current": "100 A (half wave, 1 phase, 60 Hz)",
+    "Forward voltage": "3.2 V maximum at IF = 8 A, TC = 25 °C",
+    "Reverse recovery time": "70 ns at IF = 8 A; 55 ns maximum at IF = 1 A, dIF/dt = 200 A/µs",
+    "Avalanche energy": "20 mJ",
+    "Power dissipation": "75 W",
+    "Junction temperature range": "−65 °C to 175 °C",
+    "Package": "TO-220AC 2-lead",
+    "Reference part": "RHRP8120 (onsemi)"
+   },
+   "metaTitle": "RHRP8120 1200 V, 8 A Hyperfast Diode | Buy in India",
+   "metaDescription": "RHRP8120 1200 V, 8 A hyperfast rectifier diode. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "RHRP8120 diode",
+   "lsiKeywords": "RHRP8120 price India, buy RHRP8120 online, RHRP8120 datasheet, 1200 v, 8 a hyperfast diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the RHRP8120?",
+     "a": "The RHRP8120 is a 1200 V, 8 A hyperfast rectifier diode. Its recovery time is 70 ns at 8 A, and its forward voltage is 3.2 V maximum at 8 A."
+    },
+    {
+     "q": "What is the RHRP8120 used for?",
+     "a": "Typical uses include freewheeling diodes, clamping diodes, switching power supplies and power switching circuits."
+    },
+    {
+     "q": "Is the RHRP8120 still in production?",
+     "a": "onsemi marks the RHRP8120 datasheet as discontinued and not recommended for new designs. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+    },
+    {
+     "q": "What is the RHRP8120 price in India?",
+     "a": "The RHRP8120 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "RHRP15120 – 1200 V, 15 A Hyperfast Diode",
+     "toPartNumber": "RHRP15120",
+     "toSlug": "diode/rhrp15120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP30120 – 1200 V, 30 A Hyperfast Diode",
+     "toPartNumber": "RHRP30120",
+     "toSlug": "diode/rhrp30120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRG75120 – 1200 V, 75 A Hyperfast Diode",
+     "toPartNumber": "RHRG75120",
+     "toSlug": "diode/rhrg75120",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "RHRP8120 8 A, 1200 V, Hyperfast Diode",
+      "docNumber": "RHRP8120/D",
+      "revision": "Rev. 4, August 2024",
+      "url": "https://www.onsemi.com/pdf/datasheet/rhrp8120-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The RHRP8120 is a 1200 V, 8 A hyperfast diode with soft recovery in a two-lead TO-220AC package. Its recovery time is 70 ns at 8 A, and its forward voltage is 3.2 V maximum at 8 A.",
+    "onsemi intends this diode as freewheeling and clamping diodes in switching power supplies and other power switching circuits. Their low stored charge and hyperfast soft recovery reduce ringing and electrical noise, which cuts power loss in the switching transistors. It handles a 100 A non-repetitive surge (half wave, 60 Hz) and is avalanche-energy rated at 20 mJ.",
+    "Mirai supplies the RHRP8120 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the RHRP8120.",
+    "onsemi's RHRP8120 datasheet is marked discontinued and not recommended for new designs."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "rhrg75120",
+   "partNumber": "RHRG75120",
+   "fullSlug": "diode/rhrg75120",
+   "name": "RHRG75120 1200 V, 75 A Hyperfast Rectifier Diode",
+   "h1": "RHRG75120 1200 V, 75 A Hyperfast Rectifier Diode",
+   "category": "diode",
+   "categoryLabel": "Rectifier Diode",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Freewheeling diodes, Clamping diodes, Switching power supplies, Power switching circuits",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/rhrg75120-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "RHRG75120 1200 V, 75 A hyperfast rectifier diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "Hyperfast diode with soft recovery",
+    "Repetitive peak reverse voltage": "1200 V",
+    "Average rectified forward current": "75 A at TC = 42 °C",
+    "Repetitive peak surge current": "150 A",
+    "Non-repetitive peak surge current": "500 A",
+    "Forward voltage": "3.2 V maximum at IF = 75 A, TC = 25 °C; 2.6 V maximum at TC = 150 °C",
+    "Reverse recovery time": "100 ns at IF = 75 A",
+    "Avalanche energy": "50 mJ",
+    "Power dissipation": "190 W",
+    "Thermal resistance, junction to case": "0.8 °C/W",
+    "Junction temperature range": "−65 °C to 175 °C",
+    "Package": "TO-247 2-lead",
+    "Reference part": "RHRG75120 (onsemi)"
+   },
+   "metaTitle": "RHRG75120 1200 V, 75 A Hyperfast Diode | Buy in India",
+   "metaDescription": "RHRG75120 1200 V, 75 A hyperfast rectifier diode. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "RHRG75120 diode",
+   "lsiKeywords": "RHRG75120 price India, buy RHRG75120 online, RHRG75120 datasheet, 1200 v, 75 a hyperfast diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the RHRG75120?",
+     "a": "The RHRG75120 is a 1200 V, 75 A hyperfast rectifier diode. Its recovery time is 100 ns at 75 A, and its forward voltage is 3.2 V maximum at 75 A."
+    },
+    {
+     "q": "What is the RHRG75120 used for?",
+     "a": "Typical uses include freewheeling diodes, clamping diodes, switching power supplies and power switching circuits."
+    },
+    {
+     "q": "Is the RHRG75120 still in production?",
+     "a": "The header of onsemi's RHRG75120 datasheet gives its status as Last Shipments. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+    },
+    {
+     "q": "What is the RHRG75120 price in India?",
+     "a": "The RHRG75120 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "RHRP30120 – 1200 V, 30 A Hyperfast Diode",
+     "toPartNumber": "RHRP30120",
+     "toSlug": "diode/rhrp30120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP15120 – 1200 V, 15 A Hyperfast Diode",
+     "toPartNumber": "RHRP15120",
+     "toSlug": "diode/rhrp15120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP8120 – 1200 V, 8 A Hyperfast Diode",
+     "toPartNumber": "RHRP8120",
+     "toSlug": "diode/rhrp8120",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "RHRG75120 Hyperfast Diode, 75 A, 1200 V",
+      "docNumber": "RHRG75120/D",
+      "revision": "Rev. 4, August 2022",
+      "url": "https://www.onsemi.com/pdf/datasheet/rhrg75120-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The RHRG75120 is a 1200 V, 75 A hyperfast diode with soft recovery in a two-lead TO-247 package. Its recovery time is 100 ns at 75 A, and its forward voltage is 3.2 V maximum at 75 A.",
+    "onsemi intends this diode as freewheeling and clamping diodes in switching power supplies and other power switching circuits. Their low stored charge and hyperfast soft recovery reduce ringing and electrical noise, which cuts power loss in the switching transistors. It handles a 500 A non-repetitive surge and is avalanche-energy rated at 50 mJ.",
+    "Mirai supplies the RHRG75120 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the RHRG75120.",
+    "The header of onsemi's RHRG75120 datasheet gives its status as Last Shipments."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "rurg5060",
+   "partNumber": "RURG5060",
+   "fullSlug": "diode/rurg5060",
+   "name": "RURG5060 600 V, 50 A Ultrafast Rectifier Diode",
+   "h1": "RURG5060 600 V, 50 A Ultrafast Rectifier Diode",
+   "category": "diode",
+   "categoryLabel": "Rectifier Diode",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Freewheeling diodes, Clamping diodes, Switching power supplies, Industrial power switching",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/rurg5060-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "RURG5060 600 V, 50 A ultrafast rectifier diode. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "Ultrafast diode with low forward voltage drop",
+    "Repetitive peak reverse voltage": "600 V",
+    "Average rectified forward current": "50 A at TC = 102 °C",
+    "Repetitive peak surge current": "100 A (square wave, 20 kHz)",
+    "Non-repetitive peak surge current": "500 A (half wave, 1 phase, 60 Hz)",
+    "Forward voltage": "1.6 V maximum at IF = 50 A, TC = 25 °C",
+    "Reverse recovery time": "75 ns at IF = 50 A",
+    "Avalanche energy": "40 mJ",
+    "Power dissipation": "150 W",
+    "Thermal resistance, junction to case": "1.0 °C/W",
+    "Junction temperature range": "−65 °C to 175 °C",
+    "Package": "TO-247 2-lead",
+    "Reference part": "RURG5060 (onsemi)"
+   },
+   "metaTitle": "RURG5060 600 V, 50 A Ultrafast Diode | Buy in India",
+   "metaDescription": "RURG5060 600 V, 50 A ultrafast rectifier diode. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "RURG5060 diode",
+   "lsiKeywords": "RURG5060 price India, buy RURG5060 online, RURG5060 datasheet, 600 v, 50 a ultrafast diode",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the RURG5060?",
+     "a": "The RURG5060 is a 600 V, 50 A ultrafast rectifier diode. Its recovery time is 75 ns at 50 A."
+    },
+    {
+     "q": "What is the RURG5060 used for?",
+     "a": "Typical uses include freewheeling diodes, clamping diodes, switching power supplies and industrial power switching."
+    },
+    {
+     "q": "What is the RURG5060 price in India?",
+     "a": "The RURG5060 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "RHRP3060 – 600 V, 30 A Hyperfast Diode",
+     "toPartNumber": "RHRP3060",
+     "toSlug": "diode/rhrp3060",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "RHRP30120 – 1200 V, 30 A Hyperfast Diode",
+     "toPartNumber": "RHRP30120",
+     "toSlug": "diode/rhrp30120",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "BYQ28E200 – BYQ28E-200 Dual Ultrafast Rectifier Diode",
+     "toPartNumber": "BYQ28E200",
+     "toSlug": "diode/byq28e200",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "RURG5060 Ultrafast Diode, 50 A, 600 V",
+      "docNumber": "RURG5060/D",
+      "revision": "Rev. 5, October 2020",
+      "url": "https://www.onsemi.com/pdf/datasheet/rurg5060-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The RURG5060 is a 600 V, 50 A ultrafast diode with a low forward voltage drop, 1.6 V maximum at 50 A, in a two-lead TO-247 package. Its recovery time is 75 ns at 50 A.",
+    "onsemi intends it as a freewheeling and clamping diode in switching power supplies and other power switching applications, and notes that it is especially suited to switching power supplies and industrial applications. It handles a 500 A non-repetitive surge (half wave, 60 Hz) and is avalanche-energy rated at 40 mJ.",
+    "Mirai supplies the RURG5060 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the RURG5060."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "2n6052",
+   "partNumber": "2N6052",
+   "fullSlug": "transistor/2n6052",
+   "name": "2N6052 100 V, 12 A PNP Darlington Power Transistor",
+   "h1": "2N6052 100 V, 12 A PNP Darlington Power Transistor",
+   "category": "transistor",
+   "categoryLabel": "Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "General-purpose amplifiers, Low-frequency switching",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/2n6052-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "2N6052 100 V, 12 A PNP Darlington power transistor. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "PNP silicon Darlington, monolithic, with built-in base-emitter shunt resistors",
+    "Collector-emitter voltage": "100 V (sustaining voltage 100 V minimum at 100 mA)",
+    "Collector current": "12 A continuous, 20 A peak",
+    "Base current": "0.2 A",
+    "DC current gain (hFE)": "750 to 18,000 at IC = 6 A, VCE = 3 V; 3500 typical at IC = 5 A",
+    "Collector-emitter saturation voltage": "2 V maximum at IC = 6 A, 3 V maximum at IC = 12 A",
+    "Power dissipation": "150 W at TC = 25 °C",
+    "Junction temperature range": "−65 °C to 200 °C",
+    "Package": "TO-204AA (TO-3)",
+    "Reference part": "2N6052 (onsemi)"
+   },
+   "metaTitle": "2N6052 100 V, 12 A PNP Darlington Transistor | Buy in India",
+   "metaDescription": "2N6052 100 V, 12 A PNP Darlington power transistor. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "2N6052 transistor",
+   "lsiKeywords": "2N6052 price India, buy 2N6052 online, 2N6052 datasheet, 100 v, 12 a pnp darlington transistor",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 2N6052?",
+     "a": "The 2N6052 is a 100 V, 12 A PNP Darlington power transistor. Its monolithic Darlington construction, with built-in base-emitter shunt resistors, gives a typical DC current gain of 3500 at 5 A."
+    },
+    {
+     "q": "What is the 2N6052 used for?",
+     "a": "Typical uses include general-purpose amplifiers and low-frequency switching."
+    },
+    {
+     "q": "What is the 2N6052 price in India?",
+     "a": "The 2N6052 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "2N6286 – 80 V, 20 A PNP Darlington Transistor",
+     "toPartNumber": "2N6286",
+     "toSlug": "transistor/2n6286",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MJE2955T – PNP Power Transistor",
+     "toPartNumber": "MJE2955T",
+     "toSlug": "transistor/mje2955t",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "2N6052 Darlington Complementary Silicon Power Transistors",
+      "docNumber": "2N6052/D",
+      "revision": "Rev. 5, September 2008",
+      "url": "https://www.onsemi.com/pdf/datasheet/2n6052-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 2N6052 is a 100 V, 12 A PNP Darlington power transistor in a TO-204AA (TO-3) metal package. Its monolithic Darlington construction, with built-in base-emitter shunt resistors, gives a typical DC current gain of 3500 at 5 A.",
+    "onsemi designs it for general-purpose amplifier and low-frequency switching applications. It dissipates up to 150 W at a 25 °C case temperature, handles 20 A peak collector current, and its collector-emitter saturation voltage is 2 V maximum at 6 A.",
+    "Mirai supplies the 2N6052 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the 2N6052."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "2n6286",
+   "partNumber": "2N6286",
+   "fullSlug": "transistor/2n6286",
+   "name": "2N6286 80 V, 20 A PNP Darlington Power Transistor",
+   "h1": "2N6286 80 V, 20 A PNP Darlington Power Transistor",
+   "category": "transistor",
+   "categoryLabel": "Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "General-purpose amplifiers, Low-frequency switching",
+   "alternatives": "",
+   "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/2n6284-d.pdf",
+   "priority": "Medium",
+   "shortDescription": "2N6286 80 V, 20 A PNP Darlington power transistor. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "PNP silicon Darlington, monolithic, with built-in base-emitter shunt resistors",
+    "Collector-emitter voltage": "80 V (sustaining voltage 80 V minimum at 0.1 A)",
+    "Collector current": "20 A continuous, 40 A peak",
+    "Base current": "0.5 A",
+    "DC current gain (hFE)": "750 to 18,000 at IC = 10 A, VCE = 3 V; 100 minimum at IC = 20 A",
+    "Collector-emitter saturation voltage": "2 V maximum at IC = 10 A, 3 V maximum at IC = 20 A",
+    "Power dissipation": "160 W at TC = 25 °C",
+    "Junction temperature range": "−65 °C to 200 °C",
+    "Package": "TO-204AA (TO-3)",
+    "Reference part": "2N6286 (onsemi)"
+   },
+   "metaTitle": "2N6286 80 V, 20 A PNP Darlington Transistor | Buy in India",
+   "metaDescription": "2N6286 80 V, 20 A PNP Darlington power transistor. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "2N6286 transistor",
+   "lsiKeywords": "2N6286 price India, buy 2N6286 online, 2N6286 datasheet, 80 v, 20 a pnp darlington transistor",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 2N6286?",
+     "a": "The 2N6286 is an 80 V, 20 A PNP Darlington power transistor. It is a monolithic Darlington with built-in base-emitter shunt resistors, and its DC current gain is 750 to 18,000 at 10 A."
+    },
+    {
+     "q": "What is the 2N6286 used for?",
+     "a": "Typical uses include general-purpose amplifiers and low-frequency switching."
+    },
+    {
+     "q": "What is the 2N6286 price in India?",
+     "a": "The 2N6286 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "2N6052 – 100 V, 12 A PNP Darlington Transistor",
+     "toPartNumber": "2N6052",
+     "toSlug": "transistor/2n6052",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MJE2955T – PNP Power Transistor",
+     "toPartNumber": "MJE2955T",
+     "toSlug": "transistor/mje2955t",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "onsemi",
+      "title": "2N6284 (NPN); 2N6286, 2N6287 (PNP) Darlington Complementary Silicon Power Transistors",
+      "docNumber": "2N6284/D",
+      "revision": "Rev. 5, October 2024",
+      "url": "https://www.onsemi.com/pdf/datasheet/2n6284-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 2N6286 is an 80 V, 20 A PNP Darlington power transistor in a TO-204AA (TO-3) package. It is a monolithic Darlington with built-in base-emitter shunt resistors, and its DC current gain is 750 to 18,000 at 10 A.",
+    "onsemi designs it for general-purpose amplifier and low-frequency switching applications. It dissipates up to 160 W at a 25 °C case temperature and handles 40 A peak collector current.",
+    "Mirai supplies the 2N6286 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the 2N6286.",
+    "The same onsemi datasheet covers the 2N6287, the 100 V PNP version, and the 2N6284, the complementary 100 V NPN part."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "78lxx",
+   "partNumber": "78Lxx",
+   "fullSlug": "voltage-regulator/78lxx",
+   "name": "78Lxx 100 mA Positive Fixed-Voltage Regulator Series (78L05, 78L08, 78L09, 78L12, 78L15, 78L24, 78L33)",
+   "h1": "78Lxx 100 mA Positive Fixed-Voltage Regulator Series (78L05, 78L08, 78L09, 78L12, 78L15, 78L24, 78L33)",
+   "category": "voltage-regulator",
+   "categoryLabel": "Linear Regulator",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Local on-card regulation, Zener diode and resistor replacement, High-current regulators with external pass elements",
+   "alternatives": "",
+   "datasheetUrl": "https://www.st.com/resource/en/datasheet/l78l.pdf",
+   "priority": "Medium",
+   "shortDescription": "78L05, 78L08, 78L09, 78L12, 78L15, 78L24 and 78L33: 100 mA positive fixed-voltage regulators. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output current": "Up to 100 mA",
+    "Output voltages (ST L78L)": "3.3, 5, 6, 8, 9, 10, 12, 15, 18 and 24 V",
+    "Output tolerance (ST L78L)": "±4% (A versions) or ±8% (C versions)",
+    "Maximum input voltage (ST L78L)": "30 V (3.3 V to 9 V versions), 35 V (12 V and 15 V), 40 V (18 V and 24 V)",
+    "Dropout voltage": "2 V typical (L78L05A), 1.7 V typical (MC78L05A)",
+    "Protection": "Internal current limiting and thermal shutdown",
+    "Packages": "TO-92, SO-8 and SOT-89",
+    "TO-92 pinout": "Pin 1 output, pin 2 ground, pin 3 input (bottom view)",
+    "Operating junction temperature (ST L78L)": "0 °C to 125 °C (C and AC versions), −40 °C to 125 °C (AB versions)",
+    "Test-circuit capacitors": "0.33 µF at the input, 0.1 µF at the output",
+    "Reference part": "L78L series (STMicroelectronics); MC78L00A series (onsemi)"
+   },
+   "metaTitle": "78L05–78L24, 78L33 100 mA Positive Regulator | Buy in India",
+   "metaDescription": "78L05, 78L08, 78L09, 78L12, 78L15, 78L24 and 78L33: 100 mA positive fixed-voltage regulators. Price on request. Datasheet-checked specs.",
+   "primaryKeyword": "78Lxx regulator",
+   "lsiKeywords": "78L05 price India, 78L12 price India, 78L05 pinout, 78L05 datasheet, buy 78L05 online, 100 mA positive regulator",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What are the 78Lxx regulators?",
+     "a": "The 78L05, 78L08, 78L09, 78L12, 78L15, 78L24 and 78L33 are 100 mA positive fixed-voltage regulators. Each part number sets one fixed output, so the 78L05 gives 5 V, the 78L12 gives 12 V and the 78L33 gives 3.3 V."
+    },
+    {
+     "q": "What are the 78Lxx regulators used for?",
+     "a": "Typical uses include local on-card regulation, zener diode and resistor replacement, and high-current regulators with external pass elements."
+    },
+    {
+     "q": "What is the 78L05 pinout?",
+     "a": "In the TO-92 package, viewed from the bottom, pin 1 is the output, pin 2 ground and pin 3 the input. The other 78Lxx voltages use the same TO-92 pinout."
+    },
+    {
+     "q": "What input voltage does the 78L05 need?",
+     "a": "The input must stay typically 2 V above the output, so about 7 V or more for the 78L05, even at the low point of the input ripple. ST rates the maximum DC input at 30 V for the 3.3 V to 9 V versions, 35 V for 12 V and 15 V, and 40 V for 18 V and 24 V."
+    },
+    {
+     "q": "What is the 78Lxx price in India?",
+     "a": "The 78Lxx is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "78xx (7805 to 7824) positive regulators",
+     "toPartNumber": "78XX",
+     "toSlug": "voltage-regulator/78xx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "78Mxx – 500 mA Positive Fixed-Voltage Regulator Series (78M05–78M15)",
+     "toPartNumber": "78Mxx",
+     "toSlug": "voltage-regulator/78mxx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "79Lxx – 100 mA Negative Regulator",
+     "toPartNumber": "79Lxx",
+     "toSlug": "voltage-regulator/79lxx",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "STMicroelectronics",
+      "title": "L78L Positive voltage regulators",
+      "docNumber": "DS0424",
+      "revision": "Rev 30, August 2024",
+      "url": "https://www.st.com/resource/en/datasheet/l78l.pdf"
+     },
+     {
+      "maker": "onsemi",
+      "title": "MC78L00A Series, NCV78L00A Positive Voltage Regulators, 100 mA",
+      "docNumber": "MC78L00A/D",
+      "revision": "Rev. 21, July 2025",
+      "url": "https://www.onsemi.com/pdf/datasheet/mc78l00a-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 78Lxx parts are three-terminal positive regulators for loads up to 100 mA, lower-current relatives of the 7800 and 78M00 series. Each part number sets one fixed output, so the 78L05 gives 5 V, the 78L12 gives 12 V and the 78L33 gives 3.3 V.",
+    "Internal current limiting and thermal shutdown protect the regulator, and in many applications no external components are needed. ST and onsemi both present them as a replacement for a zener diode and resistor, with lower output impedance and quiescent current. The input must stay typically 2 V above the output, even at the low point of the input ripple. onsemi's standard application uses 0.33 µF at the input, required when the regulator sits an appreciable distance from the supply filter, and 0.1 µF at the output, which is not needed for stability but improves transient response.",
+    "Mirai supplies the 78Lxx on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the L78L series and the onsemi datasheet for the MC78L00A series.",
+    "In the TO-92 package (bottom view), pin 1 is the output, pin 2 ground and pin 3 the input. The negative 79Lxx parts use a different TO-92 pinout: pin 1 ground, pin 2 input, pin 3 output."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "79lxx",
+   "partNumber": "79Lxx",
+   "fullSlug": "voltage-regulator/79lxx",
+   "name": "79Lxx 100 mA Negative Fixed-Voltage Regulator Series (79L05, 79L12, 79L15)",
+   "h1": "79Lxx 100 mA Negative Fixed-Voltage Regulator Series (79L05, 79L12, 79L15)",
+   "category": "voltage-regulator",
+   "categoryLabel": "Linear Regulator",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Local on-card regulation, Zener diode and resistor replacement, High-current regulators with external pass elements",
+   "alternatives": "",
+   "datasheetUrl": "https://www.st.com/resource/en/datasheet/l79l.pdf",
+   "priority": "Medium",
+   "shortDescription": "79L05, 79L12 and 79L15: 100 mA negative fixed-voltage regulators. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Output current": "Up to 100 mA",
+    "Output voltages": "−5, −8, −12 and −15 V (ST L79L); −5, −12, −15, −18 and −24 V (onsemi MC79L00A)",
+    "Output voltage, 5 V version": "−4.8 V to −5.2 V at TJ = 25 °C (L79L05)",
+    "Maximum input voltage": "−30 V (−5 V versions), −35 V (−12 V and −15 V versions)",
+    "Dropout voltage": "1.7 V typical",
+    "Protection": "Internal current limiting and thermal shutdown",
+    "Packages": "TO-92 and SO-8 (both makers), SOT-89 (ST)",
+    "TO-92 pinout": "Pin 1 ground, pin 2 input, pin 3 output (bottom view)",
+    "Operating junction temperature (ST L79L)": "0 °C to 125 °C (AC versions), −40 °C to 125 °C (AB versions)",
+    "Test-circuit capacitors": "0.33 µF at the input, 0.1 µF at the output",
+    "Reference part": "L79L series (STMicroelectronics); MC79L00A series (onsemi)"
+   },
+   "metaTitle": "79L05, 79L12, 79L15 100 mA Negative Regulator | Buy in India",
+   "metaDescription": "79L05, 79L12 and 79L15: 100 mA negative fixed-voltage regulators. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "79Lxx regulator",
+   "lsiKeywords": "79L05 price India, 79L12 price India, 79L05 pinout, 79L05 datasheet, buy 79L05 online, 100 mA negative regulator",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What are the 79Lxx regulators?",
+     "a": "The 79L05, 79L12 and 79L15 are 100 mA negative fixed-voltage regulators. Each part number sets one fixed negative output: the 79L05 gives −5 V, the 79L12 −12 V and the 79L15 −15 V."
+    },
+    {
+     "q": "What are the 79Lxx regulators used for?",
+     "a": "Typical uses include local on-card regulation, zener diode and resistor replacement, and high-current regulators with external pass elements."
+    },
+    {
+     "q": "What is the 79L05 pinout?",
+     "a": "In the TO-92 package, viewed from the bottom, pin 1 is ground, pin 2 the input and pin 3 the output. This differs from the positive 78L05, where pin 1 is the output and pin 3 the input."
+    },
+    {
+     "q": "What is the 79Lxx price in India?",
+     "a": "The 79Lxx is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "78Lxx – 100 mA Positive Regulator",
+     "toPartNumber": "78Lxx",
+     "toSlug": "voltage-regulator/78lxx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LM79xx – 1.5 A Negative Fixed-Voltage Regulator Series (LM7905, LM7909, LM7912)",
+     "toPartNumber": "LM79xx",
+     "toSlug": "voltage-regulator/79xx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "79Mxx – 500 mA Negative Fixed-Voltage Regulator Series (79M12, 79M15)",
+     "toPartNumber": "79Mxx",
+     "toSlug": "voltage-regulator/79mxx",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "STMicroelectronics",
+      "title": "L79L Negative voltage regulators",
+      "docNumber": "DocID2511",
+      "revision": "Rev 19, December 2017",
+      "url": "https://www.st.com/resource/en/datasheet/l79l.pdf"
+     },
+     {
+      "maker": "onsemi",
+      "title": "MC79L00A Series Negative Voltage Regulators, 100 mA",
+      "docNumber": "MC79L00/D",
+      "revision": "Rev. 12, August 2025",
+      "url": "https://www.onsemi.com/pdf/datasheet/mc79l00-d.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 79Lxx parts are three-terminal negative regulators for loads up to 100 mA, lower-current relatives of the 7900 series. Each part number sets one fixed negative output: the 79L05 gives −5 V, the 79L12 −12 V and the 79L15 −15 V.",
+    "Thermal shutdown and internal current limiting make them rugged, and in most applications no external components are required. They suit on-card regulation wherever a negative voltage at a modest current is needed, and ST notes that replacing a zener diode and resistor with an L79L improves output impedance by typically two orders of magnitude, with lower quiescent current and lower noise.",
+    "Mirai supplies the 79Lxx on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the STMicroelectronics datasheet for the L79L series and the onsemi datasheet for the MC79L00A series.",
+    "In the TO-92 package (bottom view), pin 1 is ground, pin 2 the input and pin 3 the output, which differs from the positive 78Lxx parts. onsemi notes that the input must stay typically 2 V beyond (more negative than) the output, even at the low point of the ripple."
    ],
    "stockItems": [],
    "specNote": "",
