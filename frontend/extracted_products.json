@@ -285,7 +285,7 @@
     "Supply Voltage": "4.75V–5.25V",
     "Current/Output": "30V/40mA open-collector",
     "Applications": "LED drivers, relay drivers, 5V-to-12V level shift, bus drivers, lamp drivers",
-    "Alternatives": "SN74LS07N, SN7406, SN74HCT06",
+    "Alternatives": "SN7406, SN74HCT06",
     "Datasheet URL": "https://www.ti.com/lit/ds/symlink/sn74ls06.pdf",
     "Hero Image Filename": "sn74ls06n-mirai-technologies.webp",
     "Hero Image Alt Text": "SN74LS06N Hex inverter, open-collector 30V/40mA ou – Buy Online India Mirai Technologies",

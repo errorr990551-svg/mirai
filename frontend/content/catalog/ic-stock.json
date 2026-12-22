@@ -1031,12 +1031,6 @@
    "alternativesLinks": [],
    "relatedLinks": [
     {
-     "anchorText": "74HC4016 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4016",
-     "toSlug": "logic-ic/74hc4016",
-     "location": "Related Products"
-    },
-    {
      "anchorText": "74HC4016 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4016",
      "toSlug": "logic-ic/74hc4016",
@@ -1259,12 +1253,6 @@
    },
    "alternativesLinks": [],
    "relatedLinks": [
-    {
-     "anchorText": "74HC4020 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4020",
-     "toSlug": "logic-ic/74hc4020",
-     "location": "Related Products"
-    },
     {
      "anchorText": "74HC4020 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4020",
@@ -2245,12 +2233,6 @@
    "alternativesLinks": [],
    "relatedLinks": [
     {
-     "anchorText": "74HC4040 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4040",
-     "toSlug": "logic-ic/74hc4040",
-     "location": "Related Products"
-    },
-    {
      "anchorText": "74HC4040 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4040",
      "toSlug": "logic-ic/74hc4040",
@@ -2903,6 +2885,12 @@
      "anchorText": "74HC164 – same function in 74HC CMOS",
      "toPartNumber": "74HC164",
      "toSlug": "logic-ic/74hc164",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74LS164 – same function in 74LS TTL",
+     "toPartNumber": "74LS164",
+     "toSlug": "logic-ic/74ls164",
      "location": "Related Products"
     }
    ],
@@ -10681,6 +10669,12 @@
      "toPartNumber": "7414",
      "toSlug": "logic-ic/7414",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "74HC14 – same function in 74HC CMOS",
+     "toPartNumber": "74HC14",
+     "toSlug": "logic-ic/74hc14",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -13442,6 +13436,12 @@
      "toPartNumber": "74LS14",
      "toSlug": "logic-ic/74ls14",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "74HC14 – same function in 74HC CMOS",
+     "toPartNumber": "74HC14",
+     "toSlug": "logic-ic/74hc14",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -14826,6 +14826,12 @@
      "anchorText": "74F164 – same function in 74F TTL",
      "toPartNumber": "74F164",
      "toSlug": "logic-ic/74f164",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74LS164 – same function in 74LS TTL",
+     "toPartNumber": "74LS164",
+     "toSlug": "logic-ic/74ls164",
      "location": "Related Products"
     }
    ],
@@ -20114,7 +20120,14 @@
     "title": ""
    },
    "alternativesLinks": [],
-   "relatedLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "7446 – BCD-to-7-segment decoder/driver with 30 V outputs",
+     "toPartNumber": "7446",
+     "toSlug": "logic-ic/7446",
+     "location": "Related Products"
+    }
+   ],
    "fbtLinks": [],
    "specCheck": {
     "checked": "2026-12-15",
@@ -21036,12 +21049,6 @@
    "alternativesLinks": [],
    "relatedLinks": [
     {
-     "anchorText": "74HC4053 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4053",
-     "toSlug": "logic-ic/74hc4053",
-     "location": "Related Products"
-    },
-    {
      "anchorText": "74HC4053 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4053",
      "toSlug": "logic-ic/74hc4053",
@@ -21264,12 +21271,6 @@
    },
    "alternativesLinks": [],
    "relatedLinks": [
-    {
-     "anchorText": "74HC4066 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4066",
-     "toSlug": "logic-ic/74hc4066",
-     "location": "Related Products"
-    },
     {
      "anchorText": "74HC4066 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4066",
@@ -21925,12 +21926,6 @@
    },
    "alternativesLinks": [],
    "relatedLinks": [
-    {
-     "anchorText": "74HC4072 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4072",
-     "toSlug": "logic-ic/74hc4072",
-     "location": "Related Products"
-    },
     {
      "anchorText": "74HC4072 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4072",
@@ -22912,12 +22907,6 @@
    "alternativesLinks": [],
    "relatedLinks": [
     {
-     "anchorText": "74HC4511 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4511",
-     "toSlug": "logic-ic/74hc4511",
-     "location": "Related Products"
-    },
-    {
      "anchorText": "74HC4511 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4511",
      "toSlug": "logic-ic/74hc4511",
@@ -23139,7 +23128,14 @@
     "title": ""
    },
    "alternativesLinks": [],
-   "relatedLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "CD4520 – binary version of the dual up-counter",
+     "toPartNumber": "CD4520",
+     "toSlug": "logic-ic/cd4520",
+     "location": "Related Products"
+    }
+   ],
    "fbtLinks": [],
    "specCheck": {
     "checked": "2026-12-15",
@@ -23528,12 +23524,6 @@
    },
    "alternativesLinks": [],
    "relatedLinks": [
-    {
-     "anchorText": "74HC4543 – same function in 74HC CMOS",
-     "toPartNumber": "74HC4543",
-     "toSlug": "logic-ic/74hc4543",
-     "location": "Related Products"
-    },
     {
      "anchorText": "74HC4543 – 74HC CMOS version (2 V to 6 V)",
      "toPartNumber": "74HC4543",
@@ -44841,6 +44831,1480 @@
     "The LM2931 is a low-dropout positive regulator that supplies more than 100 mA and keeps regulating with less than 0.6 V between input and output at 100 mA. Its bias current is low, 0.4 mA at a 10 mA load, which suits battery-powered industrial and consumer equipment where battery life matters.",
     "It was designed mainly for the harsh automotive environment: it protects the load from reverse battery connection, two-battery jump starts and load-dump transients up to 60 V, and withstands −50 V reverse transients. Current limiting, thermal shutdown and protection against temporary mirror-image insertion are built in. onsemi makes a fixed 5.0 V version and adjustable C-suffix versions with an output inhibit pin.",
     "Mirai supplies the LM2931 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the onsemi datasheet for the LM2931 series."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "74ls07",
+   "partNumber": "74LS07",
+   "fullSlug": "logic-ic/74ls07",
+   "name": "74LS07 Hex Buffer/Driver with Open-Collector High-Voltage Outputs",
+   "h1": "74LS07 Hex Buffer/Driver with Open-Collector High-Voltage Outputs",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74LS TTL",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.75 V to 5.25 V",
+   "currentOutput": "",
+   "applications": "TTL-to-MOS level conversion, Indicator lamp drivers, Relay drivers, Buffers for driving TTL inputs",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn74ls07.pdf",
+   "priority": "Medium",
+   "shortDescription": "74LS07 hex buffer/driver with open-collector high-voltage outputs. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Six buffers/drivers: a low input pulls the output low, a high input turns it off",
+    "Logic family": "74LS (low-power Schottky TTL)",
+    "Output type": "Open-collector, rated for 30 V",
+    "Output sink current": "40 mA maximum per output",
+    "Supply voltage (recommended)": "4.75 V to 5.25 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Propagation delay": "6 ns low-to-high, 19 ns high-to-low (typical, 110 Ω and 15 pF load)",
+    "Typical power dissipation": "140 mW",
+    "Pins": "14",
+    "Packages (TI)": "14-pin SOIC (D), SSOP (DB), PDIP (N) and SOP (NS)",
+    "Reference part": "SN74LS07 (Texas Instruments)"
+   },
+   "metaTitle": "74LS07 Hex Open-Collector Buffer/Driver IC | Buy in India",
+   "metaDescription": "74LS07 hex buffer/driver with open-collector high-voltage outputs. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "74LS07 IC",
+   "lsiKeywords": "74LS07 price India, buy 74LS07 online, 74LS07 datasheet, hex open-collector buffer/driver",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 74LS07?",
+     "a": "The 74LS07 is a hex buffer/driver with open-collector high-voltage outputs. Each output is rated for 30 V and sinks up to 40 mA, so the part can convert TTL voltage levels to MOS levels or drive indicator lamps and relays."
+    },
+    {
+     "q": "What is the 74LS07 used for?",
+     "a": "Typical uses include TTL-to-MOS level conversion, indicator lamp drivers, relay drivers and buffers for driving TTL inputs."
+    },
+    {
+     "q": "What supply voltage does the 74LS07 need?",
+     "a": "The recommended supply for the SN74LS07 is 4.75 V to 5.25 V (5 V nominal). The open-collector outputs can be pulled up to as much as 30 V."
+    },
+    {
+     "q": "What is the 74LS07 price in India?",
+     "a": "The 74LS07 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "7407 – Hex Open-Collector Buffer/Driver",
+     "toPartNumber": "7407",
+     "toSlug": "logic-ic/7407",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "SN74LS06N – Hex Inverter Buffer Driver",
+     "toPartNumber": "SN74LS06N",
+     "toSlug": "integrated-circuit/sn74ls06n",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "ULN2003 Darlington array",
+     "toPartNumber": "ULN2003",
+     "toSlug": "integrated-circuit/uln2003",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SN74LS07 Hex Buffers and Drivers With Open-Collector High-Voltage Outputs",
+      "docNumber": "SDLS021D",
+      "revision": "Rev. D, April 2016",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74ls07.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 74LS07 contains six buffers/drivers with high-voltage open-collector outputs, for interfacing with high-level circuits or driving high-current loads. Each output is rated for 30 V and sinks up to 40 mA, so the part can convert TTL voltage levels to MOS levels or drive indicator lamps and relays. It is also characterized as a buffer for driving TTL inputs.",
+    "A low input pulls its output low; a high input turns the output off (high impedance). Open-collector outputs can be tied together to form active-low wired-OR or active-high wired-AND functions, and the inputs can be driven from 2.5 V, 3.3 V (LVTTL) or 5 V (CMOS) devices, so the part can translate levels in a mixed-voltage system. Inputs are diode-clamped to minimize transmission-line effects, and the parts are compatible with most TTL families. TI gives a typical power dissipation of 140 mW and an average propagation delay of 12 ns.",
+    "Mirai supplies the 74LS07 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN74LS07.",
+    "The standard-TTL 7407 has the same 14-pin pinout and the same 30 V, 40 mA output rating. The 74LS07 needs less input current: its low-level input current is −0.2 mA maximum, against −1.6 mA for the SN7407."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "7407",
+   "partNumber": "7407",
+   "fullSlug": "logic-ic/7407",
+   "name": "7407 Hex Buffer/Driver with Open-Collector High-Voltage Outputs",
+   "h1": "7407 Hex Buffer/Driver with Open-Collector High-Voltage Outputs",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74 Series TTL",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.75 V to 5.25 V",
+   "currentOutput": "",
+   "applications": "Interfacing TTL with MOS circuits, Lamp drivers, Relay drivers, Buffers for driving TTL inputs",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn7407.pdf",
+   "priority": "Medium",
+   "shortDescription": "7407 hex buffer/driver with open-collector high-voltage outputs. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Six buffers/drivers (Y = A in positive logic)",
+    "Logic family": "74-series standard TTL",
+    "Output type": "Open-collector, minimum breakdown voltage 30 V",
+    "Output sink current": "40 mA maximum per output",
+    "Supply voltage (recommended)": "4.75 V to 5.25 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Propagation delay": "6 ns low-to-high, 20 ns high-to-low (typical, 110 Ω and 15 pF load)",
+    "Typical power dissipation": "145 mW",
+    "Pins": "14",
+    "Packages (TI)": "14-pin SOIC (D), PDIP (N) and SOP (NS)",
+    "Reference part": "SN7407 (Texas Instruments)"
+   },
+   "metaTitle": "7407 Hex Open-Collector Buffer/Driver IC | Buy in India",
+   "metaDescription": "7407 hex buffer/driver with open-collector high-voltage outputs. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "7407 IC",
+   "lsiKeywords": "7407 price India, buy 7407 online, 7407 datasheet, hex open-collector buffer/driver",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 7407?",
+     "a": "The 7407 is a hex buffer/driver with open-collector high-voltage outputs. It is also characterized as a buffer for driving TTL inputs."
+    },
+    {
+     "q": "What is the 7407 used for?",
+     "a": "Typical uses include interfacing TTL with MOS circuits, lamp drivers, relay drivers and buffers for driving TTL inputs."
+    },
+    {
+     "q": "What supply voltage does the 7407 need?",
+     "a": "The recommended supply for the SN7407 is 4.75 V to 5.25 V (5 V nominal). Its open-collector outputs are rated for up to 30 V."
+    },
+    {
+     "q": "What is the 7407 price in India?",
+     "a": "The 7407 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "74LS07 – Hex Open-Collector Buffer/Driver",
+     "toPartNumber": "74LS07",
+     "toSlug": "logic-ic/74ls07",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "SN74LS06N – Hex Inverter Buffer Driver",
+     "toPartNumber": "SN74LS06N",
+     "toSlug": "integrated-circuit/sn74ls06n",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "ULN2003 Darlington array",
+     "toPartNumber": "ULN2003",
+     "toSlug": "integrated-circuit/uln2003",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SNx407 and SNx417 Hex Buffers and Drivers With Open-Collector High-Voltage Outputs",
+      "docNumber": "SDLS032H",
+      "revision": "Rev. H, September 2016",
+      "url": "https://www.ti.com/lit/ds/symlink/sn7407.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 7407 is a standard-TTL hex buffer/driver with high-voltage open-collector outputs, made for interfacing with high-level circuits such as MOS or for driving high-current loads such as lamps and relays. It is also characterized as a buffer for driving TTL inputs. Each output has a minimum breakdown voltage of 30 V and sinks up to 40 mA.",
+    "Inputs are diode-clamped to minimize transmission-line effects and are compatible with most TTL families. TI gives a typical power dissipation of 145 mW and an average propagation delay of 14 ns. The same datasheet covers the SN7417, whose outputs have a 15 V minimum breakdown voltage, and the SN5407 for −55 °C to 125 °C.",
+    "Mirai supplies the 7407 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN7407."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "74hc14",
+   "partNumber": "74HC14",
+   "fullSlug": "logic-ic/74hc14",
+   "name": "74HC14 Hex Schmitt-Trigger Inverter",
+   "h1": "74HC14 Hex Schmitt-Trigger Inverter",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74HC CMOS",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "2 V to 6 V",
+   "currentOutput": "",
+   "applications": "Synchronizing inverted clock inputs, Switch debouncing, Inverting digital signals",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn74hc14.pdf",
+   "priority": "Medium",
+   "shortDescription": "74HC14 hex Schmitt-trigger inverter. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Six independent inverters with Schmitt-trigger inputs",
+    "Logic family": "74HC (high-speed CMOS)",
+    "Supply voltage (recommended)": "2 V to 6 V",
+    "Operating temperature": "−40 °C to 85 °C",
+    "Input hysteresis": "0.9 V typical, 0.4 V minimum at 4.5 V",
+    "Propagation delay": "12 ns typical, 25 ns maximum at 4.5 V and 25 °C",
+    "Supply current": "2 µA maximum at 25 °C, 20 µA maximum over −40 °C to 85 °C (6 V supply)",
+    "Fanout": "Up to 10 LSTTL loads",
+    "Pins": "14",
+    "Packages (TI)": "14-pin SOIC (D), SSOP (DB), PDIP (N), SOP (NS) and TSSOP (PW)",
+    "Reference part": "SN74HC14 (Texas Instruments)"
+   },
+   "metaTitle": "74HC14 Hex Schmitt-Trigger Inverter IC | Buy in India",
+   "metaDescription": "74HC14 hex Schmitt-trigger inverter. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "74HC14 IC",
+   "lsiKeywords": "74HC14 price India, buy 74HC14 online, 74HC14 datasheet, hex schmitt-trigger inverter",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 74HC14?",
+     "a": "The 74HC14 is a hex Schmitt-trigger inverter. The input hysteresis, 0.9 V typical at a 4.5 V supply, makes the device extremely tolerant to slow or noisy inputs."
+    },
+    {
+     "q": "What is the 74HC14 used for?",
+     "a": "Typical uses include synchronizing inverted clock inputs, switch debouncing and inverting digital signals."
+    },
+    {
+     "q": "What supply voltage does the 74HC14 need?",
+     "a": "The Texas Instruments datasheet for the SN74HC14 gives a supply range of 2 V to 6 V."
+    },
+    {
+     "q": "What is the 74HC14 price in India?",
+     "a": "The 74HC14 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "74LS14 – Hex Schmitt-Trigger Inverter",
+     "toPartNumber": "74LS14",
+     "toSlug": "logic-ic/74ls14",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "7414 – Hex Schmitt-Trigger Inverter",
+     "toPartNumber": "7414",
+     "toSlug": "logic-ic/7414",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD40106 – Hex Schmitt-Trigger Inverter",
+     "toPartNumber": "CD40106",
+     "toSlug": "logic-ic/cd40106",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SNx4HC14 Hex Inverters with Schmitt-Trigger Inputs",
+      "docNumber": "SCLS085L",
+      "revision": "Rev. L, February 2025",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74hc14.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 74HC14 contains six independent inverters with Schmitt-trigger inputs. The input hysteresis, 0.9 V typical at a 4.5 V supply, makes the device extremely tolerant to slow or noisy inputs.",
+    "It runs from 2 V to 6 V and is rated for −40 °C to 85 °C. At 4.5 V the propagation delay is 12 ns typical, and each output drives up to 10 LSTTL loads. TI notes a significant power reduction compared with LSTTL logic: supply current is 2 µA maximum at 25 °C with a 6 V supply.",
+    "Mirai supplies the 74HC14 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN74HC14."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "74ls164",
+   "partNumber": "74LS164",
+   "fullSlug": "logic-ic/74ls164",
+   "name": "74LS164 8-Bit Serial-In, Parallel-Out Shift Register",
+   "h1": "74LS164 8-Bit Serial-In, Parallel-Out Shift Register",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74LS TTL",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.75 V to 5.25 V",
+   "currentOutput": "",
+   "applications": "Serial-to-parallel data conversion",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn74ls164.pdf",
+   "priority": "Medium",
+   "shortDescription": "74LS164 8-bit serial-in, parallel-out shift register. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "8-bit shift register with gated serial inputs (A and B) and asynchronous clear",
+    "Logic family": "74LS (low-power Schottky TTL)",
+    "Clocking": "Shifts on the low-to-high transition of the clock",
+    "Clock frequency": "36 MHz typical maximum; 25 MHz recommended maximum",
+    "Typical power dissipation": "10 mW per bit",
+    "Supply voltage (recommended)": "4.75 V to 5.25 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Pins": "14",
+    "Packages (TI)": "14-pin SOIC (D) and PDIP (N)",
+    "Reference part": "SN74LS164 (Texas Instruments)"
+   },
+   "metaTitle": "74LS164 8-Bit Serial-In, Parallel-Out Shift Register IC",
+   "metaDescription": "74LS164 8-bit serial-in, parallel-out shift register. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "74LS164 IC",
+   "lsiKeywords": "74LS164 price India, buy 74LS164 online, 74LS164 datasheet, 8-bit serial-in, parallel-out shift register",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 74LS164?",
+     "a": "The 74LS164 is an 8-bit serial-in, parallel-out shift register. Data shifts in on each low-to-high clock transition, and all eight stages appear as parallel outputs."
+    },
+    {
+     "q": "What is the 74LS164 used for?",
+     "a": "Typical uses include serial-to-parallel data conversion."
+    },
+    {
+     "q": "What supply voltage does the 74LS164 need?",
+     "a": "The Texas Instruments datasheet for the SN74LS164 gives a supply range of 4.75 V to 5.25 V."
+    },
+    {
+     "q": "What is the 74LS164 price in India?",
+     "a": "The 74LS164 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "74HC164 – 8-Bit Serial-In, Parallel-Out Shift Register",
+     "toPartNumber": "74HC164",
+     "toSlug": "logic-ic/74hc164",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74F164 – 8-Bit Serial-In, Parallel-Out Shift Register",
+     "toPartNumber": "74F164",
+     "toSlug": "logic-ic/74f164",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74HC595 / 74HCT595 8-bit shift register",
+     "toPartNumber": "74HC595",
+     "toSlug": "integrated-circuit/74hc595",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SN54164, SN54LS164, SN74164, SN74LS164 8-Bit Parallel-Out Serial Shift Registers",
+      "docNumber": "SDLS061",
+      "revision": "Revised March 1988",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74ls164.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 74LS164 is an 8-bit shift register with gated serial inputs and an asynchronous clear. Data shifts in on each low-to-high clock transition, and all eight stages appear as parallel outputs. A low on either serial input (A or B) blocks new data and resets the first flip-flop at the next clock pulse; a high on one input lets the other set the state of the first flip-flop.",
+    "Data at the serial inputs may change while the clock is high or low, as long as it meets the setup time. All inputs are diode-clamped to minimize transmission-line effects. TI gives a typical maximum clock frequency of 36 MHz and a typical power dissipation of 10 mW per bit for the SN74LS164. The same datasheet covers the standard-TTL SN74164.",
+    "Mirai supplies the 74LS164 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN74LS164."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "cd4520",
+   "partNumber": "CD4520",
+   "fullSlug": "logic-ic/cd4520",
+   "name": "CD4520 Dual Binary Up-Counter",
+   "h1": "CD4520 Dual Binary Up-Counter",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – CD4000 CMOS",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "3 V to 18 V",
+   "currentOutput": "",
+   "applications": "Multistage synchronous counting, Multistage ripple counting, Frequency dividers",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4520b.pdf",
+   "priority": "Medium",
+   "shortDescription": "CD4520 dual binary up-counter. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Two internally synchronous 4-stage binary up-counters",
+    "Logic family": "CD4000B-series CMOS (20 V rating)",
+    "Triggering": "Positive or negative edge: the CLOCK and ENABLE inputs are interchangeable",
+    "Reset": "A high level on RESET clears the counter",
+    "Clock frequency": "6 MHz typical at 10 V",
+    "Supply voltage (recommended)": "3 V to 18 V",
+    "Operating temperature": "−55 °C to 125 °C",
+    "Pins": "16",
+    "Packages (TI)": "16-lead plastic DIP, ceramic DIP, small-outline and TSSOP",
+    "Reference part": "CD4520B (Texas Instruments)"
+   },
+   "metaTitle": "CD4520 Dual Binary Up-Counter IC | Buy in India",
+   "metaDescription": "CD4520 dual binary up-counter. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "CD4520 IC",
+   "lsiKeywords": "CD4520 price India, buy CD4520 online, CD4520 datasheet, dual binary up-counter",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the CD4520?",
+     "a": "The CD4520 is a dual binary up-counter. Each of its two counters is internally synchronous, with four D-type flip-flop stages and interchangeable CLOCK and ENABLE lines, so it can advance on either the positive-going or the negative-going edge."
+    },
+    {
+     "q": "What is the CD4520 used for?",
+     "a": "Typical uses include multistage synchronous counting, multistage ripple counting and frequency dividers."
+    },
+    {
+     "q": "What supply voltage does the CD4520 need?",
+     "a": "The Texas Instruments datasheet for the CD4520B gives a supply range of 3 V to 18 V."
+    },
+    {
+     "q": "What is the CD4520 price in India?",
+     "a": "The CD4520 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "CD4518 – Dual BCD Up-Counter",
+     "toPartNumber": "CD4518",
+     "toSlug": "logic-ic/cd4518",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4040 – 12-Stage Ripple-Carry Binary Counter/Divider",
+     "toPartNumber": "CD4040",
+     "toSlug": "logic-ic/cd4040",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4029 – Presettable Up/Down Counter, Binary or BCD-Decade",
+     "toPartNumber": "CD4029",
+     "toSlug": "logic-ic/cd4029",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "CD4518B, CD4520B Types: CMOS Dual Up-Counters",
+      "docNumber": "SCHS076D",
+      "revision": "Rev. D, March 2004",
+      "url": "https://www.ti.com/lit/ds/symlink/cd4520b.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The CD4520 contains two identical binary up-counters. Each of its two counters is internally synchronous, with four D-type flip-flop stages and interchangeable CLOCK and ENABLE lines, so it can advance on either the positive-going or the negative-going edge. A high level on RESET clears the counter.",
+    "For single-counter operation, ENABLE is held high and the counter advances on each positive-going CLOCK edge. Counters cascade in ripple mode by connecting Q4 to the ENABLE input of the next counter while the CLOCK input of that counter is held low. TI specifies a 6 MHz typical clock frequency at 10 V. The CD4518B in the same datasheet is the BCD version.",
+    "Mirai supplies the CD4520 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the CD4520B."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "cd4541",
+   "partNumber": "CD4541",
+   "fullSlug": "logic-ic/cd4541",
+   "name": "CD4541 Programmable Timer",
+   "h1": "CD4541 Programmable Timer",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – CD4000 CMOS",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "3 V to 18 V",
+   "currentOutput": "",
+   "applications": "Single-transition timers, Frequency dividers",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4541b.pdf",
+   "priority": "Medium",
+   "shortDescription": "CD4541 programmable timer. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "16-stage binary counter with RC oscillator, automatic power-on reset and output control logic",
+    "Logic family": "CD4000B-series CMOS (20 V rating)",
+    "Output stage": "Selectable: 8th, 10th, 13th or 16th counter stage, true or inverted",
+    "Modes": "Continuous square wave (oscillator frequency ÷ 2^N) or single-transition timer",
+    "Oscillator": "DC to 100 kHz, set by two resistors and a capacitor, or an external clock on pin 3",
+    "Output drive": "Six low-power TTL loads, three low-power Schottky loads or six HTL loads",
+    "Supply voltage (recommended)": "3 V to 18 V",
+    "Operating temperature": "−55 °C to 125 °C",
+    "Pins": "14",
+    "Packages (TI)": "14-lead CERDIP, PDIP, SOIC, SOP and TSSOP",
+    "Reference part": "CD4541B (Texas Instruments)"
+   },
+   "metaTitle": "CD4541 CMOS Programmable Timer IC | Buy in India",
+   "metaDescription": "CD4541 programmable timer. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "CD4541 IC",
+   "lsiKeywords": "CD4541 price India, buy CD4541 online, CD4541 datasheet, cmos programmable timer",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the CD4541?",
+     "a": "The CD4541 is a programmable timer. The output comes from the 8th, 10th, 13th or 16th counter stage, chosen with the A and B time-select inputs, in true or inverted form."
+    },
+    {
+     "q": "What is the CD4541 used for?",
+     "a": "Typical uses include single-transition timers and frequency dividers."
+    },
+    {
+     "q": "What supply voltage does the CD4541 need?",
+     "a": "The CD4541B datasheet gives an operating supply range of 3 V to 18 V. For reliable automatic power-on reset, VDD should be above 5 V."
+    },
+    {
+     "q": "What is the CD4541 price in India?",
+     "a": "The CD4541 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "CD4060BL – 14-Stage Counter with Oscillator",
+     "toPartNumber": "CD4060BL",
+     "toSlug": "integrated-circuit/cd4060bl",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4020 – 14-Stage Ripple-Carry Binary Counter/Divider",
+     "toPartNumber": "CD4020",
+     "toSlug": "logic-ic/cd4020",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "NE555 timer",
+     "toPartNumber": "NE555",
+     "toSlug": "integrated-circuit/ne555",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "CD4541B CMOS Programmable Timer",
+      "docNumber": "SCHS085E",
+      "revision": "Rev. E, September 2003",
+      "url": "https://www.ti.com/lit/ds/symlink/cd4541b.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The CD4541 is a CMOS programmable timer: a 16-stage binary counter, an oscillator set by two resistors and a capacitor, an automatic power-on reset circuit and output control logic in one package. The output comes from the 8th, 10th, 13th or 16th counter stage, chosen with the A and B time-select inputs, in true or inverted form.",
+    "With the MODE input high, the output is a continuous square wave at the oscillator frequency divided by 2^N. With MODE low, the part works as a single-transition timer: after a MASTER RESET the output switches after 2^(N−1) counts and holds until the next MASTER RESET or until MODE is set high. The oscillator runs up to 100 kHz, or an external clock can drive pin 3. The datasheet notes that the AUTO RESET circuit draws appreciable power, and that VDD should be above 5 V for reliable automatic power-on reset.",
+    "Mirai supplies the CD4541 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the CD4541B."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "cd4035",
+   "partNumber": "CD4035",
+   "fullSlug": "logic-ic/cd4035",
+   "name": "CD4035 4-Stage Parallel-In/Parallel-Out Shift Register",
+   "h1": "CD4035 4-Stage Parallel-In/Parallel-Out Shift Register",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – CD4000 CMOS",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "3 V to 18 V",
+   "currentOutput": "",
+   "applications": "Counters and registers, Arithmetic-unit registers, Shift-left and shift-right registers, Serial-to-parallel and parallel-to-serial conversion, Sequence generation, Control circuits, Code conversion",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4035b.pdf",
+   "priority": "Medium",
+   "shortDescription": "CD4035 4-stage parallel-in/parallel-out shift register. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "4-stage clocked shift register with synchronous parallel entry and a J-K serial input",
+    "Logic family": "CD4000B-series CMOS (20 V rating)",
+    "Clocking": "Data moves on positive clock transitions; 12 MHz typical at VDD = 10 V",
+    "Outputs": "TRUE/COMPLEMENT input selects true or complemented outputs, independent of the clock",
+    "Reset": "Asynchronous common RESET",
+    "Supply voltage (recommended)": "3 V to 18 V",
+    "Operating temperature": "−55 °C to 125 °C",
+    "Pins": "16",
+    "Packages (TI)": "16-lead plastic DIP, ceramic DIP, small-outline and TSSOP",
+    "Reference part": "CD4035B (Texas Instruments)"
+   },
+   "metaTitle": "CD4035 4-Stage Parallel-In/Parallel-Out Shift Register IC",
+   "metaDescription": "CD4035 4-stage parallel-in/parallel-out shift register. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "CD4035 IC",
+   "lsiKeywords": "CD4035 price India, buy CD4035 online, CD4035 datasheet, 4-stage parallel-in/parallel-out shift register",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the CD4035?",
+     "a": "The CD4035 is a 4-stage parallel-in/parallel-out shift register. With PARALLEL/SERIAL low, stages 2 to 4 are coupled as a serial chain of D flip-flops; with it high, each stage loads from its own parallel input."
+    },
+    {
+     "q": "What is the CD4035 used for?",
+     "a": "Typical uses include counters and registers, arithmetic-unit registers, shift-left and shift-right registers, serial-to-parallel and parallel-to-serial conversion, sequence generation, control circuits, and code conversion."
+    },
+    {
+     "q": "What supply voltage does the CD4035 need?",
+     "a": "The Texas Instruments datasheet for the CD4035B gives a supply range of 3 V to 18 V."
+    },
+    {
+     "q": "What is the CD4035 price in India?",
+     "a": "The CD4035 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "CD4031 – 64-Stage Static Shift Register",
+     "toPartNumber": "CD4031",
+     "toSlug": "logic-ic/cd4031",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4015 – Dual 4-Stage Static Shift Register",
+     "toPartNumber": "CD4015",
+     "toSlug": "logic-ic/cd4015",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4094 – 8-Stage Shift-and-Store Bus Register with 3-State Outputs",
+     "toPartNumber": "CD4094",
+     "toSlug": "logic-ic/cd4094",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "CD4035B Types: CMOS 4-Stage Parallel In/Parallel Out Shift Register with J-K Serial Inputs and True/Complement Outputs",
+      "docNumber": "SCHS038C",
+      "revision": "Rev. C, October 2003",
+      "url": "https://www.ti.com/lit/ds/symlink/cd4035b.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The CD4035 is a four-stage clocked shift register with synchronous parallel inputs to every stage and a serial input to the first stage through J-K logic. With PARALLEL/SERIAL low, stages 2 to 4 are coupled as a serial chain of D flip-flops; with it high, each stage loads from its own parallel input. In either mode data moves on positive clock transitions.",
+    "A TRUE/COMPLEMENT input, independent of the clock, selects whether the outputs show the register contents or their complements, and an asynchronous common RESET clears the register. Tying the J and K inputs together makes the first stage a D flip-flop; the datasheet notes that the J-K input reduces the logic needed in counting and sequence-generation circuits. Typical clock speed is 12 MHz at VDD = 10 V.",
+    "Mirai supplies the CD4035 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the CD4035B."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "cd4031",
+   "partNumber": "CD4031",
+   "fullSlug": "logic-ic/cd4031",
+   "name": "CD4031 64-Stage Static Shift Register",
+   "h1": "CD4031 64-Stage Static Shift Register",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – CD4000 CMOS",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "3 V to 18 V",
+   "currentOutput": "",
+   "applications": "Serial shift registers, Time delay circuits",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/cd4031b.pdf",
+   "priority": "Medium",
+   "shortDescription": "CD4031 64-stage static shift register. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "64 D-type master-slave stages plus a master-only 1/2 stage",
+    "Logic family": "CD4000B-series CMOS (20 V rating)",
+    "Clocking": "Fully static: DC to 12 MHz typical at 15 V",
+    "Modes": "MODE CONTROL selects recirculation or a second data input",
+    "Cascading": "Direct clocking, the delayed clock output, or the 1/2-stage output for slow clocks",
+    "Output drive": "Standard TTL drive on the Q output",
+    "Supply voltage (recommended)": "3 V to 18 V",
+    "Operating temperature": "−55 °C to 125 °C",
+    "Pins": "16",
+    "Packages (TI)": "16-lead plastic DIP, ceramic DIP, small-outline and TSSOP",
+    "Reference part": "CD4031B (Texas Instruments)"
+   },
+   "metaTitle": "CD4031 64-Stage Static Shift Register IC | Buy in India",
+   "metaDescription": "CD4031 64-stage static shift register. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "CD4031 IC",
+   "lsiKeywords": "CD4031 price India, buy CD4031 online, CD4031 datasheet, 64-stage static shift register",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the CD4031?",
+     "a": "The CD4031 is a 64-stage static shift register. Data at the DATA input enters the first stage and shifts one stage on each positive-going clock transition."
+    },
+    {
+     "q": "What is the CD4031 used for?",
+     "a": "Typical uses include serial shift registers and time delay circuits."
+    },
+    {
+     "q": "What supply voltage does the CD4031 need?",
+     "a": "The Texas Instruments datasheet for the CD4031B gives a supply range of 3 V to 18 V."
+    },
+    {
+     "q": "What is the CD4031 price in India?",
+     "a": "The CD4031 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "CD4035 – 4-Stage Parallel-In/Parallel-Out Shift Register",
+     "toPartNumber": "CD4035",
+     "toSlug": "logic-ic/cd4035",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4015 – Dual 4-Stage Static Shift Register",
+     "toPartNumber": "CD4015",
+     "toSlug": "logic-ic/cd4015",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4094 – 8-Stage Shift-and-Store Bus Register with 3-State Outputs",
+     "toPartNumber": "CD4094",
+     "toSlug": "logic-ic/cd4094",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "CD4031B Types: CMOS 64-Stage Static Shift Register",
+      "docNumber": "SCHS036B",
+      "revision": "Rev. B, July 2003",
+      "url": "https://www.ti.com/lit/ds/symlink/cd4031b.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The CD4031 is a static shift register with 64 D-type master-slave flip-flop stages plus one master-only stage, the 1/2 stage. Data at the DATA input enters the first stage and shifts one stage on each positive-going clock transition. Because operation is fully static, data stays stored with the clock held either low or high.",
+    "With MODE CONTROL high the register recirculates its data, and the same input can select between two data sources. Packages can be cascaded with the clock lines driven directly for high-speed operation, through the delayed clock output for lower clock drive, or from the 1/2-stage output for clocks with slow rise and fall times. The Q output has standard TTL drive capability, and TI gives clock frequencies of up to 12 MHz (typical) at a 15 V supply.",
+    "Mirai supplies the CD4031 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the CD4031B."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "7445",
+   "partNumber": "7445",
+   "fullSlug": "logic-ic/7445",
+   "name": "7445 BCD-to-Decimal Decoder/Driver",
+   "h1": "7445 BCD-to-Decimal Decoder/Driver",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74 Series TTL",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.75 V to 5.25 V",
+   "currentOutput": "",
+   "applications": "Lamp and indicator drivers, Relay drivers, MOS drivers",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn7445.pdf",
+   "priority": "Medium",
+   "shortDescription": "7445 BCD-to-decimal decoder/driver. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Decodes a 4-bit BCD input to one of ten outputs",
+    "Logic family": "74-series standard TTL",
+    "Outputs": "Ten open-collector n-p-n drivers, 30 V off-state, up to 80 mA sink each",
+    "On-state output voltage": "0.9 V maximum at 80 mA, 0.4 V maximum at 20 mA",
+    "Invalid inputs": "All outputs stay off for invalid BCD input codes",
+    "Propagation delay": "50 ns maximum",
+    "Typical power dissipation": "215 mW",
+    "Supply voltage (recommended)": "4.75 V to 5.25 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Pins": "16",
+    "Reference part": "SN7445 (Texas Instruments)"
+   },
+   "metaTitle": "7445 BCD-to-Decimal Decoder/Driver IC | Buy in India",
+   "metaDescription": "7445 BCD-to-decimal decoder/driver. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "7445 IC",
+   "lsiKeywords": "7445 price India, buy 7445 online, 7445 datasheet, bcd-to-decimal decoder/driver",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 7445?",
+     "a": "The 7445 is a BCD-to-decimal decoder/driver. Eight inverters and ten four-input NAND gates decode a 4-bit BCD input to one of ten outputs, and full decoding keeps every output off for invalid input codes."
+    },
+    {
+     "q": "What is the 7445 used for?",
+     "a": "Typical uses include lamp and indicator drivers, relay drivers, and MOS drivers."
+    },
+    {
+     "q": "What supply voltage does the 7445 need?",
+     "a": "The Texas Instruments datasheet for the SN7445 gives a supply range of 4.75 V to 5.25 V."
+    },
+    {
+     "q": "What is the 7445 price in India?",
+     "a": "The 7445 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "7446 – BCD-to-7-Segment Decoder/Driver",
+     "toPartNumber": "7446",
+     "toSlug": "logic-ic/7446",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4028 – BCD-to-Decimal Decoder",
+     "toPartNumber": "CD4028",
+     "toSlug": "logic-ic/cd4028",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "ULN2003 Darlington array",
+     "toPartNumber": "ULN2003",
+     "toSlug": "integrated-circuit/uln2003",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SN5445, SN7445 BCD-to-Decimal Decoders/Drivers",
+      "docNumber": "SDLS110",
+      "revision": "Revised March 1988",
+      "url": "https://www.ti.com/lit/ds/symlink/sn7445.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 7445 is a BCD-to-decimal decoder/driver made for driving lamps, relays or MOS circuits. Eight inverters and ten four-input NAND gates decode a 4-bit BCD input to one of ten outputs, and full decoding keeps every output off for invalid input codes.",
+    "Each output is a high-breakdown n-p-n transistor rated for 30 V that sinks up to 80 mA; TI designed these outputs for use as indicator or relay drivers or as open-collector logic-circuit drivers. Inputs and outputs are compatible with TTL logic circuits, and the outputs can also interface with most MOS integrated circuits. TI gives a typical power dissipation of 215 mW; the SN7445 runs from 4.75 V to 5.25 V over 0 °C to 70 °C.",
+    "Mirai supplies the 7445 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN7445."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "7446",
+   "partNumber": "7446",
+   "fullSlug": "logic-ic/7446",
+   "name": "7446 BCD-to-7-Segment Decoder/Driver with 30 V Open-Collector Outputs",
+   "h1": "7446 BCD-to-7-Segment Decoder/Driver with 30 V Open-Collector Outputs",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74 Series TTL",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.75 V to 5.25 V",
+   "currentOutput": "",
+   "applications": "Common-anode seven-segment LED displays, Incandescent numeric indicators, Numeric displays with leading-zero blanking",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn7447a.pdf",
+   "priority": "Medium",
+   "shortDescription": "7446 BCD-to-7-segment decoder/driver with 30 V open-collector outputs. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "BCD-to-seven-segment decoder/driver with active-low outputs",
+    "Logic family": "74-series standard TTL",
+    "Outputs": "Open-collector, 30 V off-state, 40 mA on-state current per segment",
+    "Display type": "Common-anode LEDs or incandescent indicators, driven directly",
+    "Controls": "Lamp test, ripple-blanking input and output, blanking input",
+    "Typical power dissipation": "320 mW",
+    "Supply voltage (recommended)": "4.75 V to 5.25 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Pins": "16",
+    "Reference part": "SN7446A (Texas Instruments)"
+   },
+   "metaTitle": "7446 BCD-to-7-Segment Decoder/Driver IC | Buy in India",
+   "metaDescription": "7446 BCD-to-7-segment decoder/driver with 30 V open-collector outputs. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "7446 IC",
+   "lsiKeywords": "7446 price India, buy 7446 online, 7446 datasheet, bcd-to-7-segment decoder/driver",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 7446?",
+     "a": "The 7446 is a BCD-to-7-segment decoder/driver with 30 V open-collector outputs. Its active-low outputs drive common-anode LEDs or incandescent indicators directly, and each open-collector output is rated for 30 V and sinks up to 40 mA."
+    },
+    {
+     "q": "What is the 7446 used for?",
+     "a": "Typical uses include common-anode seven-segment LED displays, incandescent numeric indicators and numeric displays with leading-zero blanking."
+    },
+    {
+     "q": "What supply voltage does the 7446 need?",
+     "a": "The Texas Instruments datasheet for the SN7446A gives a supply range of 4.75 V to 5.25 V."
+    },
+    {
+     "q": "What is the 7446 price in India?",
+     "a": "The 7446 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "74LS47 – BCD-to-7-Segment Decoder/Driver",
+     "toPartNumber": "74LS47",
+     "toSlug": "logic-ic/74ls47",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "CD4511 – BCD-to-7-Segment Latch/Decoder/Driver",
+     "toPartNumber": "CD4511",
+     "toSlug": "logic-ic/cd4511",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "7445 – BCD-to-Decimal Decoder/Driver",
+     "toPartNumber": "7445",
+     "toSlug": "logic-ic/7445",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SN5446A, SN5447A, SN5448, SN54LS47, SN54LS48, SN54LS49, SN7446A, SN7447A, SN7448, SN74LS47, SN74LS48, SN74LS49 BCD-to-Seven-Segment Decoders/Drivers",
+      "docNumber": "SDLS111",
+      "revision": "Revised March 1988",
+      "url": "https://www.ti.com/lit/ds/symlink/sn7447a.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 7446 decodes a BCD digit into the seven segment signals of a numeric display. Its active-low outputs drive common-anode LEDs or incandescent indicators directly, and each open-collector output is rated for 30 V and sinks up to 40 mA.",
+    "Ripple-blanking input and output pins give automatic leading or trailing zero blanking, and a lamp test can be run at any time while the BI/RBO node is high. The blanking input can switch the outputs off or be pulsed to control display brightness. Input codes above 9 show unique symbols, so invalid inputs can be identified. TI gives a typical power dissipation of 320 mW for the SN7446A, which runs from 4.75 V to 5.25 V over 0 °C to 70 °C.",
+    "Mirai supplies the 7446 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN7446A.",
+    "The TI datasheet covers the SN7446A, together with the SN7447A (15 V outputs) and the 74LS47. It does not cover parts marked 7446 without the A suffix, so check the marking with your quote."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "74121",
+   "partNumber": "74121",
+   "fullSlug": "logic-ic/74121",
+   "name": "74121 Monostable Multivibrator with Schmitt-Trigger Input",
+   "h1": "74121 Monostable Multivibrator with Schmitt-Trigger Input",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74 Series TTL",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.75 V to 5.25 V",
+   "currentOutput": "",
+   "applications": "One-shot pulse generation, DC-triggered reset pulses, Jitter-free triggering from slow input edges",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn74121.pdf",
+   "priority": "Medium",
+   "shortDescription": "74121 monostable multivibrator with Schmitt-trigger input. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "One-shot with complementary outputs; once fired, it ignores further input transitions",
+    "Trigger inputs": "Two negative-transition inputs (A1, A2) and one positive-transition Schmitt-trigger input (B) that can act as an inhibit",
+    "Output pulse width": "40 ns to 28 s with external timing parts; 35 ns typical with the internal resistor",
+    "Pulse width formula": "About 0.7 × Cext × RT",
+    "Timing components": "Resistor 1.4 kΩ to 40 kΩ (internal 2 kΩ resistor available); capacitor up to 1000 µF",
+    "Duty cycle": "Up to 90% with the maximum recommended timing resistor",
+    "Supply voltage (recommended)": "4.75 V to 5.25 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Pins": "14",
+    "Reference part": "SN74121 (Texas Instruments)"
+   },
+   "metaTitle": "74121 Monostable Multivibrator IC | Buy in India",
+   "metaDescription": "74121 monostable multivibrator with Schmitt-trigger input. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "74121 IC",
+   "lsiKeywords": "74121 price India, buy 74121 online, 74121 datasheet, monostable multivibrator",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 74121?",
+     "a": "The 74121 is a monostable multivibrator with Schmitt-trigger input. It has two negative-transition-triggered inputs and one positive-transition-triggered input that can also serve as an inhibit."
+    },
+    {
+     "q": "What is the 74121 used for?",
+     "a": "Typical uses include one-shot pulse generation, DC-triggered reset pulses and jitter-free triggering from slow input edges."
+    },
+    {
+     "q": "What supply voltage does the 74121 need?",
+     "a": "The Texas Instruments datasheet for the SN74121 gives a supply range of 4.75 V to 5.25 V."
+    },
+    {
+     "q": "What is the 74121 price in India?",
+     "a": "The 74121 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "74LS123 – Dual Retriggerable Monostable Multivibrator with Clear",
+     "toPartNumber": "74LS123",
+     "toSlug": "logic-ic/74ls123",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74LS122 – Retriggerable Monostable Multivibrator with Clear",
+     "toPartNumber": "74LS122",
+     "toSlug": "logic-ic/74ls122",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74HC221 – Dual Monostable Multivibrator with Reset",
+     "toPartNumber": "74HC221",
+     "toSlug": "logic-ic/74hc221",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SN54121, SN74121 Monostable Multivibrators with Schmitt-Trigger Inputs",
+      "docNumber": "SDLS042A",
+      "revision": "Rev. A, May 2005",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74121.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 74121 is a monostable multivibrator: a trigger starts one output pulse, provided as complementary outputs, whose length depends only on the timing components. It has two negative-transition-triggered inputs and one positive-transition-triggered input that can also serve as an inhibit. Once fired, the outputs ignore further input transitions.",
+    "The B input has Schmitt-trigger circuitry, so it triggers cleanly from inputs changing as slowly as 1 V per second, with noise immunity of typically 1.2 V. The pulse width is about 0.7 × Cext × RT and can be set from 40 ns to 28 seconds. Internal compensation keeps it almost independent of supply voltage and temperature, so its accuracy mainly depends on the external timing parts.",
+    "Mirai supplies the 74121 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN74121."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "74ls190",
+   "partNumber": "74LS190",
+   "fullSlug": "logic-ic/74ls190",
+   "name": "74LS190 Synchronous BCD Decade Up/Down Counter",
+   "h1": "74LS190 Synchronous BCD Decade Up/Down Counter",
+   "category": "logic-ic",
+   "categoryLabel": "Logic IC – 74LS TTL",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "4.75 V to 5.25 V",
+   "currentOutput": "",
+   "applications": "Up/down counting, Programmable (modulo-N) frequency division, Cascaded multi-digit counters",
+   "alternatives": "",
+   "datasheetUrl": "https://www.ti.com/lit/ds/symlink/sn74ls191.pdf",
+   "priority": "Medium",
+   "shortDescription": "74LS190 synchronous BCD decade up/down counter. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Synchronous, presettable BCD (8-4-2-1) up/down counter",
+    "Logic family": "74LS (low-power Schottky TTL)",
+    "Count control": "Single down/up input (low counts up, high counts down) and a count-enable input",
+    "Preset": "Asynchronous parallel load",
+    "Cascading": "Ripple clock and maximum/minimum count outputs",
+    "Clock frequency": "Up to 20 MHz (recommended); 25 MHz typical maximum",
+    "Typical power dissipation": "100 mW",
+    "Supply voltage (recommended)": "4.75 V to 5.25 V",
+    "Operating temperature": "0 °C to 70 °C",
+    "Pins": "16",
+    "Packages (TI)": "16-pin SOIC (D) and PDIP (N)",
+    "Reference part": "SN74LS190 (Texas Instruments)"
+   },
+   "metaTitle": "74LS190 Synchronous BCD Up/Down Counter IC | Buy in India",
+   "metaDescription": "74LS190 synchronous BCD decade up/down counter. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "74LS190 IC",
+   "lsiKeywords": "74LS190 price India, buy 74LS190 online, 74LS190 datasheet, synchronous bcd up/down counter",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 74LS190?",
+     "a": "The 74LS190 is a synchronous BCD decade up/down counter. All flip-flops are clocked together, so the outputs change at the same time without the counting spikes of ripple counters."
+    },
+    {
+     "q": "What is the 74LS190 used for?",
+     "a": "Typical uses include up/down counting, programmable (modulo-N) frequency division and cascaded multi-digit counters."
+    },
+    {
+     "q": "What supply voltage does the 74LS190 need?",
+     "a": "The Texas Instruments datasheet for the SN74LS190 gives a supply range of 4.75 V to 5.25 V."
+    },
+    {
+     "q": "What is the 74LS190 price in India?",
+     "a": "The 74LS190 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "74LS192 – Synchronous BCD Decade Up/Down Counter with Dual Clock and Clear",
+     "toPartNumber": "74LS192",
+     "toSlug": "logic-ic/74ls192",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74LS193 – Synchronous 4-Bit Binary Up/Down Counter with Dual Clock and Clear",
+     "toPartNumber": "74LS193",
+     "toSlug": "logic-ic/74ls193",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "74LS90 – Decade Counter (Divide-by-2 and Divide-by-5 Sections)",
+     "toPartNumber": "74LS90",
+     "toSlug": "logic-ic/74ls90",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-22",
+    "sources": [
+     {
+      "maker": "Texas Instruments",
+      "title": "SN54190, SN54191, SN54LS190, SN54LS191, SN74190, SN74191, SN74LS190, SN74LS191 Synchronous Up/Down Counters with Down/Up Mode Control",
+      "docNumber": "SDLS072",
+      "revision": "Revised March 1988",
+      "url": "https://www.ti.com/lit/ds/symlink/sn74ls191.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 74LS190 is a synchronous, reversible BCD (decade) counter. All flip-flops are clocked together, so the outputs change at the same time without the counting spikes of ripple counters. The down/up input sets the direction (low counts up, high counts down), and with the enable input low the counter advances on each low-to-high clock transition.",
+    "The counter is fully programmable: a low on the load input presets the outputs to the data inputs regardless of the clock, so it can serve as a modulo-N divider. Ripple-clock and maximum/minimum count outputs make cascading easy, and the max/min output allows look-ahead for high-speed operation. TI gives a typical power dissipation of 100 mW; the SN74LS191 in the same datasheet is the 4-bit binary version.",
+    "Mirai supplies the 74LS190 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Texas Instruments datasheet for the SN74LS190."
    ],
    "stockItems": [],
    "specNote": "",
