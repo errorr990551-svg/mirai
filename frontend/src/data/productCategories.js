@@ -490,10 +490,10 @@ export const categories = [
 ];
 
 export const categoryCounts = {
-  "integrated-circuit": 187,
+  "integrated-circuit": 188,
   "logic-ic": 229,
   "mosfet-transistor": 77,
-  "transistor": 7,
+  "transistor": 6,
   "microcontroller": 5,
   "voltage-regulator": 38,
   "smd-ceramic-capacitor": 384,

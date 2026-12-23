@@ -98,7 +98,8 @@ ErrorDocument 404 /404.html
   RewriteRule ^product/integrated-circuit/si2302/?$ /product/mosfet-transistor/si2302 [R=301,L,NC]
   RewriteRule ^product/integrated-circuits/mb6s/?$ /product/diode/mb6s [R=301,L,NC]
   RewriteRule ^product/integrated-circuits/si2302/?$ /product/mosfet-transistor/si2302 [R=301,L,NC]
-  RewriteRule ^product/mosfet-transistor/a7847/?$ /product/transistor/a7847 [R=301,L,NC]
+  RewriteRule ^product/mosfet-transistor/a7847/?$ /product/integrated-circuit/a7847 [R=301,L,NC]
+  RewriteRule ^product/transistor/a7847/?$ /product/integrated-circuit/a7847 [R=301,L,NC]
   RewriteRule ^product/transistor/cd4001be/?$ /product/integrated-circuit/cd4001be [R=301,L,NC]
   RewriteRule ^product/transistor/el817c/?$ /product/integrated-circuit/el817c [R=301,L,NC]
   RewriteRule ^product/transistor/f4n65/?$ /product/mosfet-transistor/f4n65 [R=301,L,NC]
@@ -165,5 +166,12 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteRule ^electronic-component-distributor-in-[a-z0-9-]+$ /market-area [R=301,L,NC]
 
-  # 9. Everything else that is not a real file falls through to the 404 above.
+  # 9. Old pinout and circuit pictures that showed wrong details (replaced or taken down in December 2026).
+  #    A deploy never deletes files, so these names answer 410 Gone and drop out of image search.
+  #    A new picture must not reuse one of these names; the build stops if a page does.
+  RewriteRule ^(?:20d511k|4n33m|74hc245d|75n60|a2031|a7847|ad633jn|ads1230ipw|atmega16apu|atmega32aau|bt139|byq28e200|cd4001be|cd4046be|cd4047be|cd4060bl|cd74hc4514e|ch340g|cs5460a|dop90nf06|dopf20n65|ds12c887|ds1307|el817c|f4n65|fgl60n100|fl7733amx|gt40j121|hcf4075bey|hcf4097be|hef4049bt|hef4081bp|icl8038ccpd|in1307dt|irf4668|irfb4227|irfp4668|k1500|lf357n|lm2576adj|lnk364pn|m57962l|mb6s|mg82f6d17ae20|mje2955t|nsip83086cd|ntc10d11|op07cp|p55nf06|pcf85163t|si2302|sn74hc541dwr|sn74hct00n|sn74ls06n|stm8s003f3p6tr|stm8s003k3t6|stw4n150|tbd62083apg|ua741cp|uln2804a)-application-circuit\.webp$ - [G]
+  RewriteRule ^(?:17n80c3|20d511k|4n33m|74hc245d|75n60|a2031|a7847|ad633jn|ads1230ipw|at28c16b|atmega16apu|atmega32aau|bt139|byq28e200|cd4001be|cd4046be|cd4047be|cd4060bl|cd74hc4514e|ch340g|cs5460a|dop90nf06|dopf20n65|ds12c887|ds1307|el817c|f4n65|fgl60n100|fl7733amx|gt40j121|hcf4075bey|hcf4097be|hef4049bt|hef4081bp|icl8038ccpd|in1307dt|irf4668|irfb4227|irfp4668|k1500|lf357n|lm2576adj|lnk364pn|m57962l|mb6s|mg82f6d17ae20|mje2955t|nsip83086cd|ntc10d11|op07cp|p55nf06|pcf85163t|si2302|sn74hc541dwr|sn74hct00n|sn74ls06n|stm8s003f3p6tr|stm8s003k3t6|stw4n150|tbd62083apg|ua741cp|uln2804a|utc4n80l)-pinout-diagram\.webp$ - [G]
+  RewriteRule ^el817c-pinout-diagram-v2\.webp$ - [G]
+
+  # 10. Everything else that is not a real file falls through to the 404 above.
 </IfModule>

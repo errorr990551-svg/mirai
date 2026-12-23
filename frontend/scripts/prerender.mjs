@@ -2191,6 +2191,15 @@ validateHtmlFiles(DIST);
 // The Vite manifest was only needed for the preload hints above; it is not part of the site.
 fs.rmSync(path.join(DIST, '.vite'), { recursive: true, force: true });
 
+// --- Audit Check A4: a picture in public/ must not carry a name that .htaccess answers with 410 Gone ---
+const goneRules = [...fs.readFileSync(path.join(ROOT, 'public', '.htaccess'), 'utf8')
+  .matchAll(/^\s*RewriteRule\s+(\S+)\s+-\s+\[G\]/gm)].map(m => new RegExp(m[1]));
+const gonePictures = fs.readdirSync(path.join(ROOT, 'public')).filter(f => goneRules.some(r => r.test(f)));
+if (gonePictures.length > 0) {
+  console.error(`\n❌ BUILD FAILURE: these pictures use a switched-off name (410 rule in public/.htaccess); save them under a new name: ${gonePictures.join(', ')}`);
+  process.exit(1);
+}
+
 if (foundErrors.length > 0) {
   console.error(`\n❌ BUILD FAILURE: Found ${foundErrors.length} occurrences of "undefined" in prerendered HTML:`);
   foundErrors.forEach(err => console.error(`  - ${err.file}: matched "${err.pattern}"`));

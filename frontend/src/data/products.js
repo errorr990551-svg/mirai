@@ -1089,8 +1089,8 @@ export const products = [
     "id": "ds12c887",
     "partNumber": "DS12C887",
     "fullSlug": "integrated-circuit/ds12c887",
-    "name": "Dallas DS12C887 RTC with RAM",
-    "h1": "Dallas DS12C887 RTC with RAM – Buy Online India",
+    "name": "DS12C887 Real-Time Clock with Battery and RAM",
+    "h1": "DS12C887 Real-Time Clock with Battery and RAM – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
@@ -1100,22 +1100,23 @@ export const products = [
     "supplyVoltage": "4.5V–5.5V",
     "currentOutput": "—",
     "applications": "Legacy PC/AT systems, industrial timers, data loggers, custom embedded hardware",
-    "alternatives": "DS1302, DS1307, MC146818",
-    "datasheetUrl": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS12C887.pdf",
+    "alternatives": "",
+    "datasheetUrl": "https://www.analog.com/media/en/technical-documentation/data-sheets/ds12885-ds12c887a.pdf",
     "priority": "Low",
-    "shortDescription": "DS12C887 is a complete RTC in DIP-24 with built-in crystal oscillator, lithium battery, and 114-byte NV SRAM. No external components needed. Drop-in PC/AT real-time clock replacement.",
-    "longDescription": "DS12C887 is a complete RTC in DIP-24 with built-in crystal oscillator, lithium battery, and 114-byte NV SRAM. No external components needed. Drop-in PC/AT real-time clock replacement.",
-    "keySpecsRaw": "• Package: DIP-24\n• Supply: 4.5V–5.5V\n• Crystal: Built-in\n• Battery: Built-in lithium\n• SRAM: 114 bytes user\n• Battery life: 10 years",
+    "shortDescription": "DS12C887 is a complete real-time clock in a 24-pin encapsulated DIP, with the quartz crystal and lithium battery built in. It keeps the time, date and century and has 113 bytes of battery-backed RAM for your own data. The supply is 4.5V to 5.5V, and the bus works with Intel or Motorola timing. It is used in PC/AT-type systems, industrial timers and data loggers. The part began at Dallas Semiconductor, later Maxim, and Analog Devices now publishes its datasheet.",
+    "longDescription": "DS12C887 is a complete real-time clock in a 24-pin encapsulated DIP, with the quartz crystal and lithium battery built in. It keeps the time, date and century and has 113 bytes of battery-backed RAM for your own data. The supply is 4.5V to 5.5V, and the bus works with Intel or Motorola timing. It is used in PC/AT-type systems, industrial timers and data loggers. The part began at Dallas Semiconductor, later Maxim, and Analog Devices now publishes its datasheet.",
+    "keySpecsRaw": "• Package: 24-pin encapsulated DIP\n• Supply: 4.5V–5.5V\n• Crystal: Built-in\n• Battery: Built-in lithium\n• User RAM: 113 bytes, battery backed\n• Century register: Yes, at address 32h\n• Bus timing: Intel or Motorola, selectable",
     "specs": {
-      "Package": "DIP-24",
+      "Package": "24-pin encapsulated DIP",
       "Supply": "4.5V–5.5V",
       "Crystal": "Built-in",
       "Battery": "Built-in lithium",
-      "SRAM": "114 bytes user",
-      "Battery life": "10 years"
+      "User RAM": "113 bytes, battery backed",
+      "Century register": "Yes, at address 32h",
+      "Bus timing": "Intel or Motorola, selectable"
     },
-    "metaTitle": "DS12C887 – Self-contained RTC, built-in crystal | Buy India",
-    "metaDescription": "Buy DS12C887 from Mirai Technologies Mumbai. Self-contained RTC, built-in crystal. ₹300/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "DS12C887 – Real-time clock with battery, DIP-24 | Buy India",
+    "metaDescription": "Buy DS12C887 from Mirai Technologies Mumbai. Real-time clock with built-in crystal and battery, 113-byte RAM, DIP-24. GST invoice, pan-India delivery.",
     "primaryKeyword": "DS12C887 buy India",
     "lsiKeywords": "DS12C887 price India, DS12C887 datasheet, DS12C887 distributor Mumbai, buy ds12c887 online",
     "h2Tags": "DS12C887 Specifications & Datasheet, DS12C887 Applications, Buy DS12C887 in India, Alternatives to DS12C887, Why Mirai Technologies",
@@ -1130,11 +1131,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is DS12C887 used for?",
-        "a": "The DS12C887 is used for Legacy PC/AT systems, industrial timers, data loggers, custom embedded hardware. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The DS12C887 keeps time and date in PC/AT-type systems, industrial timers, data loggers and custom embedded hardware. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of DS12C887?",
-        "a": "The DS12C887 has 4.5V–5.5V supply voltage. See the official DS12C887 datasheet for complete electrical specifications."
+        "a": "The DS12C887 runs from 4.5V to 5.5V. When the supply fails, the built-in lithium battery keeps the clock running and the RAM contents safe."
       },
       {
         "q": "Can I buy DS12C887 in bulk from Mirai Technologies?",
@@ -1157,7 +1158,14 @@ export const products = [
       "title": "DS12C887 Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "DS1307 – I2C Real-Time Clock",
+        "toPartNumber": "DS1307",
+        "toSlug": "integrated-circuit/ds1307",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
     "specCheck": null,
     "relatedStock": [
@@ -1168,13 +1176,7 @@ export const products = [
         "gst": 18
       }
     ],
-    "relatedStockNote": "Listed under the generic part number; the maker is confirmed with your quote. Price per piece, excluding GST.",
-    "altMatches": [
-      [
-        "DS1307",
-        "integrated-circuit/ds1307"
-      ]
-    ]
+    "relatedStockNote": "Listed under the generic part number; the maker is confirmed with your quote. Price per piece, excluding GST."
   },
   {
     "id": "op07cp",
@@ -1564,33 +1566,36 @@ export const products = [
     "id": "lnk364pn",
     "partNumber": "LNK364PN",
     "fullSlug": "integrated-circuit/lnk364pn",
-    "name": "LNK364PN Off-Line Switcher IC",
-    "h1": "LNK364PN Off-Line Switcher IC – Buy Online India",
+    "name": "LNK364PN LinkSwitch-XT Off-Line Switcher IC",
+    "h1": "LNK364PN LinkSwitch-XT Off-Line Switcher IC – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
     "brand": "Power Integrations",
-    "package": "DIP-4",
-    "pins": "4",
-    "supplyVoltage": "85V–265V AC",
-    "currentOutput": "5W max",
-    "applications": "Mobile chargers, power adapters, standby SMPS, LED drivers, industrial sensor power",
-    "alternatives": "TNY274P, LNK306GN, BP2833",
-    "datasheetUrl": "https://ac-dc.power.com/sites/default/files/PDFFiles/lnk362-364.pdf",
+    "package": "DIP-8B",
+    "pins": "7",
+    "supplyVoltage": "85V–265V AC mains",
+    "currentOutput": "Up to 9W (230V AC, open frame)",
+    "applications": "Chargers and adapters, appliance power supplies, industrial power supplies, metering",
+    "alternatives": "",
+    "datasheetUrl": "https://www.power.com/sites/default/files/documents/linkswitch-xt_family_datasheet.pdf",
     "priority": "Medium",
-    "shortDescription": "LNK364PN integrates power MOSFET, PWM controller, and HV startup in DIP-4. Up to 5W from 85–265V AC. Primary-side regulation eliminates optocoupler. For chargers, adapters, LED drivers.",
-    "longDescription": "LNK364PN integrates power MOSFET, PWM controller, and HV startup in DIP-4. Up to 5W from 85–265V AC. Primary-side regulation eliminates optocoupler. For chargers, adapters, LED drivers.",
-    "keySpecsRaw": "• Package: DIP-4\n• Input: 85V–265V AC universal\n• Output: up to 5W\n• Regulation: CV/CC PSR\n• Switching: 66kHz typ\n• No-load: <30mW",
+    "shortDescription": "LNK364PN is an off-line switcher IC from the Power Integrations LinkSwitch-XT family. It combines a 700V power MOSFET, a 132kHz oscillator and simple ON/OFF control in a DIP-8B package, which leaves out pin 6. Power Integrations lists up to 9W for an open-frame supply at 230V AC and 6W at 85V to 265V AC. In a closed adapter the figures are 5.5W and 4W. It powers itself from the DRAIN pin, so the transformer needs no bias winding.",
+    "longDescription": "LNK364PN is an off-line switcher IC from the Power Integrations LinkSwitch-XT family. It combines a 700V power MOSFET, a 132kHz oscillator and simple ON/OFF control in a DIP-8B package, which leaves out pin 6. Power Integrations lists up to 9W for an open-frame supply at 230V AC and 6W at 85V to 265V AC. In a closed adapter the figures are 5.5W and 4W. It powers itself from the DRAIN pin, so the transformer needs no bias winding.",
+    "keySpecsRaw": "• Package: DIP-8B (no pin 6)\n• Power MOSFET: 700V, built in\n• Switching frequency: 132kHz typ\n• Output at 230V AC ±15%: 9W open frame, 5.5W adapter\n• Output at 85V–265V AC: 6W open frame, 4W adapter\n• Control: ON/OFF, no loop compensation\n• No-load use at 265V AC: Under 300mW, or under 50mW with a bias winding\n• Protection: Auto-restart, current limit, thermal shutdown\n• Junction temp: -40°C to +150°C",
     "specs": {
-      "Package": "DIP-4",
-      "Input": "85V–265V AC universal",
-      "Output": "up to 5W",
-      "Regulation": "CV/CC PSR",
-      "Switching": "66kHz typ",
-      "No-load": "<30mW"
+      "Package": "DIP-8B (no pin 6)",
+      "Power MOSFET": "700V, built in",
+      "Switching frequency": "132kHz typ",
+      "Output at 230V AC ±15%": "9W open frame, 5.5W adapter",
+      "Output at 85V–265V AC": "6W open frame, 4W adapter",
+      "Control": "ON/OFF, no loop compensation",
+      "No-load use at 265V AC": "Under 300mW, or under 50mW with a bias winding",
+      "Protection": "Auto-restart, current limit, thermal shutdown",
+      "Junction temp": "-40°C to +150°C"
     },
-    "metaTitle": "LNK364PN – Off-line switcher, integrated MOSFET | Buy India",
-    "metaDescription": "Buy LNK364PN from Mirai Technologies Mumbai. Off-line switcher, integrated MOSFET. ₹29/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "LNK364PN – Off-line switcher IC, 700V MOSFET | Buy India",
+    "metaDescription": "Buy LNK364PN from Mirai Technologies Mumbai. Power Integrations off-line switcher IC, 700V MOSFET, 132kHz, up to 9W. GST invoice, pan-India delivery.",
     "primaryKeyword": "LNK364PN buy India",
     "lsiKeywords": "LNK364PN price India, LNK364PN datasheet, LNK364PN distributor Mumbai, buy lnk364pn online",
     "h2Tags": "LNK364PN Specifications & Datasheet, LNK364PN Applications, Buy LNK364PN in India, Alternatives to LNK364PN, Why Mirai Technologies",
@@ -1605,15 +1610,23 @@ export const products = [
     "faqs": [
       {
         "q": "What is LNK364PN used for?",
-        "a": "The LNK364PN is used for Mobile chargers, power adapters, standby SMPS, LED drivers, industrial sensor power. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "Power Integrations lists chargers and adapters, and supplies for appliances, industrial systems and metering, as uses for the LinkSwitch-XT family. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of LNK364PN?",
-        "a": "The LNK364PN has 85V–265V AC supply voltage. See the official LNK364PN datasheet for complete electrical specifications."
+        "q": "What mains voltage does the LNK364PN work from?",
+        "a": "Power Integrations gives output power for 85V to 265V AC and for 230V AC. The chip powers itself from the DRAIN pin through an internal 5.8V regulator and needs a 0.1µF capacitor on the BYPASS pin."
       },
       {
         "q": "Can I buy LNK364PN in bulk from Mirai Technologies?",
         "a": "Yes, Mirai Technologies offers bulk/OEM pricing on LNK364PN. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
+      },
+      {
+        "q": "Does the LNK364PN need an optocoupler?",
+        "a": "For an isolated output, the example circuit in the datasheet uses one. A Zener diode and the optocoupler's LED sense the output voltage, and the optocoupler feeds current into the FEEDBACK pin. More than 49µA into that pin stops the switching until the output falls again."
+      },
+      {
+        "q": "How much power can the LNK362, LNK363 and LNK364 deliver?",
+        "a": "At 230V AC in an open frame, Power Integrations lists 2.8W for the LNK362, 7.5W for the LNK363 and 9W for the LNK364. At 85V to 265V AC the figures are 2.6W, 4.7W and 6W. A closed adapter gets less from the LNK363 and LNK364."
       }
     ],
     "heroImage": {
@@ -1622,8 +1635,8 @@ export const products = [
       "title": "Buy LNK364PN Online India"
     },
     "pinoutImage": {
-      "filename": "",
-      "alt": "",
+      "filename": "lnk364pn-pinout-diagram-v2.webp",
+      "alt": "lnk364pn-pinout-diagram-v2.webp",
       "title": "LNK364PN Pinout Diagram"
     },
     "appCircuitImage": {
@@ -1634,7 +1647,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "Power Integrations",
+          "title": "LNK362-364 LinkSwitch-XT Family",
+          "docNumber": "",
+          "revision": "Rev. I, December 2021",
+          "url": "https://www.power.com/sites/default/files/documents/linkswitch-xt_family_datasheet.pdf"
+        }
+      ]
+    },
     "relatedStock": [
       {
         "pn": "LNK364",
@@ -1643,8 +1667,7 @@ export const products = [
         "gst": null
       }
     ],
-    "relatedStockNote": "Listed under the generic part number; the maker is confirmed with your quote. Price per piece, excluding GST.",
-    "altMatches": []
+    "relatedStockNote": "Listed under the generic part number; the maker is confirmed with your quote. Price per piece, excluding GST."
   },
   {
     "id": "fl7733amx",
@@ -2449,33 +2472,38 @@ export const products = [
     "id": "cs5460a",
     "partNumber": "CS5460A",
     "fullSlug": "integrated-circuit/cs5460a",
-    "name": "CS5460A-BSZ Precision Power Metering IC",
-    "h1": "CS5460A-BSZ Precision Power Metering IC – Buy Online India",
+    "name": "CS5460A Single-Phase Power and Energy Metering IC",
+    "h1": "CS5460A Single-Phase Power and Energy Metering IC – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "Integrated Circuits",
     "categoryGroup": "Semiconductors",
     "brand": "Cirrus Logic",
-    "package": "SOIC-16",
-    "pins": "16",
-    "supplyVoltage": "4.5V–5.5V",
+    "package": "SSOP-24",
+    "pins": "24",
+    "supplyVoltage": "5V analog, 3.3V or 5V digital",
     "currentOutput": "—",
-    "applications": "Smart meters, energy billing, power monitors, industrial measurement, electrical audit instruments",
-    "alternatives": "ADE7753, CS5463, ADE9078",
-    "datasheetUrl": "https://www.cirrus.com/en/products/cs5460a/",
+    "applications": "Single-phase energy meters, smart meters, power monitors, industrial power measurement, electrical audit instruments",
+    "alternatives": "",
+    "datasheetUrl": "https://statics.cirrus.com/pubs/proDatasheet/CS5460A_F6.pdf",
     "priority": "Medium",
-    "shortDescription": "CS5460A-BSZ is a high-accuracy power metering IC with dual 24-bit ADCs for simultaneous voltage and current measurement in SOIC-16. For smart meters, energy monitors, and billing equipment.",
-    "longDescription": "CS5460A-BSZ is a high-accuracy power metering IC with dual 24-bit ADCs for simultaneous voltage and current measurement in SOIC-16. For smart meters, energy monitors, and billing equipment.",
-    "keySpecsRaw": "• Package: SOIC-16 SMD\n• ADC: Dual 24-bit delta-sigma\n• Sampling: Simultaneous V+I\n• Supply: 4.5V–5.5V\n• Interface: SPI\n• Accuracy: 0.1% typical",
+    "shortDescription": "CS5460A is Cirrus Logic's single-phase power and energy metering IC in a 24-pin SSOP. It measures real energy, instantaneous power, RMS current and RMS voltage in 2-wire and 3-wire supplies, with energy linearity of ±0.1% of reading over a 1000:1 range. One ADC reads a shunt or current transformer, and the other reads a voltage divider or potential transformer. Results leave over a three-wire serial port or as energy pulses. It can also start from an EEPROM and run without a microcontroller.",
+    "longDescription": "CS5460A is Cirrus Logic's single-phase power and energy metering IC in a 24-pin SSOP. It measures real energy, instantaneous power, RMS current and RMS voltage in 2-wire and 3-wire supplies, with energy linearity of ±0.1% of reading over a 1000:1 range. One ADC reads a shunt or current transformer, and the other reads a voltage divider or potential transformer. Results leave over a three-wire serial port or as energy pulses. It can also start from an EEPROM and run without a microcontroller.",
+    "keySpecsRaw": "• Package: SSOP-24\n• Measures: Real energy, instantaneous power, RMS current, RMS voltage\n• Energy linearity: ±0.1% of reading over 1000:1\n• ADCs: Two delta-sigma, 24-bit registers\n• Current input: 500mV p-p at gain 10, 100mV p-p at gain 50\n• Voltage input: 500mV p-p\n• Reference: 2.5V on chip, 60ppm/°C max drift\n• Interface: Three-wire serial, energy pulse outputs\n• Supply: VA+ 5V, VD+ 3.3V or 5V (±10%)\n• Power use: 11.6mW typ with VD+ at 3.3V\n• Temp: -40°C to +85°C",
     "specs": {
-      "Package": "SOIC-16 SMD",
-      "ADC": "Dual 24-bit delta-sigma",
-      "Sampling": "Simultaneous V+I",
-      "Supply": "4.5V–5.5V",
-      "Interface": "SPI",
-      "Accuracy": "0.1% typical"
+      "Package": "SSOP-24",
+      "Measures": "Real energy, instantaneous power, RMS current, RMS voltage",
+      "Energy linearity": "±0.1% of reading over 1000:1",
+      "ADCs": "Two delta-sigma, 24-bit registers",
+      "Current input": "500mV p-p at gain 10, 100mV p-p at gain 50",
+      "Voltage input": "500mV p-p",
+      "Reference": "2.5V on chip, 60ppm/°C max drift",
+      "Interface": "Three-wire serial, energy pulse outputs",
+      "Supply": "VA+ 5V, VD+ 3.3V or 5V (±10%)",
+      "Power use": "11.6mW typ with VD+ at 3.3V",
+      "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "CS5460A – Precision power meter IC, dual 24-bit ADCs | Buy India",
-    "metaDescription": "Buy CS5460A from Mirai Technologies Mumbai. Precision power meter IC, dual 24-bit ADCs. ₹90/pc. Fast pan-India delivery.",
+    "metaTitle": "CS5460A – Single-phase energy meter IC, SSOP-24 | Buy India",
+    "metaDescription": "Buy CS5460A from Mirai Technologies Mumbai. Cirrus Logic single-phase power and energy metering IC, ±0.1% linearity, SSOP-24. GST invoice, pan-India delivery.",
     "primaryKeyword": "CS5460A buy India",
     "lsiKeywords": "CS5460A price India, CS5460A datasheet, CS5460A distributor Mumbai, buy cs5460a online",
     "h2Tags": "CS5460A Specifications & Datasheet, CS5460A Applications, Buy CS5460A in India, Alternatives to CS5460A, Why Mirai Technologies",
@@ -2490,15 +2518,23 @@ export const products = [
     "faqs": [
       {
         "q": "What is CS5460A used for?",
-        "a": "The CS5460A is used for Smart meters, energy billing, power monitors, industrial measurement, electrical audit instruments. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The CS5460A measures real energy, power, RMS current and RMS voltage in single-phase supplies, so it is used in energy meters and power monitors. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of CS5460A?",
-        "a": "The CS5460A has 4.5V–5.5V supply voltage. See the official CS5460A datasheet for complete electrical specifications."
+        "a": "The analog supply (VA+) is 5V. The digital supply (VD+) can be 3.3V or 5V. Both have a ±10% tolerance. Typical power use is 11.6mW with VD+ at 3.3V and 21mW with VD+ at 5V."
       },
       {
         "q": "Can I buy CS5460A in bulk from Mirai Technologies?",
         "a": "Yes, Mirai Technologies offers bulk/OEM pricing on CS5460A. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
+      },
+      {
+        "q": "Which CS5460A order code do I need?",
+        "a": "Cirrus Logic's current datasheet lists CS5460AK-BSZ, a lead-free 24-pin SSOP, and CS5460AK-BSZR for the same part on tape and reel. Older labels read CS5460A-BSZ. If you need a lead-free (RoHS) part, say so when you enquire and we will confirm the exact code with your quote."
+      },
+      {
+        "q": "Is this listing for the chip or a module?",
+        "a": "It is for the bare 24-pin SSOP chip, not for the board in the photo."
       }
     ],
     "heroImage": {
@@ -2507,8 +2543,8 @@ export const products = [
       "title": "Buy CS5460A Online India"
     },
     "pinoutImage": {
-      "filename": "",
-      "alt": "",
+      "filename": "cs5460a-pinout-diagram-v2.webp",
+      "alt": "cs5460a-pinout-diagram-v2.webp",
       "title": "CS5460A Pinout Diagram"
     },
     "appCircuitImage": {
@@ -2519,7 +2555,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "Cirrus Logic",
+          "title": "CS5460A Single Phase, Bi-directional Power/Energy IC",
+          "docNumber": "DS487F6",
+          "revision": "November 2021",
+          "url": "https://statics.cirrus.com/pubs/proDatasheet/CS5460A_F6.pdf"
+        }
+      ]
+    },
     "relatedStock": [
       {
         "pn": "CS5460A-BS",
@@ -2528,8 +2575,7 @@ export const products = [
         "gst": 18
       }
     ],
-    "relatedStockNote": "Listed under the generic part number; the maker is confirmed with your quote. Price per piece, excluding GST.",
-    "altMatches": []
+    "relatedStockNote": "Listed under the generic part number; the maker is confirmed with your quote. Price per piece, excluding GST."
   },
   {
     "id": "si2302",
@@ -2899,34 +2945,32 @@ export const products = [
     "id": "irf4668",
     "partNumber": "IRF4668",
     "fullSlug": "mosfet-transistor/irf4668",
-    "name": "IRF4668 N-Channel Power MOSFET TO-220AB",
-    "h1": "IRF4668 N-Channel Power MOSFET TO-220AB – Buy Online India",
+    "name": "IRF4668 (IRFP4668) N-Channel Power MOSFET",
+    "h1": "IRF4668 (IRFP4668) N-Channel Power MOSFET – Buy Online India",
     "category": "mosfet-transistor",
     "categoryLabel": "MOSFET Transistor",
     "categoryGroup": "Semiconductors",
     "brand": "Infineon / IR",
-    "package": "TO-220AB",
+    "package": "TO-247AC",
     "pins": "3",
-    "supplyVoltage": "200V Vds",
-    "currentOutput": "130A Id",
-    "applications": "Compact motor drives, EV auxiliary, PCB-mount inverters, industrial power modules",
-    "alternatives": "IRFP4668, IRFB4227, IRF3710",
-    "datasheetUrl": "https://www.infineon.com/dgdl/irf4668pbf.pdf",
+    "supplyVoltage": "",
+    "currentOutput": "200V, 130A",
+    "applications": "Synchronous rectification in SMPS, UPS, high-speed power switching",
+    "alternatives": "IRFP4668",
+    "datasheetUrl": "",
     "priority": "High",
-    "shortDescription": "IRF4668 is the TO-220AB PCB-mountable version of IRFP4668. 200V/130A, 3.2mΩ Rds(on). For space-constrained motor drives and compact inverter boards.",
-    "longDescription": "IRF4668 is the TO-220AB PCB-mountable version of IRFP4668. 200V/130A, 3.2mΩ Rds(on). For space-constrained motor drives and compact inverter boards.",
-    "keySpecsRaw": "• Package: TO-220AB\n• Vds: 200V\n• Id: 130A @ 25°C\n• Rds(on): 3.2mΩ @ Vgs=10V\n• Vgs: ±20V\n• Pd: 200W\n• Rth(j-c): 0.38°C/W",
+    "shortDescription": "IRF4668 usually means the IRFP4668, the 200V, 130A N-channel MOSFET from International Rectifier, now Infineon. The part in the photo carries the full number and comes in the TO-247AC package. We have found no maker's datasheet for a part marked only IRF4668. The IRFP4668 page on this site has the checked ratings, pinout and datasheet. If your board or parts list names a different package, tell us and we will check it before you order.",
+    "longDescription": "IRF4668 usually means the IRFP4668, the 200V, 130A N-channel MOSFET from International Rectifier, now Infineon. The part in the photo carries the full number and comes in the TO-247AC package. We have found no maker's datasheet for a part marked only IRF4668. The IRFP4668 page on this site has the checked ratings, pinout and datasheet. If your board or parts list names a different package, tell us and we will check it before you order.",
+    "keySpecsRaw": "• Full number: IRFP4668 (the ratings below are for this part)\n• Package: TO-247AC\n• Vds: 200V\n• Id: 130A at 25°C case\n• Rds(on): 9.7mΩ max at VGS 10V",
     "specs": {
-      "Package": "TO-220AB",
+      "Full number": "IRFP4668 (the ratings below are for this part)",
+      "Package": "TO-247AC",
       "Vds": "200V",
-      "Id": "130A @ 25°C",
-      "Rds(on)": "3.2mΩ @ Vgs=10V",
-      "Vgs": "±20V",
-      "Pd": "200W",
-      "Rth(j-c)": "0.38°C/W"
+      "Id": "130A at 25°C case",
+      "Rds(on)": "9.7mΩ max at VGS 10V"
     },
-    "metaTitle": "IRF4668 – N-ch MOSFET, 200V, 130A | Mirai Technologies",
-    "metaDescription": "Buy IRF4668 from Mirai Technologies Mumbai. N-ch MOSFET, 200V, 130A, Rds(on)=3.2mΩ. ₹270/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "IRF4668 (IRFP4668) – N-ch MOSFET, 200V, 130A | Buy India",
+    "metaDescription": "Buy IRF4668 (IRFP4668) from Mirai Technologies Mumbai. N-channel MOSFET, 200V, 130A, TO-247AC. GST invoice, pan-India delivery.",
     "primaryKeyword": "IRF4668 buy India",
     "lsiKeywords": "IRF4668 price India, IRF4668 datasheet, IRF4668 distributor Mumbai, buy irf4668 online",
     "h2Tags": "IRF4668 Specifications & Datasheet, IRF4668 Applications, Buy IRF4668 in India, Alternatives to IRF4668, Why Mirai Technologies",
@@ -2941,11 +2985,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is IRF4668 used for?",
-        "a": "The IRF4668 is used for Compact motor drives, EV auxiliary, PCB-mount inverters, industrial power modules. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "Infineon lists synchronous rectification, UPS and high-speed power switching as uses for the IRFP4668. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of IRF4668?",
-        "a": "The IRF4668 has 200V Vds supply voltage. See the official IRF4668 datasheet for complete electrical specifications."
+        "q": "Is IRF4668 the same as IRFP4668?",
+        "a": "In most cases, yes. IRFP4668 is the full number printed on the part, and the P stands for the larger TO-247 package. We have found no datasheet for a separate IRF4668, so send us a photo or your parts list if you are not sure."
       },
       {
         "q": "Can I buy IRF4668 in bulk from Mirai Technologies?",
@@ -2968,17 +3012,20 @@ export const products = [
       "title": "IRF4668 Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "IRFP4668 – N-Channel MOSFET, 200V 130A, with pinout and datasheet",
+        "toPartNumber": "IRFP4668",
+        "toSlug": "mosfet-transistor/irfp4668",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
     "specCheck": null,
     "altMatches": [
       [
         "IRFP4668",
         "mosfet-transistor/irfp4668"
-      ],
-      [
-        "IRFB4227",
-        "mosfet-transistor/irfb4227"
       ]
     ]
   },
@@ -3825,32 +3872,32 @@ export const products = [
     "id": "gt40j121",
     "partNumber": "GT40J121",
     "fullSlug": "mosfet-transistor/gt40j121",
-    "name": "GT40J121 IGBT Transistor 600V 50A",
-    "h1": "GT40J121 IGBT Transistor 600V 50A – Buy Online India",
+    "name": "GT40J121 N-Channel IGBT 600V 40A Toshiba",
+    "h1": "GT40J121 N-Channel IGBT 600V 40A – Buy Online India",
     "category": "mosfet-transistor",
     "categoryLabel": "MOSFET Transistor",
     "categoryGroup": "Semiconductors",
-    "brand": "Generic / Various",
+    "brand": "Toshiba",
     "package": "TO-3P",
     "pins": "3",
-    "supplyVoltage": "600V Vce",
-    "currentOutput": "50A Ic",
-    "applications": "Inverters, motor drives, welding machines, industrial UPS, induction heating",
-    "alternatives": "GT50J325, IRG4PC50UD",
-    "datasheetUrl": "https://datasheet.lcsc.com/GT40J121.pdf",
+    "supplyVoltage": "",
+    "currentOutput": "600V, 40A",
+    "applications": "Inverters, motor drives, welding machines, industrial UPS, high-power switching",
+    "alternatives": "",
+    "datasheetUrl": "",
     "priority": "Low",
-    "shortDescription": "GT40J121 is a 600V/50A N-channel IGBT in TO-3P. Low Vce(sat). For inverters, motor drives, and welding machines. Common repair component for Chinese-brand inverter boards.",
-    "longDescription": "GT40J121 is a 600V/50A N-channel IGBT in TO-3P. Low Vce(sat). For inverters, motor drives, and welding machines. Common repair component for Chinese-brand inverter boards.",
-    "keySpecsRaw": "• Package: TO-3P\n• Vce: 600V\n• Ic: 50A\n• Type: IGBT N-channel\n• Temp: -55°C to +150°C",
+    "shortDescription": "GT40J121 is a Toshiba N-channel IGBT in a three-lead TO-3P package. Toshiba's part numbers carry the main ratings: GT is a discrete IGBT, 40 is the DC collector current in amps, J is 600V and the 1 after it is an N-channel type. A 3 there would mean a built-in freewheeling diode, so plan for an external diode if your circuit needs one. We have not found a Toshiba datasheet for this part, so ask us for one before a new design.",
+    "longDescription": "GT40J121 is a Toshiba N-channel IGBT in a three-lead TO-3P package. Toshiba's part numbers carry the main ratings: GT is a discrete IGBT, 40 is the DC collector current in amps, J is 600V and the 1 after it is an N-channel type. A 3 there would mean a built-in freewheeling diode, so plan for an external diode if your circuit needs one. We have not found a Toshiba datasheet for this part, so ask us for one before a new design.",
+    "keySpecsRaw": "• Package: TO-3P\n• Type: N-channel IGBT\n• Collector-emitter voltage: 600V\n• Collector current: 40A DC\n• Freewheeling diode: Not indicated by the part number",
     "specs": {
       "Package": "TO-3P",
-      "Vce": "600V",
-      "Ic": "50A",
-      "Type": "IGBT N-channel",
-      "Temp": "-55°C to +150°C"
+      "Type": "N-channel IGBT",
+      "Collector-emitter voltage": "600V",
+      "Collector current": "40A DC",
+      "Freewheeling diode": "Not indicated by the part number"
     },
-    "metaTitle": "GT40J121 – N-ch IGBT, 600V, 50A, TO-3P | Buy India",
-    "metaDescription": "Buy GT40J121 from Mirai Technologies Mumbai. N-ch IGBT, 600V, 50A, TO-3P. ₹110/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "GT40J121 – N-channel IGBT, 600V, 40A, TO-3P | Buy India",
+    "metaDescription": "Buy GT40J121 from Mirai Technologies Mumbai. Toshiba N-channel IGBT, 600V, 40A, TO-3P, for inverters and motor drives. GST invoice, pan-India delivery.",
     "primaryKeyword": "GT40J121 buy India",
     "lsiKeywords": "GT40J121 price India, GT40J121 datasheet, GT40J121 distributor Mumbai, buy gt40j121 online",
     "h2Tags": "GT40J121 Specifications & Datasheet, GT40J121 Applications, Buy GT40J121 in India, Alternatives to GT40J121, Why Mirai Technologies",
@@ -3865,11 +3912,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is GT40J121 used for?",
-        "a": "The GT40J121 is used for Inverters, motor drives, welding machines, industrial UPS, induction heating. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The GT40J121 is used in inverters, motor drives, welding machines and UPS systems. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of GT40J121?",
-        "a": "The GT40J121 has 600V Vce supply voltage. See the official GT40J121 datasheet for complete electrical specifications."
+        "q": "What are the voltage and current ratings of GT40J121?",
+        "a": "600V collector to emitter and 40A of continuous (DC) collector current, going by Toshiba's part numbering. Contact us for the datasheet if you need the full limits."
       },
       {
         "q": "Can I buy GT40J121 in bulk from Mirai Technologies?",
@@ -3894,39 +3941,37 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": []
+    "specCheck": null
   },
   {
     "id": "a7847",
     "partNumber": "A7847",
-    "fullSlug": "transistor/a7847",
-    "name": "A7847 PNP Power Transistor Toshiba 140V",
-    "h1": "A7847 PNP Power Transistor Toshiba 140V – Buy Online India",
-    "category": "transistor",
-    "categoryLabel": "Transistor",
+    "fullSlug": "integrated-circuit/a7847",
+    "name": "A7847 Isolation Amplifier (QCPL-7847)",
+    "h1": "A7847 Isolation Amplifier (QCPL-7847) – Buy Online India",
+    "category": "integrated-circuit",
+    "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
-    "brand": "Toshiba",
-    "package": "TO-3P",
-    "pins": "3",
-    "supplyVoltage": "140V Vce",
-    "currentOutput": "12A Ic",
-    "applications": "Power amplifiers, motor controls, switching regulators",
-    "alternatives": "2SA1943",
-    "datasheetUrl": "https://toshiba.semicon-storage.com/",
+    "brand": "Broadcom / Avago",
+    "package": "SMD-8 (as pictured)",
+    "pins": "8",
+    "supplyVoltage": "",
+    "currentOutput": "",
+    "applications": "Motor current sensing, inverter current sensing, isolated current measurement",
+    "alternatives": "",
+    "datasheetUrl": "",
     "priority": "Low",
-    "shortDescription": "A7847 is a Toshiba PNP power transistor rated 140V/12A in TO-3P (5-pin). For power amplifier output stages and motor control circuits.",
-    "longDescription": "A7847 is a Toshiba PNP power transistor rated 140V/12A in TO-3P (5-pin). For power amplifier output stages and motor control circuits.",
-    "keySpecsRaw": "• Package: TO-3P (5-pin)\n• Vce: -140V\n• Ic: -12A\n• Type: PNP\n• Temp: -55°C to +150°C",
+    "shortDescription": "A7847 is the body marking of an 8-pin isolation amplifier from Broadcom (formerly Avago), ordered as QCPL-7847. Broadcom lists it in the same current-sensing group as the HCPL-7840, for measuring current on the power side of a motor drive or inverter while the control side stays isolated. The photo shows the surface-mount version on tape. We have not found a public Broadcom datasheet for this number, so ask us for its ratings before you design it in.",
+    "longDescription": "A7847 is the body marking of an 8-pin isolation amplifier from Broadcom (formerly Avago), ordered as QCPL-7847. Broadcom lists it in the same current-sensing group as the HCPL-7840, for measuring current on the power side of a motor drive or inverter while the control side stays isolated. The photo shows the surface-mount version on tape. We have not found a public Broadcom datasheet for this number, so ask us for its ratings before you design it in.",
+    "keySpecsRaw": "• Marking: A 7847\n• Broadcom order code: QCPL-7847\n• Type: Isolation amplifier for current sensing\n• Package: 8-pin surface mount (as pictured)",
     "specs": {
-      "Package": "TO-3P (5-pin)",
-      "Vce": "-140V",
-      "Ic": "-12A",
-      "Type": "PNP",
-      "Temp": "-55°C to +150°C"
+      "Marking": "A 7847",
+      "Broadcom order code": "QCPL-7847",
+      "Type": "Isolation amplifier for current sensing",
+      "Package": "8-pin surface mount (as pictured)"
     },
-    "metaTitle": "A7847 – PNP power transistor, 140V | Buy India",
-    "metaDescription": "Buy A7847 from Mirai Technologies Mumbai. PNP power transistor, 140V, 12A. ₹70/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "A7847 – Isolation amplifier, QCPL-7847, 8-pin | Buy India",
+    "metaDescription": "Buy A7847 from Mirai Technologies Mumbai. Broadcom QCPL-7847 isolation amplifier for current sensing, 8-pin. GST invoice, pan-India delivery.",
     "primaryKeyword": "A7847 buy India",
     "lsiKeywords": "A7847 price India, A7847 datasheet, A7847 distributor Mumbai, buy a7847 online",
     "h2Tags": "A7847 Specifications & Datasheet, A7847 Applications, Buy A7847 in India, Alternatives to A7847, Why Mirai Technologies",
@@ -3941,11 +3986,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is A7847 used for?",
-        "a": "The A7847 is used for Power amplifiers, motor controls, switching regulators. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The A7847 measures current in motor drives and inverters while keeping the control side isolated from the power side. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of A7847?",
-        "a": "The A7847 has 140V Vce supply voltage. See the official A7847 datasheet for complete electrical specifications."
+        "q": "Is the A7847 a transistor?",
+        "a": "No. The A7847 in the photo is an 8-pin isolation amplifier. It is not one of the Japanese 2SA power transistors, whose markings also start with A. If yours looks different, send us a photo of the marking and we will help you identify it."
       },
       {
         "q": "Can I buy A7847 in bulk from Mirai Technologies?",
@@ -3968,10 +4013,22 @@ export const products = [
       "title": "A7847 Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "HCPL-7840 (A7840) – Isolation Amplifier for Current Sensing",
+        "toPartNumber": "HCPL-7840",
+        "toSlug": "integrated-circuit/hcpl-7840",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "HCPL-7800 – Isolation Amplifier for Current Sensing",
+        "toPartNumber": "HCPL-7800",
+        "toSlug": "integrated-circuit/hcpl-7800",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": []
+    "specCheck": null
   },
   {
     "id": "17n80c3",
@@ -4059,28 +4116,26 @@ export const products = [
     "category": "mosfet-transistor",
     "categoryLabel": "MOSFET Transistor",
     "categoryGroup": "Semiconductors",
-    "brand": "Generic / EPCOS",
+    "brand": "Generic / Various",
     "package": "Disc 20mm",
     "pins": "2",
-    "supplyVoltage": "510V clamp",
-    "currentOutput": "100A surge",
+    "supplyVoltage": "",
+    "currentOutput": "",
     "applications": "AC mains surge protection, SMPS input, inverter input, motor drive panels, UPS input",
-    "alternatives": "S20K275, 20D471K, 14D511K",
-    "datasheetUrl": "https://www.tdk-electronics.tdk.com/en/varistors",
+    "alternatives": "",
+    "datasheetUrl": "",
     "priority": "Medium",
-    "shortDescription": "20D511K is a 20mm disc MOV varistor with 510V DC clamping and 100A surge capability. For AC mains transient protection in SMPS, inverters, motor drives, and power supplies.",
-    "longDescription": "20D511K is a 20mm disc MOV varistor with 510V DC clamping and 100A surge capability. For AC mains transient protection in SMPS, inverters, motor drives, and power supplies.",
-    "keySpecsRaw": "• Disc: 20mm\n• Varistor voltage: 510V DC\n• Clamp voltage: 775V @ 8/20µs\n• Surge current: 100A\n• Energy: 40J\n• Operating AC: 320V RMS max",
+    "shortDescription": "20D511K is a metal oxide varistor (MOV) that protects mains inputs from voltage surges. The number gives the main facts: a 20mm disc, 51 with one zero for 510V, and K for ±10% tolerance. That 510V is the varistor voltage at 1mA, where the part starts to conduct, not the clamping voltage. This rating is normally used on supplies up to 320V AC RMS. Clamping voltage, surge current and energy differ from maker to maker, so we confirm them with your quote.",
+    "longDescription": "20D511K is a metal oxide varistor (MOV) that protects mains inputs from voltage surges. The number gives the main facts: a 20mm disc, 51 with one zero for 510V, and K for ±10% tolerance. That 510V is the varistor voltage at 1mA, where the part starts to conduct, not the clamping voltage. This rating is normally used on supplies up to 320V AC RMS. Clamping voltage, surge current and energy differ from maker to maker, so we confirm them with your quote.",
+    "keySpecsRaw": "• Disc diameter: 20mm\n• Varistor voltage: 510V ±10% at 1mA\n• Maximum AC voltage: 320V RMS (usual for this rating)\n• Leads: 2, no polarity",
     "specs": {
-      "Disc": "20mm",
-      "Varistor voltage": "510V DC",
-      "Clamp voltage": "775V @ 8/20µs",
-      "Surge current": "100A",
-      "Energy": "40J",
-      "Operating AC": "320V RMS max"
+      "Disc diameter": "20mm",
+      "Varistor voltage": "510V ±10% at 1mA",
+      "Maximum AC voltage": "320V RMS (usual for this rating)",
+      "Leads": "2, no polarity"
     },
-    "metaTitle": "20D511K – MOV varistor, 510V clamping | Buy India",
-    "metaDescription": "Buy 20D511K from Mirai Technologies Mumbai. MOV varistor, 510V clamping, 20mm disc. ₹4/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "20D511K – 20mm varistor (MOV), 510V, 320V AC | Buy India",
+    "metaDescription": "Buy 20D511K from Mirai Technologies Mumbai. 20mm metal oxide varistor, 510V ±10% at 1mA, for mains surge protection. GST invoice, pan-India delivery.",
     "primaryKeyword": "20D511K buy India",
     "lsiKeywords": "20D511K price India, 20D511K datasheet, 20D511K distributor Mumbai, buy 20d511k online",
     "h2Tags": "20D511K Specifications & Datasheet, 20D511K Applications, Buy 20D511K in India, Alternatives to 20D511K, Why Mirai Technologies",
@@ -4095,11 +4150,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is 20D511K used for?",
-        "a": "The 20D511K is used for AC mains surge protection, SMPS input, inverter input, motor drive panels, UPS input. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The 20D511K absorbs voltage surges at the mains input of power supplies, inverters, UPS systems and motor drive panels. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of 20D511K?",
-        "a": "The 20D511K has 510V clamp supply voltage. See the official 20D511K datasheet for complete electrical specifications."
+        "q": "What does 510V mean on a 20D511K?",
+        "a": "It is the varistor voltage: at about 510V (±10%) the part passes 1mA and starts to conduct. The clamping voltage during a surge is higher. For choosing a part, look at the highest continuous AC voltage, normally 320V RMS for this rating, which leaves a margin on 230V AC mains."
       },
       {
         "q": "Can I buy 20D511K in bulk from Mirai Technologies?",
@@ -4124,8 +4179,7 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": []
+    "specCheck": null
   },
   {
     "id": "irf9z24n",
@@ -5202,32 +5256,33 @@ export const products = [
     "id": "a2031",
     "partNumber": "A2031",
     "fullSlug": "transistor/a2031",
-    "name": "A2031 PNP Power Transistor Toshiba",
-    "h1": "A2031 PNP Power Transistor Toshiba – Buy Online India",
+    "name": "A2031 (2SA2031) PNP Power Transistor",
+    "h1": "A2031 (2SA2031) PNP Power Transistor – Buy Online India",
     "category": "transistor",
     "categoryLabel": "Transistor",
     "categoryGroup": "Semiconductors",
-    "brand": "Toshiba",
-    "package": "TO-3",
+    "brand": "Sanyo",
+    "package": "TO-3P type",
     "pins": "3",
-    "supplyVoltage": "60V Vce",
-    "currentOutput": "7A Ic",
-    "applications": "Audio power amplifiers, linear regulators, switching applications",
-    "alternatives": "2SA1943, MJE2955T, A1302",
-    "datasheetUrl": "https://toshiba.semicon-storage.com/",
+    "supplyVoltage": "",
+    "currentOutput": "230V, 15A",
+    "applications": "Audio power amplifier output stages",
+    "alternatives": "",
+    "datasheetUrl": "",
     "priority": "Low",
-    "shortDescription": "A2031 is a Toshiba PNP power transistor in metal TO-3 can. 60V/7A. For audio power amplifier output stages and linear power supplies.",
-    "longDescription": "A2031 is a Toshiba PNP power transistor in metal TO-3 can. 60V/7A. For audio power amplifier output stages and linear power supplies.",
-    "keySpecsRaw": "• Package: TO-3 metal can\n• Type: PNP\n• Vce: -60V\n• Ic: -7A\n• Temp: -55°C to +150°C",
+    "shortDescription": "A2031 is the body marking of the 2SA2031, a PNP power transistor made by Sanyo, whose semiconductor business later became part of onsemi. Makers usually leave the 2S off the body. Sanyo's datasheet (ENN6586) rates it at 230V and 15A for the output stages of 100W audio amplifiers. It is a three-lead plastic package with a mounting hole, as in the photo, not a metal can. The maker is confirmed with your quote.",
+    "longDescription": "A2031 is the body marking of the 2SA2031, a PNP power transistor made by Sanyo, whose semiconductor business later became part of onsemi. Makers usually leave the 2S off the body. Sanyo's datasheet (ENN6586) rates it at 230V and 15A for the output stages of 100W audio amplifiers. It is a three-lead plastic package with a mounting hole, as in the photo, not a metal can. The maker is confirmed with your quote.",
+    "keySpecsRaw": "• Marking: A2031\n• Full number: 2SA2031\n• Type: PNP power transistor\n• Voltage: 230V\n• Collector current: 15A\n• Package: Three-lead plastic, TO-3P type",
     "specs": {
-      "Package": "TO-3 metal can",
-      "Type": "PNP",
-      "Vce": "-60V",
-      "Ic": "-7A",
-      "Temp": "-55°C to +150°C"
+      "Marking": "A2031",
+      "Full number": "2SA2031",
+      "Type": "PNP power transistor",
+      "Voltage": "230V",
+      "Collector current": "15A",
+      "Package": "Three-lead plastic, TO-3P type"
     },
-    "metaTitle": "A2031 – PNP power transistor, 60V, 7A | Buy India",
-    "metaDescription": "Buy A2031 from Mirai Technologies Mumbai. PNP power transistor, 60V, 7A, metal. ₹50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "A2031 (2SA2031) – PNP transistor, 230V, 15A | Buy India",
+    "metaDescription": "Buy A2031 (2SA2031) from Mirai Technologies Mumbai. PNP power transistor, 230V, 15A, for audio amplifiers. GST invoice, pan-India delivery.",
     "primaryKeyword": "A2031 buy India",
     "lsiKeywords": "A2031 price India, A2031 datasheet, A2031 distributor Mumbai, buy a2031 online",
     "h2Tags": "A2031 Specifications & Datasheet, A2031 Applications, Buy A2031 in India, Alternatives to A2031, Why Mirai Technologies",
@@ -5242,11 +5297,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is A2031 used for?",
-        "a": "The A2031 is used for Audio power amplifiers, linear regulators, switching applications. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The A2031 is a power transistor for the output stages of audio amplifiers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of A2031?",
-        "a": "The A2031 has 60V Vce supply voltage. See the official A2031 datasheet for complete electrical specifications."
+        "q": "Is A2031 the same as 2SA2031?",
+        "a": "Yes. Japanese transistor numbers start with 2S, and makers usually leave that off the body, so a 2SA2031 is marked A2031. If yours looks different from the photo, send us a picture of the marking and we will help you identify it."
       },
       {
         "q": "Can I buy A2031 in bulk from Mirai Technologies?",
@@ -5271,46 +5326,38 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": [
-      [
-        "MJE2955T",
-        "transistor/mje2955t"
-      ]
-    ]
+    "specCheck": null
   },
   {
     "id": "el817c",
     "partNumber": "EL817C",
     "fullSlug": "integrated-circuit/el817c",
-    "name": "EL817C SMD Phototransistor Optocoupler",
-    "h1": "EL817C SMD Phototransistor Optocoupler – Buy Online India",
+    "name": "EL817C Phototransistor Optocoupler",
+    "h1": "EL817C Phototransistor Optocoupler – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
     "brand": "Everlight Electronics",
-    "package": "SOP-4",
+    "package": "4-pin DIP (as pictured)",
     "pins": "4",
     "supplyVoltage": "—",
-    "currentOutput": "35V Vce, 5kV isolation",
+    "currentOutput": "",
     "applications": "SMPS feedback isolation, battery monitoring, industrial I/O, digital signal isolation",
     "alternatives": "PC817C, TLP521-1, LTV817",
-    "datasheetUrl": "https://www.everlight.com/file/ProductFile/EL817.pdf",
+    "datasheetUrl": "",
     "priority": "High",
-    "shortDescription": "EL817C is the SOP-4 SMD version of PC817 phototransistor optocoupler from Everlight. 5kV isolation, CTR 50–300% (Grade C: 200–300%). For SMPS feedback loops and isolated sensing in SMD PCBs.",
-    "longDescription": "EL817C is the SOP-4 SMD version of PC817 phototransistor optocoupler from Everlight. 5kV isolation, CTR 50–300% (Grade C: 200–300%). For SMPS feedback loops and isolated sensing in SMD PCBs.",
-    "keySpecsRaw": "• Package: SOP-4 SMD\n• Isolation: 5,000V\n• CTR: 50–300% (Grade C: 200–300%)\n• Vce: 35V\n• IF max: 50mA\n• Rise/Fall: 4µs/3µs\n• Temp: -55°C to +110°C",
+    "shortDescription": "EL817C is Everlight's 4-pin phototransistor optocoupler in CTR grade C. An LED on pins 1 and 2 drives a phototransistor on pins 3 and 4, with 5,000V RMS isolation between the two sides. It is widely used in the feedback loop of switch-mode power supplies and for isolated logic inputs. The plain number is the through-hole version in the photo. Surface-mount versions have an S in the number, such as EL817S(C), so tell us which one you need.",
+    "longDescription": "EL817C is Everlight's 4-pin phototransistor optocoupler in CTR grade C. An LED on pins 1 and 2 drives a phototransistor on pins 3 and 4, with 5,000V RMS isolation between the two sides. It is widely used in the feedback loop of switch-mode power supplies and for isolated logic inputs. The plain number is the through-hole version in the photo. Surface-mount versions have an S in the number, such as EL817S(C), so tell us which one you need.",
+    "keySpecsRaw": "• Package: 4-pin DIP (as pictured)\n• Type: Phototransistor output, no base pin\n• Isolation: 5,000V RMS\n• CTR grade C: 200–400% at IF 5mA, VCE 5V\n• Pins: 1 anode, 2 cathode, 3 emitter, 4 collector",
     "specs": {
-      "Package": "SOP-4 SMD",
-      "Isolation": "5,000V",
-      "CTR": "50–300% (Grade C: 200–300%)",
-      "Vce": "35V",
-      "IF max": "50mA",
-      "Rise/Fall": "4µs/3µs",
-      "Temp": "-55°C to +110°C"
+      "Package": "4-pin DIP (as pictured)",
+      "Type": "Phototransistor output, no base pin",
+      "Isolation": "5,000V RMS",
+      "CTR grade C": "200–400% at IF 5mA, VCE 5V",
+      "Pins": "1 anode, 2 cathode, 3 emitter, 4 collector"
     },
-    "metaTitle": "EL817C – SMD optocoupler PC817 equivalent | Buy India",
-    "metaDescription": "Buy EL817C from Mirai Technologies Mumbai. SMD optocoupler PC817 equivalent. ₹2/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "EL817C – 4-pin phototransistor optocoupler | Buy India",
+    "metaDescription": "Buy EL817C from Mirai Technologies Mumbai. Everlight 4-pin phototransistor optocoupler, CTR grade C, 5,000V isolation. GST invoice, pan-India delivery.",
     "primaryKeyword": "EL817C buy India",
     "lsiKeywords": "EL817C price India, EL817C datasheet, EL817C distributor Mumbai, buy el817c online",
     "h2Tags": "EL817C Specifications & Datasheet, EL817C Applications, Buy EL817C in India, Alternatives to EL817C, Why Mirai Technologies",
@@ -5325,7 +5372,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is EL817C used for?",
-        "a": "The EL817C is used for SMPS feedback isolation, battery monitoring, industrial I/O, digital signal isolation. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The EL817C isolates the feedback loop in switch-mode power supplies, battery monitoring circuits, industrial I/O and logic signals. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+      },
+      {
+        "q": "What does the C in EL817C mean?",
+        "a": "It is the current transfer ratio (CTR) grade, which tells you how much output current you get for a given LED current. In Everlight's grade table, C is 200% to 400% at 5mA of LED current and 5V. If your design needs another grade, tell us the minimum CTR and we will confirm it with your quote."
       },
       {
         "q": "Can I buy EL817C in bulk from Mirai Technologies?",
@@ -5338,8 +5389,8 @@ export const products = [
       "title": "Buy EL817C Online India"
     },
     "pinoutImage": {
-      "filename": "el817c-pinout-diagram-v2.webp",
-      "alt": "el817c-pinout-diagram-v2.webp",
+      "filename": "el817c-pinout-diagram-v3.webp",
+      "alt": "el817c-pinout-diagram-v3.webp",
       "title": "EL817C Pinout Diagram"
     },
     "appCircuitImage": {
@@ -5348,7 +5399,14 @@ export const products = [
       "title": "EL817C Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "4N35 – 6-Pin Phototransistor Optocoupler",
+        "toPartNumber": "4N35",
+        "toSlug": "integrated-circuit/4n35",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
     "specCheck": null,
     "altMatches": []
@@ -5677,35 +5735,38 @@ export const products = [
     "id": "mg82f6d17ae20",
     "partNumber": "MG82F6D17AE20",
     "fullSlug": "microcontroller/mg82f6d17ae20",
-    "name": "MG82F6D17AE20 Megawin 8051 MCU",
-    "h1": "MG82F6D17AE20 Megawin 8051 MCU – Buy Online India",
+    "name": "MG82F6D17AE20 Megawin 8051 Microcontroller",
+    "h1": "MG82F6D17AE20 Megawin 8051 Microcontroller – Buy Online India",
     "category": "microcontroller",
     "categoryLabel": "Microcontroller",
     "categoryGroup": "Semiconductors",
     "brand": "Megawin Technology",
-    "package": "LQFP-32",
-    "pins": "32",
-    "supplyVoltage": "2.4V–5.5V",
+    "package": "DIP-20 (as pictured)",
+    "pins": "20",
+    "supplyVoltage": "1.8V–5.5V",
     "currentOutput": "—",
-    "applications": "Home appliances, LED controllers, small motor drives, consumer electronics, IoT",
-    "alternatives": "STC89C52, AT89S52, MG82F6E17",
-    "datasheetUrl": "https://www.megawin.com.tw/en/product",
+    "applications": "Home appliances, LED controllers, small motor drives, consumer electronics",
+    "alternatives": "",
+    "datasheetUrl": "https://www.megawin.com.tw/files/Download/DataSheet/8051/MG82F6D17_Datasheet/(EN)MG82F6D17_Datasheet_v1.03.pdf",
     "priority": "Low",
-    "shortDescription": "MG82F6D17AE20 is Megawin's enhanced 8051-compatible MCU in LQFP-32 SMD. 20MHz. Low-cost SMD alternative to STC/AT89 for consumer electronics and home appliance applications.",
-    "longDescription": "MG82F6D17AE20 is Megawin's enhanced 8051-compatible MCU in LQFP-32 SMD. 20MHz. Low-cost SMD alternative to STC/AT89 for consumer electronics and home appliance applications.",
-    "keySpecsRaw": "• Package: LQFP-32 SMD\n• Core: Enhanced 8051\n• Clock: 20MHz\n• GPIO: 28\n• Timers: 3 × 16-bit\n• UART: Full-duplex\n• Supply: 2.4V–5.5V\n• Temp: -40°C to +85°C",
+    "shortDescription": "MG82F6D17AE20 is an 8051-type microcontroller from Megawin. Its 1T core runs at up to 36MHz, with 16KB of flash, 1KB of RAM, a 12-bit ADC with 8 inputs, two UARTs, SPI and I2C. It works from 1.8V to 5.5V and from -40°C to +105°C. The photo shows the AE20 as a 20-pin DIP. Megawin's current datasheet lists other packages and not this one, so we confirm the package with your quote.",
+    "longDescription": "MG82F6D17AE20 is an 8051-type microcontroller from Megawin. Its 1T core runs at up to 36MHz, with 16KB of flash, 1KB of RAM, a 12-bit ADC with 8 inputs, two UARTs, SPI and I2C. It works from 1.8V to 5.5V and from -40°C to +105°C. The photo shows the AE20 as a 20-pin DIP. Megawin's current datasheet lists other packages and not this one, so we confirm the package with your quote.",
+    "keySpecsRaw": "• Package: 20-pin DIP (as pictured)\n• Core: 1T 80C51\n• Flash: 16KB\n• RAM: 1KB\n• Clock: Up to 12MHz at 1.8V, 25MHz at 2.2V, 36MHz at 2.7V\n• ADC: 12-bit, 8 inputs, up to 800ksps\n• Timers: Four 16-bit, plus 8 PWM/compare channels\n• Serial: 2 UARTs, SPI, I2C\n• GPIO: Up to 17 in 20-pin packages\n• Supply: 1.8V–5.5V\n• Temp: -40°C to +105°C",
     "specs": {
-      "Package": "LQFP-32 SMD",
-      "Core": "Enhanced 8051",
-      "Clock": "20MHz",
-      "GPIO": "28",
-      "Timers": "3 × 16-bit",
-      "UART": "Full-duplex",
-      "Supply": "2.4V–5.5V",
-      "Temp": "-40°C to +85°C"
+      "Package": "20-pin DIP (as pictured)",
+      "Core": "1T 80C51",
+      "Flash": "16KB",
+      "RAM": "1KB",
+      "Clock": "Up to 12MHz at 1.8V, 25MHz at 2.2V, 36MHz at 2.7V",
+      "ADC": "12-bit, 8 inputs, up to 800ksps",
+      "Timers": "Four 16-bit, plus 8 PWM/compare channels",
+      "Serial": "2 UARTs, SPI, I2C",
+      "GPIO": "Up to 17 in 20-pin packages",
+      "Supply": "1.8V–5.5V",
+      "Temp": "-40°C to +105°C"
     },
-    "metaTitle": "MG82F6D17AE20 – Enhanced 8051, built-in Flash | Buy India",
-    "metaDescription": "Buy MG82F6D17AE20 from Mirai Technologies Mumbai. Enhanced 8051, built-in Flash, 20MHz. ₹33/pc. Fast pan-India delivery.",
+    "metaTitle": "MG82F6D17AE20 – 8051 MCU, 16KB flash, 12-bit ADC | Buy India",
+    "metaDescription": "Buy MG82F6D17AE20 from Mirai Technologies Mumbai. Megawin 8051 MCU, 16KB flash, 12-bit ADC, 1.8V to 5.5V. GST invoice, pan-India delivery.",
     "primaryKeyword": "MG82F6D17AE20 buy India",
     "lsiKeywords": "MG82F6D17AE20 price India, MG82F6D17AE20 datasheet, MG82F6D17AE20 distributor Mumbai, buy mg82f6d17ae20 online",
     "h2Tags": "MG82F6D17AE20 Specifications & Datasheet, MG82F6D17AE20 Applications, Buy MG82F6D17AE20 in India, Alternatives to MG82F6D17AE20, Why Mirai Technologies",
@@ -5720,15 +5781,19 @@ export const products = [
     "faqs": [
       {
         "q": "What is MG82F6D17AE20 used for?",
-        "a": "The MG82F6D17AE20 is used for Home appliances, LED controllers, small motor drives, consumer electronics, IoT. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The MG82F6D17AE20 suits small controllers in home appliances, LED lighting, small motor drives and consumer electronics. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of MG82F6D17AE20?",
-        "a": "The MG82F6D17AE20 has 2.4V–5.5V supply voltage. See the official MG82F6D17AE20 datasheet for complete electrical specifications."
+        "a": "1.8V to 5.5V. The highest CPU speed depends on the supply: 12MHz from 1.8V, 25MHz from 2.2V and 36MHz from 2.7V, using the on-chip clock multiplier for the top speed."
       },
       {
         "q": "Can I buy MG82F6D17AE20 in bulk from Mirai Technologies?",
         "a": "Yes, Mirai Technologies offers bulk/OEM pricing on MG82F6D17AE20. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
+      },
+      {
+        "q": "Which MG82F6D17 packages does Megawin list?",
+        "a": "Megawin's version 1.03 datasheet lists four: SOP8 (MG82F6D17AS8), SSOP20 (MG82F6D17AL20), TSSOP20 (MG82F6D17AT20) and a 3mm × 3mm QFN20 (MG82F6D17AZ20). The AE20 is not in that list. Tell us which package your board needs and we will confirm it before you order."
       }
     ],
     "heroImage": {
@@ -5749,8 +5814,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": []
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "Megawin",
+          "title": "MG82F6D17 8051-Based MCU",
+          "docNumber": "",
+          "revision": "Version 1.03, August 2026",
+          "url": "https://www.megawin.com.tw/files/Download/DataSheet/8051/MG82F6D17_Datasheet/(EN)MG82F6D17_Datasheet_v1.03.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "stm8s003k3t6",
@@ -5851,34 +5926,36 @@ export const products = [
     "id": "in1307dt",
     "partNumber": "IN1307DT",
     "fullSlug": "integrated-circuit/in1307dt",
-    "name": "IN1307DT RTC IC DS1307 Compatible",
-    "h1": "IN1307DT RTC IC DS1307 Compatible – Buy Online India",
+    "name": "IN1307DT Real-Time Clock IC (DS1307 Type)",
+    "h1": "IN1307DT Real-Time Clock IC (DS1307 Type) – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "IC Chip",
     "categoryGroup": "Semiconductors",
-    "brand": "IK SEMI / HLF",
-    "package": "DIP-8",
+    "brand": "Integral / IK Semicon",
+    "package": "SO-8",
     "pins": "8",
     "supplyVoltage": "4.5V–5.5V",
     "currentOutput": "—",
     "applications": "Arduino RTC projects, data loggers, attendance machines, industrial timing",
-    "alternatives": "DS1307, DS3231, PCF8563",
-    "datasheetUrl": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS1307.pdf",
+    "alternatives": "DS1307",
+    "datasheetUrl": "https://integral.by/sites/default/files/pdf/in1307e.pdf",
     "priority": "Medium",
-    "shortDescription": "IN1307DT is a pin and software-compatible drop-in replacement for DS1307 from IK SEMI / HLF. Same I2C register map, battery backup, and 56-byte NV SRAM. Works with all DS1307 Arduino libraries.",
-    "longDescription": "IN1307DT is a pin and software-compatible drop-in replacement for DS1307 from IK SEMI / HLF. Same I2C register map, battery backup, and 56-byte NV SRAM. Works with all DS1307 Arduino libraries.",
-    "keySpecsRaw": "• Package: DIP-8\n• Compatible: DS1307 pin/software\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: VBat 2V–3.5V\n• SRAM: 56 bytes NV\n• Temp: 0°C to +70°C",
+    "shortDescription": "IN1307DT is an I2C real-time clock of the DS1307 type, with the same pin order, I2C address and register layout. It counts seconds to years with leap-year correction up to 2100 and keeps 56 bytes of battery-backed RAM. It needs a 4.5V to 5.5V supply, a 32.768kHz crystal and a 2.0V to 3.5V backup battery. Integral uses D for the SO-8 package and N for DIP-8, so the IN1307DT is the surface-mount version.",
+    "longDescription": "IN1307DT is an I2C real-time clock of the DS1307 type, with the same pin order, I2C address and register layout. It counts seconds to years with leap-year correction up to 2100 and keeps 56 bytes of battery-backed RAM. It needs a 4.5V to 5.5V supply, a 32.768kHz crystal and a 2.0V to 3.5V backup battery. Integral uses D for the SO-8 package and N for DIP-8, so the IN1307DT is the surface-mount version.",
+    "keySpecsRaw": "• Package: SO-8\n• Type: I2C real-time clock, DS1307 type\n• Interface: I2C up to 100kHz, address 1101000\n• Supply: 4.5V–5.5V\n• Battery: 2.0V–3.5V, 0.5µA max with square wave off\n• RAM: 56 bytes, battery backed\n• Square wave: 1Hz, 4.096kHz, 8.192kHz or 32.768kHz\n• Crystal: 32.768kHz, 12.5pF load\n• Temp: -40°C to +85°C",
     "specs": {
-      "Package": "DIP-8",
-      "Compatible": "DS1307 pin/software",
-      "Interface": "I2C",
+      "Package": "SO-8",
+      "Type": "I2C real-time clock, DS1307 type",
+      "Interface": "I2C up to 100kHz, address 1101000",
       "Supply": "4.5V–5.5V",
-      "Battery": "VBat 2V–3.5V",
-      "SRAM": "56 bytes NV",
-      "Temp": "0°C to +70°C"
+      "Battery": "2.0V–3.5V, 0.5µA max with square wave off",
+      "RAM": "56 bytes, battery backed",
+      "Square wave": "1Hz, 4.096kHz, 8.192kHz or 32.768kHz",
+      "Crystal": "32.768kHz, 12.5pF load",
+      "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "IN1307DT – DS1307-compatible RTC, I2C | Buy India",
-    "metaDescription": "Buy IN1307DT from Mirai Technologies Mumbai. DS1307-compatible RTC, I2C, battery. ₹12.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "IN1307DT – I2C real-time clock, DS1307 type | Buy India",
+    "metaDescription": "Buy IN1307DT from Mirai Technologies Mumbai. I2C real-time clock of the DS1307 type, 56-byte RAM, battery backup, SO-8. GST invoice, pan-India delivery.",
     "primaryKeyword": "IN1307DT buy India",
     "lsiKeywords": "IN1307DT price India, IN1307DT datasheet, IN1307DT distributor Mumbai, buy in1307dt online",
     "h2Tags": "IN1307DT Specifications & Datasheet, IN1307DT Applications, Buy IN1307DT in India, Alternatives to IN1307DT, Why Mirai Technologies",
@@ -5893,15 +5970,23 @@ export const products = [
     "faqs": [
       {
         "q": "What is IN1307DT used for?",
-        "a": "The IN1307DT is used for Arduino RTC projects, data loggers, attendance machines, industrial timing. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The IN1307DT keeps time and date in data loggers, attendance machines, industrial timers and Arduino projects. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
         "q": "What is the supply voltage of IN1307DT?",
-        "a": "The IN1307DT has 4.5V–5.5V supply voltage. See the official IN1307DT datasheet for complete electrical specifications."
+        "a": "4.5V to 5.5V on VCC, plus a 2.0V to 3.5V battery on VBAT. When VCC is lost the clock switches to the battery by itself, and it then draws at most 0.5µA with the square-wave output off."
       },
       {
         "q": "Can I buy IN1307DT in bulk from Mirai Technologies?",
         "a": "Yes, Mirai Technologies offers bulk/OEM pricing on IN1307DT. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
+      },
+      {
+        "q": "Will DS1307 code work with the IN1307DT?",
+        "a": "The IN1307 answers at the same I2C address (1101000) and uses the same layout: clock registers at 00h to 07h and RAM at 08h to 3Fh. Code written for the DS1307 should therefore work, but test it on your board first. Keep the I2C bus at 100kHz or less."
+      },
+      {
+        "q": "What does DT mean in IN1307DT?",
+        "a": "Integral lists the IN1307D in SO-8 and the IN1307N in DIP-8. A final T usually means tape and reel. If your board needs the DIP-8 version, ask for the IN1307N."
       }
     ],
     "heroImage": {
@@ -5922,7 +6007,18 @@ export const products = [
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "Integral",
+          "title": "IN1307 CMOS IC of Real Time Watch with Serial Interface, 56 x 8 RAM",
+          "docNumber": "",
+          "revision": "October 2009",
+          "url": "https://integral.by/sites/default/files/pdf/in1307e.pdf"
+        }
+      ]
+    },
     "altMatches": [
       [
         "DS1307",
@@ -5934,33 +6030,30 @@ export const products = [
     "id": "pcf85163t",
     "partNumber": "PCF85163T",
     "fullSlug": "integrated-circuit/pcf85163t",
-    "name": "PCF85163T Precision RTC with Integrated Crystal",
-    "h1": "PCF85163T Precision RTC with Integrated Crystal – Buy Online India",
+    "name": "PCF85163T I2C Real-Time Clock and Calendar NXP",
+    "h1": "PCF85163T I2C Real-Time Clock and Calendar – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "IC Chip",
     "categoryGroup": "Semiconductors",
     "brand": "NXP Semiconductors",
-    "package": "SOIC-20",
-    "pins": "20",
-    "supplyVoltage": "1.8V–5.5V",
+    "package": "SO-8 (as pictured)",
+    "pins": "8",
+    "supplyVoltage": "",
     "currentOutput": "—",
-    "applications": "Smart meters, billing systems, industrial loggers, precision timestamps, telecom",
-    "alternatives": "DS3231 (±2ppm), PCF85063A",
-    "datasheetUrl": "https://assets.nexperia.com/documents/data-sheet/PCF85163T.pdf",
+    "applications": "Energy meters, billing systems, data loggers, industrial controllers, telecom equipment",
+    "alternatives": "",
+    "datasheetUrl": "",
     "priority": "Low",
-    "shortDescription": "PCF85163T from NXP is an ultra-precise RTC with integrated crystal in SOIC-20. ±1ppm accuracy (temperature compensated). I2C up to 1MHz. For smart meters, industrial systems, and precision timestamps.",
-    "longDescription": "PCF85163T from NXP is an ultra-precise RTC with integrated crystal in SOIC-20. ±1ppm accuracy (temperature compensated). I2C up to 1MHz. For smart meters, industrial systems, and precision timestamps.",
-    "keySpecsRaw": "• Package: SOIC-20 SMD\n• Crystal: Built-in integrated\n• Accuracy: ±1ppm temp-compensated\n• Interface: I2C up to 1MHz\n• Supply: 1.8V–5.5V\n• Temp: -40°C to +85°C",
+    "shortDescription": "PCF85163T is an NXP real-time clock and calendar IC with an I2C interface, in the 8-lead surface-mount package shown in the photo. It keeps the time and date for energy meters, data loggers and industrial controllers. We have not found an NXP datasheet for it online, so we list no electrical ratings here. Ask us for the datasheet before you design it in. The maker and date code are confirmed with your quote.",
+    "longDescription": "PCF85163T is an NXP real-time clock and calendar IC with an I2C interface, in the 8-lead surface-mount package shown in the photo. It keeps the time and date for energy meters, data loggers and industrial controllers. We have not found an NXP datasheet for it online, so we list no electrical ratings here. Ask us for the datasheet before you design it in. The maker and date code are confirmed with your quote.",
+    "keySpecsRaw": "• Package: SO-8 (as pictured)\n• Type: Real-time clock and calendar\n• Interface: I2C",
     "specs": {
-      "Package": "SOIC-20 SMD",
-      "Crystal": "Built-in integrated",
-      "Accuracy": "±1ppm temp-compensated",
-      "Interface": "I2C up to 1MHz",
-      "Supply": "1.8V–5.5V",
-      "Temp": "-40°C to +85°C"
+      "Package": "SO-8 (as pictured)",
+      "Type": "Real-time clock and calendar",
+      "Interface": "I2C"
     },
-    "metaTitle": "PCF85163T – Ultra-precise RTC, built-in crystal | Buy India",
-    "metaDescription": "Buy PCF85163T from Mirai Technologies Mumbai. Ultra-precise RTC, built-in crystal. ₹55/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "PCF85163T – I2C real-time clock, SO-8 | Buy India",
+    "metaDescription": "Buy PCF85163T from Mirai Technologies Mumbai. NXP real-time clock and calendar IC with I2C interface, SO-8. GST invoice, pan-India delivery.",
     "primaryKeyword": "PCF85163T buy India",
     "lsiKeywords": "PCF85163T price India, PCF85163T datasheet, PCF85163T distributor Mumbai, buy pcf85163t online",
     "h2Tags": "PCF85163T Specifications & Datasheet, PCF85163T Applications, Buy PCF85163T in India, Alternatives to PCF85163T, Why Mirai Technologies",
@@ -5975,11 +6068,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is PCF85163T used for?",
-        "a": "The PCF85163T is used for Smart meters, billing systems, industrial loggers, precision timestamps, telecom. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The PCF85163T keeps time and date in energy meters, billing systems, data loggers and industrial controllers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of PCF85163T?",
-        "a": "The PCF85163T has 1.8V–5.5V supply voltage. See the official PCF85163T datasheet for complete electrical specifications."
+        "q": "Is there a datasheet for the PCF85163T?",
+        "a": "We could not find one on the NXP website. Contact us with your enquiry and we will look for the PDF before you order."
       },
       {
         "q": "Can I buy PCF85163T in bulk from Mirai Technologies?",
@@ -6002,42 +6095,51 @@ export const products = [
       "title": "PCF85163T Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "DS1307 – I2C Real-Time Clock",
+        "toPartNumber": "DS1307",
+        "toSlug": "integrated-circuit/ds1307",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": []
+    "specCheck": null
   },
   {
     "id": "tbd62083apg",
     "partNumber": "TBD62083APG",
     "fullSlug": "integrated-circuit/tbd62083apg",
-    "name": "TBD62083APG 7-Ch Darlington Driver Toshiba",
-    "h1": "TBD62083APG 7-Ch Darlington Driver Toshiba – Buy Online India",
+    "name": "TBD62083APG 8-Channel DMOS Transistor Array Toshiba",
+    "h1": "TBD62083APG 8-Channel DMOS Transistor Array – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "IC Chip",
     "categoryGroup": "Semiconductors",
     "brand": "Toshiba",
     "package": "DIP-18",
     "pins": "18",
-    "supplyVoltage": "5V logic",
-    "currentOutput": "50V/500mA",
+    "supplyVoltage": "",
+    "currentOutput": "50V, 500mA per channel max",
     "applications": "Relay arrays, stepper motor drives, solenoid drivers, LED matrix, PLC digital output",
-    "alternatives": "ULN2003D, ULN2803A, TD62003",
-    "datasheetUrl": "https://toshiba.semicon-storage.com/info/TBD62083APG_en_datasheet.pdf",
+    "alternatives": "ULN2803A",
+    "datasheetUrl": "https://toshiba.semicon-storage.com/info/docget.jsp?did=29893",
     "priority": "Medium",
-    "shortDescription": "TBD62083APG is Toshiba's 7-channel NPN Darlington array in DIP-18. Pin-compatible with ULN2003. 500mA/50V per channel with built-in flyback diodes. TTL/CMOS compatible. For relay, stepper, LED matrix.",
-    "longDescription": "TBD62083APG is Toshiba's 7-channel NPN Darlington array in DIP-18. Pin-compatible with ULN2003. 500mA/50V per channel with built-in flyback diodes. TTL/CMOS compatible. For relay, stepper, LED matrix.",
-    "keySpecsRaw": "• Package: DIP-18\n• Channels: 7 NPN Darlington\n• Output: 50V/500mA\n• Input: TTL/CMOS\n• Clamp diodes: Built-in\n• Temp: -20°C to +85°C",
+    "shortDescription": "TBD62083APG is Toshiba's 8-channel sink-type DMOS transistor array in an 18-pin DIP. Each output handles up to 50V and has a built-in clamp diode for relays, solenoids and other inductive loads. The absolute maximum is 500mA per channel. An input of 2.5V or more switches a channel on, which suits 3.3V and 5V logic. On-resistance is 2.0Ω typical and 3.25Ω maximum at a 5V input. The pin order is the same as the ULN2803A.",
+    "longDescription": "TBD62083APG is Toshiba's 8-channel sink-type DMOS transistor array in an 18-pin DIP. Each output handles up to 50V and has a built-in clamp diode for relays, solenoids and other inductive loads. The absolute maximum is 500mA per channel. An input of 2.5V or more switches a channel on, which suits 3.3V and 5V logic. On-resistance is 2.0Ω typical and 3.25Ω maximum at a 5V input. The pin order is the same as the ULN2803A.",
+    "keySpecsRaw": "• Package: DIP-18\n• Channels: 8, sink type, DMOS\n• Output: 50V, 500mA per channel absolute maximum\n• On-resistance: 2.0Ω typ, 3.25Ω max at 5V input\n• Input: On at 2.5V or more, off at 0.6V or less\n• Clamp diodes: Built-in, one per output\n• Power dissipation: 1.47W at 25°C\n• Switching: 0.4µs turn-on, 0.8µs turn-off (typ)\n• Temp: -40°C to +85°C",
     "specs": {
       "Package": "DIP-18",
-      "Channels": "7 NPN Darlington",
-      "Output": "50V/500mA",
-      "Input": "TTL/CMOS",
-      "Clamp diodes": "Built-in",
-      "Temp": "-20°C to +85°C"
+      "Channels": "8, sink type, DMOS",
+      "Output": "50V, 500mA per channel absolute maximum",
+      "On-resistance": "2.0Ω typ, 3.25Ω max at 5V input",
+      "Input": "On at 2.5V or more, off at 0.6V or less",
+      "Clamp diodes": "Built-in, one per output",
+      "Power dissipation": "1.47W at 25°C",
+      "Switching": "0.4µs turn-on, 0.8µs turn-off (typ)",
+      "Temp": "-40°C to +85°C"
     },
-    "metaTitle": "TBD62083APG – 7-ch NPN Darlington, ULN2003 | Buy India",
-    "metaDescription": "Buy TBD62083APG from Mirai Technologies Mumbai. 7-ch NPN Darlington. ₹14/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "TBD62083APG – 8-ch DMOS sink driver, DIP-18 | Buy India",
+    "metaDescription": "Buy TBD62083APG from Mirai Technologies Mumbai. Toshiba 8-channel DMOS sink driver, 50V, 500mA max per channel, DIP-18. GST invoice, pan-India delivery.",
     "primaryKeyword": "TBD62083APG buy India",
     "lsiKeywords": "TBD62083APG price India, TBD62083APG datasheet, TBD62083APG distributor Mumbai, buy tbd62083apg online",
     "h2Tags": "TBD62083APG Specifications & Datasheet, TBD62083APG Applications, Buy TBD62083APG in India, Alternatives to TBD62083APG, Why Mirai Technologies",
@@ -6052,15 +6154,27 @@ export const products = [
     "faqs": [
       {
         "q": "What is TBD62083APG used for?",
-        "a": "The TBD62083APG is used for Relay arrays, stepper motor drives, solenoid drivers, LED matrix, PLC digital output. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The TBD62083APG switches relays, solenoids, stepper motors, LED displays and PLC outputs from logic signals. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of TBD62083APG?",
-        "a": "The TBD62083APG has 5V logic supply voltage. See the official TBD62083APG datasheet for complete electrical specifications."
+        "q": "What input voltage does the TBD62083APG need?",
+        "a": "An input of 2.5V or more turns a channel on and 0.6V or less turns it off, so it suits 3.3V and 5V logic. Toshiba allows up to 25V on an input in normal use. The chip has no supply pin."
       },
       {
         "q": "Can I buy TBD62083APG in bulk from Mirai Technologies?",
         "a": "Yes, Mirai Technologies offers bulk/OEM pricing on TBD62083APG. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
+      },
+      {
+        "q": "Can the TBD62083APG replace a ULN2803A?",
+        "a": "The pin order is the same: inputs on pins 1 to 8, ground on 9, the diode common on 10 and outputs on 11 to 18. The output stage is different. Toshiba's DMOS output drops at most 1.14V at 350mA with a 5V input, while ST gives up to 1.6V for its ULN2803A Darlington output at the same current. Check your current per channel before you swap them."
+      },
+      {
+        "q": "Is the TBD62083APG compatible with the ULN2003?",
+        "a": "No. The ULN2003 has 7 channels in a 16-pin package. The TBD62083APG has 8 channels in an 18-pin DIP, so it does not fit the same footprint."
+      },
+      {
+        "q": "How much current can all eight outputs carry together?",
+        "a": "For the DIP version, Toshiba's operating range is 170mA per channel with all eight on at 50% duty, and 390mA per channel at 10% duty, both at 85°C with 25ms pulses. One channel alone can carry 400mA at 25°C. The chip has no built-in overcurrent or overvoltage protection."
       }
     ],
     "heroImage": {
@@ -6069,8 +6183,8 @@ export const products = [
       "title": "Buy TBD62083APG Online India"
     },
     "pinoutImage": {
-      "filename": "",
-      "alt": "",
+      "filename": "tbd62083apg-pinout-diagram-v2.webp",
+      "alt": "tbd62083apg-pinout-diagram-v2.webp",
       "title": "TBD62083APG Pinout Diagram"
     },
     "appCircuitImage": {
@@ -6079,9 +6193,33 @@ export const products = [
       "title": "TBD62083APG Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "ULN2804A – 8-Channel Darlington Array for 6–15V CMOS",
+        "toPartNumber": "ULN2804A",
+        "toSlug": "integrated-circuit/uln2804a",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "ULN2003 – 7-Channel Darlington Array",
+        "toPartNumber": "ULN2003",
+        "toSlug": "integrated-circuit/uln2003",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
-    "specCheck": null,
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "Toshiba",
+          "title": "TBD62083A series, TBD62084A series 8-channel sink type DMOS transistor array",
+          "docNumber": "",
+          "revision": "13 May 2026",
+          "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=29893"
+        }
+      ]
+    },
     "altMatches": []
   },
   {
@@ -6565,30 +6703,38 @@ export const products = [
     "id": "nsip83086cd",
     "partNumber": "NSIP83086CD",
     "fullSlug": "integrated-circuit/nsip83086cd",
-    "name": "NSIP83086CD LED Driver IC",
-    "h1": "NSIP83086CD LED Driver IC – Buy Online India",
+    "name": "NSIP83086CD Isolated RS-485 Transceiver NOVOSENSE",
+    "h1": "NSIP83086CD Isolated RS-485 Transceiver – Buy Online India",
     "category": "integrated-circuit",
-    "categoryLabel": "Ic",
+    "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
-    "brand": "onsemi",
-    "package": "DIP-8",
-    "pins": "8",
-    "supplyVoltage": "—",
-    "currentOutput": "Constant current",
-    "applications": "LED bulb drivers, LED display backlight, LED array constant current control",
-    "alternatives": "BP2808, HV9910, NCL30167",
-    "datasheetUrl": "https://www.onsemi.com/",
+    "brand": "NOVOSENSE",
+    "package": "SOP-20 wide (300mil)",
+    "pins": "20",
+    "supplyVoltage": "3V–5.5V",
+    "currentOutput": "",
+    "applications": "Industrial automation, isolated RS-485 networks, smart electricity meters, smart water meters, security monitoring",
+    "alternatives": "",
+    "datasheetUrl": "https://www.novosns.com/en/datasheet/NSIP83086V-DSWR/NSIP83086V-DSWR.pdf",
     "priority": "Low",
-    "shortDescription": "NSIP83086CD from onsemi is a constant-current LED driver IC in DIP-8. For stable brightness control in LED lighting and display applications.",
-    "longDescription": "NSIP83086CD from onsemi is a constant-current LED driver IC in DIP-8. For stable brightness control in LED lighting and display applications.",
-    "keySpecsRaw": "• Package: DIP-8\n• Type: Constant current LED driver\n• Manufacturer: onsemi",
+    "shortDescription": "NSIP83086CD is an isolated full-duplex RS-485 transceiver from NOVOSENSE, the NSiP83086C in the maker's datasheet. An isolated DC-DC converter is built in, so the bus side needs no separate supply, and a SEL pin sets its output to 3.3V or 5V. It runs at up to 16Mbps, allows up to 256 transceivers on one bus and withstands 5,000V RMS for one minute (UL1577). The package is a 20-pin wide SOP. We confirm the full order code, NSiP83086C-DSWTR, with your quote.",
+    "longDescription": "NSIP83086CD is an isolated full-duplex RS-485 transceiver from NOVOSENSE, the NSiP83086C in the maker's datasheet. An isolated DC-DC converter is built in, so the bus side needs no separate supply, and a SEL pin sets its output to 3.3V or 5V. It runs at up to 16Mbps, allows up to 256 transceivers on one bus and withstands 5,000V RMS for one minute (UL1577). The package is a 20-pin wide SOP. We confirm the full order code, NSiP83086C-DSWTR, with your quote.",
+    "keySpecsRaw": "• Package: 20-pin wide SOP (300mil)\n• Type: Isolated full-duplex RS-485 with isolated DC-DC\n• Data rate: 16Mbps\n• Transceivers on one bus: Up to 256\n• Isolation: 5,000V RMS for 1 minute (UL1577)\n• Supply: VDD 3V–5.5V, logic VDDL 1.8V–5.5V\n• Isolated output: 3.3V or 5V, set by the SEL pin\n• Bus ESD: ±8kV (IEC 61000-4-2)\n• CMTI: 100kV/µs min, 150kV/µs typ\n• Protection: Over-current and over-temperature\n• Temp: -40°C to +105°C",
     "specs": {
-      "Package": "DIP-8",
-      "Type": "Constant current LED driver",
-      "Manufacturer": "onsemi"
+      "Package": "20-pin wide SOP (300mil)",
+      "Type": "Isolated full-duplex RS-485 with isolated DC-DC",
+      "Data rate": "16Mbps",
+      "Transceivers on one bus": "Up to 256",
+      "Isolation": "5,000V RMS for 1 minute (UL1577)",
+      "Supply": "VDD 3V–5.5V, logic VDDL 1.8V–5.5V",
+      "Isolated output": "3.3V or 5V, set by the SEL pin",
+      "Bus ESD": "±8kV (IEC 61000-4-2)",
+      "CMTI": "100kV/µs min, 150kV/µs typ",
+      "Protection": "Over-current and over-temperature",
+      "Temp": "-40°C to +105°C"
     },
-    "metaTitle": "NSIP83086CD – Constant-current LED driver IC | Buy India",
-    "metaDescription": "Buy NSIP83086CD from Mirai Technologies Mumbai. Constant-current LED driver IC, DIP. ₹200/pc. Authorized distributor. Fast pan-India delivery.",
+    "metaTitle": "NSIP83086CD – Isolated RS-485 transceiver IC | Buy India",
+    "metaDescription": "Buy NSIP83086CD from Mirai Technologies Mumbai. NOVOSENSE isolated RS-485 transceiver, 16Mbps, 5kV RMS, 20-pin SOP. GST invoice, pan-India delivery.",
     "primaryKeyword": "NSIP83086CD buy India",
     "lsiKeywords": "NSIP83086CD price India, NSIP83086CD datasheet, NSIP83086CD distributor Mumbai, buy nsip83086cd online",
     "h2Tags": "NSIP83086CD Specifications & Datasheet, NSIP83086CD Applications, Buy NSIP83086CD in India, Alternatives to NSIP83086CD, Why Mirai Technologies",
@@ -6603,11 +6749,19 @@ export const products = [
     "faqs": [
       {
         "q": "What is NSIP83086CD used for?",
-        "a": "The NSIP83086CD is used for LED bulb drivers, LED display backlight, LED array constant current control. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery."
+        "a": "NOVOSENSE lists industrial automation, isolated RS-485 communication, smart electricity and water meters and security monitoring as uses for the NSiP83086 series. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+      },
+      {
+        "q": "What is the supply voltage of the NSIP83086CD?",
+        "a": "VDD takes 3V to 5.5V and the logic supply, VDDL, takes 1.8V to 5.5V. The chip makes the isolated supply for the bus side itself. With SEL left open or tied to VISOIN the output is 5V, and with SEL connected to GND2 it is 3.3V."
       },
       {
         "q": "Can I buy NSIP83086CD in bulk from Mirai Technologies?",
         "a": "Yes, Mirai Technologies offers bulk/OEM pricing on NSIP83086CD. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
+      },
+      {
+        "q": "What is the difference between NSiP83086, NSiP83086C and NSiP83086V?",
+        "a": "The suffix sets the isolated output voltage. NSiP83086 has a fixed 5V output, NSiP83086V has a fixed 3.3V output and NSiP83086C has a SEL pin that chooses between the two. NOVOSENSE lists the C version only in the 20-pin package, while the other two also come with 16 pins."
       }
     ],
     "heroImage": {
@@ -6616,8 +6770,8 @@ export const products = [
       "title": "Buy NSIP83086CD Online India"
     },
     "pinoutImage": {
-      "filename": "",
-      "alt": "",
+      "filename": "nsip83086cd-pinout-diagram-v2.webp",
+      "alt": "nsip83086cd-pinout-diagram-v2.webp",
       "title": "NSIP83086CD Pinout Diagram"
     },
     "appCircuitImage": {
@@ -6626,10 +6780,33 @@ export const products = [
       "title": "NSIP83086CD Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "SN65HVD3082E – Low-Power RS-485 Transceiver",
+        "toPartNumber": "SN65HVD3082E",
+        "toSlug": "integrated-circuit/sn65hvd3082e",
+        "location": "Related Products"
+      },
+      {
+        "anchorText": "SN75176B – RS-485 / RS-422 Bus Transceiver",
+        "toPartNumber": "SN75176B",
+        "toSlug": "integrated-circuit/sn75176b",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": []
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "NOVOSENSE",
+          "title": "NSiP83086 Isolated RS-485 Transceiver With Integrated DC to DC Converter",
+          "docNumber": "",
+          "revision": "Rev 1.1, May 2023",
+          "url": "https://www.novosns.com/en/datasheet/NSIP83086V-DSWR/NSIP83086V-DSWR.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "cd74hc4514e",
@@ -366396,7 +366573,7 @@ export const products = [
         "location": "Related Products"
       },
       {
-        "anchorText": "EL817C – SMD Phototransistor Optocoupler",
+        "anchorText": "EL817C – 4-Pin Phototransistor Optocoupler",
         "toPartNumber": "EL817C",
         "toSlug": "integrated-circuit/el817c",
         "location": "Related Products"
@@ -367253,7 +367430,7 @@ export const products = [
         "location": "Related Products"
       },
       {
-        "anchorText": "EL817C – SMD Phototransistor Optocoupler",
+        "anchorText": "EL817C – 4-Pin Phototransistor Optocoupler",
         "toPartNumber": "EL817C",
         "toSlug": "integrated-circuit/el817c",
         "location": "Related Products"
@@ -367516,7 +367693,7 @@ export const products = [
         "location": "Related Products"
       },
       {
-        "anchorText": "EL817C – SMD Phototransistor Optocoupler",
+        "anchorText": "EL817C – 4-Pin Phototransistor Optocoupler",
         "toPartNumber": "EL817C",
         "toSlug": "integrated-circuit/el817c",
         "location": "Related Products"
@@ -369100,7 +369277,7 @@ export const products = [
         "location": "Related Products"
       },
       {
-        "anchorText": "EL817C – SMD Phototransistor Optocoupler",
+        "anchorText": "EL817C – 4-Pin Phototransistor Optocoupler",
         "toPartNumber": "EL817C",
         "toSlug": "integrated-circuit/el817c",
         "location": "Related Products"
