@@ -494,8 +494,8 @@ export const products = [
     "id": "4n33m",
     "partNumber": "4N33M",
     "fullSlug": "integrated-circuit/4n33m",
-    "name": "4N33M Phototransistor Optocoupler IC",
-    "h1": "4N33M Phototransistor Optocoupler IC – Buy Online India",
+    "name": "4N33M Photodarlington Optocoupler",
+    "h1": "4N33M Photodarlington Optocoupler – Buy Online India",
     "category": "integrated-circuit",
     "categoryLabel": "Integrated Circuit",
     "categoryGroup": "Semiconductors",
@@ -503,25 +503,28 @@ export const products = [
     "package": "DIP-6",
     "pins": "6",
     "supplyVoltage": "—",
-    "currentOutput": "3.55kV isolation, 50V Vce",
-    "applications": "SMPS feedback isolation, industrial I/O isolation, motor drive control, medical equipment",
-    "alternatives": "4N35, PC817, TLP521-1, MOC8101",
-    "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/4n33-d.pdf",
+    "currentOutput": "150mA, 30V photodarlington",
+    "applications": "Low-power logic circuits, telecommunications equipment, portable electronics, solid-state relays, interfacing between systems at different potentials",
+    "alternatives": "4N32M, H11B1M",
+    "datasheetUrl": "https://www.onsemi.com/pdf/datasheet/h11b1m-d.pdf",
     "priority": "Medium",
-    "shortDescription": "Phototransistor optocoupler with 3.55kV isolation and CTR 100–300% in DIP-6. M-grade (-55°C to +100°C). Rise/fall 3µs. SMPS feedback, industrial I/O isolation, motor drive control.",
-    "longDescription": "Phototransistor optocoupler with 3.55kV isolation and CTR 100–300% in DIP-6. M-grade (-55°C to +100°C). Rise/fall 3µs. SMPS feedback, industrial I/O isolation, motor drive control.",
-    "keySpecsRaw": "• Package: DIP-6\n• Isolation: 3,550V\n• CTR: 100–300%\n• IF max: 60mA\n• VCEO: 30V\n• Rise/Fall: 3µs\n• Temp: -55°C to +100°C",
+    "shortDescription": "4N33M is an onsemi photodarlington optocoupler in a 6-pin DIP. Its Darlington output gives a current transfer ratio of at least 500% (IF 10mA, VCE 10V), so a small LED current controls a much larger output current, up to 150mA. Isolation is 4,170V RMS for one minute. Turn-off takes up to 100µs, so it suits slow signals rather than fast data. onsemi lists low-power logic, telecom equipment and solid-state relays as uses.",
+    "longDescription": "4N33M is an onsemi photodarlington optocoupler in a 6-pin DIP. Its Darlington output gives a current transfer ratio of at least 500% (IF 10mA, VCE 10V), so a small LED current controls a much larger output current, up to 150mA. Isolation is 4,170V RMS for one minute. Turn-off takes up to 100µs, so it suits slow signals rather than fast data. onsemi lists low-power logic, telecom equipment and solid-state relays as uses.",
+    "keySpecsRaw": "• Package: DIP-6\n• Output: Photodarlington with base pin\n• CTR: 500% min at IF 10mA, VCE 10V\n• Isolation: 4,170V RMS for 1 minute\n• IF max: 80mA\n• VCEO: 30V\n• Ic max: 150mA\n• VCE(sat): 1.0V max at IF 8mA, IC 2mA\n• Switching: 5µs max turn-on, 100µs max turn-off\n• Temp: -40°C to +100°C",
     "specs": {
       "Package": "DIP-6",
-      "Isolation": "3,550V",
-      "CTR": "100–300%",
-      "IF max": "60mA",
+      "Output": "Photodarlington with base pin",
+      "CTR": "500% min at IF 10mA, VCE 10V",
+      "Isolation": "4,170V RMS for 1 minute",
+      "IF max": "80mA",
       "VCEO": "30V",
-      "Rise/Fall": "3µs",
-      "Temp": "-55°C to +100°C"
+      "Ic max": "150mA",
+      "VCE(sat)": "1.0V max at IF 8mA, IC 2mA",
+      "Switching": "5µs max turn-on, 100µs max turn-off",
+      "Temp": "-40°C to +100°C"
     },
-    "metaTitle": "4N33M – Phototransistor optocoupler | Buy India",
-    "metaDescription": "Buy 4N33M from Mirai Technologies Mumbai. Phototransistor optocoupler, 3.55kV. ₹9.50/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "4N33M – Photodarlington optocoupler, DIP-6 | Buy India",
+    "metaDescription": "Buy 4N33M from Mirai Technologies Mumbai. Photodarlington optocoupler, CTR 500% min, 4,170V RMS isolation, DIP-6. ₹9.50/pc. GST invoice, pan-India delivery.",
     "primaryKeyword": "4N33M buy India",
     "lsiKeywords": "4N33M price India, 4N33M datasheet, 4N33M distributor Mumbai, buy 4n33m online",
     "h2Tags": "4N33M Specifications & Datasheet, 4N33M Applications, Buy 4N33M in India, Alternatives to 4N33M, Why Mirai Technologies",
@@ -536,11 +539,19 @@ export const products = [
     "faqs": [
       {
         "q": "What is 4N33M used for?",
-        "a": "The 4N33M is used for SMPS feedback isolation, industrial I/O isolation, motor drive control, medical equipment. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "onsemi lists low-power logic circuits, telecommunications equipment, portable electronics and solid-state relays as uses for the 4N33M. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+      },
+      {
+        "q": "What is the isolation voltage of the 4N33M?",
+        "a": "onsemi rates the 4N33M at 4,170V RMS between input and output for one minute (UL1577), with an 850V peak working insulation voltage. The output side is rated for 30V collector to emitter."
       },
       {
         "q": "Can I buy 4N33M in bulk from Mirai Technologies?",
         "a": "Yes, Mirai Technologies offers bulk/OEM pricing on 4N33M. Contact via phone or email or fill our enquiry form. GST invoice provided. Same-day dispatch on in-stock orders."
+      },
+      {
+        "q": "Can a 4N35 replace a 4N33M?",
+        "a": "Not as a straight swap. Both are 6-pin DIPs with the same pin order, but onsemi guarantees a CTR of 500% for the 4N33M and 100% for the 4N35 (both at IF 10mA, VCE 10V). The 4N35 is a phototransistor type with a 12µs maximum turn-off time, against 100µs for the 4N33M, each at its own test current. In the 4N33M family, the 4N32M has the same 500% minimum CTR."
       }
     ],
     "heroImage": {
@@ -549,25 +560,45 @@ export const products = [
       "title": "Buy 4N33M Online India"
     },
     "pinoutImage": {
-      "filename": "4n33m-pinout-diagram.webp",
-      "alt": "4n33m-pinout-diagram.webp",
+      "filename": "4n33m-pinout-diagram-v2.webp",
+      "alt": "4n33m-pinout-diagram-v2.webp",
       "title": "4N33M Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "4n33m-application-circuit.webp",
-      "alt": "4n33m-application-circuit.webp",
+      "filename": "4n33m-application-circuit-v2.webp",
+      "alt": "4n33m-application-circuit-v2.webp",
       "title": "4N33M Application Circuit"
     },
     "alternativesLinks": [],
-    "relatedLinks": [],
+    "relatedLinks": [
+      {
+        "anchorText": "4N35 – 6-Pin Phototransistor Optocoupler",
+        "toPartNumber": "4N35",
+        "toSlug": "integrated-circuit/4n35",
+        "location": "Related Products"
+      }
+    ],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": [
-      [
-        "4N35",
-        "integrated-circuit/4n35"
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "onsemi",
+          "title": "4N29M, 4N30M, 4N32M, 4N33M, H11B1M, TIL113M 6-Pin DIP General Purpose Photodarlington Optocoupler",
+          "docNumber": "H11B1M/D",
+          "revision": "Rev. 2, April 2022",
+          "url": "https://www.onsemi.com/pdf/datasheet/h11b1m-d.pdf"
+        },
+        {
+          "maker": "onsemi",
+          "title": "4N35 - 6-Pin General Purpose Phototransistor Optocouplers",
+          "docNumber": "4N35/D",
+          "revision": "Rev. P0",
+          "url": "https://www.onsemi.com/pdf/datasheet/4n35-d.pdf"
+        }
       ]
-    ]
+    },
+    "altMatches": []
   },
   {
     "id": "stm8s003f3p6tr",
@@ -634,13 +665,13 @@ export const products = [
       "title": "Buy STM8S003F3P6TR Online India"
     },
     "pinoutImage": {
-      "filename": "stm8s003f3p6tr-pinout-diagram.webp",
-      "alt": "stm8s003f3p6tr-pinout-diagram.webp",
+      "filename": "stm8s003f3p6tr-pinout-diagram-v2.webp",
+      "alt": "stm8s003f3p6tr-pinout-diagram-v2.webp",
       "title": "STM8S003F3P6TR Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "stm8s003f3p6tr-application-circuit.webp",
-      "alt": "stm8s003f3p6tr-application-circuit.webp",
+      "filename": "stm8s003f3p6tr-application-circuit-v2.webp",
+      "alt": "stm8s003f3p6tr-application-circuit-v2.webp",
       "title": "STM8S003F3P6TR Application Circuit"
     },
     "alternativesLinks": [],
@@ -728,13 +759,13 @@ export const products = [
       "title": "Buy DS1307 Online India"
     },
     "pinoutImage": {
-      "filename": "ds1307-pinout-diagram.webp",
-      "alt": "ds1307-pinout-diagram.webp",
+      "filename": "ds1307-pinout-diagram-v2.webp",
+      "alt": "ds1307-pinout-diagram-v2.webp",
       "title": "DS1307 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "ds1307-application-circuit.webp",
-      "alt": "ds1307-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "DS1307 Application Circuit"
     },
     "alternativesLinks": [],
@@ -821,13 +852,13 @@ export const products = [
       "title": "Buy ICL8038CCPD Online India"
     },
     "pinoutImage": {
-      "filename": "icl8038ccpd-pinout-diagram.webp",
-      "alt": "icl8038ccpd-pinout-diagram.webp",
+      "filename": "icl8038ccpd-pinout-diagram-v2.webp",
+      "alt": "icl8038ccpd-pinout-diagram-v2.webp",
       "title": "ICL8038CCPD Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "icl8038ccpd-application-circuit.webp",
-      "alt": "icl8038ccpd-application-circuit.webp",
+      "filename": "icl8038ccpd-application-circuit-v2.webp",
+      "alt": "icl8038ccpd-application-circuit-v2.webp",
       "title": "ICL8038CCPD Application Circuit"
     },
     "alternativesLinks": [],
@@ -926,13 +957,13 @@ export const products = [
       "title": "Buy SN74LS06N Online India"
     },
     "pinoutImage": {
-      "filename": "sn74ls06n-pinout-diagram.webp",
-      "alt": "sn74ls06n-pinout-diagram.webp",
+      "filename": "sn74ls06n-pinout-diagram-v2.webp",
+      "alt": "sn74ls06n-pinout-diagram-v2.webp",
       "title": "SN74LS06N Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "sn74ls06n-application-circuit.webp",
-      "alt": "sn74ls06n-application-circuit.webp",
+      "filename": "sn74ls06n-application-circuit-v2.webp",
+      "alt": "sn74ls06n-application-circuit-v2.webp",
       "title": "SN74LS06N Application Circuit"
     },
     "alternativesLinks": [],
@@ -1116,13 +1147,13 @@ export const products = [
       "title": "Buy DS12C887 Online India"
     },
     "pinoutImage": {
-      "filename": "ds12c887-pinout-diagram.webp",
-      "alt": "ds12c887-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "DS12C887 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "ds12c887-application-circuit.webp",
-      "alt": "ds12c887-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "DS12C887 Application Circuit"
     },
     "alternativesLinks": [],
@@ -1209,13 +1240,13 @@ export const products = [
       "title": "Buy OP07CP Online India"
     },
     "pinoutImage": {
-      "filename": "op07cp-pinout-diagram.webp",
-      "alt": "op07cp-pinout-diagram.webp",
+      "filename": "op07cp-pinout-diagram-v2.webp",
+      "alt": "op07cp-pinout-diagram-v2.webp",
       "title": "OP07CP Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "op07cp-application-circuit.webp",
-      "alt": "op07cp-application-circuit.webp",
+      "filename": "op07cp-application-circuit-v2.webp",
+      "alt": "op07cp-application-circuit-v2.webp",
       "title": "OP07CP Application Circuit"
     },
     "alternativesLinks": [],
@@ -1327,13 +1358,13 @@ export const products = [
       "title": "Buy UA741CP Online India"
     },
     "pinoutImage": {
-      "filename": "ua741cp-pinout-diagram.webp",
-      "alt": "ua741cp-pinout-diagram.webp",
+      "filename": "ua741cp-pinout-diagram-v2.webp",
+      "alt": "ua741cp-pinout-diagram-v2.webp",
       "title": "UA741CP Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "ua741cp-application-circuit.webp",
-      "alt": "ua741cp-application-circuit.webp",
+      "filename": "ua741cp-application-circuit-v2.webp",
+      "alt": "ua741cp-application-circuit-v2.webp",
       "title": "UA741CP Application Circuit"
     },
     "alternativesLinks": [],
@@ -1591,13 +1622,13 @@ export const products = [
       "title": "Buy LNK364PN Online India"
     },
     "pinoutImage": {
-      "filename": "lnk364pn-pinout-diagram.webp",
-      "alt": "lnk364pn-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "LNK364PN Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "lnk364pn-application-circuit.webp",
-      "alt": "lnk364pn-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "LNK364PN Application Circuit"
     },
     "alternativesLinks": [],
@@ -1677,13 +1708,13 @@ export const products = [
       "title": "Buy FL7733AMX Online India"
     },
     "pinoutImage": {
-      "filename": "fl7733amx-pinout-diagram.webp",
-      "alt": "fl7733amx-pinout-diagram.webp",
+      "filename": "fl7733amx-pinout-diagram-v2.webp",
+      "alt": "fl7733amx-pinout-diagram-v2.webp",
       "title": "FL7733AMX Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "fl7733amx-application-circuit.webp",
-      "alt": "fl7733amx-application-circuit.webp",
+      "filename": "fl7733amx-application-circuit-v2.webp",
+      "alt": "fl7733amx-application-circuit-v2.webp",
       "title": "FL7733AMX Application Circuit"
     },
     "alternativesLinks": [],
@@ -1767,13 +1798,13 @@ export const products = [
       "title": "Buy CH340G Online India"
     },
     "pinoutImage": {
-      "filename": "ch340g-pinout-diagram.webp",
-      "alt": "ch340g-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "CH340G Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "ch340g-application-circuit.webp",
-      "alt": "ch340g-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "CH340G Application Circuit"
     },
     "alternativesLinks": [],
@@ -1854,13 +1885,13 @@ export const products = [
       "title": "Buy AD633JN Online India"
     },
     "pinoutImage": {
-      "filename": "ad633jn-pinout-diagram.webp",
-      "alt": "ad633jn-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "AD633JN Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "ad633jn-application-circuit.webp",
-      "alt": "ad633jn-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "AD633JN Application Circuit"
     },
     "alternativesLinks": [],
@@ -1941,13 +1972,13 @@ export const products = [
       "title": "Buy SN74HC541DWR Online India"
     },
     "pinoutImage": {
-      "filename": "sn74hc541dwr-pinout-diagram.webp",
-      "alt": "sn74hc541dwr-pinout-diagram.webp",
+      "filename": "sn74hc541dwr-pinout-diagram-v2.webp",
+      "alt": "sn74hc541dwr-pinout-diagram-v2.webp",
       "title": "SN74HC541DWR Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "sn74hc541dwr-application-circuit.webp",
-      "alt": "sn74hc541dwr-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "SN74HC541DWR Application Circuit"
     },
     "alternativesLinks": [],
@@ -1999,15 +2030,13 @@ export const products = [
     "alternatives": "HEF4050BT, CD4049UBE, 74HC04",
     "datasheetUrl": "https://assets.nexperia.com/documents/data-sheet/HEF4049B.pdf",
     "priority": "Low",
-    "shortDescription": "HEF4049BT is a hex inverting CMOS buffer in SOIC-16. Inputs can accept VDD+0.5V for CMOS-to-TTL level translation. Wide 3V–15V operation. Equivalent to CD4049UBE in SMD.",
-    "longDescription": "HEF4049BT is a hex inverting CMOS buffer in SOIC-16. Inputs can accept VDD+0.5V for CMOS-to-TTL level translation. Wide 3V–15V operation. Equivalent to CD4049UBE in SMD.",
-    "keySpecsRaw": "• Package: SOIC-16 SMD\n• Supply: 3V–15V\n• Channels: 6 inverting\n• Input: Up to VDD+0.5V\n• Propagation: 90ns at 10V\n• Temp: -55°C to +125°C",
+    "shortDescription": "HEF4049BT is a hex inverting CMOS buffer in SOIC-16 for CMOS-to-TTL level translation. Wide 3V–15V operation. Equivalent to CD4049UBE in SMD.",
+    "longDescription": "HEF4049BT is a hex inverting CMOS buffer in SOIC-16 for CMOS-to-TTL level translation. Wide 3V–15V operation. Equivalent to CD4049UBE in SMD.",
+    "keySpecsRaw": "• Package: SOIC-16 SMD\n• Supply: 3V–15V\n• Channels: 6 inverting\n• Temp: -55°C to +125°C",
     "specs": {
       "Package": "SOIC-16 SMD",
       "Supply": "3V–15V",
       "Channels": "6 inverting",
-      "Input": "Up to VDD+0.5V",
-      "Propagation": "90ns at 10V",
       "Temp": "-55°C to +125°C"
     },
     "metaTitle": "HEF4049BT – Hex inverting CMOS buffer, 3V–15V | Buy India",
@@ -2043,13 +2072,13 @@ export const products = [
       "title": "Buy HEF4049BT Online India"
     },
     "pinoutImage": {
-      "filename": "hef4049bt-pinout-diagram.webp",
-      "alt": "hef4049bt-pinout-diagram.webp",
+      "filename": "hef4049bt-pinout-diagram-v2.webp",
+      "alt": "hef4049bt-pinout-diagram-v2.webp",
       "title": "HEF4049BT Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "hef4049bt-application-circuit.webp",
-      "alt": "hef4049bt-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "HEF4049BT Application Circuit"
     },
     "alternativesLinks": [],
@@ -2134,13 +2163,13 @@ export const products = [
       "title": "Buy CD4046BE Online India"
     },
     "pinoutImage": {
-      "filename": "cd4046be-pinout-diagram.webp",
-      "alt": "cd4046be-pinout-diagram.webp",
+      "filename": "cd4046be-pinout-diagram-v2.webp",
+      "alt": "cd4046be-pinout-diagram-v2.webp",
       "title": "CD4046BE Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "cd4046be-application-circuit.webp",
-      "alt": "cd4046be-application-circuit.webp",
+      "filename": "cd4046be-application-circuit-v2.webp",
+      "alt": "cd4046be-application-circuit-v2.webp",
       "title": "CD4046BE Application Circuit"
     },
     "alternativesLinks": [],
@@ -2231,13 +2260,13 @@ export const products = [
       "title": "Buy ADS1230IPW Online India"
     },
     "pinoutImage": {
-      "filename": "ads1230ipw-pinout-diagram.webp",
-      "alt": "ads1230ipw-pinout-diagram.webp",
+      "filename": "ads1230ipw-pinout-diagram-v2.webp",
+      "alt": "ads1230ipw-pinout-diagram-v2.webp",
       "title": "ADS1230IPW Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "ads1230ipw-application-circuit.webp",
-      "alt": "ads1230ipw-application-circuit.webp",
+      "filename": "ads1230ipw-application-circuit-v2.webp",
+      "alt": "ads1230ipw-application-circuit-v2.webp",
       "title": "ADS1230IPW Application Circuit"
     },
     "alternativesLinks": [],
@@ -2319,13 +2348,13 @@ export const products = [
       "title": "Buy 74HC245D Online India"
     },
     "pinoutImage": {
-      "filename": "74hc245d-pinout-diagram.webp",
-      "alt": "74hc245d-pinout-diagram.webp",
+      "filename": "74hc245d-pinout-diagram-v2.webp",
+      "alt": "74hc245d-pinout-diagram-v2.webp",
       "title": "74HC245D Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "74hc245d-application-circuit.webp",
-      "alt": "74hc245d-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "74HC245D Application Circuit"
     },
     "alternativesLinks": [],
@@ -2401,13 +2430,13 @@ export const products = [
       "title": "Buy M57962L Online India"
     },
     "pinoutImage": {
-      "filename": "m57962l-pinout-diagram.webp",
-      "alt": "m57962l-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "M57962L Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "m57962l-application-circuit.webp",
-      "alt": "m57962l-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "M57962L Application Circuit"
     },
     "alternativesLinks": [],
@@ -2478,13 +2507,13 @@ export const products = [
       "title": "Buy CS5460A Online India"
     },
     "pinoutImage": {
-      "filename": "cs5460a-pinout-diagram.webp",
-      "alt": "cs5460a-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "CS5460A Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "cs5460a-application-circuit.webp",
-      "alt": "cs5460a-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "CS5460A Application Circuit"
     },
     "alternativesLinks": [],
@@ -2514,26 +2543,30 @@ export const products = [
     "brand": "Vishay / Siliconix",
     "package": "SOT-23",
     "pins": "3",
-    "supplyVoltage": "30V Vds",
-    "currentOutput": "4A Id",
-    "applications": "Load switches, battery protection, small DC-DC converters, motor drivers (small)",
-    "alternatives": "2N7002, IRLML2502, BSS138",
-    "datasheetUrl": "https://www.vishay.com/docs/70127/si2302.pdf",
+    "supplyVoltage": "20V Vds",
+    "currentOutput": "2.6A Id",
+    "applications": "Load switching in portable devices, DC/DC converters",
+    "alternatives": "",
+    "datasheetUrl": "https://www.vishay.com/docs/68645/si2302cds.pdf",
     "priority": "Medium",
-    "shortDescription": "Si2302 is a 30V/4A N-channel MOSFET in SOT-23 SMD with ultra-low Rds(on) of 8mΩ. For load switches, battery protection, and small DC-DC converters in space-constrained SMD designs.",
-    "longDescription": "Si2302 is a 30V/4A N-channel MOSFET in SOT-23 SMD with ultra-low Rds(on) of 8mΩ. For load switches, battery protection, and small DC-DC converters in space-constrained SMD designs.",
-    "keySpecsRaw": "• Package: SOT-23 SMD\n• Vds: 30V\n• Id: 4A\n• Rds(on): 8mΩ\n• Vgs(th): 1–2.5V\n• Qg: 8nC\n• Temp: -55°C to +150°C",
+    "shortDescription": "Si2302 is a 20V N-channel MOSFET in SOT-23 for low-voltage switching. Vishay's current version, the Si2302CDS, has an on-resistance of 57mΩ maximum at VGS 4.5V and 75mΩ maximum at 2.5V, so 3.3V and 5V logic can drive it directly. It carries 2.6A continuously at 25°C ambient and 10A pulsed. Vishay lists load switching in portable devices and DC/DC converters as uses.",
+    "longDescription": "Si2302 is a 20V N-channel MOSFET in SOT-23 for low-voltage switching. Vishay's current version, the Si2302CDS, has an on-resistance of 57mΩ maximum at VGS 4.5V and 75mΩ maximum at 2.5V, so 3.3V and 5V logic can drive it directly. It carries 2.6A continuously at 25°C ambient and 10A pulsed. Vishay lists load switching in portable devices and DC/DC converters as uses.",
+    "keySpecsRaw": "• Package: SOT-23\n• Vds: 20V\n• Vgs: ±8V\n• Id: 2.6A continuous at 25°C ambient (2.9A for up to 5s)\n• Pulsed current: 10A\n• Rds(on): 57mΩ max at VGS 4.5V, 75mΩ max at 2.5V\n• Vgs(th): 0.40V to 0.85V\n• Qg: 3.5nC typ at VGS 4.5V\n• Pd: 0.71W at 25°C ambient\n• Marking: N2 (Si2302CDS)\n• Temp: -55°C to +150°C",
     "specs": {
-      "Package": "SOT-23 SMD",
-      "Vds": "30V",
-      "Id": "4A",
-      "Rds(on)": "8mΩ",
-      "Vgs(th)": "1–2.5V",
-      "Qg": "8nC",
+      "Package": "SOT-23",
+      "Vds": "20V",
+      "Vgs": "±8V",
+      "Id": "2.6A continuous at 25°C ambient (2.9A for up to 5s)",
+      "Pulsed current": "10A",
+      "Rds(on)": "57mΩ max at VGS 4.5V, 75mΩ max at 2.5V",
+      "Vgs(th)": "0.40V to 0.85V",
+      "Qg": "3.5nC typ at VGS 4.5V",
+      "Pd": "0.71W at 25°C ambient",
+      "Marking": "N2 (Si2302CDS)",
       "Temp": "-55°C to +150°C"
     },
-    "metaTitle": "Si2302 – N-ch MOSFET, 30V, 4A | Mirai Technologies",
-    "metaDescription": "Buy Si2302 from Mirai Technologies Mumbai. N-ch MOSFET, 30V, 4A, Rds(on)=8mΩ. ₹8/pc. Fast pan-India delivery. Low MOQ, GST invoice.",
+    "metaTitle": "Si2302 – N-ch MOSFET, 20V, 2.6A, SOT-23 | Buy India",
+    "metaDescription": "Buy Si2302 from Mirai Technologies Mumbai. N-ch MOSFET, 20V, 2.6A, 57mΩ max Rds(on), SOT-23. ₹8/pc. GST invoice, pan-India delivery.",
     "primaryKeyword": "Si2302 buy India",
     "lsiKeywords": "Si2302 price India, Si2302 datasheet, Si2302 distributor Mumbai, buy si2302 online",
     "h2Tags": "Si2302 Specifications & Datasheet, Si2302 Applications, Buy Si2302 in India, Alternatives to Si2302, Why Mirai Technologies",
@@ -2548,11 +2581,11 @@ export const products = [
     "faqs": [
       {
         "q": "What is Si2302 used for?",
-        "a": "The Si2302 is used for Load switches, battery protection, small DC-DC converters, motor drivers (small). Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
+        "a": "The Si2302 is used for load switching in portable devices and in DC/DC converters, the uses Vishay lists for the Si2302CDS. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery."
       },
       {
-        "q": "What is the supply voltage of Si2302?",
-        "a": "The Si2302 has 30V Vds supply voltage. See the official Si2302 datasheet for complete electrical specifications."
+        "q": "What is the voltage rating of Si2302?",
+        "a": "The Si2302 is rated for 20V drain-to-source (VDS) and ±8V gate-to-source. Its on-resistance is specified at VGS 4.5V and 2.5V, so a 3.3V or 5V logic output can drive the gate directly."
       },
       {
         "q": "Can I buy Si2302 in bulk from Mirai Technologies?",
@@ -2565,20 +2598,30 @@ export const products = [
       "title": "Buy Si2302 Online India"
     },
     "pinoutImage": {
-      "filename": "si2302-pinout-diagram.webp",
-      "alt": "si2302-pinout-diagram.webp",
+      "filename": "si2302-pinout-diagram-v2.webp",
+      "alt": "si2302-pinout-diagram-v2.webp",
       "title": "Si2302 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "si2302-application-circuit.webp",
-      "alt": "si2302-application-circuit.webp",
+      "filename": "si2302-application-circuit-v2.webp",
+      "alt": "si2302-application-circuit-v2.webp",
       "title": "Si2302 Application Circuit"
     },
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": []
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "Vishay Siliconix",
+          "title": "Si2302CDS N-Channel 20 V (D-S) MOSFET",
+          "docNumber": "Document 68645",
+          "revision": "Rev. D, October 2012",
+          "url": "https://www.vishay.com/docs/68645/si2302cds.pdf"
+        }
+      ]
+    }
   },
   {
     "id": "lf357n",
@@ -2642,13 +2685,13 @@ export const products = [
       "title": "Buy LF357N Online India"
     },
     "pinoutImage": {
-      "filename": "lf357n-pinout-diagram.webp",
-      "alt": "lf357n-pinout-diagram.webp",
+      "filename": "lf357n-pinout-diagram-v2.webp",
+      "alt": "lf357n-pinout-diagram-v2.webp",
       "title": "LF357N Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "lf357n-application-circuit.webp",
-      "alt": "lf357n-application-circuit.webp",
+      "filename": "lf357n-application-circuit-v2.webp",
+      "alt": "lf357n-application-circuit-v2.webp",
       "title": "LF357N Application Circuit"
     },
     "alternativesLinks": [],
@@ -2736,13 +2779,13 @@ export const products = [
       "title": "Buy AT28C16B Online India"
     },
     "pinoutImage": {
-      "filename": "at28c16b-pinout-diagram.webp",
-      "alt": "at28c16b-pinout-diagram.webp",
+      "filename": "at28c16b-pinout-diagram-v2.webp",
+      "alt": "at28c16b-pinout-diagram-v2.webp",
       "title": "AT28C16B Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "at28c16b-application-circuit.webp",
-      "alt": "at28c16b-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "AT28C16B Application Circuit"
     },
     "alternativesLinks": [],
@@ -2827,13 +2870,13 @@ export const products = [
       "title": "Buy IRFP4668 Online India"
     },
     "pinoutImage": {
-      "filename": "irfp4668-pinout-diagram.webp",
-      "alt": "irfp4668-pinout-diagram.webp",
+      "filename": "irfp4668-pinout-diagram-v2.webp",
+      "alt": "irfp4668-pinout-diagram-v2.webp",
       "title": "IRFP4668 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "irfp4668-application-circuit.webp",
-      "alt": "irfp4668-application-circuit.webp",
+      "filename": "irfp4668-application-circuit-v2.webp",
+      "alt": "irfp4668-application-circuit-v2.webp",
       "title": "IRFP4668 Application Circuit"
     },
     "alternativesLinks": [],
@@ -2915,13 +2958,13 @@ export const products = [
       "title": "Buy IRF4668 Online India"
     },
     "pinoutImage": {
-      "filename": "irf4668-pinout-diagram.webp",
-      "alt": "irf4668-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "IRF4668 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "irf4668-application-circuit.webp",
-      "alt": "irf4668-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "IRF4668 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3115,13 +3158,13 @@ export const products = [
       "title": "Buy P55NF06 Online India"
     },
     "pinoutImage": {
-      "filename": "p55nf06-pinout-diagram.webp",
-      "alt": "p55nf06-pinout-diagram.webp",
+      "filename": "p55nf06-pinout-diagram-v2.webp",
+      "alt": "p55nf06-pinout-diagram-v2.webp",
       "title": "P55NF06 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "p55nf06-application-circuit.webp",
-      "alt": "p55nf06-application-circuit.webp",
+      "filename": "p55nf06-application-circuit-v2.webp",
+      "alt": "p55nf06-application-circuit-v2.webp",
       "title": "P55NF06 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3204,13 +3247,13 @@ export const products = [
       "title": "Buy STW4N150 Online India"
     },
     "pinoutImage": {
-      "filename": "stw4n150-pinout-diagram.webp",
-      "alt": "stw4n150-pinout-diagram.webp",
+      "filename": "stw4n150-pinout-diagram-v2.webp",
+      "alt": "stw4n150-pinout-diagram-v2.webp",
       "title": "STW4N150 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "stw4n150-application-circuit.webp",
-      "alt": "stw4n150-application-circuit.webp",
+      "filename": "stw4n150-application-circuit-v2.webp",
+      "alt": "stw4n150-application-circuit-v2.webp",
       "title": "STW4N150 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3291,13 +3334,13 @@ export const products = [
       "title": "Buy DOPF20N65 Online India"
     },
     "pinoutImage": {
-      "filename": "dopf20n65-pinout-diagram.webp",
-      "alt": "dopf20n65-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "DOPF20N65 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "dopf20n65-application-circuit.webp",
-      "alt": "dopf20n65-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "DOPF20N65 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3612,13 +3655,13 @@ export const products = [
       "title": "Buy DOP90NF06 Online India"
     },
     "pinoutImage": {
-      "filename": "dop90nf06-pinout-diagram.webp",
-      "alt": "dop90nf06-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "DOP90NF06 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "dop90nf06-application-circuit.webp",
-      "alt": "dop90nf06-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "DOP90NF06 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3688,8 +3731,8 @@ export const products = [
       "title": "Buy UTC4N80L Online India"
     },
     "pinoutImage": {
-      "filename": "utc4n80l-pinout-diagram.webp",
-      "alt": "utc4n80l-pinout-diagram.webp",
+      "filename": "utc4n80l-pinout-diagram-v2.webp",
+      "alt": "utc4n80l-pinout-diagram-v2.webp",
       "title": "UTC4N80L Pinout Diagram"
     },
     "appCircuitImage": {
@@ -3764,13 +3807,13 @@ export const products = [
       "title": "Buy K1500 Online India"
     },
     "pinoutImage": {
-      "filename": "k1500-pinout-diagram.webp",
-      "alt": "k1500-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "K1500 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "k1500-application-circuit.webp",
-      "alt": "k1500-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "K1500 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3839,13 +3882,13 @@ export const products = [
       "title": "Buy GT40J121 Online India"
     },
     "pinoutImage": {
-      "filename": "gt40j121-pinout-diagram.webp",
-      "alt": "gt40j121-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "GT40J121 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "gt40j121-application-circuit.webp",
-      "alt": "gt40j121-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "GT40J121 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3915,13 +3958,13 @@ export const products = [
       "title": "Buy A7847 Online India"
     },
     "pinoutImage": {
-      "filename": "a7847-pinout-diagram.webp",
-      "alt": "a7847-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "A7847 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "a7847-application-circuit.webp",
-      "alt": "a7847-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "A7847 Application Circuit"
     },
     "alternativesLinks": [],
@@ -3992,8 +4035,8 @@ export const products = [
       "title": "Buy 17N80C3 Online India"
     },
     "pinoutImage": {
-      "filename": "17n80c3-pinout-diagram.webp",
-      "alt": "17n80c3-pinout-diagram.webp",
+      "filename": "17n80c3-pinout-diagram-v2.webp",
+      "alt": "17n80c3-pinout-diagram-v2.webp",
       "title": "17N80C3 Pinout Diagram"
     },
     "appCircuitImage": {
@@ -4069,13 +4112,13 @@ export const products = [
       "title": "Buy 20D511K Online India"
     },
     "pinoutImage": {
-      "filename": "20d511k-pinout-diagram.webp",
-      "alt": "20d511k-pinout-diagram.webp",
+      "filename": "20d511k-pinout-diagram-v2.webp",
+      "alt": "20d511k-pinout-diagram-v2.webp",
       "title": "20D511K Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "20d511k-application-circuit.webp",
-      "alt": "20d511k-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "20D511K Application Circuit"
     },
     "alternativesLinks": [],
@@ -4354,13 +4397,13 @@ export const products = [
       "title": "Buy BT139 Online India"
     },
     "pinoutImage": {
-      "filename": "bt139-pinout-diagram.webp",
-      "alt": "bt139-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "BT139 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "bt139-application-circuit.webp",
-      "alt": "bt139-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "BT139 Application Circuit"
     },
     "alternativesLinks": [],
@@ -4435,13 +4478,13 @@ export const products = [
       "title": "Buy IRFB4227 Online India"
     },
     "pinoutImage": {
-      "filename": "irfb4227-pinout-diagram.webp",
-      "alt": "irfb4227-pinout-diagram.webp",
+      "filename": "irfb4227-pinout-diagram-v2.webp",
+      "alt": "irfb4227-pinout-diagram-v2.webp",
       "title": "IRFB4227 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "irfb4227-application-circuit.webp",
-      "alt": "irfb4227-application-circuit.webp",
+      "filename": "irfb4227-application-circuit-v2.webp",
+      "alt": "irfb4227-application-circuit-v2.webp",
       "title": "IRFB4227 Application Circuit"
     },
     "alternativesLinks": [],
@@ -4521,13 +4564,13 @@ export const products = [
       "title": "Buy FGL60N100 Online India"
     },
     "pinoutImage": {
-      "filename": "fgl60n100-pinout-diagram.webp",
-      "alt": "fgl60n100-pinout-diagram.webp",
+      "filename": "fgl60n100-pinout-diagram-v2.webp",
+      "alt": "fgl60n100-pinout-diagram-v2.webp",
       "title": "FGL60N100 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "fgl60n100-application-circuit.webp",
-      "alt": "fgl60n100-application-circuit.webp",
+      "filename": "fgl60n100-application-circuit-v2.webp",
+      "alt": "fgl60n100-application-circuit-v2.webp",
       "title": "FGL60N100 Application Circuit"
     },
     "alternativesLinks": [],
@@ -4608,13 +4651,13 @@ export const products = [
       "title": "Buy 75N60 Online India"
     },
     "pinoutImage": {
-      "filename": "75n60-pinout-diagram.webp",
-      "alt": "75n60-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "75N60 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "75n60-application-circuit.webp",
-      "alt": "75n60-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "75N60 Application Circuit"
     },
     "alternativesLinks": [],
@@ -4682,13 +4725,13 @@ export const products = [
       "title": "Buy NTC10D11 Online India"
     },
     "pinoutImage": {
-      "filename": "ntc10d11-pinout-diagram.webp",
-      "alt": "ntc10d11-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "NTC10D11 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "ntc10d11-application-circuit.webp",
-      "alt": "ntc10d11-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "NTC10D11 Application Circuit"
     },
     "alternativesLinks": [],
@@ -4761,13 +4804,13 @@ export const products = [
       "title": "Buy MJE2955T Online India"
     },
     "pinoutImage": {
-      "filename": "mje2955t-pinout-diagram.webp",
-      "alt": "mje2955t-pinout-diagram.webp",
+      "filename": "mje2955t-pinout-diagram-v2.webp",
+      "alt": "mje2955t-pinout-diagram-v2.webp",
       "title": "MJE2955T Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "mje2955t-application-circuit.webp",
-      "alt": "mje2955t-application-circuit.webp",
+      "filename": "mje2955t-application-circuit-v2.webp",
+      "alt": "mje2955t-application-circuit-v2.webp",
       "title": "MJE2955T Application Circuit"
     },
     "alternativesLinks": [],
@@ -4856,13 +4899,13 @@ export const products = [
       "title": "Buy HEF4081BP Online India"
     },
     "pinoutImage": {
-      "filename": "hef4081bp-pinout-diagram.webp",
-      "alt": "hef4081bp-pinout-diagram.webp",
+      "filename": "hef4081bp-pinout-diagram-v2.webp",
+      "alt": "hef4081bp-pinout-diagram-v2.webp",
       "title": "HEF4081BP Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "hef4081bp-application-circuit.webp",
-      "alt": "hef4081bp-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "HEF4081BP Application Circuit"
     },
     "alternativesLinks": [],
@@ -4945,13 +4988,13 @@ export const products = [
       "title": "Buy F4N65 Online India"
     },
     "pinoutImage": {
-      "filename": "f4n65-pinout-diagram.webp",
-      "alt": "f4n65-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "F4N65 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "f4n65-application-circuit.webp",
-      "alt": "f4n65-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "F4N65 Application Circuit"
     },
     "alternativesLinks": [],
@@ -5022,13 +5065,13 @@ export const products = [
       "title": "Buy CD4001BE Online India"
     },
     "pinoutImage": {
-      "filename": "cd4001be-pinout-diagram.webp",
-      "alt": "cd4001be-pinout-diagram.webp",
+      "filename": "cd4001be-pinout-diagram-v2.webp",
+      "alt": "cd4001be-pinout-diagram-v2.webp",
       "title": "CD4001BE Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "cd4001be-application-circuit.webp",
-      "alt": "cd4001be-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "CD4001BE Application Circuit"
     },
     "alternativesLinks": [],
@@ -5124,13 +5167,13 @@ export const products = [
       "title": "Buy ULN2804A Online India"
     },
     "pinoutImage": {
-      "filename": "uln2804a-pinout-diagram.webp",
-      "alt": "uln2804a-pinout-diagram.webp",
+      "filename": "uln2804a-pinout-diagram-v2.webp",
+      "alt": "uln2804a-pinout-diagram-v2.webp",
       "title": "ULN2804A Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "uln2804a-application-circuit.webp",
-      "alt": "uln2804a-application-circuit.webp",
+      "filename": "uln2804a-application-circuit-v2.webp",
+      "alt": "uln2804a-application-circuit-v2.webp",
       "title": "ULN2804A Application Circuit"
     },
     "alternativesLinks": [],
@@ -5216,13 +5259,13 @@ export const products = [
       "title": "Buy A2031 Online India"
     },
     "pinoutImage": {
-      "filename": "a2031-pinout-diagram.webp",
-      "alt": "a2031-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "A2031 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "a2031-application-circuit.webp",
-      "alt": "a2031-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "A2031 Application Circuit"
     },
     "alternativesLinks": [],
@@ -5295,13 +5338,13 @@ export const products = [
       "title": "Buy EL817C Online India"
     },
     "pinoutImage": {
-      "filename": "el817c-pinout-diagram.webp",
-      "alt": "el817c-pinout-diagram.webp",
+      "filename": "el817c-pinout-diagram-v2.webp",
+      "alt": "el817c-pinout-diagram-v2.webp",
       "title": "EL817C Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "el817c-application-circuit.webp",
-      "alt": "el817c-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "EL817C Application Circuit"
     },
     "alternativesLinks": [],
@@ -5384,13 +5427,13 @@ export const products = [
       "title": "Buy LM2576ADJ Online India"
     },
     "pinoutImage": {
-      "filename": "lm2576adj-pinout-diagram.webp",
-      "alt": "lm2576adj-pinout-diagram.webp",
+      "filename": "lm2576adj-pinout-diagram-v2.webp",
+      "alt": "lm2576adj-pinout-diagram-v2.webp",
       "title": "LM2576ADJ Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "lm2576adj-application-circuit.webp",
-      "alt": "lm2576adj-application-circuit.webp",
+      "filename": "lm2576adj-application-circuit-v2.webp",
+      "alt": "lm2576adj-application-circuit-v2.webp",
       "title": "LM2576ADJ Application Circuit"
     },
     "alternativesLinks": [],
@@ -5604,13 +5647,13 @@ export const products = [
       "title": "Buy ATMEGA32A-AU Online India"
     },
     "pinoutImage": {
-      "filename": "atmega32aau-pinout-diagram.webp",
-      "alt": "atmega32aau-pinout-diagram.webp",
+      "filename": "atmega32aau-pinout-diagram-v2.webp",
+      "alt": "atmega32aau-pinout-diagram-v2.webp",
       "title": "ATMEGA32A-AU Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "atmega32aau-application-circuit.webp",
-      "alt": "atmega32aau-application-circuit.webp",
+      "filename": "atmega32aau-application-circuit-v2.webp",
+      "alt": "atmega32aau-application-circuit-v2.webp",
       "title": "ATMEGA32A-AU Application Circuit"
     },
     "alternativesLinks": [],
@@ -5694,13 +5737,13 @@ export const products = [
       "title": "Buy MG82F6D17AE20 Online India"
     },
     "pinoutImage": {
-      "filename": "mg82f6d17ae20-pinout-diagram.webp",
-      "alt": "mg82f6d17ae20-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "MG82F6D17AE20 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "mg82f6d17ae20-application-circuit.webp",
-      "alt": "mg82f6d17ae20-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "MG82F6D17AE20 Application Circuit"
     },
     "alternativesLinks": [],
@@ -5773,13 +5816,13 @@ export const products = [
       "title": "Buy STM8S003K3T6 Online India"
     },
     "pinoutImage": {
-      "filename": "stm8s003k3t6-pinout-diagram.webp",
-      "alt": "stm8s003k3t6-pinout-diagram.webp",
+      "filename": "stm8s003k3t6-pinout-diagram-v2.webp",
+      "alt": "stm8s003k3t6-pinout-diagram-v2.webp",
       "title": "STM8S003K3T6 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "stm8s003k3t6-application-circuit.webp",
-      "alt": "stm8s003k3t6-application-circuit.webp",
+      "filename": "stm8s003k3t6-application-circuit-v2.webp",
+      "alt": "stm8s003k3t6-application-circuit-v2.webp",
       "title": "STM8S003K3T6 Application Circuit"
     },
     "alternativesLinks": [],
@@ -5867,13 +5910,13 @@ export const products = [
       "title": "Buy IN1307DT Online India"
     },
     "pinoutImage": {
-      "filename": "in1307dt-pinout-diagram.webp",
-      "alt": "in1307dt-pinout-diagram.webp",
+      "filename": "in1307dt-pinout-diagram-v2.webp",
+      "alt": "in1307dt-pinout-diagram-v2.webp",
       "title": "IN1307DT Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "in1307dt-application-circuit.webp",
-      "alt": "in1307dt-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "IN1307DT Application Circuit"
     },
     "alternativesLinks": [],
@@ -5949,13 +5992,13 @@ export const products = [
       "title": "Buy PCF85163T Online India"
     },
     "pinoutImage": {
-      "filename": "pcf85163t-pinout-diagram.webp",
-      "alt": "pcf85163t-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "PCF85163T Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "pcf85163t-application-circuit.webp",
-      "alt": "pcf85163t-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "PCF85163T Application Circuit"
     },
     "alternativesLinks": [],
@@ -6026,13 +6069,13 @@ export const products = [
       "title": "Buy TBD62083APG Online India"
     },
     "pinoutImage": {
-      "filename": "tbd62083apg-pinout-diagram.webp",
-      "alt": "tbd62083apg-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "TBD62083APG Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "tbd62083apg-application-circuit.webp",
-      "alt": "tbd62083apg-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "TBD62083APG Application Circuit"
     },
     "alternativesLinks": [],
@@ -6103,13 +6146,13 @@ export const products = [
       "title": "Buy CD4060BL Online India"
     },
     "pinoutImage": {
-      "filename": "cd4060bl-pinout-diagram.webp",
-      "alt": "cd4060bl-pinout-diagram.webp",
+      "filename": "cd4060bl-pinout-diagram-v2.webp",
+      "alt": "cd4060bl-pinout-diagram-v2.webp",
       "title": "CD4060BL Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "cd4060bl-application-circuit.webp",
-      "alt": "cd4060bl-application-circuit.webp",
+      "filename": "cd4060bl-application-circuit-v2.webp",
+      "alt": "cd4060bl-application-circuit-v2.webp",
       "title": "CD4060BL Application Circuit"
     },
     "alternativesLinks": [],
@@ -6201,13 +6244,13 @@ export const products = [
       "title": "Buy SN74HCT00N Online India"
     },
     "pinoutImage": {
-      "filename": "sn74hct00n-pinout-diagram.webp",
-      "alt": "sn74hct00n-pinout-diagram.webp",
+      "filename": "sn74hct00n-pinout-diagram-v2.webp",
+      "alt": "sn74hct00n-pinout-diagram-v2.webp",
       "title": "SN74HCT00N Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "sn74hct00n-application-circuit.webp",
-      "alt": "sn74hct00n-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "SN74HCT00N Application Circuit"
     },
     "alternativesLinks": [],
@@ -6299,13 +6342,13 @@ export const products = [
       "title": "Buy CD4047BE Online India"
     },
     "pinoutImage": {
-      "filename": "cd4047be-pinout-diagram.webp",
-      "alt": "cd4047be-pinout-diagram.webp",
+      "filename": "cd4047be-pinout-diagram-v2.webp",
+      "alt": "cd4047be-pinout-diagram-v2.webp",
       "title": "CD4047BE Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "cd4047be-application-circuit.webp",
-      "alt": "cd4047be-application-circuit.webp",
+      "filename": "cd4047be-application-circuit-v2.webp",
+      "alt": "cd4047be-application-circuit-v2.webp",
       "title": "CD4047BE Application Circuit"
     },
     "alternativesLinks": [],
@@ -6410,13 +6453,13 @@ export const products = [
       "title": "Buy ATMEGA16A-PU Online India"
     },
     "pinoutImage": {
-      "filename": "atmega16apu-pinout-diagram.webp",
-      "alt": "atmega16apu-pinout-diagram.webp",
+      "filename": "atmega16apu-pinout-diagram-v2.webp",
+      "alt": "atmega16apu-pinout-diagram-v2.webp",
       "title": "ATMEGA16A-PU Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "atmega16apu-application-circuit.webp",
-      "alt": "atmega16apu-application-circuit.webp",
+      "filename": "atmega16apu-application-circuit-v2.webp",
+      "alt": "atmega16apu-application-circuit-v2.webp",
       "title": "ATMEGA16A-PU Application Circuit"
     },
     "alternativesLinks": [],
@@ -6503,13 +6546,13 @@ export const products = [
       "title": "Buy BYQ28E200 Online India"
     },
     "pinoutImage": {
-      "filename": "byq28e200-pinout-diagram.webp",
-      "alt": "byq28e200-pinout-diagram.webp",
+      "filename": "byq28e200-pinout-diagram-v2.webp",
+      "alt": "byq28e200-pinout-diagram-v2.webp",
       "title": "BYQ28E200 Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "byq28e200-application-circuit.webp",
-      "alt": "byq28e200-application-circuit.webp",
+      "filename": "byq28e200-application-circuit-v2.webp",
+      "alt": "byq28e200-application-circuit-v2.webp",
       "title": "BYQ28E200 Application Circuit"
     },
     "alternativesLinks": [],
@@ -6573,13 +6616,13 @@ export const products = [
       "title": "Buy NSIP83086CD Online India"
     },
     "pinoutImage": {
-      "filename": "nsip83086cd-pinout-diagram.webp",
-      "alt": "nsip83086cd-pinout-diagram.webp",
+      "filename": "",
+      "alt": "",
       "title": "NSIP83086CD Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "nsip83086cd-application-circuit.webp",
-      "alt": "nsip83086cd-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "NSIP83086CD Application Circuit"
     },
     "alternativesLinks": [],
@@ -6649,13 +6692,13 @@ export const products = [
       "title": "Buy CD74HC4514E Online India"
     },
     "pinoutImage": {
-      "filename": "cd74hc4514e-pinout-diagram.webp",
-      "alt": "cd74hc4514e-pinout-diagram.webp",
+      "filename": "cd74hc4514e-pinout-diagram-v2.webp",
+      "alt": "cd74hc4514e-pinout-diagram-v2.webp",
       "title": "CD74HC4514E Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "cd74hc4514e-application-circuit.webp",
-      "alt": "cd74hc4514e-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "CD74HC4514E Application Circuit"
     },
     "alternativesLinks": [],
@@ -6754,13 +6797,13 @@ export const products = [
       "title": "Buy HCF4075BEY Online India"
     },
     "pinoutImage": {
-      "filename": "hcf4075bey-pinout-diagram.webp",
-      "alt": "hcf4075bey-pinout-diagram.webp",
+      "filename": "hcf4075bey-pinout-diagram-v2.webp",
+      "alt": "hcf4075bey-pinout-diagram-v2.webp",
       "title": "HCF4075BEY Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "hcf4075bey-application-circuit.webp",
-      "alt": "hcf4075bey-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "HCF4075BEY Application Circuit"
     },
     "alternativesLinks": [],
@@ -6779,25 +6822,25 @@ export const products = [
     "categoryLabel": "Electronic Components",
     "categoryGroup": "Semiconductors",
     "brand": "STMicroelectronics",
-    "package": "Plastic DIP",
-    "pins": "",
-    "supplyVoltage": "3V–15V",
+    "package": "DIP-24",
+    "pins": "24",
+    "supplyVoltage": "3V–20V",
     "currentOutput": "—",
     "applications": "Differential signal routing, audio switching, data acquisition, test instrumentation",
-    "alternatives": "CD4051BE, ADG508",
-    "datasheetUrl": "https://www.st.com/resource/en/datasheet/hcf4097b.pdf",
+    "alternatives": "CD4097BE",
+    "datasheetUrl": "https://www.st.com/resource/en/datasheet/hcf4097.pdf",
     "priority": "Low",
-    "shortDescription": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a plastic DIP. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
-    "longDescription": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a plastic DIP. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
-    "keySpecsRaw": "• Package: Plastic DIP\n• Channels: 8 differential\n• Supply: 3V–15V\n• On resistance: ~80Ω at 10V\n• Temp: -55°C to +125°C",
+    "shortDescription": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a 24-pin plastic DIP. Three address inputs connect one of eight channel pairs to the common X and Y pins, and an inhibit input turns every channel off. ST specifies a 3V–20V supply and an on-resistance of 180Ω typical at 10V, or 125Ω at 15V. For differential signal routing, audio switching, and data acquisition.",
+    "longDescription": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a 24-pin plastic DIP. Three address inputs connect one of eight channel pairs to the common X and Y pins, and an inhibit input turns every channel off. ST specifies a 3V–20V supply and an on-resistance of 180Ω typical at 10V, or 125Ω at 15V. For differential signal routing, audio switching, and data acquisition.",
+    "keySpecsRaw": "• Package: DIP-24\n• Channels: 8 differential\n• Supply: 3V–20V\n• On resistance: 180Ω typ (400Ω max) at 10V, 125Ω typ (240Ω max) at 15V\n• Temp: -55°C to +125°C",
     "specs": {
-      "Package": "Plastic DIP",
+      "Package": "DIP-24",
       "Channels": "8 differential",
-      "Supply": "3V–15V",
-      "On resistance": "~80Ω at 10V",
+      "Supply": "3V–20V",
+      "On resistance": "180Ω typ (400Ω max) at 10V, 125Ω typ (240Ω max) at 15V",
       "Temp": "-55°C to +125°C"
     },
-    "metaTitle": "HCF4097BE – Differential 8-channel analog multiplexer | Buy India",
+    "metaTitle": "HCF4097BE – Differential 8-channel analog MUX | Buy India",
     "metaDescription": "Buy HCF4097BE from Mirai Technologies Mumbai. Differential 8-channel analog multiplexer. Authorized distributor. Fast pan-India delivery.",
     "primaryKeyword": "HCF4097BE buy India",
     "lsiKeywords": "HCF4097BE price India, HCF4097BE datasheet, HCF4097BE distributor Mumbai, buy hcf4097be online",
@@ -6817,7 +6860,7 @@ export const products = [
       },
       {
         "q": "What is the supply voltage of HCF4097BE?",
-        "a": "The HCF4097BE has 3V–15V supply voltage. See the official HCF4097BE datasheet for complete electrical specifications."
+        "a": "The HCF4097BE works from a 3V to 20V supply, the recommended operating range in ST's HCF4097B datasheet. Input voltages must stay between 0V and the supply voltage."
       },
       {
         "q": "Can I buy HCF4097BE in bulk from Mirai Technologies?",
@@ -6830,25 +6873,31 @@ export const products = [
       "title": "Buy HCF4097BE Online India"
     },
     "pinoutImage": {
-      "filename": "hcf4097be-pinout-diagram.webp",
-      "alt": "hcf4097be-pinout-diagram.webp",
+      "filename": "hcf4097be-pinout-diagram-v2.webp",
+      "alt": "hcf4097be-pinout-diagram-v2.webp",
       "title": "HCF4097BE Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "hcf4097be-application-circuit.webp",
-      "alt": "hcf4097be-application-circuit.webp",
+      "filename": "",
+      "alt": "",
       "title": "HCF4097BE Application Circuit"
     },
     "alternativesLinks": [],
     "relatedLinks": [],
     "fbtLinks": [],
-    "specCheck": null,
-    "altMatches": [
-      [
-        "ADG508",
-        "integrated-circuit/dg508"
+    "specCheck": {
+      "checked": "2026-12-23",
+      "sources": [
+        {
+          "maker": "STMicroelectronics",
+          "title": "HCF4097B Analog Differential 8 Channel Multiplexer/Demultiplexer",
+          "docNumber": "",
+          "revision": "September 2002",
+          "url": "https://www.st.com/resource/en/datasheet/hcf4097.pdf"
+        }
       ]
-    ]
+    },
+    "altMatches": []
   },
   {
     "id": "mb6s",
@@ -6911,13 +6960,13 @@ export const products = [
       "title": "Buy MB6S Online India"
     },
     "pinoutImage": {
-      "filename": "mb6s-pinout-diagram.webp",
-      "alt": "mb6s-pinout-diagram.webp",
+      "filename": "mb6s-pinout-diagram-v2.webp",
+      "alt": "mb6s-pinout-diagram-v2.webp",
       "title": "MB6S Pinout Diagram"
     },
     "appCircuitImage": {
-      "filename": "mb6s-application-circuit.webp",
-      "alt": "mb6s-application-circuit.webp",
+      "filename": "mb6s-application-circuit-v2.webp",
+      "alt": "mb6s-application-circuit-v2.webp",
       "title": "MB6S Application Circuit"
     },
     "alternativesLinks": [],

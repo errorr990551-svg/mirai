@@ -6684,10 +6684,10 @@
           "brand": "Vishay",
           "channel": "N-channel logic level",
           "polarity": "N-channel logic level",
-          "ratings": "20 V | 2.6 A | 85 mΩ",
+          "ratings": "20 V | 2.6 A | 57 mΩ",
           "vds": "20 V",
           "id": "2.6 A",
-          "rdsOn": "85 mΩ",
+          "rdsOn": "57 mΩ",
           "package": "SOT-23",
           "application": "Compact 3.3 V and 5 V controller boards"
         }
@@ -7019,7 +7019,7 @@
                 "@type": "Brand",
                 "name": "Vishay"
               },
-              "description": "Si2302CDS N-channel logic level MOSFET in SOT-23 package (20 V | 2.6 A | 85 mΩ). Suitable for Compact 3.3 V and 5 V controller boards. Available with Certificate of Conformance from Mirai Technologies."
+              "description": "Si2302CDS N-channel logic level MOSFET in SOT-23 package (20 V | 2.6 A | 57 mΩ). Suitable for Compact 3.3 V and 5 V controller boards. Available with Certificate of Conformance from Mirai Technologies."
             }
           ]
         }
@@ -27753,7 +27753,7 @@
           "channel": "N-channel logic level",
           "vds": "20 V",
           "id": "2.6 A",
-          "rdsOn": "85 mΩ",
+          "rdsOn": "57 mΩ",
           "package": "SOT-23",
           "application": "3.3 V and 5 V microcontroller switching"
         },
@@ -28246,14 +28246,14 @@
           "partNumber": "SI2302",
           "manufacturer": "Vishay",
           "polarity": "N-channel logic level",
-          "ratings": "20 V | 85 mΩ max at 4.5 V",
+          "ratings": "20 V | 57 mΩ max at 4.5 V",
           "package": "SOT-23",
           "application": "3.3 V and 5 V embedded boards",
           "brand": "Vishay",
           "channel": "N-channel logic level",
           "type": "N-channel logic level",
           "vDs": "20 V",
-          "rDsOn": "85 mΩ max at 4.5 V"
+          "rDsOn": "57 mΩ max at 4.5 V"
         }
       ],
       "howToPick": {
@@ -28792,14 +28792,14 @@
           "partNumber": "SI2302",
           "manufacturer": "Vishay",
           "polarity": "N-channel logic level",
-          "ratings": "20 V | 85 mΩ max at 4.5 V",
+          "ratings": "20 V | 57 mΩ max at 4.5 V",
           "package": "SOT-23",
           "application": "Compact embedded control and logic-level load switching",
           "brand": "Vishay",
           "channel": "N-channel logic level",
           "type": "N-channel logic level",
           "vDs": "20 V",
-          "rDsOn": "85 mΩ max at 4.5 V"
+          "rDsOn": "57 mΩ max at 4.5 V"
         }
       ],
       "howToPick": {
@@ -29339,14 +29339,14 @@
           "partNumber": "SI2302",
           "manufacturer": "Vishay",
           "polarity": "N-channel logic level",
-          "ratings": "20 V | 85 mΩ max at 4.5 V",
+          "ratings": "20 V | 57 mΩ max at 4.5 V",
           "package": "SOT-23",
           "application": "Sub-5V logic switching on IoT sensor nodes",
           "brand": "Vishay",
           "channel": "N-channel logic level",
           "type": "N-channel logic level",
           "vDs": "20 V",
-          "rDsOn": "85 mΩ max at 4.5 V"
+          "rDsOn": "57 mΩ max at 4.5 V"
         }
       ],
       "howToPick": {
@@ -30430,14 +30430,14 @@
           "partNumber": "SI2302",
           "manufacturer": "Vishay",
           "polarity": "N-channel logic level",
-          "ratings": "20 V | 85 mΩ max at 4.5 V",
+          "ratings": "20 V | 57 mΩ max at 4.5 V",
           "package": "SOT-23",
           "application": "Compact embedded control and logic-level load switching",
           "brand": "Vishay",
           "channel": "N-channel logic level",
           "type": "N-channel logic level",
           "vDs": "20 V",
-          "rDsOn": "85 mΩ max at 4.5 V"
+          "rDsOn": "57 mΩ max at 4.5 V"
         }
       ],
       "howToPick": {
@@ -30982,14 +30982,14 @@
           "partNumber": "SI2302",
           "manufacturer": "Vishay",
           "polarity": "N-channel logic level",
-          "ratings": "20 V | 85 mΩ max at 4.5 V",
+          "ratings": "20 V | 57 mΩ max at 4.5 V",
           "package": "SOT-23",
           "application": "Sensor nodes and 3.3V/5V logic interfacing",
           "brand": "Vishay",
           "channel": "N-channel logic level",
           "type": "N-channel logic level",
           "vDs": "20 V",
-          "rDsOn": "85 mΩ max at 4.5 V"
+          "rDsOn": "57 mΩ max at 4.5 V"
         }
       ],
       "howToPick": {
@@ -36692,8 +36692,8 @@
           "vds": "20 V",
           "iD": "2.6 A",
           "id": "2.6 A",
-          "rDsOn": "85 mΩ",
-          "rdsOn": "85 mΩ",
+          "rDsOn": "57 mΩ",
+          "rdsOn": "57 mΩ",
           "package": "SOT-23",
           "application": "Compact 3.3 V and 5 V controller boards"
         }

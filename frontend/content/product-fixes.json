@@ -1,5 +1,5 @@
 {
- "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json). \"related\" adds links under \"See Also\": [{ part, label, slug }]. A replaced picture gets a new file name (-v2), because Cloudflare and browsers keep the old file for 7 days.",
+ "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json). \"related\" adds links under \"See Also\": [{ part, label, slug }]. A replaced picture gets a new file name (-v2), because Cloudflare and browsers keep the old file for 7 days. A picture field set to \"\" takes that picture off the page.",
  "SN74LS06N": {
   "checked": "2026-12-17",
   "verified": true,
@@ -13,7 +13,9 @@
   "set": {
    "Key Specifications": "• Package: DIP-14\n• Channels: 6 inverting\n• Output: Open-collector 30V/40mA\n• Supply: 4.5V–5.5V\n• Delay: 15ns max low-to-high, 20ns max high-to-low\n• Temp: 0°C to +70°C",
    "Supply Voltage": "4.5V–5.5V",
-   "FAQ A2": "The SN74LS06N has 4.5V–5.5V supply voltage. See the official SN74LS06N datasheet for complete electrical specifications."
+   "FAQ A2": "The SN74LS06N has 4.5V–5.5V supply voltage. See the official SN74LS06N datasheet for complete electrical specifications.",
+   "Pinout Image Filename": "sn74ls06n-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "sn74ls06n-application-circuit-v2.webp"
   },
   "guide": [
    {
@@ -134,7 +136,9 @@
    "FAQ A2": "The UA741CP has ±5V to ±15V supply voltage. See the official UA741CP datasheet for complete electrical specifications.",
    "Meta Title (≤60 chars)": "UA741CP – Classic 741 op-amp, ±15V supply | Buy India",
    "Meta Description (≤160 chars)": "Buy UA741CP from Mirai Technologies Mumbai. Classic 741 op-amp, 0.5V/µs slew rate, ±15V supply. ₹3.75/pc. Authorized distributor. Fast pan-India delivery.",
-   "LSI Keywords": "UA741CP price India, LM741 price India, LM741CN price India, UA741CP datasheet, UA741CP distributor Mumbai, buy ua741cp online"
+   "LSI Keywords": "UA741CP price India, LM741 price India, LM741CN price India, UA741CP datasheet, UA741CP distributor Mumbai, buy ua741cp online",
+   "Pinout Image Filename": "ua741cp-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "ua741cp-application-circuit-v2.webp"
   },
   "guide": [
    {
@@ -298,7 +302,9 @@
   "set": {
    "Short Description (50-80 words)": "SN74HC541DWR is an octal 3-state buffer in SOIC-20 SMD. Non-inverting. Dual active-low OE inputs. High-current outputs drive bus lines directly or up to 15 LSTTL loads. For microprocessor bus buffering and data bus expansion.",
    "Key Specifications": "• Package: SOIC-20 SMD\n• Channels: 8 non-inverting\n• Output: 3-state\n• Supply: 2V–6V\n• Drive: 6mA at 4.5V, up to 15 LSTTL loads\n• Propagation: 10ns typical\n• Temp: -40°C to +85°C",
-   "Current/Output": "6mA at 4.5V (±35mA absolute max)"
+   "Current/Output": "6mA at 4.5V (±35mA absolute max)",
+   "Pinout Image Filename": "sn74hc541dwr-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "CD4046BE": {
@@ -313,7 +319,9 @@
   },
   "set": {
    "Short Description (50-80 words)": "CD4046BE is a CMOS PLL with integrated VCO and two phase comparators in DIP-16. VCO up to 1.4MHz (typical, at 10V). For FM demodulation, frequency synthesis, tone decoding, and clock recovery.",
-   "Key Specifications": "• Package: DIP-16\n• Supply: 3V–18V (5V–18V for PLL operation)\n• VCO frequency: up to 1.4MHz typical at 10V\n• Phase comparators: 2\n• Standby current: 20µA max at 5V (VCO inhibited)\n• Temp: -55°C to +125°C"
+   "Key Specifications": "• Package: DIP-16\n• Supply: 3V–18V (5V–18V for PLL operation)\n• VCO frequency: up to 1.4MHz typical at 10V\n• Phase comparators: 2\n• Standby current: 20µA max at 5V (VCO inhibited)\n• Temp: -55°C to +125°C",
+   "Pinout Image Filename": "cd4046be-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "cd4046be-application-circuit-v2.webp"
   }
  },
  "ADS1230IPW": {
@@ -332,7 +340,9 @@
    "Package": "TSSOP-16",
    "Pins": "16",
    "Supply Voltage": "2.7V–5.3V",
-   "FAQ A2": "The ADS1230IPW has 2.7V–5.3V supply voltage. See the official ADS1230IPW datasheet for complete electrical specifications."
+   "FAQ A2": "The ADS1230IPW has 2.7V–5.3V supply voltage. See the official ADS1230IPW datasheet for complete electrical specifications.",
+   "Pinout Image Filename": "ads1230ipw-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "ads1230ipw-application-circuit-v2.webp"
   }
  },
  "LF357N": {
@@ -349,7 +359,9 @@
    "Short Description (50-80 words)": "LF357N is a wide-bandwidth JFET-input op-amp in DIP-8. 20MHz gain-bandwidth and 50V/µs slew rate (both specified at a gain of 5), 30pA typical input bias. For video amplifiers, active filters, sample-and-hold circuits, and fast comparators.",
    "Key Specifications": "• Package: DIP-8\n• GBW: 20MHz (gain of 5)\n• Slew: 50V/µs (gain of 5)\n• Input bias: 30pA typ, 200pA max\n• Supply: ±15V (±18V absolute max)\n• Offset: 3mV typ, 10mV max",
    "Supply Voltage": "±15V",
-   "FAQ A2": "The LF357N has ±15V supply voltage. See the official LF357N datasheet for complete electrical specifications."
+   "FAQ A2": "The LF357N has ±15V supply voltage. See the official LF357N datasheet for complete electrical specifications.",
+   "Pinout Image Filename": "lf357n-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "lf357n-application-circuit-v2.webp"
   }
  },
  "OP07CP": {
@@ -366,7 +378,9 @@
    "Short Description (50-80 words)": "OP07CP has ±60µV typical offset and ±0.5µV/°C typical drift in DIP-8. 600kHz GBW. For thermocouple amplifiers, strain gauge bridges, and precision instrumentation requiring minimal offset and drift.",
    "Key Specifications": "• Package: DIP-8\n• Offset: ±60µV typ\n• Drift: ±0.5µV/°C typ\n• GBW: 600kHz\n• Slew: 0.3V/µs\n• Bias: ±1.8nA typ\n• Supply: ±3V–±18V\n• Noise: 0.38µV p-p (0.1Hz–10Hz)",
    "Meta Title (≤60 chars)": "OP07CP – Precision op-amp, ±60µV typical offset | Buy India",
-   "Meta Description (≤160 chars)": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±60µV typical offset, 0.6MHz GBW. ₹24/pc. Authorized distributor. Fast pan-India delivery."
+   "Meta Description (≤160 chars)": "Buy OP07CP from Mirai Technologies Mumbai. Precision op-amp, ±60µV typical offset, 0.6MHz GBW. ₹24/pc. Authorized distributor. Fast pan-India delivery.",
+   "Pinout Image Filename": "op07cp-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "op07cp-application-circuit-v2.webp"
   }
  },
  "CD4060BL": {
@@ -383,7 +397,9 @@
    "Short Description (50-80 words)": "CD4060BL is a 14-stage binary counter with integrated oscillator in DIP-16. External RC or crystal oscillator. Ten outputs (Q4–Q10, Q12–Q14) give clock divisions. For timers, frequency dividers, and oscillator circuits.",
    "Key Specifications": "• Package: DIP-16\n• Stages: 14-stage binary counter\n• Oscillator: Built-in RC/crystal\n• Supply: 3V–18V\n• Outputs: Q4–Q10, Q12–Q14\n• Temp: -55°C to +125°C",
    "Supply Voltage": "3V–18V",
-   "FAQ A2": "The CD4060BL has 3V–18V supply voltage. See the official CD4060BL datasheet for complete electrical specifications."
+   "FAQ A2": "The CD4060BL has 3V–18V supply voltage. See the official CD4060BL datasheet for complete electrical specifications.",
+   "Pinout Image Filename": "cd4060bl-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "cd4060bl-application-circuit-v2.webp"
   }
  },
  "SN74HCT00N": {
@@ -397,7 +413,9 @@
    "url": "https://www.ti.com/lit/ds/symlink/sn74hct00.pdf"
   },
   "set": {
-   "Key Specifications": "• Package: DIP-14\n• Gates: 4 × 2-input NAND\n• Family: HCT (TTL-input compatible)\n• Supply: 4.5V–5.5V only\n• VIH: 2V (TTL threshold)\n• Propagation: 10ns typical\n• Temp: -40°C to +85°C"
+   "Key Specifications": "• Package: DIP-14\n• Gates: 4 × 2-input NAND\n• Family: HCT (TTL-input compatible)\n• Supply: 4.5V–5.5V only\n• VIH: 2V (TTL threshold)\n• Propagation: 10ns typical\n• Temp: -40°C to +85°C",
+   "Pinout Image Filename": "sn74hct00n-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "CD4047BE": {
@@ -414,7 +432,9 @@
    "Short Description (50-80 words)": "CD4047BE is a CMOS monostable/astable multivibrator with external R-C timing in DIP-14. 3V–18V. Q and Q-bar outputs. Popular for low-cost inverter oscillator circuits and one-shot pulse generators.",
    "Key Specifications": "• Package: DIP-14\n• Supply: 3V–18V\n• Modes: Monostable + Astable\n• Timing: External R and C\n• Outputs: Q and Q-bar\n• Astable: f ≈ 1/(4.4×R×C)\n• Monostable: t = 2.48×R×C",
    "Supply Voltage": "3V–18V",
-   "FAQ A2": "The CD4047BE has 3V–18V supply voltage. See the official CD4047BE datasheet for complete electrical specifications."
+   "FAQ A2": "The CD4047BE has 3V–18V supply voltage. See the official CD4047BE datasheet for complete electrical specifications.",
+   "Pinout Image Filename": "cd4047be-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "cd4047be-application-circuit-v2.webp"
   }
  },
  "CD74HC4514E": {
@@ -428,7 +448,9 @@
    "url": "https://www.ti.com/lit/ds/symlink/cd74hc4514.pdf"
   },
   "set": {
-   "Key Specifications": "• Package: DIP-24\n• Supply: 2V–6V\n• Outputs: 16 active-high\n• Latch: Yes (LE input)\n• Propagation: 23ns typ at 5V (select to output)"
+   "Key Specifications": "• Package: DIP-24\n• Supply: 2V–6V\n• Outputs: 16 active-high\n• Latch: Yes (LE input)\n• Propagation: 23ns typ at 5V (select to output)",
+   "Pinout Image Filename": "cd74hc4514e-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "CD4001BE": {
@@ -444,7 +466,9 @@
   "set": {
    "Key Specifications": "• Package: DIP-14\n• Gates: 4 × 2-input NOR\n• Supply: 3V–18V\n• Propagation: 60ns typ at 10V\n• Quiescent: 0.25µA max at 5V (25°C)\n• Temp: -55°C to +125°C",
    "Category": "Integrated Circuit",
-   "URL Slug": "integrated-circuit/cd4001be"
+   "URL Slug": "integrated-circuit/cd4001be",
+   "Pinout Image Filename": "cd4001be-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "LM2576ADJ": {
@@ -463,7 +487,9 @@
    "FAQ A2": "The LM2576ADJ accepts up to 40V input. See the official LM2576ADJ datasheet for complete electrical specifications.",
    "Category": "Voltage Regulator",
    "URL Slug": "voltage-regulator/lm2576adj",
-   "LSI Keywords": "LM2576ADJ price India, LM2576T-ADJ price India, LM2576T-5.0 price India, LM2576T-12 price India, LM2576HVT-ADJ price India, LM2576ADJ datasheet, LM2576ADJ distributor Mumbai, buy lm2576adj online"
+   "LSI Keywords": "LM2576ADJ price India, LM2576T-ADJ price India, LM2576T-5.0 price India, LM2576T-12 price India, LM2576HVT-ADJ price India, LM2576ADJ datasheet, LM2576ADJ distributor Mumbai, buy lm2576adj online",
+   "Pinout Image Filename": "lm2576adj-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "lm2576adj-application-circuit-v2.webp"
   },
   "guide": [
    {
@@ -608,7 +634,9 @@
   },
   "set": {
    "Short Description (50-80 words)": "STM8S003F3P6TR is an 8-bit STM8 MCU in TSSOP-20 SMD. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. UART, SPI, I2C, ADC. For home appliances, BLDC motor control, smart meters, and IoT.",
-   "Key Specifications": "• Package: TSSOP-20 SMD\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• ADC: 10-bit\n• Interfaces: UART, SPI, I2C\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C"
+   "Key Specifications": "• Package: TSSOP-20 SMD\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• ADC: 10-bit\n• Interfaces: UART, SPI, I2C\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C",
+   "Pinout Image Filename": "stm8s003f3p6tr-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "stm8s003f3p6tr-application-circuit-v2.webp"
   }
  },
  "STM8S003K3T6": {
@@ -623,7 +651,9 @@
   },
   "set": {
    "Short Description (50-80 words)": "STM8S003K3T6 is an STM8S MCU in LQFP-32. 16MHz, 8KB Flash, 1KB RAM, 128-byte data EEPROM. Timers, UART, SPI, I2C, ADC. For home appliances, motor control, and building automation.",
-   "Key Specifications": "• Package: LQFP-32 SMD\n• Core: 8-bit STM8\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C"
+   "Key Specifications": "• Package: LQFP-32 SMD\n• Core: 8-bit STM8\n• Clock: 16MHz\n• Flash: 8KB\n• RAM: 1KB\n• EEPROM: 128 bytes\n• Supply: 2.95V–5.5V\n• Temp: -40°C to +85°C",
+   "Pinout Image Filename": "stm8s003k3t6-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "stm8s003k3t6-application-circuit-v2.webp"
   }
  },
  "P55NF06": {
@@ -641,7 +671,9 @@
    "Key Specifications": "• Package: TO-220\n• Vds: 60V\n• Id: 50A\n• Rds(on): 18mΩ max (15mΩ typ)\n• Qg: 44.5nC typ\n• Pd: 110W\n• Temp: -55°C to +175°C",
    "Current/Output": "50A Id",
    "Meta Title (≤60 chars)": "P55NF06 – N-ch MOSFET, 60V, 50A, TO-220 | Buy India",
-   "Meta Description (≤160 chars)": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 50A, 18mΩ max Rds(on). ₹13/pc. Authorized distributor. Fast pan-India delivery."
+   "Meta Description (≤160 chars)": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 50A, 18mΩ max Rds(on). ₹13/pc. Authorized distributor. Fast pan-India delivery.",
+   "Pinout Image Filename": "p55nf06-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "p55nf06-application-circuit-v2.webp"
   }
  },
  "STW4N150": {
@@ -656,7 +688,9 @@
   },
   "set": {
    "Key Specifications": "• Package: TO-247\n• Vds: 1500V\n• Id: 4A\n• Vgs: ±30V\n• Pd: 160W (TO-247)\n• Rds(on): 7Ω max (6Ω typ)\n• Temp: -55°C to +150°C",
-   "Alternatives": "STW5N150"
+   "Alternatives": "STW5N150",
+   "Pinout Image Filename": "stw4n150-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "stw4n150-application-circuit-v2.webp"
   }
  },
  "ULN2804A": {
@@ -677,17 +711,32 @@
    "Meta Title (≤60 chars)": "ULN2804A – 8-ch Darlington array, 6–15V CMOS | Buy India",
    "Meta Description (≤160 chars)": "Buy ULN2804A from Mirai Technologies Mumbai. 8-ch Darlington array for 6–15V CMOS, 50V/500mA. ₹16/pc. Authorized distributor. Fast pan-India delivery.",
    "Category": "Integrated Circuit",
-   "URL Slug": "integrated-circuit/uln2804a"
+   "URL Slug": "integrated-circuit/uln2804a",
+   "Pinout Image Filename": "uln2804a-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "uln2804a-application-circuit-v2.webp"
   }
  },
  "HCF4097BE": {
-  "checked": "2026-12-10",
-  "verified": false,
+  "checked": "2026-12-23",
+  "verified": true,
+  "source": {
+   "maker": "STMicroelectronics",
+   "title": "HCF4097B Analog Differential 8 Channel Multiplexer/Demultiplexer",
+   "docNumber": "",
+   "revision": "September 2002",
+   "url": "https://www.st.com/resource/en/datasheet/hcf4097.pdf"
+  },
   "set": {
-   "Short Description (50-80 words)": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a plastic DIP. 3V–15V. For differential signal routing, audio switching, and data acquisition.",
-   "Key Specifications": "• Package: Plastic DIP\n• Channels: 8 differential\n• Supply: 3V–15V\n• On resistance: ~80Ω at 10V\n• Temp: -55°C to +125°C",
-   "Package": "Plastic DIP",
-   "Pins": ""
+   "Short Description (50-80 words)": "HCF4097BE is a differential 8-channel CMOS analog multiplexer/demultiplexer in a 24-pin plastic DIP. Three address inputs connect one of eight channel pairs to the common X and Y pins, and an inhibit input turns every channel off. ST specifies a 3V–20V supply and an on-resistance of 180Ω typical at 10V, or 125Ω at 15V. For differential signal routing, audio switching, and data acquisition.",
+   "Key Specifications": "• Package: DIP-24\n• Channels: 8 differential\n• Supply: 3V–20V\n• On resistance: 180Ω typ (400Ω max) at 10V, 125Ω typ (240Ω max) at 15V\n• Temp: -55°C to +125°C",
+   "Package": "DIP-24",
+   "Pins": "24",
+   "Supply Voltage": "3V–20V",
+   "Alternatives": "CD4097BE",
+   "Meta Title (≤60 chars)": "HCF4097BE – Differential 8-channel analog MUX | Buy India",
+   "FAQ A2": "The HCF4097BE works from a 3V to 20V supply, the recommended operating range in ST's HCF4097B datasheet. Input voltages must stay between 0V and the supply voltage.",
+   "Pinout Image Filename": "hcf4097be-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "MJE2955T": {
@@ -710,7 +759,9 @@
    }
   ],
   "set": {
-   "Key Specifications": "• Package: TO-220\n• Type: PNP\n• Vce: -60V\n• Ic: -10A\n• Pd: 75W\n• hFE: 20 min @ Ic=4A, Vce=4V (max 100 onsemi, 70 ST)\n• fT: 2MHz min\n• Temp: -55°C to +150°C"
+   "Key Specifications": "• Package: TO-220\n• Type: PNP\n• Vce: -60V\n• Ic: -10A\n• Pd: 75W\n• hFE: 20 min @ Ic=4A, Vce=4V (max 100 onsemi, 70 ST)\n• fT: 2MHz min\n• Temp: -55°C to +150°C",
+   "Pinout Image Filename": "mje2955t-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "mje2955t-application-circuit-v2.webp"
   }
  },
  "FL7733AMX": {
@@ -727,7 +778,9 @@
    "Short Description (50-80 words)": "FL7733AMX is a primary-side-regulated (PSR) LED driver controller from onsemi in SOP-8. It holds a constant LED current without secondary-side feedback and corrects power factor (PF above 0.9, THD below 10%) in a single-stage flyback or buck-boost converter. Protections cover LED short/open, output diode short, sense resistor faults, VDD over-voltage and over-temperature. For LED lighting from 5W to over 60W.",
    "Key Specifications": "• Package: SOP-8 SMD\n• Input: 80V–308V AC (application range)\n• Regulation: Constant current PSR\n• Topology: Single-stage flyback or buck-boost, PF >0.9\n• Protection: LED short/open, output diode short, sense resistor short/open, VDD OVP, UVLO, over-temperature\n• Temp: -40°C to +125°C",
    "Supply Voltage": "80V–308V AC (application input range)",
-   "FAQ A2": "The FL7733AMX is used in LED drivers with an 80V–308V AC input, the application range onsemi gives. The IC itself is powered from its VDD pin, with an internal high-voltage start-up circuit. See the official FL7733AMX datasheet for complete electrical specifications."
+   "FAQ A2": "The FL7733AMX is used in LED drivers with an 80V–308V AC input, the application range onsemi gives. The IC itself is powered from its VDD pin, with an internal high-voltage start-up circuit. See the official FL7733AMX datasheet for complete electrical specifications.",
+   "Pinout Image Filename": "fl7733amx-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "fl7733amx-application-circuit-v2.webp"
   }
  },
  "FGL60N100": {
@@ -745,7 +798,9 @@
    "Key Specifications": "• Package: TO-264\n• Vce: 1000V\n• Ic: 60A at 25°C case (42A at 100°C)\n• Vce(sat): 2.5V typ, 2.9V max (60A, VGE 15V)\n• Temp: -55°C to +150°C",
    "Applications": "UPS, welders, other hard-switching power stages",
    "FAQ A1": "The FGL60N100 is meant for hard-switching power stages; onsemi names UPS and welder applications. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery.",
-   "Alternatives": "FGL40N150D"
+   "Alternatives": "FGL40N150D",
+   "Pinout Image Filename": "fgl60n100-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "fgl60n100-application-circuit-v2.webp"
   }
  },
  "AT28C16B": {
@@ -762,7 +817,9 @@
    "Short Description (50-80 words)": "AT28C16B is a 16Kbit (2K×8) parallel EEPROM in a 24-pin DIP with the JEDEC byte-wide pinout, specified in Atmel's AT28C16 datasheet. It has a 150ns read access time, a self-timed byte write with DATA polling, and hardware write protection. Standard parts are rated for 10,000 write cycles and 10 years of data retention. For embedded non-volatile storage and replacing 2K×8 parallel memories.",
    "Key Specifications": "• Package: 24-pin PDIP (0.6in wide)\n• Capacity: 16Kbit (2K×8)\n• Interface: Parallel\n• Access time: 150ns\n• Write endurance: 10,000 cycles (100,000 for the AT28C16E)\n• Data retention: 10 years\n• Supply: 4.5V–5.5V",
    "Package": "DIP-24",
-   "Pins": "24"
+   "Pins": "24",
+   "Pinout Image Filename": "at28c16b-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "ATMEGA32A-AU": {
@@ -776,7 +833,9 @@
    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/ATmega32A-DataSheet-Complete-DS40002072A.pdf"
   },
   "set": {
-   "Key Specifications": "• Package: TQFP-44 SMD\n• Core: 8-bit AVR RISC\n• Clock: 16MHz max\n• Flash: 32KB\n• SRAM: 2KB\n• EEPROM: 1KB\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C"
+   "Key Specifications": "• Package: TQFP-44 SMD\n• Core: 8-bit AVR RISC\n• Clock: 16MHz max\n• Flash: 32KB\n• SRAM: 2KB\n• EEPROM: 1KB\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C",
+   "Pinout Image Filename": "atmega32aau-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "atmega32aau-application-circuit-v2.webp"
   }
  },
  "ATMEGA16A-PU": {
@@ -790,7 +849,9 @@
    "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-8154-8-bit-AVR-ATmega16A_Datasheet.pdf"
   },
   "set": {
-   "Key Specifications": "• Package: DIP-40\n• Core: 8-bit AVR RISC\n• Flash: 16KB\n• SRAM: 1KB\n• EEPROM: 512B\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Clock: 16MHz max\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C"
+   "Key Specifications": "• Package: DIP-40\n• Core: 8-bit AVR RISC\n• Flash: 16KB\n• SRAM: 1KB\n• EEPROM: 512B\n• GPIO: 32\n• ADC: 8-ch 10-bit\n• Interfaces: USART, SPI, two-wire (I2C-compatible), JTAG\n• Clock: 16MHz max\n• Supply: 2.7V–5.5V\n• Temp: -40°C to +85°C",
+   "Pinout Image Filename": "atmega16apu-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "atmega16apu-application-circuit-v2.webp"
   }
  },
  "ICL8038CCPD": {
@@ -809,21 +870,27 @@
    "Supply Voltage": "10V–30V single, ±5V to ±15V dual",
    "FAQ A2": "The ICL8038CCPD runs from a single 10V–30V supply or from dual supplies of ±5V to ±15V. See the official ICL8038CCPD datasheet for complete electrical specifications.",
    "Meta Title (≤60 chars)": "ICL8038CCPD – Sine, square, triangle generator | Buy India",
-   "Meta Description (≤160 chars)": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Sine, square and triangle waveform generator, 0.001Hz–300kHz, DIP-14. ₹55/pc. Fast pan-India delivery."
+   "Meta Description (≤160 chars)": "Buy ICL8038CCPD from Mirai Technologies Mumbai. Sine, square and triangle waveform generator, 0.001Hz–300kHz, DIP-14. ₹55/pc. Fast pan-India delivery.",
+   "Pinout Image Filename": "icl8038ccpd-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "icl8038ccpd-application-circuit-v2.webp"
   }
  },
  "K1500": {
   "checked": "2026-12-10",
   "verified": false,
   "set": {
-   "Alternatives": ""
+   "Alternatives": "",
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
   }
  },
  "DOPF20N65": {
   "checked": "2026-12-10",
   "verified": false,
   "set": {
-   "Alternatives": ""
+   "Alternatives": "",
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
   }
  },
  "A7847": {
@@ -832,7 +899,9 @@
   "set": {
    "Alternatives": "2SA1943",
    "Category": "Transistor",
-   "URL Slug": "transistor/a7847"
+   "URL Slug": "transistor/a7847",
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
   }
  },
  "DS1307": {
@@ -840,14 +909,18 @@
   "verified": false,
   "set": {
    "Short Description (50-80 words)": "DS1307 is a real-time clock IC with an I2C interface, battery backup, BCD clock/calendar tracking seconds to year. 56-byte NV SRAM. Works with Arduino, Raspberry Pi, ESP32.",
-   "Key Specifications": "• Package: DIP-8\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: 2V–3.5V VBat\n• SRAM: 56 bytes NV\n• Leap year: Auto to 2100\n• Temp: 0°C to +70°C"
+   "Key Specifications": "• Package: DIP-8\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: 2V–3.5V VBat\n• SRAM: 56 bytes NV\n• Leap year: Auto to 2100\n• Temp: 0°C to +70°C",
+   "Pinout Image Filename": "ds1307-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "IN1307DT": {
   "checked": "2026-12-10",
   "verified": false,
   "set": {
-   "Key Specifications": "• Package: DIP-8\n• Compatible: DS1307 pin/software\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: VBat 2V–3.5V\n• SRAM: 56 bytes NV\n• Temp: 0°C to +70°C"
+   "Key Specifications": "• Package: DIP-8\n• Compatible: DS1307 pin/software\n• Interface: I2C\n• Supply: 4.5V–5.5V\n• Battery: VBat 2V–3.5V\n• SRAM: 56 bytes NV\n• Temp: 0°C to +70°C",
+   "Pinout Image Filename": "in1307dt-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "MB6S": {
@@ -855,7 +928,9 @@
   "verified": false,
   "set": {
    "Category": "Bridge Rectifier",
-   "URL Slug": "diode/mb6s"
+   "URL Slug": "diode/mb6s",
+   "Pinout Image Filename": "mb6s-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "mb6s-application-circuit-v2.webp"
   }
  },
  "BYQ28E200": {
@@ -863,15 +938,37 @@
   "verified": false,
   "set": {
    "Category": "Rectifier Diode",
-   "URL Slug": "diode/byq28e200"
+   "URL Slug": "diode/byq28e200",
+   "Pinout Image Filename": "byq28e200-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "byq28e200-application-circuit-v2.webp"
   }
  },
  "Si2302": {
-  "checked": "2026-12-10",
-  "verified": false,
+  "checked": "2026-12-23",
+  "verified": true,
+  "source": {
+   "maker": "Vishay Siliconix",
+   "title": "Si2302CDS N-Channel 20 V (D-S) MOSFET",
+   "docNumber": "Document 68645",
+   "revision": "Rev. D, October 2012",
+   "url": "https://www.vishay.com/docs/68645/si2302cds.pdf"
+  },
   "set": {
    "Category": "MOSFET Transistor",
-   "URL Slug": "mosfet-transistor/si2302"
+   "URL Slug": "mosfet-transistor/si2302",
+   "Short Description (50-80 words)": "Si2302 is a 20V N-channel MOSFET in SOT-23 for low-voltage switching. Vishay's current version, the Si2302CDS, has an on-resistance of 57mΩ maximum at VGS 4.5V and 75mΩ maximum at 2.5V, so 3.3V and 5V logic can drive it directly. It carries 2.6A continuously at 25°C ambient and 10A pulsed. Vishay lists load switching in portable devices and DC/DC converters as uses.",
+   "Key Specifications": "• Package: SOT-23\n• Vds: 20V\n• Vgs: ±8V\n• Id: 2.6A continuous at 25°C ambient (2.9A for up to 5s)\n• Pulsed current: 10A\n• Rds(on): 57mΩ max at VGS 4.5V, 75mΩ max at 2.5V\n• Vgs(th): 0.40V to 0.85V\n• Qg: 3.5nC typ at VGS 4.5V\n• Pd: 0.71W at 25°C ambient\n• Marking: N2 (Si2302CDS)\n• Temp: -55°C to +150°C",
+   "Supply Voltage": "20V Vds",
+   "Current/Output": "2.6A Id",
+   "Applications": "Load switching in portable devices, DC/DC converters",
+   "Alternatives": "",
+   "Meta Title (≤60 chars)": "Si2302 – N-ch MOSFET, 20V, 2.6A, SOT-23 | Buy India",
+   "Meta Description (≤160 chars)": "Buy Si2302 from Mirai Technologies Mumbai. N-ch MOSFET, 20V, 2.6A, 57mΩ max Rds(on), SOT-23. ₹8/pc. GST invoice, pan-India delivery.",
+   "FAQ A1": "The Si2302 is used for load switching in portable devices and in DC/DC converters, the uses Vishay lists for the Si2302CDS. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "What is the voltage rating of Si2302?",
+   "FAQ A2": "The Si2302 is rated for 20V drain-to-source (VDS) and ±8V gate-to-source. Its on-resistance is specified at VGS 4.5V and 2.5V, so a 3.3V or 5V logic output can drive the gate directly.",
+   "Pinout Image Filename": "si2302-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "si2302-application-circuit-v2.webp"
   }
  },
  "DOPF2N65C": {
@@ -887,7 +984,9 @@
   "verified": false,
   "set": {
    "Category": "Integrated Circuit",
-   "URL Slug": "integrated-circuit/hef4081bp"
+   "URL Slug": "integrated-circuit/hef4081bp",
+   "Pinout Image Filename": "hef4081bp-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "EL817C": {
@@ -895,7 +994,9 @@
   "verified": false,
   "set": {
    "Category": "Integrated Circuit",
-   "URL Slug": "integrated-circuit/el817c"
+   "URL Slug": "integrated-circuit/el817c",
+   "Pinout Image Filename": "el817c-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
   }
  },
  "F4N65": {
@@ -903,7 +1004,9 @@
   "verified": false,
   "set": {
    "Category": "MOSFET Transistor",
-   "URL Slug": "mosfet-transistor/f4n65"
+   "URL Slug": "mosfet-transistor/f4n65",
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
   }
  },
  "IRFP4668": {
@@ -925,7 +1028,9 @@
    "Alternatives": "",
    "FAQ A1": "Infineon lists synchronous rectification in switch-mode power supplies, UPS, high-speed power switching and hard-switched, high-frequency circuits. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
    "FAQ Q2": "What is the voltage rating of IRFP4668?",
-   "FAQ A2": "The IRFP4668 is rated for 200V drain-to-source (VDS) and ±30V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal."
+   "FAQ A2": "The IRFP4668 is rated for 200V drain-to-source (VDS) and ±30V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal.",
+   "Pinout Image Filename": "irfp4668-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "irfp4668-application-circuit-v2.webp"
   }
  },
  "IRFB4227": {
@@ -950,7 +1055,9 @@
    "Alternatives": "",
    "FAQ A1": "Infineon designed the IRFB4227 for plasma display panel sustain, energy-recovery and pass switches, and lists 300–500W half-bridge Class-D audio amplifiers. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
    "FAQ Q2": "What is the voltage rating of IRFB4227?",
-   "FAQ A2": "The IRFB4227 is rated for 200V drain-to-source (VDS) and ±30V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal."
+   "FAQ A2": "The IRFB4227 is rated for 200V drain-to-source (VDS) and ±30V gate-to-source. Its RDS(on) is specified at VGS 10V, so it needs a 10V gate drive rather than a 5V logic signal.",
+   "Pinout Image Filename": "irfb4227-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "irfb4227-application-circuit-v2.webp"
   }
  },
  "IRFZ24N": {
@@ -1181,5 +1288,238 @@
     "slug": "mosfet-transistor/irf840"
    }
   ]
+ },
+ "4N33M": {
+  "checked": "2026-12-23",
+  "verified": true,
+  "source": [
+   {
+    "maker": "onsemi",
+    "title": "4N29M, 4N30M, 4N32M, 4N33M, H11B1M, TIL113M 6-Pin DIP General Purpose Photodarlington Optocoupler",
+    "docNumber": "H11B1M/D",
+    "revision": "Rev. 2, April 2022",
+    "url": "https://www.onsemi.com/pdf/datasheet/h11b1m-d.pdf"
+   },
+   {
+    "maker": "onsemi",
+    "title": "4N35 - 6-Pin General Purpose Phototransistor Optocouplers",
+    "docNumber": "4N35/D",
+    "revision": "Rev. P0",
+    "url": "https://www.onsemi.com/pdf/datasheet/4n35-d.pdf"
+   }
+  ],
+  "set": {
+   "Full Name": "4N33M Photodarlington Optocoupler",
+   "H1 Tag": "4N33M Photodarlington Optocoupler – Buy Online India",
+   "Short Description (50-80 words)": "4N33M is an onsemi photodarlington optocoupler in a 6-pin DIP. Its Darlington output gives a current transfer ratio of at least 500% (IF 10mA, VCE 10V), so a small LED current controls a much larger output current, up to 150mA. Isolation is 4,170V RMS for one minute. Turn-off takes up to 100µs, so it suits slow signals rather than fast data. onsemi lists low-power logic, telecom equipment and solid-state relays as uses.",
+   "Key Specifications": "• Package: DIP-6\n• Output: Photodarlington with base pin\n• CTR: 500% min at IF 10mA, VCE 10V\n• Isolation: 4,170V RMS for 1 minute\n• IF max: 80mA\n• VCEO: 30V\n• Ic max: 150mA\n• VCE(sat): 1.0V max at IF 8mA, IC 2mA\n• Switching: 5µs max turn-on, 100µs max turn-off\n• Temp: -40°C to +100°C",
+   "Current/Output": "150mA, 30V photodarlington",
+   "Applications": "Low-power logic circuits, telecommunications equipment, portable electronics, solid-state relays, interfacing between systems at different potentials",
+   "Alternatives": "4N32M, H11B1M",
+   "Meta Title (≤60 chars)": "4N33M – Photodarlington optocoupler, DIP-6 | Buy India",
+   "Meta Description (≤160 chars)": "Buy 4N33M from Mirai Technologies Mumbai. Photodarlington optocoupler, CTR 500% min, 4,170V RMS isolation, DIP-6. ₹9.50/pc. GST invoice, pan-India delivery.",
+   "FAQ A1": "onsemi lists low-power logic circuits, telecommunications equipment, portable electronics and solid-state relays as uses for the 4N33M. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "What is the isolation voltage of the 4N33M?",
+   "FAQ A2": "onsemi rates the 4N33M at 4,170V RMS between input and output for one minute (UL1577), with an 850V peak working insulation voltage. The output side is rated for 30V collector to emitter.",
+   "Pinout Image Filename": "4n33m-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": "4n33m-application-circuit-v2.webp"
+  },
+  "moreFaqs": [
+   {
+    "q": "Can a 4N35 replace a 4N33M?",
+    "a": "Not as a straight swap. Both are 6-pin DIPs with the same pin order, but onsemi guarantees a CTR of 500% for the 4N33M and 100% for the 4N35 (both at IF 10mA, VCE 10V). The 4N35 is a phototransistor type with a 12µs maximum turn-off time, against 100µs for the 4N33M, each at its own test current. In the 4N33M family, the 4N32M has the same 500% minimum CTR."
+   }
+  ],
+  "related": [
+   {
+    "part": "4N35",
+    "label": "4N35 – 6-Pin Phototransistor Optocoupler",
+    "slug": "integrated-circuit/4n35"
+   }
+  ]
+ },
+ "HEF4049BT": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Short Description (50-80 words)": "HEF4049BT is a hex inverting CMOS buffer in SOIC-16 for CMOS-to-TTL level translation. Wide 3V–15V operation. Equivalent to CD4049UBE in SMD.",
+   "Key Specifications": "• Package: SOIC-16 SMD\n• Supply: 3V–15V\n• Channels: 6 inverting\n• Temp: -55°C to +125°C",
+   "Pinout Image Filename": "hef4049bt-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "74HC245D": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "74hc245d-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "AD633JN": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "CH340G": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "CS5460A": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "DS12C887": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "HCF4075BEY": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "hcf4075bey-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "LNK364PN": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "M57962L": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "NSIP83086CD": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "PCF85163T": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "TBD62083APG": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "MG82F6D17AE20": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "17N80C3": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "17n80c3-pinout-diagram-v2.webp"
+  }
+ },
+ "20D511K": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "20d511k-pinout-diagram-v2.webp",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "75N60": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "BT139": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "DOP90NF06": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "GT40J121": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "IRF4668": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "UTC4N80L": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "utc4n80l-pinout-diagram-v2.webp"
+  }
+ },
+ "A2031": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
+ },
+ "NTC10D11": {
+  "checked": "2026-12-23",
+  "verified": false,
+  "set": {
+   "Pinout Image Filename": "",
+   "App Circuit Image Filename": ""
+  }
  }
 }
