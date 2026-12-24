@@ -29176,6 +29176,12 @@
      "toPartNumber": "L6565",
      "toSlug": "integrated-circuit/l6565",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "LNK419EG – Off-Line LED Driver IC",
+     "toPartNumber": "LNK419EG",
+     "toSlug": "integrated-circuit/lnk419eg",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -33518,7 +33524,7 @@
      "location": "Related Products"
     },
     {
-     "anchorText": "4N33M – Phototransistor Optocoupler IC",
+     "anchorText": "4N33M – Photodarlington Optocoupler",
      "toPartNumber": "4N33M",
      "toSlug": "integrated-circuit/4n33m",
      "location": "Related Products"
@@ -38861,6 +38867,12 @@
      "toPartNumber": "UC384X",
      "toSlug": "integrated-circuit/uc3842",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "LNK304PN – Off-Line Switcher IC",
+     "toPartNumber": "LNK304PN",
+     "toSlug": "integrated-circuit/lnk304pn",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -39781,6 +39793,328 @@
      "pn": "LMC660",
      "package": "SMD",
      "price": 145.0,
+     "gst": null
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "lnk304pn",
+   "partNumber": "LNK304PN",
+   "fullSlug": "integrated-circuit/lnk304pn",
+   "name": "LNK304PN / LNK305PN / LNK306PN Off-Line Switcher IC",
+   "h1": "LNK304PN / LNK305PN / LNK306PN Off-Line Switcher IC (DIP-8B)",
+   "category": "integrated-circuit",
+   "categoryLabel": "Off-Line Switcher IC",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "DIP-8B",
+   "pins": "7",
+   "supplyVoltage": "85 V to 265 V AC",
+   "currentOutput": "",
+   "applications": "Appliance control supplies, Timers, LED drivers, Industrial controls, Electricity meters, Night-lights",
+   "alternatives": "",
+   "datasheetUrl": "https://www.power.com/sites/default/files/documents/linkswitch-tn_family_datasheet.pdf",
+   "priority": "Medium",
+   "shortDescription": "LNK304PN / LNK305PN / LNK306PN off-line switcher IC, DIP-8B. In stock in India from ₹68 + GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Power MOSFET, oscillator and ON/OFF control in one chip",
+    "Output current, LNK304PN": "120 mA mostly discontinuous, 170 mA continuous mode",
+    "Output current, LNK305PN": "175 mA mostly discontinuous, 280 mA continuous mode",
+    "Output current, LNK306PN": "225 mA mostly discontinuous, 360 mA continuous mode",
+    "Input voltage": "85 V to 265 V AC",
+    "Internal MOSFET": "700 V",
+    "On-resistance at 25 °C": "LNK304PN 24 Ω, LNK305PN 12 Ω, LNK306PN 7 Ω (typical)",
+    "Current limit at 25 °C": "LNK304PN 257 mA, LNK305PN 375 mA, LNK306PN 482 mA (typical, at the lower current slope in the datasheet)",
+    "Switching frequency": "66 kHz typical, with 4 kHz of jitter to reduce interference",
+    "Maximum duty cycle": "69% typical",
+    "Feedback": "Switching stops when more than 49 µA (typical) flows into the FEEDBACK pin at 1.65 V",
+    "Protection": "Auto-restart, current limit, thermal shutdown at 142 °C typical",
+    "Operating junction temperature": "−40 °C to 150 °C",
+    "Pinout": "Pins 1, 2, 7 and 8 source, pin 3 bypass, pin 4 feedback, pin 5 drain",
+    "Package": "DIP-8B (no pin 6)",
+    "Package in stock": "DIP-8B",
+    "Reference part": "LNK304, LNK305 and LNK306 (Power Integrations)"
+   },
+   "metaTitle": "LNK304PN / LNK305PN / LNK306PN Off-Line Switcher IC | Mirai",
+   "metaDescription": "LNK304PN / LNK305PN / LNK306PN off-line switcher IC, DIP-8B. In stock from ₹68 + GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "LNK304PN IC",
+   "lsiKeywords": "LNK304PN price India, LNK305PN price India, LNK306PN price India, buy LNK304PN online, LNK306PN datasheet, LinkSwitch-TN",
+   "h2Tags": "",
+   "price": 68.0,
+   "priceDisplay": "from ₹68 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "GST applicable",
+   "faqs": [
+    {
+     "q": "What is the LNK304PN?",
+     "a": "The LNK304PN is an off-line switcher IC. The chip combines a 700 V power MOSFET, a 66 kHz oscillator and ON/OFF control."
+    },
+    {
+     "q": "What is the LNK304PN used for?",
+     "a": "Typical uses include appliance control supplies, timers, LED drivers, industrial controls, electricity meters and night-lights."
+    },
+    {
+     "q": "What supply voltage does the LNK304PN need?",
+     "a": "It works from rectified mains: Power Integrations lists it for 85 V to 265 V AC. The chip powers itself from the DRAIN pin and needs only a 0.1 µF capacitor on the BYPASS pin."
+    },
+    {
+     "q": "LNK304PN, LNK305PN or LNK306PN: which one should I choose?",
+     "a": "Start from the output current you need. For a 12 V buck converter in mostly discontinuous mode, Power Integrations lists up to 120 mA for the LNK304PN, 175 mA for the LNK305PN and 225 mA for the LNK306PN. Continuous mode gives more, but it needs a larger inductor and a faster diode. Power Integrations says a larger chip in discontinuous mode costs less overall than a smaller one in continuous mode."
+    },
+    {
+     "q": "Is the output of an LNK304PN supply isolated from the mains?",
+     "a": "Not in a buck or buck-boost circuit. The output there is referenced to the mains input, so treat it and everything wired to it as live. For an isolated output, use the chip in a flyback circuit with a transformer."
+    },
+    {
+     "q": "What do the letters after LNK304 mean?",
+     "a": "The first letter is the package: P is the through-hole DIP-8B, G the surface-mount SMD-8B and D the SO-8C. The N after it marks a RoHS compliant, halogen-free part."
+    },
+    {
+     "q": "What is the LNK304PN price in India?",
+     "a": "Mirai lists the LNK304PN at ₹68, the LNK305PN at ₹82 and the LNK306PN at ₹82 per piece for 1–9 pieces, plus GST. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "LNK364PN – LinkSwitch-XT Off-Line Switcher IC",
+     "toPartNumber": "LNK364PN",
+     "toSlug": "integrated-circuit/lnk364pn",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LNK419EG – Off-Line LED Driver IC",
+     "toPartNumber": "LNK419EG",
+     "toSlug": "integrated-circuit/lnk419eg",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "L6565 – Quasi-Resonant SMPS Controller",
+     "toPartNumber": "L6565",
+     "toSlug": "integrated-circuit/l6565",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Power Integrations",
+      "title": "LNK302/304-306 LinkSwitch-TN Family",
+      "docNumber": "",
+      "revision": "Rev. P, December 2021",
+      "url": "https://www.power.com/sites/default/files/documents/linkswitch-tn_family_datasheet.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The LNK304PN, LNK305PN and LNK306PN are off-line switcher ICs from the LinkSwitch-TN family of Power Integrations. The chip combines a 700 V power MOSFET, a 66 kHz oscillator and ON/OFF control. The family is made to replace non-isolated capacitor-dropper and linear supplies below 360 mA.",
+    "The three differ in output current. In a 12 V buck converter that runs mostly in discontinuous mode, Power Integrations lists 120 mA for the LNK304PN, 175 mA for the LNK305PN and 225 mA for the LNK306PN. In continuous mode the figures are 170 mA, 280 mA and 360 mA. They are the same for 230 V AC and for 85 V to 265 V AC. Buck, buck-boost and flyback circuits are all possible.",
+    "Mirai stocks LNK304PN (DIP-8B, ₹68), LNK305PN (DIP-8B, ₹82) and LNK306PN (DIP-8B, ₹82); prices are per piece for 1–9 pieces, plus GST. Specifications on this page come from the Power Integrations datasheet for the LinkSwitch-TN family (LNK302 and LNK304 to LNK306). Ask for the date code with your quote if you need a recent one.",
+    "Power Integrations lists the LNK304PN as an active product with a newer version available."
+   ],
+   "stockItems": [
+    {
+     "pn": "LNK304PN",
+     "package": "DIP-8B",
+     "price": 68.0,
+     "gst": null
+    },
+    {
+     "pn": "LNK305PN",
+     "package": "DIP-8B",
+     "price": 82.0,
+     "gst": null
+    },
+    {
+     "pn": "LNK306PN",
+     "package": "DIP-8B",
+     "price": 82.0,
+     "gst": null
+    }
+   ],
+   "specNote": "",
+   "origin": "stock-sheet-2026-12"
+  },
+  {
+   "id": "lnk419eg",
+   "partNumber": "LNK419EG",
+   "fullSlug": "integrated-circuit/lnk419eg",
+   "name": "LNK419EG / LNK420EG Off-Line LED Driver IC",
+   "h1": "LNK419EG / LNK420EG Off-Line LED Driver IC (eSIP-7C)",
+   "category": "integrated-circuit",
+   "categoryLabel": "LED Driver",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "eSIP-7C",
+   "pins": "6",
+   "supplyVoltage": "85 V to 308 V AC",
+   "currentOutput": "",
+   "applications": "Off-line LED drivers, LED lighting power supplies",
+   "alternatives": "",
+   "datasheetUrl": "https://www.power.com/sites/default/files/documents/linkswitch-ph_family_datasheet.pdf",
+   "priority": "Medium",
+   "shortDescription": "LNK419EG / LNK420EG off-line LED driver IC, eSIP-7C. In stock in India from ₹138 + GST for 1–9 pieces.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Function": "Power factor correction and constant-current control in one stage, with the power FET built in",
+    "Output power, LNK419EG": "18 W to 50 W at 85 V to 308 V AC; 8 W to 20 W at 85 V to 132 V AC",
+    "Output power, LNK420EG": "40 W to 78 W at 85 V to 308 V AC; 18 W to 31 W at 85 V to 132 V AC",
+    "Internal power FET": "725 V",
+    "On-resistance at 25 °C": "LNK419EG 1.6 Ω maximum, LNK420EG 1.2 Ω maximum",
+    "Current limit, LNK419EG": "3.26 A to 3.79 A with a 100 µF BYPASS capacitor, 2.35 A to 2.73 A with 10 µF",
+    "Current limit, LNK420EG": "4.9 A to 5.7 A with either capacitor",
+    "Power factor": "Above 0.9",
+    "Switching frequency": "66 kHz typical",
+    "Dimming": "PWM dimming or none; not specified for TRIAC dimmers",
+    "Protection": "Auto-restart for short circuits, open-circuit detection, line undervoltage and overvoltage, thermal shutdown at 142 °C typical",
+    "Operating junction temperature": "−40 °C to 150 °C",
+    "Pinout": "Pin 1 reference, 2 voltage monitor, 3 feedback, 4 bypass, 5 source, 7 drain (no pin 6)",
+    "Exposed pad": "Connected to the SOURCE pin inside the package",
+    "Package": "eSIP-7C",
+    "Package in stock": "eSIP-7C",
+    "Reference part": "LNK419 and LNK420 (Power Integrations)"
+   },
+   "metaTitle": "LNK419EG / LNK420EG Off-Line LED Driver IC | Buy in India",
+   "metaDescription": "LNK419EG / LNK420EG off-line LED driver IC, eSIP-7C. In stock from ₹138 + GST (1–9 pcs). Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "LNK419EG IC",
+   "lsiKeywords": "LNK419EG price India, LNK420EG price India, buy LNK419EG online, LNK419EG datasheet, LNK420EG datasheet, LinkSwitch-PH LED driver",
+   "h2Tags": "",
+   "price": 138.0,
+   "priceDisplay": "from ₹138 + GST",
+   "moq": "1",
+   "stockStatus": "In Stock",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price per piece for 1–9 pieces, excluding GST. Larger quantities are quoted on request.",
+   "gstRate": "GST applicable",
+   "faqs": [
+    {
+     "q": "What is the LNK419EG?",
+     "a": "The LNK419EG is an off-line LED driver IC. The chip combines power factor correction and constant-current control in a single stage with a 725 V power FET, so the driver needs no optocoupler and no electrolytic bulk capacitor."
+    },
+    {
+     "q": "What is the LNK419EG used for?",
+     "a": "Typical uses include off-line LED drivers and LED lighting power supplies."
+    },
+    {
+     "q": "What supply voltage does the LNK419EG need?",
+     "a": "It works from rectified mains. Power Integrations lists the LNK419 and LNK420 for a wide range of 85 V to 308 V AC, and for 85 V to 132 V AC with a lower output power."
+    },
+    {
+     "q": "LNK419EG or LNK420EG: which one do I need?",
+     "a": "Choose by output power. On an 85 V to 308 V AC input, the LNK419EG covers 18 W to 50 W and the LNK420EG 40 W to 78 W. Where both would do, the LNK420EG has the lower on-resistance, 1.2 Ω maximum against 1.6 Ω, so it loses less power while it conducts."
+    },
+    {
+     "q": "Can the LNK419EG be used with a TRIAC dimmer?",
+     "a": "It is not specified for that. Power Integrations makes the LNK403 to LNK410 for TRIAC dimming and the LNK413 to LNK420 for drivers with PWM dimming or none. The LNK409 and LNK410 are the TRIAC-dimming versions with the same power ratings as the LNK419 and LNK420."
+    },
+    {
+     "q": "Is the metal pad on the back of the LNK419EG live?",
+     "a": "Treat it as live. The exposed pad is connected to the SOURCE pin inside the package, and SOURCE is the ground of the mains side. Insulate the heatsink from anything a person can touch."
+    },
+    {
+     "q": "What is the LNK419EG price in India?",
+     "a": "Mirai lists the LNK419EG at ₹138 and the LNK420EG at ₹139 per piece for 1–9 pieces, plus GST. Larger quantities are quoted on request, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "FL7733AMX – LED Driver Controller IC",
+     "toPartNumber": "FL7733AMX",
+     "toSlug": "integrated-circuit/fl7733amx",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "LNK304PN – Off-Line Switcher IC",
+     "toPartNumber": "LNK304PN",
+     "toSlug": "integrated-circuit/lnk304pn",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MC34262 – Power Factor Controller",
+     "toPartNumber": "MC34262",
+     "toSlug": "integrated-circuit/mc34262",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "L6565 – Quasi-Resonant SMPS Controller",
+     "toPartNumber": "L6565",
+     "toSlug": "integrated-circuit/l6565",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Power Integrations",
+      "title": "LNK403-410/413-420 LinkSwitch-PH LED Driver IC Family",
+      "docNumber": "",
+      "revision": "Rev. G, June 2015",
+      "url": "https://www.power.com/sites/default/files/documents/linkswitch-ph_family_datasheet.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The LNK419EG and LNK420EG are off-line LED driver ICs from the LinkSwitch-PH family of Power Integrations. The chip combines power factor correction and constant-current control in a single stage with a 725 V power FET, so the driver needs no optocoupler and no electrolytic bulk capacitor.",
+    "They are the two largest parts in the group without TRIAC dimming, LNK413 to LNK420. On a wide-range input of 85 V to 308 V AC, Power Integrations lists 18 W to 50 W for the LNK419EG and 40 W to 78 W for the LNK420EG, in an open frame with enough heatsinking at 70 °C ambient. The higher figure goes with a 100 µF capacitor on the BYPASS pin and the lower one with 10 µF.",
+    "Mirai stocks LNK419EG (eSIP-7C, ₹138) and LNK420EG (eSIP-7C, ₹139); prices are per piece for 1–9 pieces, plus GST. Specifications on this page come from the Power Integrations datasheet for the LinkSwitch-PH family (LNK403 to LNK410 and LNK413 to LNK420). Ask for the date code with your quote if you need a recent one.",
+    "The LinkSwitch-PH datasheet is headed \"This product is not recommended for new designs\", so check long-term supply before you design it into something new."
+   ],
+   "stockItems": [
+    {
+     "pn": "LNK419EG",
+     "package": "eSIP-7C",
+     "price": 138.0,
+     "gst": null
+    },
+    {
+     "pn": "LNK420EG",
+     "package": "eSIP-7C",
+     "price": 139.0,
      "gst": null
     }
    ],
@@ -48498,6 +48832,12 @@
      "toPartNumber": "IRFPE40",
      "toSlug": "mosfet-transistor/irfpe40",
      "location": "Related Products"
+    },
+    {
+     "anchorText": "TK6A80E – 800 V, 6 A N-Channel MOSFET",
+     "toPartNumber": "TK6A80E",
+     "toSlug": "mosfet-transistor/tk6a80e",
+     "location": "Related Products"
     }
    ],
    "fbtLinks": [],
@@ -48755,6 +49095,12 @@
      "anchorText": "FQP9N90C – 900 V, 8 A N-Channel MOSFET",
      "toPartNumber": "FQP9N90C",
      "toSlug": "mosfet-transistor/fqp9n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "TK10A80E – 800 V, 10 A N-Channel MOSFET",
+     "toPartNumber": "TK10A80E",
+     "toSlug": "mosfet-transistor/tk10a80e",
      "location": "Related Products"
     }
    ],
@@ -49150,6 +49496,12 @@
      "anchorText": "STP9NK90Z – 900 V, 8 A N-Channel MOSFET",
      "toPartNumber": "STP9NK90Z",
      "toSlug": "mosfet-transistor/stp9nk90z",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "2SK3878 – 900 V, 9 A N-Channel MOSFET",
+     "toPartNumber": "2SK3878",
+     "toSlug": "mosfet-transistor/2sk3878",
      "location": "Related Products"
     }
    ],
@@ -52412,6 +52764,12 @@
      "anchorText": "STW4N150 – Ultra-High Voltage MOSFET 1500V",
      "toPartNumber": "STW4N150",
      "toSlug": "mosfet-transistor/stw4n150",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "2SK3878 – 900 V, 9 A N-Channel MOSFET",
+     "toPartNumber": "2SK3878",
+     "toSlug": "mosfet-transistor/2sk3878",
      "location": "Related Products"
     }
    ],
@@ -58005,6 +58363,897 @@
     "Vishay lists it for input rectification and crowbar (soft-start) circuits and as an AC switch in motor controls, UPS, welding equipment and battery chargers. The gate needs up to 45 mA and 2 V at 25 °C to trigger. The on-state voltage is 1.25 V maximum at 16 A, and the part withstands a 270 A surge for 10 ms.",
     "Mirai supplies the 25TTS12 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Vishay datasheet for the 25TTS12.",
     "The 25TTS12 comes from the International Rectifier (IR) thyristor range, which Vishay took over in 2007. Vishay sells it as VS-25TTS12-M3, which is halogen-free and RoHS-compliant with lead-free terminations."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "tk6a80e",
+   "partNumber": "TK6A80E",
+   "fullSlug": "mosfet-transistor/tk6a80e",
+   "name": "TK6A80E (K6A80E) 800 V, 6 A N-Channel Power MOSFET",
+   "h1": "TK6A80E (K6A80E) 800 V, 6 A N-Channel Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switching voltage regulators, Mains-powered switch-mode power supplies",
+   "alternatives": "",
+   "datasheetUrl": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14673",
+   "priority": "Medium",
+   "shortDescription": "TK6A80E (K6A80E) 800 V, 6 A N-channel power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel power MOSFET, π-MOSVIII",
+    "Body marking": "K6A80E",
+    "Drain-source voltage": "800 V",
+    "Continuous drain current": "6 A",
+    "Pulsed drain current": "18 A",
+    "Gate-source voltage": "±30 V maximum",
+    "On-resistance (RDS(on))": "1.7 Ω maximum, 1.35 Ω typical (VGS = 10 V, ID = 3 A)",
+    "Gate threshold voltage": "2.5 V to 4 V",
+    "Total gate charge": "32 nC typical (VGS = 10 V)",
+    "Input capacitance (Ciss)": "1350 pF typical",
+    "Switching times (typical)": "Rise 20 ns, turn-on 55 ns, fall 15 ns, turn-off 85 ns",
+    "Body diode recovery time": "1100 ns typical",
+    "Single-pulse avalanche energy": "308 mJ",
+    "Power dissipation (TC = 25 °C)": "45 W",
+    "Thermal resistance, channel to case": "2.78 °C/W maximum",
+    "Channel temperature": "150 °C maximum",
+    "Isolation voltage": "2000 V RMS",
+    "Pinout": "Pin 1 gate, pin 2 drain, pin 3 source",
+    "Package": "TO-220SIS (JEITA SC-67)",
+    "Reference part": "TK6A80E (Toshiba)"
+   },
+   "metaTitle": "TK6A80E (K6A80E) 800 V, 6 A N-Channel MOSFET | Buy in India",
+   "metaDescription": "TK6A80E (K6A80E) 800 V, 6 A N-channel power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "TK6A80E MOSFET",
+   "lsiKeywords": "TK6A80E price India, K6A80E MOSFET, buy TK6A80E online, TK6A80E datasheet, TK6A80E Toshiba",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the TK6A80E?",
+     "a": "The TK6A80E is an 800 V, 6 A N-channel power MOSFET. Its on-resistance is 1.7 Ω maximum at a 10 V gate drive, and total gate charge is 32 nC typical."
+    },
+    {
+     "q": "What is the TK6A80E used for?",
+     "a": "Toshiba lists the TK6A80E for switching voltage regulators. Its 800 V rating suits the primary side of mains-powered supplies: 230 V AC rectifies to about 325 V DC, and the transformer adds more voltage on top each time the MOSFET turns off."
+    },
+    {
+     "q": "What is the difference between the TK6A80E and the TK10A80E?",
+     "a": "Current and losses. Both are 800 V parts in the TO-220SIS package with the same pinout. The TK6A80E is rated 6 A with 1.7 Ω maximum on-resistance, and the TK10A80E 10 A with 1 Ω. The smaller part takes less gate charge, 32 nC typical against 46 nC, so it is easier to drive."
+    },
+    {
+     "q": "Does the TK6A80E need an insulating pad on a heatsink?",
+     "a": "Usually not. The TO-220SIS package is insulated, and Toshiba gives it an isolation voltage rating of 2000 V RMS. Check that rating against the safety standard your equipment has to meet, and add a pad if it asks for more."
+    },
+    {
+     "q": "What is the TK6A80E price in India?",
+     "a": "The TK6A80E is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "TK10A80E – 800 V, 10 A N-Channel MOSFET",
+     "toPartNumber": "TK10A80E",
+     "toSlug": "mosfet-transistor/tk10a80e",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP6N80C – 800 V, 5.5 A N-Channel MOSFET",
+     "toPartNumber": "FQP6N80C",
+     "toSlug": "mosfet-transistor/fqp6n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP7N80C – 800 V, 6.6 A N-Channel MOSFET",
+     "toPartNumber": "FQP7N80C",
+     "toSlug": "mosfet-transistor/fqp7n80c",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Toshiba",
+      "title": "TK6A80E Silicon N-Channel MOS (π-MOSVIII)",
+      "docNumber": "",
+      "revision": "Rev. 3.0, 4 March 2014",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14673"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "TK10A80E Silicon N-Channel MOS (π-MOSVIII)",
+      "docNumber": "",
+      "revision": "Rev. 3.0, 4 March 2014",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14235"
+     }
+    ]
+   },
+   "overview": [
+    "The TK6A80E, marked K6A80E, is an 800 V, 6 A N-channel power MOSFET from Toshiba in the insulated TO-220SIS package. Its on-resistance is 1.7 Ω maximum at a 10 V gate drive, and total gate charge is 32 nC typical.",
+    "It takes current pulses up to 18 A, dissipates up to 45 W at a 25 °C case temperature and is rated for 308 mJ of single-pulse avalanche energy. The gate withstands ±30 V, and drain leakage is 10 µA maximum at 640 V.",
+    "Mirai supplies the TK6A80E on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Toshiba datasheet for the TK6A80E.",
+    "Toshiba marks the TK6A80E \"Not Recommended for New Design\", so check long-term supply before you design it into something new."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "tk10a80e",
+   "partNumber": "TK10A80E",
+   "fullSlug": "mosfet-transistor/tk10a80e",
+   "name": "TK10A80E (K10A80E) 800 V, 10 A N-Channel Power MOSFET",
+   "h1": "TK10A80E (K10A80E) 800 V, 10 A N-Channel Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switching voltage regulators, Mains-powered switch-mode power supplies",
+   "alternatives": "",
+   "datasheetUrl": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14235",
+   "priority": "Medium",
+   "shortDescription": "TK10A80E (K10A80E) 800 V, 10 A N-channel power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel power MOSFET, π-MOSVIII",
+    "Body marking": "K10A80E",
+    "Drain-source voltage": "800 V",
+    "Continuous drain current": "10 A",
+    "Pulsed drain current": "30 A",
+    "Gate-source voltage": "±30 V maximum",
+    "On-resistance (RDS(on))": "1 Ω maximum, 0.7 Ω typical (VGS = 10 V, ID = 5 A)",
+    "Gate threshold voltage": "2.5 V to 4 V",
+    "Total gate charge": "46 nC typical (VGS = 10 V)",
+    "Input capacitance (Ciss)": "2000 pF typical",
+    "Switching times (typical)": "Rise 40 ns, turn-on 80 ns, fall 35 ns, turn-off 140 ns",
+    "Body diode recovery time": "1200 ns typical",
+    "Single-pulse avalanche energy": "454 mJ",
+    "Power dissipation (TC = 25 °C)": "50 W",
+    "Thermal resistance, channel to case": "2.5 °C/W maximum",
+    "Channel temperature": "150 °C maximum",
+    "Isolation voltage": "2000 V RMS",
+    "Pinout": "Pin 1 gate, pin 2 drain, pin 3 source",
+    "Package": "TO-220SIS (JEITA SC-67)",
+    "Reference part": "TK10A80E (Toshiba)"
+   },
+   "metaTitle": "TK10A80E (K10A80E) 800 V, 10 A N-Channel MOSFET | Mirai",
+   "metaDescription": "TK10A80E (K10A80E) 800 V, 10 A N-channel power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "TK10A80E MOSFET",
+   "lsiKeywords": "TK10A80E price India, K10A80E MOSFET, buy TK10A80E online, TK10A80E datasheet, TK10A80E Toshiba",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the TK10A80E?",
+     "a": "The TK10A80E is an 800 V, 10 A N-channel power MOSFET. Its on-resistance is 1 Ω maximum at a 10 V gate drive, and total gate charge is 46 nC typical."
+    },
+    {
+     "q": "What is the TK10A80E used for?",
+     "a": "Toshiba lists the TK10A80E for switching voltage regulators. Its 800 V rating leaves room for the voltage spikes on the primary side of mains-powered supplies, and its 10 A rating suits larger supplies than the TK6A80E."
+    },
+    {
+     "q": "What is the difference between the TK10A80E and the TK10A80W?",
+     "a": "They are two generations of 800 V MOSFET in the same TO-220SIS package with the same pinout. The TK10A80E is rated 10 A with 1 Ω maximum on-resistance and a ±30 V gate. The TK10A80W uses a superjunction structure and is rated 9.5 A with 0.55 Ω and a ±20 V gate. It also needs less gate charge, 19 nC typical against 46 nC. The body marking tells them apart: K10A80E or K10A80W."
+    },
+    {
+     "q": "How much heat does the TK10A80E produce?",
+     "a": "Conduction loss is the current squared times the on-resistance. At 3 A that is at most 3 A × 3 A × 1 Ω = 9 W, before switching losses and before on-resistance rises with temperature. Without a heatsink the part heats up by about 62.5 °C for every watt, so it needs a heatsink."
+    },
+    {
+     "q": "What is the TK10A80E price in India?",
+     "a": "The TK10A80E is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "TK6A80E – 800 V, 6 A N-Channel MOSFET",
+     "toPartNumber": "TK6A80E",
+     "toSlug": "mosfet-transistor/tk6a80e",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP8N80C – 800 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP8N80C",
+     "toSlug": "mosfet-transistor/fqp8n80c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "2SK3878 – 900 V, 9 A N-Channel MOSFET",
+     "toPartNumber": "2SK3878",
+     "toSlug": "mosfet-transistor/2sk3878",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Toshiba",
+      "title": "TK10A80E Silicon N-Channel MOS (π-MOSVIII)",
+      "docNumber": "",
+      "revision": "Rev. 3.0, 4 March 2014",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14235"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "TK10A80W Silicon N-Channel MOS (DTMOSIV)",
+      "docNumber": "",
+      "revision": "Rev. 8.0.B, 13 May 2026",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=30614"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "TK6A80E Silicon N-Channel MOS (π-MOSVIII)",
+      "docNumber": "",
+      "revision": "Rev. 3.0, 4 March 2014",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=14673"
+     }
+    ]
+   },
+   "overview": [
+    "The TK10A80E, marked K10A80E, is an 800 V, 10 A N-channel power MOSFET from Toshiba in the insulated TO-220SIS package. Its on-resistance is 1 Ω maximum at a 10 V gate drive, and total gate charge is 46 nC typical.",
+    "It takes current pulses up to 30 A, dissipates up to 50 W at a 25 °C case temperature and is rated for 454 mJ of single-pulse avalanche energy. The gate withstands ±30 V, and the package is rated for 2000 V RMS isolation, so the part can usually be fixed to a heatsink without an insulating pad.",
+    "Mirai supplies the TK10A80E on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Toshiba datasheet for the TK10A80E.",
+    "Toshiba marks the TK10A80E \"Not Recommended for New Design\", so check long-term supply before you design it into something new. The TK10A80W is a different part, so give the last letter when you order."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "2sk3878",
+   "partNumber": "2SK3878",
+   "fullSlug": "mosfet-transistor/2sk3878",
+   "name": "2SK3878 (K3878) 900 V, 9 A N-Channel Power MOSFET",
+   "h1": "2SK3878 (K3878) 900 V, 9 A N-Channel Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Switching regulators, High-voltage switch-mode power supplies",
+   "alternatives": "",
+   "datasheetUrl": "https://toshiba.semicon-storage.com/info/docget.jsp?did=2259",
+   "priority": "Medium",
+   "shortDescription": "2SK3878 (K3878) 900 V, 9 A N-channel power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel power MOSFET, π-MOSIV",
+    "Body marking": "K3878",
+    "Drain-source voltage": "900 V",
+    "Continuous drain current": "9 A",
+    "Pulsed drain current": "27 A",
+    "Gate-source voltage": "±30 V maximum",
+    "On-resistance (RDS(on))": "1.3 Ω maximum, 1 Ω typical (VGS = 10 V, ID = 4 A)",
+    "Gate threshold voltage": "2 V to 4 V",
+    "Total gate charge": "60 nC typical (VGS = 10 V)",
+    "Input capacitance (Ciss)": "2200 pF typical",
+    "Switching times (typical)": "Rise 25 ns, turn-on 65 ns, fall 20 ns, turn-off 120 ns",
+    "Body diode recovery time": "1.4 µs typical",
+    "Single-pulse avalanche energy": "778 mJ",
+    "Power dissipation (TC = 25 °C)": "150 W",
+    "Thermal resistance, channel to case": "0.833 °C/W maximum",
+    "Channel temperature": "150 °C maximum",
+    "Pinout": "Pin 1 gate, pin 2 drain (also the heatsink tab), pin 3 source",
+    "Package": "TO-3P(N) (JEITA SC-65)",
+    "Reference part": "2SK3878 (Toshiba)"
+   },
+   "metaTitle": "2SK3878 (K3878) 900 V, 9 A N-Channel MOSFET | Buy in India",
+   "metaDescription": "2SK3878 (K3878) 900 V, 9 A N-channel power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "2SK3878 MOSFET",
+   "lsiKeywords": "2SK3878 price India, K3878 MOSFET, buy 2SK3878 online, 2SK3878 datasheet, 2SK3878 Toshiba",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 2SK3878?",
+     "a": "The 2SK3878 is a 900 V, 9 A N-channel power MOSFET. Its on-resistance is 1.3 Ω maximum at a 10 V gate drive, and total gate charge is 60 nC typical."
+    },
+    {
+     "q": "What is the 2SK3878 used for?",
+     "a": "Toshiba lists the 2SK3878 for switching regulators. Its 900 V rating leaves a wide margin over rectified 230 V mains, which is about 325 V DC, for the voltage spikes in flyback and similar converters."
+    },
+    {
+     "q": "Is the metal tab of the 2SK3878 connected to the drain?",
+     "a": "Yes. Pin 2 is the drain, and it is also the heatsink tab, so the metal back sits at the drain voltage. Use an insulating pad when you mount it on an earthed or shared heatsink."
+    },
+    {
+     "q": "How does the 2SK3878 compare with the STP9NK90Z?",
+     "a": "Their ratings are close. Both are 900 V N-channel MOSFETs with 1.3 Ω maximum on-resistance. The 2SK3878 is rated 9 A and 150 W in TO-3P(N), and the STP9NK90Z 8 A and 160 W in the smaller TO-220. The packages differ, so one does not fit the other's mounting."
+    },
+    {
+     "q": "What is the 2SK3878 price in India?",
+     "a": "The 2SK3878 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "STP9NK90Z – 900 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "STP9NK90Z",
+     "toSlug": "mosfet-transistor/stp9nk90z",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "FQP9N90C – 900 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "FQP9N90C",
+     "toSlug": "mosfet-transistor/fqp9n90c",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "TK10A80E – 800 V, 10 A N-Channel MOSFET",
+     "toPartNumber": "TK10A80E",
+     "toSlug": "mosfet-transistor/tk10a80e",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Toshiba",
+      "title": "2SK3878 Silicon N-Channel MOS Type (π-MOSIV)",
+      "docNumber": "",
+      "revision": "1 November 2013",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=2259"
+     },
+     {
+      "maker": "STMicroelectronics",
+      "title": "STB9NK90Z, STF9NK90Z, STP9NK90Z, STW9NK90Z N-channel 900 V, 1.1 Ω typ., 8 A SuperMESH Power MOSFETs",
+      "docNumber": "DS3287",
+      "revision": "Rev 8, December 2025",
+      "url": "https://www.st.com/resource/en/datasheet/stp9nk90z.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 2SK3878, marked K3878, is a 900 V, 9 A N-channel power MOSFET from Toshiba in a TO-3P(N) package. Its on-resistance is 1.3 Ω maximum at a 10 V gate drive, and total gate charge is 60 nC typical.",
+    "It takes current pulses up to 27 A, dissipates up to 150 W at a 25 °C case temperature and is rated for 778 mJ of single-pulse avalanche energy. The large package keeps the thermal resistance from channel to case down to 0.833 °C/W, and the gate withstands ±30 V.",
+    "Mirai supplies the 2SK3878 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Toshiba datasheet for the 2SK3878.",
+    "Toshiba marks the 2SK3878 \"Not Recommended for New Design\", so check long-term supply before you design it into something new."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "2sk2225",
+   "partNumber": "2SK2225",
+   "fullSlug": "mosfet-transistor/2sk2225",
+   "name": "2SK2225 (2SK2225-E) 1500 V, 2 A N-Channel Power MOSFET",
+   "h1": "2SK2225 (2SK2225-E) 1500 V, 2 A N-Channel Power MOSFET",
+   "category": "mosfet-transistor",
+   "categoryLabel": "MOSFET Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "High-voltage switching regulators, DC–DC converters, High-speed power switching",
+   "alternatives": "",
+   "datasheetUrl": "https://www.renesas.com/en/document/dst/2sk2225-data-sheet-1500v-2a-mos-fet-high-speed-power-switching",
+   "priority": "Medium",
+   "shortDescription": "2SK2225 (2SK2225-E) 1500 V, 2 A N-channel power MOSFET. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "N-channel power MOSFET",
+    "Drain-source voltage": "1500 V",
+    "Continuous drain current": "2 A",
+    "Peak drain current": "7 A (pulses up to 10 µs, duty cycle up to 1%)",
+    "Gate-source voltage": "±20 V maximum",
+    "On-resistance (RDS(on))": "12 Ω maximum, 9 Ω typical (VGS = 15 V, ID = 1 A)",
+    "Gate cutoff voltage": "2 V to 4 V",
+    "Input capacitance (Ciss)": "990 pF typical",
+    "Switching times (typical)": "Turn-on delay 17 ns, rise 50 ns, turn-off delay 150 ns, fall 50 ns",
+    "Body diode recovery time": "1750 ns typical",
+    "Power dissipation (TC = 25 °C)": "50 W",
+    "Channel temperature": "150 °C maximum",
+    "Pinout": "Pin 1 gate, pin 2 drain, pin 3 source",
+    "Package": "TO-3PFM (JEITA SC-93)",
+    "Renesas order code": "2SK2225-E",
+    "Reference part": "2SK2225 (Renesas)"
+   },
+   "metaTitle": "2SK2225 1500 V, 2 A N-Channel MOSFET | Buy in India",
+   "metaDescription": "2SK2225 (2SK2225-E) 1500 V, 2 A N-channel power MOSFET. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "2SK2225 MOSFET",
+   "lsiKeywords": "2SK2225 price India, K2225 MOSFET, buy 2SK2225 online, 2SK2225 datasheet, 2SK2225 Renesas",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 2SK2225?",
+     "a": "The 2SK2225 is a 1500 V, 2 A N-channel power MOSFET. It is made for high-speed power switching, and Renesas suggests it for switching regulators and DC–DC converters."
+    },
+    {
+     "q": "What is the 2SK2225 used for?",
+     "a": "Renesas lists the 2SK2225 for high-speed power switching and suggests it for switching regulators and DC–DC converters. Its 1500 V rating suits supplies that run from several hundred volts and need only a small current."
+    },
+    {
+     "q": "What gate voltage does the 2SK2225 need?",
+     "a": "Plan for 15 V. Renesas specifies the 12 Ω maximum on-resistance with 15 V on the gate, not the 10 V used for most power MOSFETs, and the gate cutoff voltage lies between 2 V and 4 V. Never exceed ±20 V on the gate."
+    },
+    {
+     "q": "How does the 2SK2225 compare with the STW4N150?",
+     "a": "Both are 1500 V N-channel MOSFETs. The STW4N150 carries more current, 4 A against 2 A, and its on-resistance is 7 Ω maximum at a 10 V gate drive, against 12 Ω at 15 V. It comes in TO-247 instead of TO-3PFM, so check the mounting and the insulation before you swap one for the other."
+    },
+    {
+     "q": "Is the 2SK2225 still in production?",
+     "a": "No. Renesas marks it as obsolete on its product page. Send us the quantity you need and we confirm what we can supply, with the maker and date code."
+    },
+    {
+     "q": "What is the 2SK2225 price in India?",
+     "a": "The 2SK2225 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "STW4N150 – 1500 V, 4 A N-Channel MOSFET",
+     "toPartNumber": "STW4N150",
+     "toSlug": "mosfet-transistor/stw4n150",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "2SK3878 – 900 V, 9 A N-Channel MOSFET",
+     "toPartNumber": "2SK3878",
+     "toSlug": "mosfet-transistor/2sk3878",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "STP9NK90Z – 900 V, 8 A N-Channel MOSFET",
+     "toPartNumber": "STP9NK90Z",
+     "toSlug": "mosfet-transistor/stp9nk90z",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Renesas",
+      "title": "2SK2225 1500V - 2A - MOS FET High Speed Power Switching",
+      "docNumber": "R07DS1358EJ0400",
+      "revision": "Rev. 4.00, 6 December 2017",
+      "url": "https://www.renesas.com/en/document/dst/2sk2225-data-sheet-1500v-2a-mos-fet-high-speed-power-switching"
+     },
+     {
+      "maker": "STMicroelectronics",
+      "title": "STFW4N150, STP4N150, STW4N150 N-channel 1500 V, 6 Ω typ., 4 A, PowerMESH Power MOSFET",
+      "docNumber": "DS4257",
+      "revision": "Rev 10, November 2023",
+      "url": "https://www.st.com/resource/en/datasheet/stw4n150.pdf"
+     }
+    ]
+   },
+   "overview": [
+    "The 2SK2225 is a 1500 V, 2 A N-channel power MOSFET from Renesas in a TO-3PFM package. It is made for high-speed power switching, and Renesas suggests it for switching regulators and DC–DC converters.",
+    "On-resistance is 12 Ω maximum and 9 Ω typical with 15 V on the gate. Peak drain current is 7 A in pulses up to 10 µs, and the part dissipates up to 50 W at a 25 °C case temperature. With that much on-resistance it is a part for high voltages and small currents: at 1 A it drops up to 12 V.",
+    "Mirai supplies the 2SK2225 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Renesas datasheet for the 2SK2225.",
+    "Renesas lists the 2SK2225 as obsolete."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "2sc5200",
+   "partNumber": "2SC5200",
+   "fullSlug": "transistor/2sc5200",
+   "name": "2SC5200 230 V, 15 A NPN Audio Power Transistor",
+   "h1": "2SC5200 230 V, 15 A NPN Audio Power Transistor",
+   "category": "transistor",
+   "categoryLabel": "Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Audio amplifier output stages, High-fidelity power amplifiers",
+   "alternatives": "",
+   "datasheetUrl": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20668",
+   "priority": "Medium",
+   "shortDescription": "2SC5200 230 V, 15 A NPN audio power transistor. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "NPN silicon power transistor",
+    "Collector-emitter voltage (VCEO)": "230 V",
+    "Collector-base voltage": "230 V",
+    "Emitter-base voltage": "5 V",
+    "Collector current": "15 A",
+    "Base current": "1.5 A",
+    "Power dissipation (TC = 25 °C)": "150 W",
+    "DC current gain (hFE)": "55 to 160 at IC = 1 A, VCE = 5 V; 35 minimum at IC = 7 A",
+    "Gain grades": "R: 55 to 110, O: 80 to 160",
+    "Collector-emitter saturation voltage": "3 V maximum, 0.4 V typical (IC = 8 A, IB = 0.8 A)",
+    "Transition frequency": "30 MHz typical",
+    "Output capacitance": "200 pF typical",
+    "Junction temperature": "150 °C maximum",
+    "Complementary part": "2SA1943 (PNP)",
+    "Body marking": "2SC5200",
+    "Pinout": "Pin 1 base, pin 2 collector (also the heatsink tab), pin 3 emitter",
+    "Package": "TO-3P(L)",
+    "Reference part": "2SC5200 (Toshiba)"
+   },
+   "metaTitle": "2SC5200 230 V, 15 A NPN Power Transistor | Buy in India",
+   "metaDescription": "2SC5200 230 V, 15 A NPN audio power transistor. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "2SC5200 transistor",
+   "lsiKeywords": "2SC5200 price India, C5200 transistor, buy 2SC5200 online, 2SC5200 datasheet, 2SC5200 Toshiba",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 2SC5200?",
+     "a": "The 2SC5200 is a 230 V, 15 A NPN audio power transistor. Toshiba calls it suitable for 100 W high-fidelity amplifiers and names the 2SA1943 as its PNP complement."
+    },
+    {
+     "q": "What is the 2SC5200 used for?",
+     "a": "Toshiba lists the 2SC5200 for power amplifiers and calls it suitable for the output stage of 100 W high-fidelity audio amplifiers, where it works as a pair with the PNP 2SA1943."
+    },
+    {
+     "q": "What is the complement of the 2SC5200?",
+     "a": "The 2SA1943, a PNP transistor rated −230 V, −15 A and 150 W, with the same TO-3P(L) package and pin order. The 2SA1942 is not its partner: Toshiba pairs that 160 V part with the 2SC5199."
+    },
+    {
+     "q": "What is the difference between the 2SC5200 and the 2SC5200N?",
+     "a": "The package and the gain. Both are rated 230 V, 15 A and 150 W, but the 2SC5200 comes in the larger TO-3P(L) package and the 2SC5200N in TO-3P(N). At 1 A the 2SC5200 has a gain of 55 to 160, split into grades, and the 2SC5200N 80 to 160."
+    },
+    {
+     "q": "What do R and O mean on a 2SC5200?",
+     "a": "They are current-gain grades, measured at 1 A and 5 V: R is 55 to 110 and O is 80 to 160. If several transistors share the load in your amplifier, ask for one grade so that their gains stay close."
+    },
+    {
+     "q": "What is the 2SC5200 price in India?",
+     "a": "The 2SC5200 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "2SA1942 – 160 V, 12 A PNP Power Transistor",
+     "toPartNumber": "2SA1942",
+     "toSlug": "transistor/2sa1942",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "A2031 (2SA2031) – 230 V, 15 A PNP Power Transistor",
+     "toPartNumber": "A2031",
+     "toSlug": "transistor/a2031",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MJE2955T – PNP Power Transistor",
+     "toPartNumber": "MJE2955T",
+     "toSlug": "transistor/mje2955t",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Toshiba",
+      "title": "2SC5200 Silicon NPN Triple Diffused Type",
+      "docNumber": "",
+      "revision": "7 January 2016",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20668"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "2SA1943 Silicon PNP Triple Diffused Type",
+      "docNumber": "",
+      "revision": "7 January 2016",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20427"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "2SC5200N Silicon NPN Triple-Diffused Type",
+      "docNumber": "",
+      "revision": "Rev. 2.0, 12 May 2015",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=13909"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "2SA1942 Silicon PNP Triple Diffused Type",
+      "docNumber": "",
+      "revision": "1 November 2013",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20425"
+     }
+    ]
+   },
+   "overview": [
+    "The 2SC5200 is a 230 V, 15 A NPN power transistor from Toshiba for audio amplifier output stages. Toshiba calls it suitable for 100 W high-fidelity amplifiers and names the 2SA1943 as its PNP complement.",
+    "It dissipates up to 150 W at a 25 °C case temperature and has a typical transition frequency of 30 MHz. Current gain is sorted into two grades at 1 A and 5 V: R covers 55 to 110 and O covers 80 to 160. At 7 A the gain is still at least 35.",
+    "Mirai supplies the 2SC5200 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Toshiba datasheet for the 2SC5200.",
+    "Toshiba marks the 2SC5200 \"Not Recommended for New Design\", so check long-term supply before you design it into something new."
+   ],
+   "stockItems": [],
+   "specNote": "",
+   "origin": "on-request-2026-12"
+  },
+  {
+   "id": "2sa1942",
+   "partNumber": "2SA1942",
+   "fullSlug": "transistor/2sa1942",
+   "name": "2SA1942 160 V, 12 A PNP Audio Power Transistor",
+   "h1": "2SA1942 160 V, 12 A PNP Audio Power Transistor",
+   "category": "transistor",
+   "categoryLabel": "Transistor",
+   "categoryGroup": "Semiconductors",
+   "brand": "",
+   "package": "",
+   "pins": "",
+   "supplyVoltage": "",
+   "currentOutput": "",
+   "applications": "Audio amplifier output stages, High-fidelity power amplifiers",
+   "alternatives": "",
+   "datasheetUrl": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20425",
+   "priority": "Medium",
+   "shortDescription": "2SA1942 160 V, 12 A PNP audio power transistor. Price and availability on request, with the maker and date code confirmed on your quote.",
+   "longDescription": "",
+   "keySpecsRaw": "",
+   "specs": {
+    "Type": "PNP silicon power transistor",
+    "Collector-emitter voltage (VCEO)": "−160 V",
+    "Collector-base voltage": "−160 V",
+    "Emitter-base voltage": "−5 V",
+    "Collector current": "−12 A",
+    "Base current": "−1.2 A",
+    "Power dissipation (TC = 25 °C)": "120 W",
+    "DC current gain (hFE)": "55 to 160 at IC = −1 A, VCE = −5 V; 35 minimum at IC = −6 A",
+    "Gain grades": "R: 55 to 110, O: 80 to 160",
+    "Collector-emitter saturation voltage": "−2.5 V maximum, −1.1 V typical (IC = −8 A, IB = −0.8 A)",
+    "Transition frequency": "30 MHz typical",
+    "Output capacitance": "320 pF typical",
+    "Junction temperature": "150 °C maximum",
+    "Complementary part": "2SC5199 (NPN)",
+    "Body marking": "2SA1942",
+    "Pinout": "Pin 1 base, pin 2 collector (also the heatsink tab), pin 3 emitter",
+    "Package": "TO-3P(L)",
+    "Reference part": "2SA1942 (Toshiba)"
+   },
+   "metaTitle": "2SA1942 160 V, 12 A PNP Power Transistor | Buy in India",
+   "metaDescription": "2SA1942 160 V, 12 A PNP audio power transistor. Price on request. Datasheet-checked specs. GST invoice, pan-India delivery.",
+   "primaryKeyword": "2SA1942 transistor",
+   "lsiKeywords": "2SA1942 price India, A1942 transistor, buy 2SA1942 online, 2SA1942 datasheet, 2SA1942 Toshiba",
+   "h2Tags": "",
+   "price": null,
+   "priceDisplay": null,
+   "moq": "",
+   "stockStatus": "On request",
+   "whatsappUrl": "",
+   "whatsappMsg": "",
+   "bulkNote": "Price and availability are quoted on request.",
+   "gstRate": "18% GST applicable",
+   "faqs": [
+    {
+     "q": "What is the 2SA1942?",
+     "a": "The 2SA1942 is a 160 V, 12 A PNP audio power transistor. Toshiba recommends it for 80 W high-fidelity amplifiers and names the 2SC5199 as its NPN complement."
+    },
+    {
+     "q": "What is the 2SA1942 used for?",
+     "a": "Toshiba lists the 2SA1942 for power amplifiers and recommends it for the output stage of 80 W high-fidelity audio amplifiers, where it works as a pair with the NPN 2SC5199."
+    },
+    {
+     "q": "Can the 2SA1942 replace the 2SA1943?",
+     "a": "Only where the lower ratings are enough. Both are PNP transistors in the TO-3P(L) package with the same pin order, but the 2SA1942 is rated −160 V, −12 A and 120 W, and the 2SA1943 −230 V, −15 A and 150 W. Check the supply voltage, the peak current and the heat in your amplifier first."
+    },
+    {
+     "q": "Is the 2SC5200 the partner of the 2SA1942?",
+     "a": "No. Toshiba names the 2SC5199 as the complement of the 2SA1942. The 2SC5200 is paired with the 2SA1943, and its 230 V, 15 A and 150 W ratings are higher than those of the 2SA1942."
+    },
+    {
+     "q": "What is the 2SA1942 price in India?",
+     "a": "The 2SA1942 is quoted on request. Send the quantity you need and we reply with the price, maker and date code, with a GST invoice and delivery across India."
+    }
+   ],
+   "heroImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "pinoutImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "appCircuitImage": {
+    "filename": "",
+    "alt": "",
+    "title": ""
+   },
+   "alternativesLinks": [],
+   "relatedLinks": [
+    {
+     "anchorText": "2SC5200 – 230 V, 15 A NPN Power Transistor",
+     "toPartNumber": "2SC5200",
+     "toSlug": "transistor/2sc5200",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "A2031 (2SA2031) – 230 V, 15 A PNP Power Transistor",
+     "toPartNumber": "A2031",
+     "toSlug": "transistor/a2031",
+     "location": "Related Products"
+    },
+    {
+     "anchorText": "MJE2955T – PNP Power Transistor",
+     "toPartNumber": "MJE2955T",
+     "toSlug": "transistor/mje2955t",
+     "location": "Related Products"
+    }
+   ],
+   "fbtLinks": [],
+   "specCheck": {
+    "checked": "2026-12-24",
+    "sources": [
+     {
+      "maker": "Toshiba",
+      "title": "2SA1942 Silicon PNP Triple Diffused Type",
+      "docNumber": "",
+      "revision": "1 November 2013",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20425"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "2SA1943 Silicon PNP Triple Diffused Type",
+      "docNumber": "",
+      "revision": "7 January 2016",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20427"
+     },
+     {
+      "maker": "Toshiba",
+      "title": "2SC5200 Silicon NPN Triple Diffused Type",
+      "docNumber": "",
+      "revision": "7 January 2016",
+      "url": "https://toshiba.semicon-storage.com/info/docget.jsp?did=20668"
+     }
+    ]
+   },
+   "overview": [
+    "The 2SA1942 is a 160 V, 12 A PNP power transistor from Toshiba for audio amplifier output stages. Toshiba recommends it for 80 W high-fidelity amplifiers and names the 2SC5199 as its NPN complement.",
+    "It dissipates up to 120 W at a 25 °C case temperature and has a typical transition frequency of 30 MHz. Current gain is sorted into two grades: R covers 55 to 110 and O covers 80 to 160. Because it is a PNP part, the datasheet prints its voltages and currents as negative values, such as −160 V and −12 A.",
+    "Mirai supplies the 2SA1942 on request: send the quantity you need and we confirm the price, maker and date code with your quote. Specifications on this page come from the Toshiba datasheet for the 2SA1942.",
+    "Toshiba marks the 2SA1942 \"Not Recommended for New Design\", so check long-term supply before you design it into something new."
    ],
    "stockItems": [],
    "specNote": "",

@@ -691,7 +691,19 @@
    "Alternatives": "STW5N150",
    "Pinout Image Filename": "stw4n150-pinout-diagram-v2.webp",
    "App Circuit Image Filename": "stw4n150-application-circuit-v2.webp"
-  }
+  },
+  "related": [
+   {
+    "part": "2SK2225",
+    "label": "2SK2225 – 1500 V, 2 A N-Channel MOSFET",
+    "slug": "mosfet-transistor/2sk2225"
+   },
+   {
+    "part": "STP9NK90Z",
+    "label": "STP9NK90Z – 900 V, 8 A N-Channel MOSFET",
+    "slug": "mosfet-transistor/stp9nk90z"
+   }
+  ]
  },
  "ULN2804A": {
   "checked": "2026-12-10",
@@ -762,7 +774,14 @@
    "Key Specifications": "• Package: TO-220\n• Type: PNP\n• Vce: -60V\n• Ic: -10A\n• Pd: 75W\n• hFE: 20 min @ Ic=4A, Vce=4V (max 100 onsemi, 70 ST)\n• fT: 2MHz min\n• Temp: -55°C to +150°C",
    "Pinout Image Filename": "mje2955t-pinout-diagram-v2.webp",
    "App Circuit Image Filename": "mje2955t-application-circuit-v2.webp"
-  }
+  },
+  "related": [
+   {
+    "part": "2SA1942",
+    "label": "2SA1942 – 160 V, 12 A PNP Power Transistor",
+    "slug": "transistor/2sa1942"
+   }
+  ]
  },
  "FL7733AMX": {
   "checked": "2026-12-10",
@@ -781,7 +800,14 @@
    "FAQ A2": "The FL7733AMX is used in LED drivers with an 80V–308V AC input, the application range onsemi gives. The IC itself is powered from its VDD pin, with an internal high-voltage start-up circuit. See the official FL7733AMX datasheet for complete electrical specifications.",
    "Pinout Image Filename": "fl7733amx-pinout-diagram-v2.webp",
    "App Circuit Image Filename": "fl7733amx-application-circuit-v2.webp"
-  }
+  },
+  "related": [
+   {
+    "part": "LNK419EG",
+    "label": "LNK419EG / LNK420EG – Off-Line LED Driver IC",
+    "slug": "integrated-circuit/lnk419eg"
+   }
+  ]
  },
  "FGL60N100": {
   "checked": "2026-12-10",
@@ -1558,6 +1584,13 @@
     "q": "How much power can the LNK362, LNK363 and LNK364 deliver?",
     "a": "At 230V AC in an open frame, Power Integrations lists 2.8W for the LNK362, 7.5W for the LNK363 and 9W for the LNK364. At 85V to 265V AC the figures are 2.6W, 4.7W and 6W. A closed adapter gets less from the LNK363 and LNK364."
    }
+  ],
+  "related": [
+   {
+    "part": "LNK304PN",
+    "label": "LNK304PN / LNK305PN / LNK306PN – Off-Line Switcher IC",
+    "slug": "integrated-circuit/lnk304pn"
+   }
   ]
  },
  "M57962L": {
@@ -1871,7 +1904,19 @@
    "FAQ A2": "Yes. Japanese transistor numbers start with 2S, and makers usually leave that off the body, so a 2SA2031 is marked A2031. If yours looks different from the photo, send us a picture of the marking and we will help you identify it.",
    "Pinout Image Filename": "",
    "App Circuit Image Filename": ""
-  }
+  },
+  "related": [
+   {
+    "part": "2SC5200",
+    "label": "2SC5200 – 230 V, 15 A NPN Power Transistor",
+    "slug": "transistor/2sc5200"
+   },
+   {
+    "part": "2SA1942",
+    "label": "2SA1942 – 160 V, 12 A PNP Power Transistor",
+    "slug": "transistor/2sa1942"
+   }
+  ]
  },
  "NTC10D11": {
   "checked": "2026-12-23",

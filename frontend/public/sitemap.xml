@@ -21776,6 +21776,16 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/lnk304pn</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/integrated-circuit/lnk419eg</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://miraitechnologies.net/product/integrated-circuit/lm10</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -22472,6 +22482,36 @@
   </url>
   <url>
     <loc>https://miraitechnologies.net/product/mosfet-transistor/25tts12</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/tk6a80e</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/tk10a80e</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/2sk3878</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/mosfet-transistor/2sk2225</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/transistor/2sc5200</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://miraitechnologies.net/product/transistor/2sa1942</loc>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
