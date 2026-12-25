@@ -35,6 +35,9 @@ if (empty($name) || empty($phone)) {
     exit;
 }
 
+// Only a valid address may go into the email's headers. Anything else stays in the text below.
+$replyTo = filter_var($email, FILTER_VALIDATE_EMAIL) ? $email : 'noreply@miraitechnologies.net';
+
 $to = 'sales@miraitechnologies.net';
 $subject = "New RFQ Inquiry from miraitechnologies.net - " . $name;
 $body = "New Inquiry Details:\n\n"
@@ -47,10 +50,17 @@ $body = "New Inquiry Details:\n\n"
       . "Date: " . date('Y-m-d H:i:s') . "\n";
 
 $headers = "From: noreply@miraitechnologies.net\r\n"
-         . "Reply-To: " . ($email !== 'Not provided' ? $email : 'noreply@miraitechnologies.net') . "\r\n"
+         . "Reply-To: " . $replyTo . "\r\n"
          . "X-Mailer: PHP/" . phpversion();
 
-@mail($to, $subject, $body, $headers);
+if (!@mail($to, $subject, $body, $headers)) {
+    http_response_code(500);
+    echo json_encode([
+        'success' => false,
+        'message' => 'Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.'
+    ]);
+    exit;
+}
 
 echo json_encode([
     'success' => true,

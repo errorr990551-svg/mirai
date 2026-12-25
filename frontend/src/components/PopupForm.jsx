@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Send, PhoneCall, CheckCircle2 } from 'lucide-react';
 
@@ -18,12 +17,9 @@ const PopupForm = () => {
   const [statusMessage, setStatusMessage] = useState('');
   const [phoneError, setPhoneError] = useState('');
 
-  const { pathname } = useLocation();
-
   useEffect(() => {
     const handleOpenRFQ = (e) => {
       setIsOpen(true);
-      window.miraiPopupShown = true;
       if (e.detail && e.detail.product) {
         setFormData(prev => ({
           ...prev,
@@ -33,19 +29,8 @@ const PopupForm = () => {
     };
     window.addEventListener('open-rfq', handleOpenRFQ);
 
-    window.openMiraiRFQ = (productName) => {
-      setIsOpen(true);
-      window.miraiPopupShown = true;
-      if (productName) {
-        setFormData(prev => ({
-          ...prev,
-          message: `Sourcing Inquiry for: ${productName}. `
-        }));
-      }
-    };
-
-    // This form loads on demand (DeferredModals.jsx). A request made while it was loading is
-    // waiting in window.miraiPendingRFQ: open it now.
+    // This form loads on demand (DeferredModals.jsx, which also opens it by itself). A request made
+    // while it was loading is waiting in window.miraiPendingRFQ: open it now.
     window.miraiPopupReady = true;
     const pending = window.miraiPendingRFQ;
     let pendingTimer;
@@ -59,33 +44,14 @@ const PopupForm = () => {
 
     return () => {
       window.removeEventListener('open-rfq', handleOpenRFQ);
-      delete window.openMiraiRFQ;
       window.miraiPopupReady = false;
       clearTimeout(pendingTimer);
     };
   }, []);
 
-  useEffect(() => {
-    // If the user is on the contact page, don't show the popup
-    if (pathname === '/contact') {
-      return;
-    }
-
-    if (window.miraiPopupShown) {
-      return;
-    }
-
-    // Trigger popup on page load after user has engaged (30s delay)
-    const timer = setTimeout(() => {
-      setIsOpen(true);
-      window.miraiPopupShown = true;
-    }, 30000);
-    
-    return () => clearTimeout(timer);
-  }, [pathname]);
-
   const handleClose = () => {
     setIsOpen(false);
+    window.dispatchEvent(new Event('rfq-closed'));
   };
 
   const handleChange = (e) => {
@@ -117,6 +83,8 @@ const PopupForm = () => {
       let response;
       const payload = {
         ...formData,
+        // Email is optional here, but the form server refuses a request without one.
+        email: formData.email.trim() || 'Not provided',
         message: formData.message || 'RFQ Quote Request via Quick Form'
       };
 
@@ -158,20 +126,16 @@ const PopupForm = () => {
         }, 3000);
       } else {
         setSubmitStatus('error');
-        setStatusMessage('Thank you! If you need urgent quotes, please call our sales desk directly at +91 93213 98188.');
+        setStatusMessage('Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
       }
     } catch (error) {
       console.error('Error submitting form:', error);
       setSubmitStatus('error');
-      setStatusMessage('Thank you! If you need urgent assistance, please call our sales desk directly at +91 93213 98188.');
+      setStatusMessage('Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
     } finally {
       setIsSubmitting(false);
     }
   };
-
-  if (pathname === '/contact') {
-    return null;
-  }
 
   return (
     <AnimatePresence>

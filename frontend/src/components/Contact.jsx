@@ -84,12 +84,12 @@ const Contact = () => {
         });
       } else {
         setSubmitStatus('error');
-        setStatusMessage(data.message || 'Thank you! If you need urgent quotes, please call our sales desk directly at +91 93213 98188.');
+        setStatusMessage(data.message || 'Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
       }
     } catch (error) {
       console.error('Error submitting form:', error);
       setSubmitStatus('error');
-      setStatusMessage('Thank you! For immediate quote confirmation, please call our sales desk directly at +91 93213 98188.');
+      setStatusMessage('Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
     } finally {
       setIsSubmitting(false);
     }
