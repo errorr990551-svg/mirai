@@ -45,6 +45,7 @@ jobs:
         id: package
         run: |
           DEPLOY_TOKEN=$(openssl rand -hex 16)
+          echo "::add-mask::$DEPLOY_TOKEN"  # keep the code out of the public run log
           echo "deploy_token=$DEPLOY_TOKEN" >> $GITHUB_OUTPUT
 
           mkdir -p deploy_staging

@@ -54,3 +54,37 @@ if (!$extracted) {
 @unlink(__FILE__);
 
 echo "DEPLOY_SUCCESS: All files extracted and cleaned up successfully.";
+
+// Failed deploys once uploaded into a second "public_html" folder inside this one.
+// Remove the deploy's own files and the empty folders left there. Anything else stays:
+// rmdir() refuses a folder that still holds something, and links are never followed.
+function remove_empty_folders($dir, &$count) {
+    foreach (scandir($dir) ?: [] as $name) {
+        if ($name === '.' || $name === '..') {
+            continue;
+        }
+        $path = $dir . '/' . $name;
+        if (is_dir($path) && !is_link($path)) {
+            remove_empty_folders($path, $count);
+        } else {
+            $count['kept']++;
+        }
+    }
+    if (@rmdir($dir)) {
+        $count['folders']++;
+    }
+}
+
+$old_dir = __DIR__ . '/public_html';
+if (is_dir($old_dir) && !is_link($old_dir)) {
+    $count = ['files' => 0, 'folders' => 0, 'kept' => 0];
+    foreach (['deploy_payload.zip', 'deploy_extract.php', '.ftp-deploy-sync-state.json'] as $name) {
+        if (is_file("$old_dir/$name") && @unlink("$old_dir/$name")) {
+            $count['files']++;
+        }
+    }
+    remove_empty_folders($old_dir, $count);
+    clearstatcache();
+    echo " Old upload folder: removed {$count['files']} files and {$count['folders']} empty folders, ";
+    echo "kept {$count['kept']} other items, folder " . (is_dir($old_dir) ? 'still there.' : 'gone.');
+}
