@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import { updatePageSEO, injectApplicationSchema } from '../utils/seo';
 import { applicationsData } from '../data/applicationsData';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 // BOM rows name a product category; IGBTs and optocouplers have distributor pages instead of /products/ pages.
 const BOM_LINKS = { igbts: '/igbt-distributor', optocouplers: '/optocoupler-distributor' };
@@ -37,32 +38,15 @@ const ApplicationPage = () => {
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    try {
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...formData,
-          location: 'Application Page RFQ',
-          message: `[BOM RFQ from ${application?.title}] ${formData.message}`
-        }),
-      });
-
-      const data = await response.json();
-      if (response.ok && data.success) {
-        setSubmitStatus('success');
-        setStatusMessage(data.message || 'Your application RFQ has been received! We will contact you within 24 hours.');
-        setFormData({ name: '', phone: '', email: '', company: '', message: '' });
-      } else {
-        setSubmitStatus('error');
-        setStatusMessage(data.message || 'Something went wrong. Please try again.');
-      }
-    } catch (err) {
-      setSubmitStatus('error');
-      setStatusMessage('Network error. Please call +91 93213 98188 or email sales@miraitechnologies.net.');
-    } finally {
-      setIsSubmitting(false);
-    }
+    const { sent, message } = await sendEnquiry({
+      ...formData,
+      location: 'Application Page RFQ',
+      message: `[BOM RFQ from ${application?.title}] ${formData.message}`
+    });
+    setSubmitStatus(sent ? 'success' : 'error');
+    setStatusMessage(message);
+    if (sent) setFormData({ name: '', phone: '', email: '', company: '', message: '' });
+    setIsSubmitting(false);
   };
 
   useEffect(() => {

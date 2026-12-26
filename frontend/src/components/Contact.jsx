@@ -7,6 +7,7 @@ import {
 import { updateMeta } from '../utils/seo';
 import { PAGE_META } from '../data/pageMeta';
 import { useContact } from '../context/ContactContext';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 const Contact = () => {
   const { isUnlocked, openModal } = useContact();
@@ -48,51 +49,20 @@ const Contact = () => {
     setSubmitStatus(null);
     setStatusMessage('');
 
-    try {
-      let response;
-      try {
-        response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify(formData),
-        });
-        if (!response.ok) throw new Error('Worker response not ok');
-      } catch (workerErr) {
-        response = await fetch('/contact_submit.php', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify(formData),
-        });
-      }
-
-      const data = await response.json().catch(() => ({}));
-
-      if (response.ok && (data.success !== false)) {
-        setSubmitStatus('success');
-        setStatusMessage(data.message || 'Message sent successfully! Our sales desk will reply within 24 hours.');
-        setFormData({
-          name: '',
-          phone: '',
-          email: '',
-          location: '',
-          company: '',
-          message: ''
-        });
-      } else {
-        setSubmitStatus('error');
-        setStatusMessage(data.message || 'Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
-      }
-    } catch (error) {
-      console.error('Error submitting form:', error);
-      setSubmitStatus('error');
-      setStatusMessage('Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
-    } finally {
-      setIsSubmitting(false);
+    const { sent, message } = await sendEnquiry(formData);
+    setSubmitStatus(sent ? 'success' : 'error');
+    setStatusMessage(message);
+    if (sent) {
+      setFormData({
+        name: '',
+        phone: '',
+        email: '',
+        location: '',
+        company: '',
+        message: ''
+      });
     }
+    setIsSubmitting(false);
   };
 
   const containerVariants = {

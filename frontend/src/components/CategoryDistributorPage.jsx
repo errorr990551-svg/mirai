@@ -8,6 +8,7 @@ import { updatePageSEO, injectFAQSchema } from '../utils/seo';
 import { Section } from './ContentSection';
 import { formatDate } from '../utils/formatDate';
 import { reloadOnce, clearReloadFlag } from '../utils/chunkReload';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 // Each distributor page's text is its own module (src/data/distributor/), loaded with the page, so a
 // visitor downloads one page's text rather than all eight. (categoryDistributorData.js gathers them for
@@ -62,32 +63,15 @@ const CategoryDistributorView = ({ targetSlug, data }) => {
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    try {
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...formData,
-          location: `Distributor Page RFQ - ${data?.h1}`,
-          message: `[Distributor RFQ for ${data?.h1}] ${formData.message}`
-        }),
-      });
-
-      const resData = await response.json();
-      if (response.ok && resData.success) {
-        setSubmitStatus('success');
-        setStatusMessage(resData.message || 'RFQ received. Our sales team will reply within 24 hours.');
-        setFormData({ name: '', phone: '', email: '', company: '', message: '' });
-      } else {
-        setSubmitStatus('error');
-        setStatusMessage(resData.message || 'Submission failed. Please call +91 93213 98188.');
-      }
-    } catch {
-      setSubmitStatus('error');
-      setStatusMessage('Network error. Please call +91 93213 98188 or email sales@miraitechnologies.net.');
-    } finally {
-      setIsSubmitting(false);
-    }
+    const { sent, message } = await sendEnquiry({
+      ...formData,
+      location: `Distributor Page RFQ - ${data?.h1}`,
+      message: `[Distributor RFQ for ${data?.h1}] ${formData.message}`
+    });
+    setSubmitStatus(sent ? 'success' : 'error');
+    setStatusMessage(message);
+    if (sent) setFormData({ name: '', phone: '', email: '', company: '', message: '' });
+    setIsSubmitting(false);
   };
 
   useEffect(() => {

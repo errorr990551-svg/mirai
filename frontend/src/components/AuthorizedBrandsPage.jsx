@@ -8,6 +8,7 @@ import { updatePageSEO, injectFAQSchema } from '../utils/seo';
 import data from '../data/authorizedBrands';
 import { Section } from './ContentSection';
 import { formatDate } from '../utils/formatDate';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 // All text comes from src/data/authorizedBrands.js, which scripts/prerender.mjs also renders.
 // Only the four makers in data.brands may be called "authorized" (docs/ic-import/PLAN.md rule 2).
@@ -33,32 +34,15 @@ const AuthorizedBrandsPage = () => {
     setIsSubmitting(true);
     setSubmitStatus(null);
 
-    try {
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          ...formData,
-          location: 'Authorized Brands Page RFQ',
-          message: `[Authorized Brand RFQ] ${formData.message}`
-        }),
-      });
-
-      const resData = await response.json();
-      if (response.ok && resData.success) {
-        setSubmitStatus('success');
-        setStatusMessage(resData.message || 'RFQ received. Our sales team will reply within 24 hours.');
-        setFormData({ name: '', phone: '', email: '', company: '', message: '' });
-      } else {
-        setSubmitStatus('error');
-        setStatusMessage(resData.message || 'Submission failed. Please call +91 93213 98188.');
-      }
-    } catch {
-      setSubmitStatus('error');
-      setStatusMessage('Network error. Please call +91 93213 98188 or email sales@miraitechnologies.net.');
-    } finally {
-      setIsSubmitting(false);
-    }
+    const { sent, message } = await sendEnquiry({
+      ...formData,
+      location: 'Authorized Brands Page RFQ',
+      message: `[Authorized Brand RFQ] ${formData.message}`
+    });
+    setSubmitStatus(sent ? 'success' : 'error');
+    setStatusMessage(message);
+    if (sent) setFormData({ name: '', phone: '', email: '', company: '', message: '' });
+    setIsSubmitting(false);
   };
 
   useEffect(() => {

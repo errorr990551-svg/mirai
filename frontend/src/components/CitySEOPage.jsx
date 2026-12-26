@@ -12,6 +12,7 @@ import cityPages from '../data/cityIndex.json';
 import { categories } from '../data/productCategories';
 
 import DetailedCityBlueprint from './DetailedCityBlueprint';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 const getNearbyCities = (currentCity, currentState) => {
   let siblings = cityPages.filter(c => c.state === currentState && c.city !== currentCity);
@@ -344,42 +345,15 @@ const CitySEOPage = ({ page }) => {
     setSubmitStatus(null);
     setStatusMessage('');
 
-    try {
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-          ...formData,
-          location: page.city + ', ' + page.state,
-          message: `[RFQ from ${page.city} City Page] Part numbers / BOM: ${formData.message}`
-        }),
-      });
-
-      const data = await response.json();
-
-      if (response.ok && data.success) {
-        setSubmitStatus('success');
-        setStatusMessage(data.message || 'Your RFQ has been sent successfully! We will get back to you within 24 hours.');
-        setFormData({
-          name: '',
-          phone: '',
-          email: '',
-          company: '',
-          message: ''
-        });
-      } else {
-        setSubmitStatus('error');
-        setStatusMessage(data.message || 'Something went wrong. Please try again.');
-      }
-    } catch (error) {
-      console.error('Error submitting form:', error);
-      setSubmitStatus('error');
-      setStatusMessage('Network error. Please call +91 93213 98188 or email sales@miraitechnologies.net directly.');
-    } finally {
-      setIsSubmitting(false);
-    }
+    const { sent, message } = await sendEnquiry({
+      ...formData,
+      location: page.city + ', ' + page.state,
+      message: `[RFQ from ${page.city} City Page] Part numbers / BOM: ${formData.message}`
+    });
+    setSubmitStatus(sent ? 'success' : 'error');
+    setStatusMessage(message);
+    if (sent) setFormData({ name: '', phone: '', email: '', company: '', message: '' });
+    setIsSubmitting(false);
   };
 
   useEffect(() => {

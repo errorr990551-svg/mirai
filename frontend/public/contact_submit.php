@@ -1,4 +1,7 @@
 <?php
+// Backup for the website's enquiry forms (src/utils/sendEnquiry.js). When a visitor's browser cannot
+// get an enquiry to the form server, this server passes it on. It does not send the email itself,
+// because PHP mail() fails for this domain on the web host.
 header('Access-Control-Allow-Origin: *');
 header('Access-Control-Allow-Methods: POST, OPTIONS');
 header('Access-Control-Allow-Headers: Content-Type');
@@ -15,45 +18,37 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
     exit;
 }
 
-$rawInput = file_get_contents('php://input');
-$data = json_decode($rawInput, true);
+$data = json_decode(file_get_contents('php://input'), true) ?: $_POST;
+$field = fn($key, $ifBlank = '') => trim($data[$key] ?? '') ?: $ifBlank;
 
-if (!$data) {
-    $data = $_POST;
-}
+$enquiry = [
+    'name' => $field('name'),
+    'phone' => $field('phone'),
+    'email' => $field('email', 'Not provided'),
+    'company' => $field('company', 'Not provided'),
+    'location' => $field('location', 'Not provided'),
+    'message' => $field('message', 'General RFQ Quote Request'),
+];
 
-$name = trim($data['name'] ?? '');
-$phone = trim($data['phone'] ?? '');
-$email = trim($data['email'] ?? 'Not provided');
-$company = trim($data['company'] ?? 'Not provided');
-$location = trim($data['location'] ?? 'Not provided');
-$message = trim($data['message'] ?? 'General RFQ Quote Request');
-
-if (empty($name) || empty($phone)) {
+if (!$enquiry['name'] || !$enquiry['phone']) {
     http_response_code(400);
     echo json_encode(['success' => false, 'message' => 'Name and phone are required']);
     exit;
 }
 
-// Only a valid address may go into the email's headers. Anything else stays in the text below.
-$replyTo = filter_var($email, FILTER_VALIDATE_EMAIL) ? $email : 'noreply@miraitechnologies.net';
+$request = curl_init('https://mirai.errorr990551.workers.dev/api/contact');
+curl_setopt_array($request, [
+    CURLOPT_POST => true,
+    CURLOPT_POSTFIELDS => json_encode($enquiry, JSON_INVALID_UTF8_SUBSTITUTE),
+    CURLOPT_HTTPHEADER => ['Content-Type: application/json'],
+    CURLOPT_USERAGENT => 'miraitechnologies.net enquiry backup',
+    CURLOPT_RETURNTRANSFER => true,
+    CURLOPT_CONNECTTIMEOUT => 5,
+    CURLOPT_TIMEOUT => 12,
+]);
+$reply = json_decode((string) curl_exec($request), true);
 
-$to = 'sales@miraitechnologies.net';
-$subject = "New RFQ Inquiry from miraitechnologies.net - " . $name;
-$body = "New Inquiry Details:\n\n"
-      . "Name: " . $name . "\n"
-      . "Phone: " . $phone . "\n"
-      . "Email: " . $email . "\n"
-      . "Company: " . $company . "\n"
-      . "Location: " . $location . "\n"
-      . "Message: " . $message . "\n"
-      . "Date: " . date('Y-m-d H:i:s') . "\n";
-
-$headers = "From: noreply@miraitechnologies.net\r\n"
-         . "Reply-To: " . $replyTo . "\r\n"
-         . "X-Mailer: PHP/" . phpversion();
-
-if (!@mail($to, $subject, $body, $headers)) {
+if (curl_getinfo($request, CURLINFO_RESPONSE_CODE) !== 200 || empty($reply['success'])) {
     http_response_code(500);
     echo json_encode([
         'success' => false,
@@ -62,8 +57,4 @@ if (!@mail($to, $subject, $body, $headers)) {
     exit;
 }
 
-echo json_encode([
-    'success' => true,
-    'message' => 'Quote request received! Our sales desk will contact you within 24 hours.'
-]);
-
+echo json_encode(['success' => true, 'message' => $reply['message'] ?? '']);

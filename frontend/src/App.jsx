@@ -2,6 +2,7 @@ import { useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import { updatePageSEO } from './utils/seo';
+import { API_URL } from './utils/sendEnquiry';
 import Footer from './components/Footer';
 import DeferredModals from './components/DeferredModals';
 import { ContactProvider } from './context/ContactContext';
@@ -77,10 +78,9 @@ function App() {
   useEffect(() => {
     // Wake up the form backend, a few seconds after the page has loaded so the request never
     // competes with the page's own files.
-    const apiUrl = import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api';
-    const healthUrl = apiUrl.endsWith('/api')
-      ? apiUrl.replace(/\/api$/, '/health')
-      : `${apiUrl}/health`;
+    const healthUrl = API_URL.endsWith('/api')
+      ? API_URL.replace(/\/api$/, '/health')
+      : `${API_URL}/health`;
     const ping = () => fetch(healthUrl)
       .then(res => console.log('Backend server keep-warm ping status:', res.status))
       .catch(err => console.warn('Backend server keep-warm ping failed:', err));

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Send, PhoneCall, CheckCircle2 } from 'lucide-react';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 const PopupForm = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -79,62 +80,27 @@ const PopupForm = () => {
     setSubmitStatus(null);
     setStatusMessage('');
 
-    try {
-      let response;
-      const payload = {
-        ...formData,
-        // Email is optional here, but the form server refuses a request without one.
-        email: formData.email.trim() || 'Not provided',
-        message: formData.message || 'RFQ Quote Request via Quick Form'
-      };
-
-      try {
-        response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify(payload),
-        });
-        if (!response.ok) throw new Error('Worker response not ok');
-      } catch (workerErr) {
-        response = await fetch('/contact_submit.php', {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify(payload),
-        });
-      }
-
-      const data = await response.json().catch(() => ({}));
-
-      if (response.ok && data.success !== false) {
-        setSubmitStatus('success');
-        setStatusMessage(data.message || 'Quote request received! Our team will send pricing within 24 hours.');
-        setFormData({
-          name: '',
-          phone: '',
-          email: '',
-          location: '',
-          company: '',
-          message: ''
-        });
-        setTimeout(() => {
-          setIsOpen(false);
-          setSubmitStatus(null);
-        }, 3000);
-      } else {
-        setSubmitStatus('error');
-        setStatusMessage('Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
-      }
-    } catch (error) {
-      console.error('Error submitting form:', error);
-      setSubmitStatus('error');
-      setStatusMessage('Sorry, your request could not be sent. Please call our sales desk at +91 93213 98188 or email sales@miraitechnologies.net.');
-    } finally {
-      setIsSubmitting(false);
+    const { sent, message } = await sendEnquiry({
+      ...formData,
+      message: formData.message || 'RFQ Quote Request via Quick Form'
+    });
+    setSubmitStatus(sent ? 'success' : 'error');
+    setStatusMessage(message);
+    if (sent) {
+      setFormData({
+        name: '',
+        phone: '',
+        email: '',
+        location: '',
+        company: '',
+        message: ''
+      });
+      setTimeout(() => {
+        setIsOpen(false);
+        setSubmitStatus(null);
+      }, 3000);
     }
+    setIsSubmitting(false);
   };
 
   return (

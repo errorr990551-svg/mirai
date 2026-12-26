@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { X, Send } from 'lucide-react';
 import { useContact } from '../context/ContactContext';
+import { sendEnquiry } from '../utils/sendEnquiry';
 
 const ContactUnlockModal = () => {
   const { isModalOpen, closeModal, unlockDetails } = useContact();
@@ -28,47 +29,28 @@ const ContactUnlockModal = () => {
     setSubmitStatus(null);
     setStatusMessage('');
 
-    try {
-      const response = await fetch(`${import.meta.env.VITE_API_URL || 'https://mirai.errorr990551.workers.dev/api'}/contact`, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify(formData),
-      });
+    const { sent, message } = await sendEnquiry(formData);
+    setSubmitStatus(sent ? 'success' : 'error');
+    setStatusMessage(message);
+    if (sent) {
+      unlockDetails();
 
-      const data = await response.json();
-
-      if (response.ok && data.success) {
-        setSubmitStatus('success');
-        setStatusMessage(data.message || 'Details submitted successfully!');
-        unlockDetails();
-        
-        // Auto-close modal after 2 seconds on success
-        setTimeout(() => {
-          closeModal();
-          setSubmitStatus(null);
-          setStatusMessage('');
-          setFormData({
-            name: '',
-            phone: '',
-            email: '',
-            location: '',
-            company: '',
-            message: 'Requesting access to contact details'
-          });
-        }, 2000);
-      } else {
-        setSubmitStatus('error');
-        setStatusMessage(data.message || 'Something went wrong. Please try again.');
-      }
-    } catch (error) {
-      console.error('Error submitting form:', error);
-      setSubmitStatus('error');
-      setStatusMessage('Network error. Please check your connection and try again.');
-    } finally {
-      setIsSubmitting(false);
+      // Auto-close modal after 2 seconds on success
+      setTimeout(() => {
+        closeModal();
+        setSubmitStatus(null);
+        setStatusMessage('');
+        setFormData({
+          name: '',
+          phone: '',
+          email: '',
+          location: '',
+          company: '',
+          message: 'Requesting access to contact details'
+        });
+      }, 2000);
     }
+    setIsSubmitting(false);
   };
 
   return (
