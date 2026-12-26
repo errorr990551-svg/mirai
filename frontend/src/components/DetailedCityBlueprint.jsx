@@ -703,7 +703,7 @@ const DetailedCityBlueprint = ({
                   <div className="flex items-center gap-2 text-slate-900 font-bold mb-1">
                     <FileText className="w-4 h-4 text-mirai-primary" /> Registered Address
                   </div>
-                  <p className="text-xs text-slate-700">{page.contactInfo.registered || "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"}</p>
+                  <p className="text-xs text-slate-700">{page.contactInfo.registered || "401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400007"}</p>
                 </div>
               </div>
             </div>

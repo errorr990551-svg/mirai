@@ -179,10 +179,10 @@ export function injectOrganizationSchema() {
     "description": "Independent B2B stockist and distributor of ICs, MOSFETs, IGBTs, transistors, optocouplers & microcontrollers in Mumbai, India. Est. 1999.",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal",
+      "streetAddress": "401, Aditya Residency, Chunabhatti Lane, Lamington Road",
       "addressLocality": "Mumbai",
       "addressRegion": "Maharashtra",
-      "postalCode": "400034",
+      "postalCode": "400007",
       "addressCountry": "IN"
     },
     "contactPoint": {
@@ -208,24 +208,19 @@ export function injectOrganizationSchema() {
     "email": "sales@miraitechnologies.net",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal",
+      "streetAddress": "401, Aditya Residency, Chunabhatti Lane, Lamington Road",
       "addressLocality": "Mumbai",
       "addressRegion": "Maharashtra",
-      "postalCode": "400034",
+      "postalCode": "400007",
       "addressCountry": "IN"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 18.9712,
-      "longitude": 72.8152
     },
     "url": "https://miraitechnologies.net/",
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "09:30",
-        "closes": "18:30"
+        "opens": "10:00",
+        "closes": "19:00"
       }
     ]
   };

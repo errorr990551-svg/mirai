@@ -829,7 +829,7 @@ const homeBody = `
     <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
     <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
-    <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
+    <p><strong>Registered Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400007</p>
     <p style="margin-top: 20px;"><a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold;">Get a Quote</a></p>
   </section>
 `;
@@ -1027,7 +1027,7 @@ const aboutBody = `
     <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
     <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
-    <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
+    <p><strong>Registered Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400007</p>
     <p style="margin-top: 20px;">
       <a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; margin-right: 10px;">Get a Quote</a>
       <a href="/products" style="display: inline-block; padding: 10px 20px; border: 1px solid #2563eb; color: #2563eb; text-decoration: none; border-radius: 6px; font-weight: bold;">View Products</a>
@@ -1052,7 +1052,7 @@ const contactBody = `
   
   <h2>Corporate & Shipping Addresses</h2>
   <p><strong>Office / Shipping:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400 007</p>
-  <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
+  <p><strong>Registered Address:</strong> 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400007</p>
 `;
 prerenderPage('/contact', {
   title: 'Contact Mirai Technologies | RFQ & Sourcing',

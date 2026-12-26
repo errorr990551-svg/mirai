@@ -109,8 +109,8 @@ const Footer = () => {
                  <li>
                    <span className="block text-slate-600 text-xs mb-1">Registered Address</span>
                    <span className="text-slate-300 block leading-relaxed text-xs">
-                     B-1101, Kinjal Heights Wing B, Wadia Street,<br/>
-                     Near Tardeo Bus Terminal, Mumbai, Maharashtra 400034
+                     401, Aditya Residency, Chunabhatti Lane,<br/>
+                     Lamington Road, Mumbai, Maharashtra 400007
                    </span>
                  </li>
                </ul>
@@ -139,7 +139,7 @@ const Footer = () => {
           {/* Bottom Bar */}
           <div className="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-xs gap-4 text-slate-500">
             <p className="leading-relaxed text-center md:text-left">
-              &copy; 2026 Mirai Technologies. All rights reserved. Registered Address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034.
+              &copy; 2026 Mirai Technologies. All rights reserved. Registered Address: 401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400007.
             </p>
           </div>
 

@@ -238,8 +238,8 @@ const Contact = () => {
                     <div>
                       <div className="text-xs font-bold tracking-wider text-slate-500 uppercase mb-1">Billing Address</div>
                       <p className="font-medium text-slate-800 leading-relaxed">
-                        1101 B, Kinjal Heights,<br/>
-                        Tardeo, Mumbai 400 034
+                        401, Aditya Residency, Chunabhatti Lane,<br/>
+                        Lamington Road, Mumbai 400 007
                       </p>
                     </div>
                   </div>

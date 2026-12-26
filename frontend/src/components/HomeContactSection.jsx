@@ -100,7 +100,7 @@ const HomeContactSection = () => {
                 <div>
                   <span className="font-bold text-white block mb-1">Registered Address:</span>
                   <p className="text-slate-400">
-                    B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034
+                    401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400007
                   </p>
                 </div>
               </div>

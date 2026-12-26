@@ -693,7 +693,7 @@ const AboutUs = () => {
                 </div>
                 <div>
                   <span className="font-bold text-white block">Registered Address:</span>
-                  B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034
+                  401, Aditya Residency, Chunabhatti Lane, Lamington Road, Mumbai 400007
                 </div>
               </div>
             </div>
