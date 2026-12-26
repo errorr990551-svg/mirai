@@ -64,6 +64,6 @@ if (!@mail($to, $subject, $body, $headers)) {
 
 echo json_encode([
     'success' => true,
-    'message' => 'Quote request received! Our sales desk will contact you within 30 minutes.'
+    'message' => 'Quote request received! Our sales desk will contact you within 24 hours.'
 ]);
 

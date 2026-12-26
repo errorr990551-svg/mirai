@@ -73,7 +73,7 @@ const Contact = () => {
 
       if (response.ok && (data.success !== false)) {
         setSubmitStatus('success');
-        setStatusMessage(data.message || 'Message sent successfully! Our sales desk will reply within 30 minutes.');
+        setStatusMessage(data.message || 'Message sent successfully! Our sales desk will reply within 24 hours.');
         setFormData({
           name: '',
           phone: '',

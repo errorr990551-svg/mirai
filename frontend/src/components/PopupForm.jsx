@@ -111,7 +111,7 @@ const PopupForm = () => {
 
       if (response.ok && data.success !== false) {
         setSubmitStatus('success');
-        setStatusMessage(data.message || 'Quote request received! Our team will send pricing within 30 minutes.');
+        setStatusMessage(data.message || 'Quote request received! Our team will send pricing within 24 hours.');
         setFormData({
           name: '',
           phone: '',
@@ -173,7 +173,7 @@ const PopupForm = () => {
                   ⚡ Fast B2B Quotation
                 </span>
                 <h2 className="text-lg sm:text-xl font-extrabold text-slate-900 pr-8">
-                  Get a Component Quote in 30 Minutes
+                  Get a Component Quote Within 24 Hours
                 </h2>
                 <p className="text-xs text-slate-500 mt-0.5">
                   Fields marked with <span className="text-rose-500 font-bold">*</span> are required.
@@ -281,7 +281,7 @@ const PopupForm = () => {
                       isSubmitting ? 'opacity-70 cursor-not-allowed' : ''
                     }`}
                   >
-                    {isSubmitting ? 'Sending Request...' : 'Get Instant GST Quote'} <Send className="w-4 h-4" />
+                    {isSubmitting ? 'Sending Request...' : 'Get a GST Quote'} <Send className="w-4 h-4" />
                   </button>
                 </div>
 
