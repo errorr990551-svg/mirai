@@ -69,7 +69,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -345,7 +345,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -629,7 +629,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -913,7 +913,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -1195,7 +1195,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -1476,7 +1476,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -1757,7 +1757,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -2039,7 +2039,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -2325,7 +2325,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {
@@ -2607,7 +2607,7 @@ export const mpCitiesData = [
       "Dispatch from our Mumbai office; timing confirmed in your quote"
     ],
     heroButtons: [
-      { text: "Request Instant GST Quote", action: "rfq" },
+      { text: "Request a GST Quote", action: "rfq" },
       { text: "Browse Products", link: "/products" }
     ],
     whyTrust: {

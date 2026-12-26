@@ -51,7 +51,7 @@ const ApplicationPage = () => {
       const data = await response.json();
       if (response.ok && data.success) {
         setSubmitStatus('success');
-        setStatusMessage(data.message || 'Your application RFQ has been received! We will contact you within 2 hours.');
+        setStatusMessage(data.message || 'Your application RFQ has been received! We will contact you within 24 hours.');
         setFormData({ name: '', phone: '', email: '', company: '', message: '' });
       } else {
         setSubmitStatus('error');
@@ -211,7 +211,7 @@ const ApplicationPage = () => {
                 <div>
                   <h3 className="text-xl font-heading font-black text-white mb-2">Request Application BOM Quote</h3>
                   <p className="text-xs text-slate-400">
-                    Get wholesale pricing and lead time quotes for component BOMs. Response time within 2 hours.
+                    Get wholesale pricing and lead time quotes for component BOMs. We reply within 24 hours.
                   </p>
                 </div>
 

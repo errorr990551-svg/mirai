@@ -72,7 +72,7 @@ const DetailedCityBlueprint = ({
                 onClick={scrollToForm}
                 className="bg-mirai-primary hover:bg-blue-700 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all cursor-pointer"
               >
-                {page.heroButtons?.[0]?.text || "Request Instant GST Quote"}
+                {page.heroButtons?.[0]?.text || "Request a GST Quote"}
               </button>
               <Link 
                 to="/products"

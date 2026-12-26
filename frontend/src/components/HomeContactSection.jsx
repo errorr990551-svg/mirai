@@ -72,7 +72,7 @@ const HomeContactSection = () => {
                 </div>
               )}
               <p className="text-xs text-slate-400 leading-relaxed mb-6">
-                Send your Excel BOM, manufacturer part numbers, or target quantities for same-day quotation.
+                Send your Excel BOM, manufacturer part numbers, or target quantities for a quotation within 24 hours.
               </p>
             </div>
             <button 

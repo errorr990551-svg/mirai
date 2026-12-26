@@ -240,7 +240,7 @@ const MosfetCalculator = ({ calculatorData, scrollToForm }) => {
                 onClick={scrollToForm}
                 className="w-full bg-mirai-primary hover:bg-blue-600 text-white font-bold py-3.5 rounded-xl transition-all shadow-lg flex items-center justify-center gap-2 cursor-pointer text-sm"
               >
-                Request Instant GST Quote <ArrowRight className="w-4 h-4" />
+                Request a GST Quote <ArrowRight className="w-4 h-4" />
               </button>
             </div>
 

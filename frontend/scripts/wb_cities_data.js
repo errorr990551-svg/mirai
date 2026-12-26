@@ -18,7 +18,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -349,7 +349,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -681,7 +681,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -995,7 +995,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -1315,7 +1315,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -1639,7 +1639,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -1959,7 +1959,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -2286,7 +2286,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -2613,7 +2613,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {
@@ -2938,7 +2938,7 @@ export const wbCitiesData = [
     ],
     "heroButtons": [
       {
-        "text": "Request Instant GST Quote",
+        "text": "Request a GST Quote",
         "action": "rfq"
       },
       {

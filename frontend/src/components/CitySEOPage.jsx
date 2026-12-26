@@ -361,7 +361,7 @@ const CitySEOPage = ({ page }) => {
 
       if (response.ok && data.success) {
         setSubmitStatus('success');
-        setStatusMessage(data.message || 'Your RFQ has been sent successfully! We will get back to you within 2 hours.');
+        setStatusMessage(data.message || 'Your RFQ has been sent successfully! We will get back to you within 24 hours.');
         setFormData({
           name: '',
           phone: '',
