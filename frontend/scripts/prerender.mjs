@@ -31,10 +31,13 @@ function mdToHtml(md) {
   if (!md) return '';
   let html = md.replace(/\r\n/g, '\n');
 
-  // Headers
-  html = html.replace(/^# (.*?)$/gm, '<h1>$1</h1>');
-  html = html.replace(/^## (.*?)$/gm, '<h2>$1</h2>');
-  html = html.replace(/^### (.*?)$/gm, '<h3>$1</h3>');
+  // Headers. The page already renders its own single <h1> (the post title), and
+  // the source bodies carry authoring labels ("H1:", "H2:", "H3:"). Drop the
+  // redundant top-level heading and strip the labels so we emit one clean
+  // heading hierarchy (matches what the React BlogPostPage renders).
+  html = html.replace(/^#\s+.*$/gm, '');                       // remove top-level # (duplicate of page title)
+  html = html.replace(/^###\s+(?:H[0-9]:\s*)?(.*?)$/gm, '<h3>$1</h3>');
+  html = html.replace(/^##\s+(?:H[0-9]:\s*)?(.*?)$/gm, '<h2>$1</h2>');
 
   // Bullet lists
   let inList = false;
@@ -82,7 +85,7 @@ const ORG_SCHEMA = {
   "@id": "https://miraitechnologies.net/#organization",
   "name": "Mirai Technologies",
   "url": "https://miraitechnologies.net/",
-  "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+  "logo": "https://miraitechnologies.net/favicon.svg",
   "foundingDate": "1999",
   "description": "Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.",
   "address": {
@@ -122,8 +125,8 @@ const LOCAL_BUSINESS_SCHEMA = {
   "@id": "https://miraitechnologies.net/#localbusiness",
   "name": "Mirai Technologies",
   "url": "https://miraitechnologies.net/",
-  "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
-  "image": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+  "logo": "https://miraitechnologies.net/favicon.svg",
+  "image": "https://miraitechnologies.net/banner.webp",
   "telephone": "+91-93213-98188",
   "priceRange": "$$",
   "address": {
@@ -254,14 +257,27 @@ const ABOUT_FAQ_SCHEMA = {
   ]
 };
 
+function stripTrailingConnective(text) {
+  // Remove trailing punctuation/connectives left by a cut, so a truncated title
+  // never ends on "... Distributor in" or "... Switches &".
+  let out = text.trim();
+  let prev;
+  do {
+    prev = out;
+    out = out
+      .replace(/[\s|,&/–—-]+$/u, '')
+      .replace(/\s+(?:in|and|for|of|the|with|to|a|an|or|on|at|by|from)$/i, '')
+      .trim();
+  } while (out !== prev);
+  return out;
+}
+
 function truncateToWordBoundary(text, maxLen) {
-  if (text.length <= maxLen) return text;
+  if (text.length <= maxLen) return stripTrailingConnective(text);
   const truncated = text.slice(0, maxLen);
   const lastSpace = truncated.lastIndexOf(' ');
-  if (lastSpace > 0) {
-    return truncated.slice(0, lastSpace).trim();
-  }
-  return truncated.trim();
+  const base = lastSpace > 0 ? truncated.slice(0, lastSpace) : truncated;
+  return stripTrailingConnective(base);
 }
 
 // Dynamic BreadcrumbList generator
@@ -367,6 +383,26 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
     html = html.replace(/<\/head>/i, `  ${canonicalTag}\n</head>`);
   }
 
+  // Open Graph + Twitter Card tags (absent from the template, so social and AI
+  // crawlers that don't run JS had nothing to read).
+  const ogUrl = cleanRoute === '' ? 'https://miraitechnologies.net/' : canonicalUrl;
+  const ogImage = 'https://miraitechnologies.net/banner.webp';
+  const esc = (s) => String(s).replace(/"/g, '&quot;');
+  const ogType = cleanRoute.startsWith('blog/') ? 'article' : 'website';
+  const socialTags = [
+    `<meta property="og:type" content="${ogType}" />`,
+    `<meta property="og:site_name" content="Mirai Technologies" />`,
+    `<meta property="og:title" content="${esc(pageTitle)}" />`,
+    `<meta property="og:description" content="${esc(pageDesc)}" />`,
+    `<meta property="og:url" content="${ogUrl}" />`,
+    `<meta property="og:image" content="${ogImage}" />`,
+    `<meta name="twitter:card" content="summary_large_image" />`,
+    `<meta name="twitter:title" content="${esc(pageTitle)}" />`,
+    `<meta name="twitter:description" content="${esc(pageDesc)}" />`,
+    `<meta name="twitter:image" content="${ogImage}" />`,
+  ].map(t => `  ${t}`).join('\n');
+  html = html.replace(/<\/head>/i, `${socialTags}\n</head>`);
+
   // Build final schemas array
   const finalSchemas = [...schemas];
   
@@ -426,7 +462,7 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
       return value;
     }));
     const schemaTags = cleanFinalSchemas.map(schema =>
-      `  <script type="application/ld+json">\n${JSON.stringify(schema, null, 2)}\n  </script>`
+      `  <script type="application/ld+json" data-prerender-schema="true">\n${JSON.stringify(schema, null, 2)}\n  </script>`
     ).join('\n');
     html = html.replace(/<\/head>/i, `${schemaTags}\n</head>`);
   }
@@ -1374,11 +1410,6 @@ products.forEach(product => {
     "@context": "https://schema.org/",
     "@type": "Product",
     "name": `${product.partNumber} ${product.name}`,
-    "image": [
-      product.heroImage?.filename
-        ? `https://miraitechnologies.net/images/${product.heroImage.filename}`
-        : "https://miraitechnologies.net/images/default.webp"
-    ],
     "description": product.shortDescription,
     "sku": product.partNumber,
     "mpn": product.partNumber,
@@ -1386,26 +1417,24 @@ products.forEach(product => {
       "@type": "Brand",
       "name": product.brand
     },
+    // Quote-based catalogue: expose availability but no fabricated price.
     "offers": {
       "@type": "Offer",
       "url": `https://miraitechnologies.net/product/${product.fullSlug}`,
-      "priceCurrency": "INR",
-      "price": product.price || 0,
-      "priceValidUntil": "2027-03-31",
       "itemCondition": "https://schema.org/NewCondition",
-      "availability": product.stockStatus === 'In Stock' ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
+      "availability": product.stockStatus === 'Out of Stock' ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
       "seller": {
         "@type": "Organization",
         "name": "Mirai Technologies",
         "url": "https://miraitechnologies.net"
       }
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.5",
-      "reviewCount": "11"
     }
   };
+
+  // Only reference an image that actually exists (served from the site root).
+  if (product.heroImage?.filename) {
+    productSchema.image = [`https://miraitechnologies.net/${product.heroImage.filename}`];
+  }
 
   const faqSchema = (product.faqs || []).length > 0 ? {
     "@context": "https://schema.org",

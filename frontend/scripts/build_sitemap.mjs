@@ -18,7 +18,7 @@ xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
 
 // Helper to add URL to xml
 const seenUrls = new Set();
-function addUrl(loc, priority = '0.5', changefreq = 'weekly') {
+function addUrl(loc, priority = '0.5', changefreq = 'weekly', lastmod = null) {
   let cleanLoc = loc.trim();
   if (!cleanLoc.startsWith('/')) {
     cleanLoc = '/' + cleanLoc;
@@ -34,19 +34,23 @@ function addUrl(loc, priority = '0.5', changefreq = 'weekly') {
 
   xml += `  <url>\n`;
   xml += `    <loc>${fullUrl}</loc>\n`;
-  xml += `    <lastmod>${TODAY}</lastmod>\n`;
+  // Only emit <lastmod> when we have a real date. Stamping every URL with the
+  // build date made Google distrust the field, so bulk static pages omit it.
+  if (lastmod && /^\d{4}-\d{2}-\d{2}$/.test(lastmod)) {
+    xml += `    <lastmod>${lastmod}</lastmod>\n`;
+  }
   xml += `    <changefreq>${changefreq}</changefreq>\n`;
   xml += `    <priority>${priority}</priority>\n`;
   xml += `  </url>\n`;
 }
 
 // Add static & pillar pages
-addUrl('/', '1.0', 'daily');
+addUrl('/', '1.0', 'daily', TODAY);
 addUrl('/about', '0.8', 'monthly');
 addUrl('/certificate', '0.8', 'monthly');
 addUrl('/contact', '0.8', 'monthly');
-addUrl('/products', '0.8', 'daily');
-addUrl('/blog', '0.8', 'daily');
+addUrl('/products', '0.8', 'daily', TODAY);
+addUrl('/blog', '0.8', 'daily', TODAY);
 addUrl('/applications', '0.8', 'weekly');
 addUrl('/authorized-distributor-brands', '0.9', 'weekly');
 addUrl('/mosfet-distributor', '0.9', 'weekly');
@@ -76,7 +80,7 @@ products.forEach(product => {
 
 // Add blog posts
 blogPosts.forEach(post => {
-  addUrl(`/blog/${post.slug}`, '0.6', 'weekly');
+  addUrl(`/blog/${post.slug}`, '0.6', 'monthly', post.publishDate);
 });
 
 // Add market area

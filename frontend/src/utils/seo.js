@@ -1,9 +1,22 @@
+function stripTrailingConnective(text) {
+  let out = (text || '').trim();
+  let prev;
+  do {
+    prev = out;
+    out = out
+      .replace(/[\s|,&/–—-]+$/u, '')
+      .replace(/\s+(?:in|and|for|of|the|with|to|a|an|or|on|at|by|from)$/i, '')
+      .trim();
+  } while (out !== prev);
+  return out;
+}
+
 function truncateToWordBoundary(text, maxLen) {
   if (!text || text.length <= maxLen) return text || '';
   const truncated = text.slice(0, maxLen);
   const lastSpace = truncated.lastIndexOf(' ');
-  if (lastSpace > 0) return truncated.slice(0, lastSpace).trim();
-  return truncated.trim();
+  const base = lastSpace > 0 ? truncated.slice(0, lastSpace) : truncated;
+  return stripTrailingConnective(base);
 }
 
 export function updatePageSEO(title, description, canonical, robots, ogTitle, ogDescription, keywords, author, publisher) {
@@ -64,6 +77,28 @@ export function updatePageSEO(title, description, canonical, robots, ogTitle, og
   }
   metaOgDesc.content = ogDescription || description || '';
 
+  // og:url, og:type, og:site_name, og:image + Twitter card tags.
+  const ogImage = 'https://miraitechnologies.net/banner.webp';
+  const metaTags = [
+    { attr: 'property', key: 'og:url', value: defaultCanonical },
+    { attr: 'property', key: 'og:type', value: 'website' },
+    { attr: 'property', key: 'og:site_name', value: 'Mirai Technologies' },
+    { attr: 'property', key: 'og:image', value: ogImage },
+    { attr: 'name', key: 'twitter:card', value: 'summary_large_image' },
+    { attr: 'name', key: 'twitter:title', value: ogTitle || finalTitle },
+    { attr: 'name', key: 'twitter:description', value: finalDesc },
+    { attr: 'name', key: 'twitter:image', value: ogImage },
+  ];
+  metaTags.forEach(({ attr, key, value }) => {
+    let el = document.querySelector(`meta[${attr}="${key}"]`);
+    if (!el) {
+      el = document.createElement('meta');
+      el.setAttribute(attr, key);
+      document.head.appendChild(el);
+    }
+    el.setAttribute('content', value);
+  });
+
   // Remove keywords tag if it exists
   let metaKeywords = document.querySelector('meta[name="keywords"]');
   if (metaKeywords) {
@@ -104,10 +139,24 @@ export function updateMeta(title, description, keywords, author, publisher) {
 }
 
 
+let schemaInitialized = false;
+
 export function updateSchemaScripts(schemas) {
-  // Clear any existing dynamic schema script tags
-  const existing = document.querySelectorAll('script[data-dynamic-schema]');
-  existing.forEach(el => el.remove());
+  // On the very first paint of a prerendered page, the static JSON-LD baked in
+  // by the prerenderer is already complete and correct. Re-injecting here would
+  // duplicate it (two Product/FAQ/Breadcrumb blocks, etc.), so skip once and let
+  // the prerendered schema stand. On later client-side navigations we take over.
+  if (!schemaInitialized && document.querySelector('script[data-prerender-schema]')) {
+    schemaInitialized = true;
+    return;
+  }
+  schemaInitialized = true;
+
+  // Clear any existing schema (both prerendered and previously injected) so the
+  // page never carries more than one set of structured data.
+  document
+    .querySelectorAll('script[data-dynamic-schema], script[data-prerender-schema]')
+    .forEach(el => el.remove());
 
   // Inject new schema script tags
   schemas.forEach(schema => {
@@ -126,7 +175,7 @@ export function injectOrganizationSchema() {
     "@id": "https://miraitechnologies.net/#organization",
     "name": "Mirai Technologies",
     "url": "https://miraitechnologies.net/",
-    "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+    "logo": "https://miraitechnologies.net/favicon.svg",
     "description": "Independent B2B stockist and distributor of ICs, MOSFETs, IGBTs, transistors, optocouplers & microcontrollers in Mumbai, India. Est. 1999.",
     "address": {
       "@type": "PostalAddress",
@@ -153,7 +202,8 @@ export function injectOrganizationSchema() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Mirai Technologies - Mumbai Headquarters",
-    "image": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+    "image": "https://miraitechnologies.net/banner.webp",
+    "logo": "https://miraitechnologies.net/favicon.svg",
     "telephone": "+91-93213-98188",
     "email": "sales@miraitechnologies.net",
     "address": {
@@ -187,32 +237,37 @@ export function injectProductSchema(product, categorySlug) {
   const productSchema = {
     "@context": "https://schema.org/",
     "@type": "Product",
-    "name": product.partNumber ? `${product.partNumber} ${product.name || ''}` : product.name,
-    "image": [
-      product.heroImage?.filename
-        ? `https://miraitechnologies.net/images/${product.heroImage.filename}`
-        : "https://miraitechnologies.net/images/default.webp"
-    ],
+    "name": product.partNumber ? `${product.partNumber} ${product.name || ''}`.trim() : product.name,
     "description": product.shortDescription || product.description,
     "sku": product.partNumber,
     "mpn": product.partNumber,
     "brand": {
       "@type": "Brand",
       "name": product.brand || "Mirai Stock"
-    },
-    "offers": {
-      "@type": "Offer",
-      "url": `https://miraitechnologies.net/product/${product.fullSlug || product.slug}`,
-      "priceCurrency": "INR",
-      "price": product.price || 0,
-      "priceValidUntil": "2027-12-31",
-      "itemCondition": "https://schema.org/NewCondition",
-      "availability": product.stockStatus === 'Out of Stock' ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
-      "seller": {
-        "@type": "Organization",
-        "name": "Mirai Technologies",
-        "url": "https://miraitechnologies.net"
-      }
+    }
+  };
+
+  // Only advertise an image we actually have (images are served from the site
+  // root). Pointing at a non-existent /images/default.webp produced invalid
+  // structured data on thousands of pages.
+  if (product.heroImage?.filename) {
+    productSchema.image = [`https://miraitechnologies.net/${product.heroImage.filename}`];
+  }
+
+  // Pricing is quote-based (no list price), so we expose availability via an
+  // Offer without a fabricated price. A numeric "price": 0 told Google the
+  // parts were free.
+  productSchema.offers = {
+    "@type": "Offer",
+    "url": `https://miraitechnologies.net/product/${product.fullSlug || product.slug}`,
+    "availability": product.stockStatus === 'Out of Stock'
+      ? "https://schema.org/OutOfStock"
+      : "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Mirai Technologies",
+      "url": "https://miraitechnologies.net"
     }
   };
 
@@ -326,7 +381,7 @@ export function injectApplicationSchema(application) {
       "name": "Mirai Technologies",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://miraitechnologies.net/images/mirai-technologies-logo.webp"
+        "url": "https://miraitechnologies.net/favicon.svg"
       }
     }
   };

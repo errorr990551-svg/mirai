@@ -28,7 +28,7 @@ const AboutUs = () => {
       "@id": "https://miraitechnologies.net/#organization",
       "name": "Mirai Technologies",
       "url": "https://miraitechnologies.net/",
-      "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+      "logo": "https://miraitechnologies.net/favicon.svg",
       "foundingDate": "1999",
       "description": "Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.",
       "address": {
