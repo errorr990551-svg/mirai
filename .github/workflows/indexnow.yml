@@ -1,0 +1,50 @@
+name: IndexNow
+
+# After each deploy and once a day, tells Bing and the other IndexNow search engines
+# which pages of miraitechnologies.net are new, changed or gone. How it works: .github/scripts/indexnow.mjs
+# The key is public by design. Its file is frontend/public/f1cfcead8bc56cfc4be12feff2c0c7c9.txt; do not delete it.
+
+on:
+  workflow_run: # after every successful deploy
+    workflows: ["Deploy to Hostinger"]
+    types: [completed]
+    branches: [main]
+  schedule:
+    - cron: "37 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+
+jobs:
+  submit:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
+      # What was submitted last time
+      - uses: actions/cache/restore@v4
+        with:
+          path: indexnow-state.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: indexnow-
+
+      - name: Submit new and changed pages
+        env:
+          SITE: https://miraitechnologies.net
+          SITEMAP: /sitemap.xml
+          KEY: f1cfcead8bc56cfc4be12feff2c0c7c9
+          COMPARE: lastmod
+        run: node .github/scripts/indexnow.mjs
+
+      - uses: actions/cache/save@v4
+        with:
+          path: indexnow-state.json
+          key: indexnow-${{ github.run_id }}-${{ github.run_attempt }}
