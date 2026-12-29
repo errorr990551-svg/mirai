@@ -13,6 +13,9 @@ import { categories } from '../data/productCategories';
 
 import DetailedCityBlueprint from './DetailedCityBlueprint';
 import { sendEnquiry } from '../utils/sendEnquiry';
+import { useContact } from '../context/ContactContext';
+import { decodeSchemaContacts } from '../utils/contactDetails';
+import { track } from '../utils/track';
 
 const getNearbyCities = (currentCity, currentState) => {
   let siblings = cityPages.filter(c => c.state === currentState && c.city !== currentCity);
@@ -310,6 +313,7 @@ const parseInternalLinks = (linksStr) => {
 const CitySEOPage = ({ page }) => {
   const [openFaq, setOpenFaq] = useState(0); // Open first FAQ by default
   const location = useLocation();
+  const { unlockDetails } = useContact();
   const [activeIndustry, setActiveIndustry] = useState('');
 
   // Set active industry when page changes
@@ -351,8 +355,16 @@ const CitySEOPage = ({ page }) => {
       message: `[RFQ from ${page.city} City Page] Part numbers / BOM: ${formData.message}`
     });
     setSubmitStatus(sent ? 'success' : 'error');
-    setStatusMessage(message);
-    if (sent) setFormData({ name: '', phone: '', email: '', company: '', message: '' });
+    // The rewritten pages (bodyMarkdown) promise no reply time, so they do not repeat the server's message.
+    setStatusMessage(sent && page.bodyMarkdown ? 'Your request has been sent.' : message);
+    if (sent) {
+      setFormData({ name: '', phone: '', email: '', company: '', message: '' });
+      // The standard layout below (e.g. Kozhikode) is not part of this yet: it still prints its numbers.
+      if (page.hasDetailedBlueprint) {
+        unlockDetails();
+        track('generate_lead', { source: 'city_rfq', city: page.city });
+      }
+    }
     setIsSubmitting(false);
   };
 
@@ -374,7 +386,7 @@ const CitySEOPage = ({ page }) => {
       
       // Update Dynamic Schema
       if (page.schema) {
-        updateSchemaScripts([page.schema]);
+        updateSchemaScripts([decodeSchemaContacts(page.schema)]);
       }
     }
     

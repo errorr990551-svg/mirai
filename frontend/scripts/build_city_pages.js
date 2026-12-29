@@ -1,10 +1,23 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { parseCityBody } from '../src/utils/cityContent.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const cityPagesPath = path.join(__dirname, '../src/data/cityPages.json');
 const cityPages = JSON.parse(fs.readFileSync(cityPagesPath, 'utf-8'));
+
+// Pages whose copy is `bodyMarkdown`: stop the build if the H1 or the FAQ JSON-LD no longer matches the
+// copy, or if a phone number, sales email or WhatsApp link got into anything but the JSON-LD.
+for (const page of cityPages.filter(p => p.bodyMarkdown)) {
+  const { h1, faqs } = parseCityBody(page.bodyMarkdown);
+  const inSchema = page.schema['@graph'].find(n => n['@type'] === 'FAQPage').mainEntity
+    .map(q => ({ q: q.name, a: q.acceptedAnswer.text }));
+  if (h1 !== page.h1) throw new Error(`${page.slug}: h1 differs from the one in bodyMarkdown`);
+  if (JSON.stringify(faqs) !== JSON.stringify(inSchema)) throw new Error(`${page.slug}: FAQPage JSON-LD differs from the FAQs in bodyMarkdown`);
+  const leak = /(?:\+?91[\s-]?)?\b\d{5}[\s-]?\d{5}\b|@miraitechnologies|\btel:|wa\.me|whatsapp/i.exec(JSON.stringify({ ...page, schema: null }));
+  if (leak) throw new Error(`${page.slug}: contact details are shown only after an enquiry, found "${leak[0]}"`);
+}
 
 console.log(`Successfully verified ${cityPages.length} city & matrix pages in cityPages.json`);
 

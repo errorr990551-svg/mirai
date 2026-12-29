@@ -6,8 +6,12 @@ import {
   Phone, Mail, FileText, Layers, Wrench, ShieldAlert
 } from 'lucide-react';
 import { categories } from '../data/productCategories';
+import { CITY_PRODUCT_LINES } from '../data/cityProductLines';
 import MosfetCalculator from './MosfetCalculator';
 import { useContact } from '../context/ContactContext';
+import CityContent, { CityBlocks } from './CityContent';
+import DirectContact from './DirectContact';
+import { parseCityBody, supplyCategories, trustParagraphs } from '../utils/cityContent';
 
 const DetailedCityBlueprint = ({
   page,
@@ -22,6 +26,10 @@ const DetailedCityBlueprint = ({
 }) => {
   const { isUnlocked, openModal } = useContact();
   if (!page) return null;
+
+  // Cities with `bodyMarkdown` take all their copy from it; the section fields below are for the others.
+  const content = page.bodyMarkdown ? parseCityBody(page.bodyMarkdown) : null;
+  const supply = supplyCategories(page);
 
   const scrollToForm = () => {
     const el = document.getElementById('city-rfq-form');
@@ -63,17 +71,21 @@ const DetailedCityBlueprint = ({
               {page.h1}
             </h1>
 
-            <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-light">
-              {page.heroSub}
-            </p>
+            {content ? <CityBlocks blocks={content.intro} onDark /> : (
+              <p className="text-base sm:text-lg text-slate-200 leading-relaxed font-light">
+                {page.heroSub}
+              </p>
+            )}
 
             <div className="pt-2 flex flex-wrap gap-4">
-              <button 
-                onClick={scrollToForm}
-                className="bg-mirai-primary hover:bg-blue-700 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all cursor-pointer"
-              >
-                {page.heroButtons?.[0]?.text || "Request a GST Quote"}
-              </button>
+              {!content && (
+                <button 
+                  onClick={scrollToForm}
+                  className="bg-mirai-primary hover:bg-blue-700 text-white font-bold px-8 py-3.5 rounded-xl shadow-lg transition-all cursor-pointer"
+                >
+                  {page.heroButtons?.[0]?.text || "Request a GST Quote"}
+                </button>
+              )}
               <Link 
                 to="/products"
                 className="bg-transparent border border-white text-white font-semibold px-8 py-3.5 rounded-xl hover:bg-white/10 transition-all flex items-center gap-2"
@@ -89,7 +101,7 @@ const DetailedCityBlueprint = ({
       {page.trustBadges && page.trustBadges.length > 0 && (
         <section className="bg-slate-900 border-b border-slate-800 text-white py-6">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+            <div className={`grid grid-cols-2 gap-4 ${page.trustBadges.length === 4 ? 'lg:grid-cols-4' : 'md:grid-cols-3 lg:grid-cols-5'}`}>
               {page.trustBadges.map((badge, idx) => (
                 <div key={idx} className="flex items-center gap-2.5 p-2 bg-slate-800/60 rounded-xl border border-slate-700/50">
                   <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
@@ -100,6 +112,8 @@ const DetailedCityBlueprint = ({
           </div>
         </section>
       )}
+
+      {content && <CityContent content={content} />}
 
       {/* WHO WE ARE (if available, e.g. MH pages) */}
       {page.whoWeAre && (
@@ -131,7 +145,7 @@ const DetailedCityBlueprint = ({
                   {page.whyTrust.h2}
                 </h2>
                 <div className="space-y-4 text-slate-600 text-base sm:text-lg leading-relaxed">
-                  {(page.whyTrust.content || []).map((p, idx) => (
+                  {trustParagraphs(page).map((p, idx) => (
                     <p key={idx}>{p}</p>
                   ))}
                 </div>
@@ -186,7 +200,7 @@ const DetailedCityBlueprint = ({
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               {/* Active Components */}
-              {page.whatWeSupply.categories?.active && (
+              {supply.active && (
                 <div className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm text-left flex flex-col justify-between">
                   <div>
                     <div className="flex items-center gap-3 mb-4">
@@ -194,11 +208,11 @@ const DetailedCityBlueprint = ({
                         <Cpu className="w-6 h-6" />
                       </div>
                       <h3 className="font-heading font-bold text-xl text-slate-900">
-                        {page.whatWeSupply.categories.active.title}
+                        {supply.active.title}
                       </h3>
                     </div>
                     <ul className="space-y-3 mb-6">
-                      {(page.whatWeSupply.categories.active.items || []).map((it, idx) => (
+                      {(supply.active.items || []).map((it, idx) => (
                         <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-600">
                           <CheckCircle2 className="w-4 h-4 text-mirai-primary shrink-0 mt-0.5" />
                           <span>{it}</span>
@@ -216,7 +230,7 @@ const DetailedCityBlueprint = ({
               )}
 
               {/* Passive Components */}
-              {page.whatWeSupply.categories?.passives && (
+              {supply.passives && (
                 <div className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm text-left flex flex-col justify-between">
                   <div>
                     <div className="flex items-center gap-3 mb-4">
@@ -224,11 +238,11 @@ const DetailedCityBlueprint = ({
                         <Layers className="w-6 h-6" />
                       </div>
                       <h3 className="font-heading font-bold text-xl text-slate-900">
-                        {page.whatWeSupply.categories.passives.title}
+                        {supply.passives.title}
                       </h3>
                     </div>
                     <ul className="space-y-3 mb-6">
-                      {(page.whatWeSupply.categories.passives.items || []).map((it, idx) => (
+                      {(supply.passives.items || []).map((it, idx) => (
                         <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-600">
                           <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
                           <span>{it}</span>
@@ -246,7 +260,7 @@ const DetailedCityBlueprint = ({
               )}
 
               {/* Diodes, LEDs & Timing */}
-              {page.whatWeSupply.categories?.diodes && (
+              {supply.diodes && (
                 <div className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm text-left flex flex-col justify-between">
                   <div>
                     <div className="flex items-center gap-3 mb-4">
@@ -254,11 +268,11 @@ const DetailedCityBlueprint = ({
                         <Zap className="w-6 h-6" />
                       </div>
                       <h3 className="font-heading font-bold text-xl text-slate-900">
-                        {page.whatWeSupply.categories.diodes.title}
+                        {supply.diodes.title}
                       </h3>
                     </div>
                     <ul className="space-y-3 mb-6">
-                      {(page.whatWeSupply.categories.diodes.items || []).map((it, idx) => (
+                      {(supply.diodes.items || []).map((it, idx) => (
                         <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-600">
                           <CheckCircle2 className="w-4 h-4 text-amber-600 shrink-0 mt-0.5" />
                           <span>{it}</span>
@@ -276,7 +290,7 @@ const DetailedCityBlueprint = ({
               )}
 
               {/* Connectors & Electromechanical */}
-              {page.whatWeSupply.categories?.connectors && (
+              {supply.connectors && (
                 <div className="bg-white p-8 rounded-3xl border border-slate-200 shadow-sm text-left flex flex-col justify-between">
                   <div>
                     <div className="flex items-center gap-3 mb-4">
@@ -284,11 +298,11 @@ const DetailedCityBlueprint = ({
                         <PackageCheck className="w-6 h-6" />
                       </div>
                       <h3 className="font-heading font-bold text-xl text-slate-900">
-                        {page.whatWeSupply.categories.connectors.title}
+                        {supply.connectors.title}
                       </h3>
                     </div>
                     <ul className="space-y-3 mb-6">
-                      {(page.whatWeSupply.categories.connectors.items || []).map((it, idx) => (
+                      {(supply.connectors.items || []).map((it, idx) => (
                         <li key={idx} className="flex items-start gap-2.5 text-sm text-slate-600">
                           <CheckCircle2 className="w-4 h-4 text-purple-600 shrink-0 mt-0.5" />
                           <span>{it}</span>
@@ -627,7 +641,7 @@ const DetailedCityBlueprint = ({
       {/* 10. HOW TO ORDER & SERVICE AREAS */}
       <section className="py-20 bg-slate-50 border-t border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+          {!content && <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
             
             {/* How to Order */}
             {page.howToOrder && (
@@ -665,7 +679,7 @@ const DetailedCityBlueprint = ({
               </div>
             )}
 
-          </div>
+          </div>}
 
           {/* Contact Details (if available) */}
           {page.contactInfo && (
@@ -749,12 +763,21 @@ const DetailedCityBlueprint = ({
 
           {/* Embedded RFQ Form */}
           <div id="city-rfq-form" className="max-w-4xl mx-auto bg-slate-900 text-white p-8 sm:p-12 rounded-3xl shadow-xl">
-            <h3 className="text-2xl sm:text-3xl font-heading font-black text-white mb-4 text-center">
-              Request a Component Quote for {page.city}
-            </h3>
-            <p className="text-slate-300 text-sm text-center mb-8">
-              Share your part numbers, BOM, or target quantities. Our engineering sales desk replies within 24 hours.
-            </p>
+            {content ? (
+              <div className="space-y-4 text-center mb-8">
+                <h2 className="text-2xl sm:text-3xl font-heading font-black text-white">{content.closing.h2}</h2>
+                <CityBlocks blocks={content.closing.blocks} onDark />
+              </div>
+            ) : (
+              <>
+                <h3 className="text-2xl sm:text-3xl font-heading font-black text-white mb-4 text-center">
+                  Request a Component Quote for {page.city}
+                </h3>
+                <p className="text-slate-300 text-sm text-center mb-8">
+                  Share your part numbers, BOM, or target quantities. Our engineering sales desk replies within 24 hours.
+                </p>
+              </>
+            )}
 
             <form onSubmit={handleFormSubmit} className="space-y-4">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -823,6 +846,12 @@ const DetailedCityBlueprint = ({
                   {statusMessage}
                 </div>
               )}
+              {submitStatus === 'success' && (
+                <DirectContact
+                  source="city_rfq"
+                  message={`Hello Mirai Technologies, I have just sent a quote request from your ${page.city} page.`}
+                />
+              )}
 
               <button
                 type="submit"
@@ -847,15 +876,7 @@ const DetailedCityBlueprint = ({
 
             <span className="font-bold block mb-2 text-slate-800 uppercase tracking-wider">Browse Product Lines:</span>
             <div className="flex flex-wrap gap-x-4 gap-y-2 mb-6">
-              {[
-                { name: "MOSFETs", slug: "mosfet-transistor" },
-                { name: "Integrated Circuits", slug: "integrated-circuit" },
-                { name: "Microcontrollers", slug: "microcontroller" },
-                { name: "Capacitors", slug: "capacitor" },
-                { name: "Resistors", slug: "resistor" },
-                { name: "Diodes", slug: "diode" },
-                { name: "Relays", slug: "relay" }
-              ].map((prod) => (
+              {CITY_PRODUCT_LINES.map((prod) => (
                 <Link key={prod.slug} to={`/products/${prod.slug}`} className="hover:text-mirai-primary hover:underline font-semibold text-slate-600">
                   {prod.name}
                 </Link>

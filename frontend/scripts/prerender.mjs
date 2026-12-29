@@ -10,10 +10,12 @@ import authorizedBrands from '../src/data/authorizedBrands.js';
 import homeFaqs from '../src/data/homeFaqs.js';
 import homeSemiconductor from '../src/data/homeSemiconductor.js';
 import { categoryGuides } from '../src/data/categoryGuides.js';
+import { CITY_PRODUCT_LINES } from '../src/data/cityProductLines.js';
 import { icFamilies } from '../src/data/icFamilies.js';
 import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from './prerender_ic.mjs';
 import { distributorForProduct, distributorsForCategory, distributorNoteHtml } from '../src/utils/distributorLinks.js';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
+import { parseCityBody, inlineParts, supplyCategories, trustParagraphs } from '../src/utils/cityContent.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -526,7 +528,7 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
         <div class="loading-bar-wrapper">
           <div class="loading-bar-progress"></div>
         </div>
-        <span class="loading-subtitle">Supplying Components Since 1999</span>
+        <span class="loading-subtitle">${seoDetails.loaderSubtitle || 'Supplying Components Since 1999'}</span>
       </div>
     </div>
   `;
@@ -1082,8 +1084,7 @@ const contactBody = `
   <p>Sourcing components for an upcoming production run? Submit your RFQ, BOM, or part number list today. Our engineering and sales team will respond with competitive pricing, availability, and traceability within 24 hours.</p>
   
   <h2>Contact Information</h2>
-  <p><strong>Phone:</strong> +91 93213 98188 / +91 98201 22744 / +91 91368 10360</p>
-  <p><strong>Email Address:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
+  <p>Our contact details are shown after you submit the form.</p>
   
   <h2>Corporate & Shipping Addresses</h2>
   <p><strong>Office / Shipping:</strong> 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007</p>
@@ -1728,13 +1729,52 @@ const BANNER_PRELOADS = [
   { href: '/banner.webp', media: '(min-width: 768px)' },
 ];
 
+// Pages whose copy is `bodyMarkdown`: the same text, headings and links, in the same order, as
+// CityContent.jsx and DetailedCityBlueprint.jsx show in the browser.
+const cityInline = (text) => inlineParts(text).map(({ text: t, bold, href }) => {
+  const external = href && !href.startsWith('/') ? ' target="_blank" rel="noopener noreferrer"' : '';
+  const node = href ? `<a href="${escHtml(href)}"${external}>${escHtml(t)}</a>` : escHtml(t);
+  return bold ? `<strong>${node}</strong>` : node;
+}).join('');
+
+const cityBlocksHtml = (blocks) => blocks.map((block) => {
+  if (block.type === 'h3') return `<h3>${escHtml(block.text)}</h3>`;
+  if (block.type === 'table') return `<div style="overflow-x: auto;"><table>
+      <thead><tr>${block.head.map(c => `<th scope="col">${escHtml(c)}</th>`).join('')}</tr></thead>
+      <tbody>${block.rows.map(r => `<tr>${r.map(c => `<td>${cityInline(c)}</td>`).join('')}</tr>`).join('')}</tbody>
+    </table></div>`;
+  return `<p>${cityInline(block.text)}</p>`;
+}).join('\n');
+
+function cityContentHtml(page) {
+  const content = parseCityBody(page.bodyMarkdown);
+  const section = (heading, html) => `<section><h2>${escHtml(heading)}</h2>\n${html}</section>`;
+  return `
+    <nav><a href="/">Home</a> / <a href="/market-area">Market Area</a> / <span>${page.city}</span></nav>
+    <div><span>Distributor in ${page.city}</span> <span>State: ${page.state}</span></div>
+    <h1>${escHtml(content.h1)}</h1>
+    ${cityBlocksHtml(content.intro)}
+    <div><a href="/products">Browse Products &rarr;</a></div>
+    <ul>${page.trustBadges.map(b => `<li>${escHtml(b)}</li>`).join('')}</ul>
+    ${content.sections.map(s => section(s.h2, cityBlocksHtml(s.blocks))).join('\n')}
+    ${section(content.faqHeading, content.faqs.map(f => `<h3>${escHtml(f.q)}</h3>\n<p>${escHtml(f.a)}</p>`).join('\n') + cityBlocksHtml(content.related))}
+    ${section(content.closing.h2, cityBlocksHtml(content.closing.blocks))}
+    <div><strong>Related Regional Hubs:</strong> ${page.internalLinks.map(l => `<a href="${l.url}">${l.text}</a>`).join(' ')}</div>
+    <div><strong>Browse Product Lines:</strong> ${CITY_PRODUCT_LINES.map(l => `<a href="/products/${l.slug}">${l.name}</a>`).join(' ')}</div>
+    <div><a href="/market-area">View All Manufacturing Hubs Across India &rarr;</a></div>
+  `;
+}
+
 cityPages.forEach(page => {
   const cleanSlug = page.slug.replace(/^\//, '').replace(/\/$/, '');
   const nearby = getNearbyCities(page.city, page.state);
 
   let cityBody = '';
 
-  if (page.hasDetailedBlueprint) {
+  if (page.bodyMarkdown) {
+    cityBody = cityContentHtml(page);
+  } else if (page.hasDetailedBlueprint) {
+    const supply = supplyCategories(page);
     const whoWeAreHtml = page.whoWeAre ? `
       <section style="margin-top: 32px;">
         <h2>${page.whoWeAre.h2}</h2>
@@ -1753,35 +1793,35 @@ cityPages.forEach(page => {
       <section style="margin-top: 32px;">
         <h2>${page.whatWeSupply.h2}</h2>
         <div style="margin-top: 20px;">
-          ${page.whatWeSupply.categories?.active ? `
+          ${supply.active ? `
             <div style="margin-top: 16px;">
-              <h3>${page.whatWeSupply.categories.active.title}</h3>
+              <h3>${supply.active.title}</h3>
               <ul style="margin-top: 8px; line-height: 1.8;">
-                ${page.whatWeSupply.categories.active.items.map(it => `<li>${it}</li>`).join('')}
+                ${supply.active.items.map(it => `<li>${it}</li>`).join('')}
               </ul>
             </div>
           ` : ''}
-          ${page.whatWeSupply.categories?.passives ? `
+          ${supply.passives ? `
             <div style="margin-top: 16px;">
-              <h3>${page.whatWeSupply.categories.passives.title}</h3>
+              <h3>${supply.passives.title}</h3>
               <ul style="margin-top: 8px; line-height: 1.8;">
-                ${page.whatWeSupply.categories.passives.items.map(it => `<li>${it}</li>`).join('')}
+                ${supply.passives.items.map(it => `<li>${it}</li>`).join('')}
               </ul>
             </div>
           ` : ''}
-          ${page.whatWeSupply.categories?.diodes ? `
+          ${supply.diodes ? `
             <div style="margin-top: 16px;">
-              <h3>${page.whatWeSupply.categories.diodes.title}</h3>
+              <h3>${supply.diodes.title}</h3>
               <ul style="margin-top: 8px; line-height: 1.8;">
-                ${page.whatWeSupply.categories.diodes.items.map(it => `<li>${it}</li>`).join('')}
+                ${supply.diodes.items.map(it => `<li>${it}</li>`).join('')}
               </ul>
             </div>
           ` : ''}
-          ${page.whatWeSupply.categories?.connectors ? `
+          ${supply.connectors ? `
             <div style="margin-top: 16px;">
-              <h3>${page.whatWeSupply.categories.connectors.title}</h3>
+              <h3>${supply.connectors.title}</h3>
               <ul style="margin-top: 8px; line-height: 1.8;">
-                ${page.whatWeSupply.categories.connectors.items.map(it => `<li>${it}</li>`).join('')}
+                ${supply.connectors.items.map(it => `<li>${it}</li>`).join('')}
               </ul>
             </div>
           ` : ''}
@@ -2050,7 +2090,7 @@ cityPages.forEach(page => {
       ${page.whyTrust ? `
         <section>
           <h2>${page.whyTrust.h2}</h2>
-          ${(page.whyTrust.content || []).map(p => `<p style="margin-top: 12px; line-height: 1.7; color: #475569;">${p}</p>`).join('')}
+          ${trustParagraphs(page).map(p => `<p style="margin-top: 12px; line-height: 1.7; color: #475569;">${p}</p>`).join('')}
         </section>
         <hr style="margin: 32px 0; border: 0; border-top: 1px solid #e2e8f0;" />
       ` : ''}
@@ -2118,6 +2158,10 @@ cityPages.forEach(page => {
     description: page.metaDescription,
     canonical: page.canonicalUrl,
     preloadImages: page.hasDetailedBlueprint ? undefined : BANNER_PRELOADS,
+    ...(page.bodyMarkdown && {
+      keywords: [page.primaryKeyword, page.secondaryKeywords].join(', '), // as CitySEOPage.jsx sets them
+      loaderSubtitle: 'Electronic Components Distributor, Mumbai',
+    }),
   }, cityBody, page.schema ? [page.schema] : []);
 });
 console.log(`✅ Prerendered: ${cityPages.length} city geo-landing pages`);

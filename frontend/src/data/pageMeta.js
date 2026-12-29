@@ -9,7 +9,7 @@ export const PAGE_META = {
   },
   '/contact': {
     title: 'Contact Mirai Technologies | RFQ & Sourcing',
-    description: 'Contact Mirai Technologies Mumbai. Call +91 93213 98188 or send your BOM for fast RFQ pricing on genuine active and passive electronic components.',
+    description: 'Contact Mirai Technologies Mumbai. Send your BOM for fast RFQ pricing on genuine active and passive electronic components.',
   },
   '/certificate': {
     title: 'Quality Certificates & Compliance | Mirai Tech',

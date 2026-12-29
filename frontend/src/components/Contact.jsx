@@ -8,9 +8,12 @@ import { updateMeta } from '../utils/seo';
 import { PAGE_META } from '../data/pageMeta';
 import { useContact } from '../context/ContactContext';
 import { sendEnquiry } from '../utils/sendEnquiry';
+import { getEmails, getPhones } from '../utils/contactDetails';
+import { track } from '../utils/track';
+import DirectContact, { PhoneLink } from './DirectContact';
 
 const Contact = () => {
-  const { isUnlocked, openModal } = useContact();
+  const { isUnlocked, openModal, unlockDetails } = useContact();
   useEffect(() => {
     updateMeta(
       PAGE_META['/contact'].title,
@@ -61,6 +64,8 @@ const Contact = () => {
         company: '',
         message: ''
       });
+      unlockDetails();
+      track('generate_lead', { source: 'contact' });
     }
     setIsSubmitting(false);
   };
@@ -149,9 +154,9 @@ const Contact = () => {
                         </div>
                         <div>
                           <div className="text-xs font-bold tracking-wider text-slate-400 uppercase mb-1">Phone</div>
-                          <div className="font-medium text-lg">+91 93213 98188</div>
-                          <div className="font-medium text-lg">+91 98201 22744</div>
-                          <div className="font-medium text-lg">+91 91368 10360</div>
+                          {getPhones().map((phone) => (
+                            <PhoneLink key={phone} phone={phone} source="contact" className="font-medium text-lg hover:text-mirai-primary transition-colors block" />
+                          ))}
                         </div>
                       </div>
                       
@@ -161,8 +166,9 @@ const Contact = () => {
                         </div>
                         <div>
                           <div className="text-xs font-bold tracking-wider text-slate-400 uppercase mb-1">Email</div>
-                          <a href="mailto:sales@miraitechnologies.net" className="font-medium text-lg hover:text-mirai-primary transition-colors block">sales@miraitechnologies.net</a>
-                          <a href="mailto:nehas@miraitechnologies.net" className="font-medium text-lg hover:text-mirai-primary transition-colors block">nehas@miraitechnologies.net</a>
+                          {getEmails().map((email) => (
+                            <a key={email} href={`mailto:${email}`} className="font-medium text-lg hover:text-mirai-primary transition-colors block">{email}</a>
+                          ))}
                         </div>
                       </div>
                     </>
@@ -285,6 +291,9 @@ const Contact = () => {
                     }`}>
                       {statusMessage}
                     </div>
+                  )}
+                  {submitStatus === 'success' && (
+                    <DirectContact source="contact" message="Hello Mirai Technologies, I have just sent a quote request from your website." />
                   )}
 
                   <div className="space-y-3">

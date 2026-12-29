@@ -21541,349 +21541,18 @@
     "city": "Hyderabad",
     "state": "Telangana",
     "slug": "/electronic-component-distributor-in-hyderabad",
-    "metaTitle": "Electronic Components Suppliers in Hyderabad | Mirai",
-    "metaDescription": "Genuine MOSFETs, ICs, capacitors, resistors, connectors and relays for Hyderabad's Jeedimetla, Balanagar, Cherlapally and Genome Valley units. CoC, IGST.",
-    "primaryKeyword": "electronic components suppliers in Hyderabad, electronic components distributor in Hyderabad",
-    "secondaryKeywords": "electronic components dealer in Hyderabad, MOSFET distributor in Hyderabad, buy electronic components Hyderabad, semiconductor distributor Hyderabad, MOSFET dealer Hyderabad, power MOSFET supplier Hyderabad, pharma plant drive components, UPS MOSFET Hyderabad, drone motor driver MOSFET, electronic components Jeedimetla, electronic components Patancheru, electronic components Cherlapally, electronic components Balanagar, electronic components HITEC City, relay supplier Hyderabad, electronic components with GST invoice, STP60NF06 Hyderabad, IRL3803 Hyderabad, SPP11N60C3 Hyderabad",
-    "h1": "Electronic Components Supplier and Distributor in Hyderabad: Genuine Parts for Jeedimetla, Cherlapally, Patancheru and Genome Valley",
-    "heroSub": "Pharma-utility and biotech-lab engineers, aerospace and defence suppliers, EMS and electronics makers, startup hardware teams and repair shops in Hyderabad get authentic MOSFETs, ICs, passives, connectors and relays from Mirai Technologies, with a Certificate of Conformance and a proper GST invoice.",
+    "metaTitle": "Electronic Component Distributor in Hyderabad | Mirai",
+    "metaDescription": "Electronic component distributor for Hyderabad buyers: send your BOM or maintenance part list for a GST quote, availability check and dispatch from Mumbai.",
+    "primaryKeyword": "electronic component distributor in Hyderabad",
+    "secondaryKeywords": "electronic components supplier Hyderabad, semiconductor distributor Hyderabad, power MOSFET supplier Hyderabad, electronic components Jeedimetla, electronic components with GST invoice",
+    "h1": "Electronic Component Distributor in Hyderabad",
     "trustBadges": [
-      "Authorized distributor and stockist since 1999",
-      "Certificate of Conformance on genuine parts",
-      "GST invoice for Input Tax Credit",
-      "Low MOQ, from prototype to production",
-      "Dispatch from our Mumbai office; timing confirmed in your quote"
+      "GST invoice with every B2B order",
+      "Dispatched from Lamington Road, Mumbai",
+      "Lead time confirmed on the quote",
+      "Cross-referenced alternatives suggested"
     ],
-    "heroButtons": [
-      {
-        "text": "Request a GST Quote",
-        "action": "rfq"
-      },
-      {
-        "text": "Browse Products",
-        "link": "/products"
-      }
-    ],
-    "whyTrust": {
-      "h2": "Why Hyderabad Buyers Choose Mirai",
-      "content": [
-        "Hyderabad is a city with several identities at once. It is the City of Pearls, the home of the Charminar and of Hyderabadi biryani. It is also known as Cyberabad for its IT corridor, and as a major centre of pharma, biotech and aerospace.",
-        "That mix makes Hyderabad's electronics buyers unusually demanding. A pharma plant wants dependable drives and controllers for its utilities. An aerospace or defence vendor wants parts with a paper trail. A hardware startup in Gachibowli wants ten pieces of a specific IC this week. All of them need to know the part is genuine. Mirai Technologies has supplied active and passive components since 1999 from Lamington Road, Mumbai, and has supplied defence units. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
-      ]
-    },
-    "landscape": {
-      "h2": "The Hyderabad Industrial Picture",
-      "items": [
-        {
-          "h3": "Jeedimetla, Balanagar, Sanathnagar and Cherlapally",
-          "content": "The city's older industrial estates, with a dense mix of engineering, electrical, chemical, pharma, plastics and manufacturing units and the repair trade around them."
-        },
-        {
-          "h3": "Patancheru, Bollaram and Pashamylaram",
-          "content": "Large industrial areas on the western side, with pharma, chemical, engineering and auto-ancillary units."
-        },
-        {
-          "h3": "Pharma and biotech clusters",
-          "content": "Hyderabad is among the country's biggest pharma centres, and Genome Valley near Shamirpet is a well-known biotech and life-sciences cluster. Production blocks, clean utilities, HVAC, compressed air, lab equipment and cold chain depend on drives, controllers and monitoring electronics."
-        },
-        {
-          "h3": "Aerospace and defence ecosystem",
-          "content": "The city hosts a large aerospace and defence ecosystem, with research labs, public-sector units and a wide base of private suppliers. Vendors work to documented, traceable standards."
-        },
-        {
-          "h3": "Electronics manufacturing corridors",
-          "content": "The Maheshwaram and Raviryal areas on the southern side host electronics, EMS and hardware manufacturing parks, along with component, display and device assembly units."
-        },
-        {
-          "h3": "IT hardware, design and startups",
-          "content": "HITEC City, Gachibowli and Madhapur have design houses, product firms, IoT, drone and EV startups, and research institutions, which buy small lots of ICs, MCUs and connectors for prototypes."
-        },
-        {
-          "h3": "Education and academic research",
-          "content": "IIT Hyderabad and several premier universities and engineering colleges produce steady demand for project components."
-        }
-      ]
-    },
-    "whatWeSupply": {
-      "h2": "What We Supply in Hyderabad",
-      "categories": {
-        "active": {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        "passives": {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        "diodes": {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        "connectors": {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
-          ]
-        }
-      },
-      "groups": [
-        {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
-          ]
-        }
-      ]
-    },
-    "mosfetDistributor": {
-      "h2": "MOSFET Distributor in Hyderabad",
-      "intro": "Hyderabad's MOSFET demand is broad. Pharma and process plants need rugged drive and utility parts, aerospace-related and instrumentation work needs compact surface-mount parts with documentation, and startup and R&D teams need small lots of everything from small-signal to power types. UPS and backup power for data rooms and campuses add steady volume.",
-      "applications": [
-        "Pump, blower and compressor drives and soft-starters in pharma and process utilities.",
-        "UPS, inverter and DC power systems for data rooms, labs, hospitals and campuses.",
-        "Motor drivers and battery stages for drones, e-bikes, robots and other startup products.",
-        "Compact DC-DC converters and load switches on instrumentation and embedded boards.",
-        "Industrial SMPS and power supplies for control panels and test equipment.",
-        "Repair of failed drives and power supplies, where a genuine part and the exact part number decide whether the repair holds."
-      ],
-      "popularParts": [
-        {
-          "partNumber": "STP60NF06",
-          "manufacturer": "STMicroelectronics",
-          "brand": "STMicroelectronics",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "ratings": "60 V | 16 mΩ max at 10 V | ~60 A",
-          "vDs": "60 V",
-          "vds": "60 V",
-          "rDsOn": "16 mΩ max at 10 V",
-          "rdsOn": "16 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "24V to 48V motor, battery and DC-DC stages"
-        },
-        {
-          "partNumber": "IRL3803",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "N-channel logic level",
-          "channel": "N-channel logic level",
-          "ratings": "30 V | 6 mΩ max at 10 V",
-          "vDs": "30 V",
-          "vds": "30 V",
-          "rDsOn": "6 mΩ max at 10 V",
-          "rdsOn": "6 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "12V stages driven from 5V logic"
-        },
-        {
-          "partNumber": "SPP11N60C3",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "ratings": "650 V | 0.38 Ω | ~11 A",
-          "vDs": "650 V",
-          "vds": "650 V",
-          "rDsOn": "0.38 Ω",
-          "rdsOn": "0.38 Ω",
-          "package": "TO-220",
-          "application": "Mains-side SMPS and drive stages"
-        },
-        {
-          "partNumber": "STW20NK50Z",
-          "manufacturer": "STMicroelectronics",
-          "brand": "STMicroelectronics",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "ratings": "500 V | 0.25 Ω | ~17 to 20 A",
-          "vDs": "500 V",
-          "vds": "500 V",
-          "rDsOn": "0.25 Ω",
-          "rdsOn": "0.25 Ω",
-          "package": "TO-247",
-          "application": "Higher-power mains-side stages"
-        },
-        {
-          "partNumber": "IRF7311",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "Dual N-channel",
-          "channel": "Dual N-channel",
-          "ratings": "20 V | 29 mΩ | 6.6 A/channel",
-          "vDs": "20 V",
-          "vds": "20 V",
-          "rDsOn": "29 mΩ",
-          "rdsOn": "29 mΩ",
-          "package": "SO-8",
-          "application": "Compact load switching and small DC-DC stages"
-        },
-        {
-          "partNumber": "IRF7404",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "P-channel",
-          "channel": "P-channel",
-          "ratings": "-20 V | 40 mΩ | -6.7 A",
-          "vDs": "-20 V",
-          "vds": "-20 V",
-          "rDsOn": "40 mΩ",
-          "rdsOn": "40 mΩ",
-          "package": "SO-8",
-          "application": "Compact reverse-polarity protection and high-side load switching"
-        },
-        {
-          "partNumber": "Si4410DY",
-          "manufacturer": "Vishay",
-          "brand": "Vishay",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "ratings": "30 V | 13.5 mΩ at 10 V | ~10 A",
-          "vDs": "30 V",
-          "vds": "30 V",
-          "rDsOn": "13.5 mΩ at 10 V",
-          "rdsOn": "13.5 mΩ at 10 V",
-          "package": "SO-8",
-          "application": "Low-voltage converters and compact power stages"
-        }
-      ],
-      "howToPick": {
-        "title": "How to Pick a MOSFET for Utility Drives, Backup Power and Compact Boards",
-        "tips": [
-          "Voltage: A rectified 230V supply gives about 325V DC, so 500V to 650V parts are common on the mains side. Battery and DC stages use 30V to 100V parts, with margin for spikes.",
-          "Surface-mount cooling: SO-8 and similar packages rely on board copper, so the PCB layout sets the real thermal resistance.",
-          "Backup reliability: UPS and data-room power must work during an outage, so derate generously and protect against inrush and surges.",
-          "Gate drive: Make sure the driver supplies enough gate voltage and current, and add a gate resistor and a pull-down.",
-          "Inductive loads: Motors, solenoids and transformers need a flyback diode, snubber or TVS.",
-          "Find the cause of a failure: When replacing a failed MOSFET, check the gate driver, snubber, supply and cooling, or the new part will fail too."
-        ]
-      }
-    },
-    "mosfetCalculator": {
-      "h2": "MOSFET Thermal and Power Loss Calculator",
-      "defaultPart": "IRL3803",
-      "defaultIrms": 15,
-      "defaultRdsOn": 6,
-      "defaultTa": 40,
-      "defaultThetaJa": 62,
-      "workedExample": {
-        "part": "IRL3803",
-        "iRms": 15,
-        "rDsOn": 6,
-        "tA": 40,
-        "thetaJa": 62,
-        "note": "IRL3803 in a 12V converter stage. R_DS(on) 6 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 15 A: P_cond = 15 x 15 x 0.006 = 1.35 W. Temperature rise = 83.7°C. T_J = 123.7°C (Safe). At 25 A: P_cond = 25 x 25 x 0.006 = 3.75 W. Temperature rise = 232.5°C. T_J = 272.5°C (Warning). Heat grows with the square of the current. A heatsink lowers thermal resistance and gives real margin."
-      },
-      "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet."
-    },
-    "qualityCompliance": {
-      "h2": "Supply for Pharma, Defence and Documented Buyers",
-      "points": [
-        "Certificate of Conformance with genuine parts sourced from manufacturers or authorized franchise lines.",
-        "ISO 9001:2015 certified quality management systems.",
-        "ANSI/ESD S20.20 compliant handling, which protects static-sensitive MOSFETs and ICs.",
-        "RoHS and REACH compliance verification.",
-        "Low MOQ, so a lab can buy ten pieces to validate a board and a small shop can buy what the next job needs.",
-        "Buffer stock under rolling forecasts: share a forecast and we plan stock with you, which helps most for buyers far from Mumbai.",
-        "Cross-referencing support when a part goes on allocation or end-of-life.",
-        "Tantalum capacitors in case sizes A to D and wide-temperature SMD resistors (-55°C to +155°C) for compact, high-reliability designs.",
-        "Supplied defence units since 1999. Tell us which documents your vendor process needs.",
-        "One quote for the whole BOM or repair list: MOSFETs, ICs, diodes, capacitors, relays and connectors."
-      ],
-      "registeredAddressNote": "Registered office: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034. Tell us which documents your vendor qualification requires."
-    },
-    "serviceAreas": {
-      "h2": "Hyderabad Areas We Serve",
-      "areas": "Jeedimetla, Balanagar, Sanathnagar, Cherlapally, Uppal, Patancheru, Bollaram, Pashamylaram, Shamirpet, Genome Valley, Maheshwaram, Raviryal, HITEC City, Gachibowli, Secunderabad, Kukatpally, Medchal, Shamshabad and the wider Hyderabad region. Tell us your location in the RFQ and we confirm dispatch details in the quote."
-    },
-    "howToOrder": {
-      "h2": "How to Order from Hyderabad",
-      "steps": [
-        "Send your BOM, part numbers or repair list by email or the quote form. A photo of the board or part markings also helps.",
-        "We reply within 24 hours with pricing, availability and traceability.",
-        "We confirm dispatch for your Hyderabad location.",
-        "Your order ships from Mumbai with GST invoice and CoC.",
-        "For repeat parts, share a forecast so we can plan stock."
-      ]
-    },
-    "faqs": [
-      {
-        "q": "Do you have a shop or office in Hyderabad?",
-        "a": "No. We dispatch from our Lamington Road office in Mumbai to Hyderabad and across India. Your quote confirms the arrangement and timing for your location."
-      },
-      {
-        "q": "Will I get a GST invoice for ITC, and which tax applies?",
-        "a": "Yes, every B2B order carries a GST invoice. Because we are in Maharashtra and you are in Telangana, a sale to you is an inter-state supply, so the invoice carries IGST. Confirm treatment with your accountant, and send your GSTIN with the RFQ."
-      },
-      {
-        "q": "What is the minimum order quantity?",
-        "a": "We offer low MOQ flexibility, from single repair quantities to production lots. The exact MOQ is confirmed in your quote."
-      },
-      {
-        "q": "Are the components genuine and traceable?",
-        "a": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
-      },
-      {
-        "q": "Do you supply defence and aerospace vendors?",
-        "a": "We have supplied defence units since 1999. Tell us which documents your vendor process needs, and we confirm what we can provide."
-      },
-      {
-        "q": "How quickly can you dispatch to Jeedimetla, Patancheru or HITEC City?",
-        "a": "We reply to quote requests within 24 hours, and the quote confirms stock and dispatch timing for your zone. Mention your deadline in the RFQ."
-      }
-    ],
-    "contactInfo": {
-      "phones": [
-        "+91 93213 98188",
-        "+91 98201 22744",
-        "+91 91368 10360"
-      ],
-      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
-      "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
-    },
+    "bodyMarkdown": "# Electronic Component Distributor in Hyderabad\n\nIf you are looking for an electronic component distributor in Hyderabad, Mirai Technologies quotes BOMs, prototype lists and maintenance spares for buyers across Telangana. Enter your part numbers and quantities in our [quote form](https://miraitechnologies.net/contact) to check availability and request a GST quote. Orders are dispatched from Mumbai with a GST invoice.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n\n## Electronics, Life Sciences and Aerospace Buyers in Hyderabad\n\n### Electronics Manufacturing and Prototyping\n\nThe [Telangana Electronics & Semiconductor Policy 2027–31](https://invest.telangana.gov.in/wp-content/themes/investtelangana-theme/assets/docs/policies/telangana-electronics-semiconductor-policy-2027-2031.pdf) names E-City and Maheshwaram as the state's operational electronics clusters, and describes Hyderabad's role in product design, prototyping and testing through institutions such as T-Hub and IIT Hyderabad. Electronics manufacturers in these areas typically buy full production BOMs, while hardware designers and labs in HITEC City and Gachibowli often need a few pieces to bring up a board.\n\n### Pharmaceutical and Biotech Plants\n\n[Genome Valley](https://lifesciences.telangana.gov.in/genome-valley/) is a life sciences R&D and manufacturing cluster with more than 250 biotech and pharmaceutical companies, according to the Telangana government. Maintenance engineers at these plants and in the Patancheru, Bollaram and Jeedimetla industrial areas typically replace components on drives, UPS systems, instruments and control panels. For a repair, copy the full marking from the original part and include the equipment or board reference.\n\n### Aerospace and Defence Suppliers\n\nTelangana has announced separate policies for aerospace and defence and for SpaceTech, as reported by [The Times of India](https://timesofindia.indiatimes.com/city/hyderabad/telangana-unveils-separate-aerospace-defence-and-spacetech-policies-targeting-investments-of-75000-crore-over-5-years/articleshow/136540255.cms). Vendors in these sectors usually work to a fixed manufacturer part number and a defined document list. Mark any line where substitution is not allowed, and list the documents your vendor registration or incoming inspection requires.\n\n| Hyderabad buyer | Typical components | Details to add to the BOM request |\n|---|---|---|\n| EMS and electronics manufacturers in E-City and Maheshwaram | [Microcontrollers](https://miraitechnologies.net/products/microcontroller), [logic ICs](https://miraitechnologies.net/products/logic-ic), [SMD resistors](https://miraitechnologies.net/products/smd-resistor), [ceramic capacitors](https://miraitechnologies.net/products/smd-ceramic-capacitor) | Manufacturer, full order code, quantity per board, number of boards, packaging requirement |\n| Pharma and biotech plant maintenance | [MOSFETs](https://miraitechnologies.net/products/mosfet-transistor), [IGBTs](https://miraitechnologies.net/igbt-distributor), [optocouplers](https://miraitechnologies.net/optocoupler-distributor), [relays](https://miraitechnologies.net/products/relay) | Original part number, board or drive reference, relay coil and contact ratings |\n| Design labs and prototype teams | [Integrated circuits](https://miraitechnologies.net/products/integrated-circuit), [voltage regulators](https://miraitechnologies.net/products/voltage-regulator), [crystal oscillators](https://miraitechnologies.net/products/crystal-oscillator), [pin headers](https://miraitechnologies.net/products/pin-header) | Separate quantities for the prototype build and any later production run |\n| Aerospace and defence vendors | Specified ICs, discrete semiconductors and connectors | Exact manufacturer part number, substitution rule for each line, required certificates |\n\n## Documents for Hyderabad Purchase and Quality Teams\n\n### GST on Supplies to Telangana\n\nEvery B2B order includes a GST invoice. A supply from Maharashtra to a buyer in Telangana is an inter-state supply, so the invoice carries IGST. Add your GSTIN, billing address and delivery address to the quote request. If the goods are billed to one state and delivered to another, give both addresses so the tax treatment can be checked before invoicing.\n\n### Certificates and Traceability\n\nRequirements for a Certificate of Conformance, date codes, lot traceability, RoHS and REACH vary by part and by customer. State your required documents in the BOM request. We will confirm in the quote what we can provide for each part before you place the purchase order.\n\nWe supply semiconductors from brands including Texas Instruments, STMicroelectronics, Microchip, onsemi, NXP, Infineon, Analog Devices and Vishay. Name the manufacturer you need on each BOM line, and ask us about the source of any specific part if your quality procedure requires it.\n\n## Dispatch from Mumbai to Hyderabad\n\nWe dispatch all Hyderabad orders from our office at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007. Include the delivery PIN code for Jeedimetla, Cherlapally, Genome Valley, Maheshwaram, Secunderabad or any other Hyderabad address. Lead time, shipping method and any quantity limits are confirmed on the quote.\n\nIf a plant spare is no longer available, send the part number and describe the circuit. We suggest cross-referenced alternatives for your engineering team to review. For individual part lookups, use [IC part search](https://miraitechnologies.net/ic-part-search).\n\n## Frequently Asked Questions\n\n### Where do you ship Hyderabad orders from?\n\nThey ship from our Lamington Road office in Mumbai. Your quote confirms the dispatch arrangement for your Hyderabad address.\n\n### Will my Hyderabad order be invoiced with IGST?\n\nYes. Supplies from Mumbai, Maharashtra, to buyers in Telangana are inter-state supplies and are invoiced with IGST. Send your GSTIN with the BOM request.\n\n### Can I request documents for my vendor registration or incoming inspection?\n\nYes. List the documents you need against the relevant BOM lines, or tell us they apply to the whole order. We will confirm which documents we can supply before you order.\n\n### What should I send for a replacement part on a drive or UPS board?\n\nSend the complete part number from the removed component, its package, and the name or reference of the board. Add the quantity and whether you will consider an alternative.\n\n### How many pieces should I include for a prototype?\n\nEnter the exact quantity your build needs. If you expect to place a larger order later, add that quantity as a separate note. The quote will confirm the quantities available for each part.\n\nFrom Mumbai, we also supply buyers in [Sangareddy and Patancheru](https://miraitechnologies.net/electronic-component-distributor-in-sangareddy-patancheru), [Warangal](https://miraitechnologies.net/electronic-component-distributor-in-warangal) and [Bengaluru](https://miraitechnologies.net/electronic-component-distributor-in-bengaluru).\n\n## Get a GST Quote for Your Hyderabad BOM\n\nPaste your production BOM, prototype list or maintenance spares into the form.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n",
     "internalLinks": [
       {
         "text": "Sangareddy-Patancheru",
@@ -21902,44 +21571,11 @@
         "url": "/market-area"
       }
     ],
-    "productLinks": [
-      {
-        "text": "MOSFETs",
-        "url": "/products/mosfet-transistor"
-      },
-      {
-        "text": "Integrated Circuits",
-        "url": "/products/integrated-circuit"
-      },
-      {
-        "text": "Microcontrollers",
-        "url": "/products/microcontroller"
-      },
-      {
-        "text": "Capacitors",
-        "url": "/products/capacitor"
-      },
-      {
-        "text": "Resistors",
-        "url": "/products/resistor"
-      },
-      {
-        "text": "Diodes",
-        "url": "/products/diode"
-      },
-      {
-        "text": "Relays",
-        "url": "/products/relay"
-      }
-    ],
     "canonicalUrl": "https://miraitechnologies.net/electronic-component-distributor-in-hyderabad",
+    "ogTitle": "Electronic Component Distributor in Hyderabad | Mirai",
+    "ogDescription": "Electronic component distributor for Hyderabad buyers: send your BOM or maintenance part list for a GST quote, availability check and dispatch from Mumbai.",
     "hasDetailedBlueprint": true,
-    "schemaTypeFlags": "LocalBusiness, FAQPage, BreadcrumbList, ItemList",
-    "introduction": "Hyderabad is a city with several identities at once. It is the City of Pearls, the home of the Charminar and of Hyderabadi biryani. It is also known as Cyberabad for its IT corridor, and as a major centre of pharma, biotech and aerospace.\n\nThat mix makes Hyderabad's electronics buyers unusually demanding. A pharma plant wants dependable drives and controllers for its utilities. An aerospace or defence vendor wants parts with a paper trail. A hardware startup in Gachibowli wants ten pieces of a specific IC this week. All of them need to know the part is genuine. Mirai Technologies has supplied active and passive components since 1999 from Lamington Road, Mumbai, and has supplied defence units. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance.",
-    "whyMirai": "Hyderabad is a city with several identities at once. It is the City of Pearls, the home of the Charminar and of Hyderabadi biryani. It is also known as Cyberabad for its IT corridor, and as a major centre of pharma, biotech and aerospace.",
-    "heroContent": "Pharma-utility and biotech-lab engineers, aerospace and defence suppliers, EMS and electronics makers, startup hardware teams and repair shops in Hyderabad get authentic MOSFETs, ICs, passives, connectors and relays from Mirai Technologies, with a Certificate of Conformance and a proper GST invoice.",
-    "ctaText": "Send your BOM, part number list, or requirements to sales@miraitechnologies.net +91 93213 98188 for fast delivery to Hyderabad.",
-    "footerGeoText": "Mirai Technologies supplies authentic electronic components, power MOSFETs, ICs, and passives to OEMs, EMS, and machinery manufacturers across Hyderabad and Telangana.",
+    "schemaTypeFlags": "LocalBusiness, Organization, BreadcrumbList, FAQPage",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -21976,7 +21612,26 @@
             "Secunderabad",
             "Kukatpally",
             "Medchal",
-            "Shamshabad and the wider Hyderabad region. Tell us your location in the RFQ and we confirm dispatch details in the quote."
+            "Shamshabad"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://miraitechnologies.net/#organization",
+          "name": "Mirai Technologies",
+          "url": "https://miraitechnologies.net/",
+          "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+          "description": "Electronic component distributor in Mumbai, supplying active and passive components for repair, prototyping and production.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400007",
+            "addressCountry": "IN"
+          },
+          "sameAs": [
+            "https://www.indiamart.com/mirai-technologies/"
           ]
         },
         {
@@ -21991,13 +21646,14 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Locations",
+              "name": "Market Area",
               "item": "https://miraitechnologies.net/market-area"
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Hyderabad"
+              "name": "Hyderabad",
+              "item": "https://miraitechnologies.net/electronic-component-distributor-in-hyderabad"
             }
           ]
         },
@@ -22006,134 +21662,43 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Do you have a shop or office in Hyderabad?",
+              "name": "Where do you ship Hyderabad orders from?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. We dispatch from our Lamington Road office in Mumbai to Hyderabad and across India. Your quote confirms the arrangement and timing for your location."
+                "text": "They ship from our Lamington Road office in Mumbai. Your quote confirms the dispatch arrangement for your Hyderabad address."
               }
             },
             {
               "@type": "Question",
-              "name": "Will I get a GST invoice for ITC, and which tax applies?",
+              "name": "Will my Hyderabad order be invoiced with IGST?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, every B2B order carries a GST invoice. Because we are in Maharashtra and you are in Telangana, a sale to you is an inter-state supply, so the invoice carries IGST. Confirm treatment with your accountant, and send your GSTIN with the RFQ."
+                "text": "Yes. Supplies from Mumbai, Maharashtra, to buyers in Telangana are inter-state supplies and are invoiced with IGST. Send your GSTIN with the BOM request."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the minimum order quantity?",
+              "name": "Can I request documents for my vendor registration or incoming inspection?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We offer low MOQ flexibility, from single repair quantities to production lots. The exact MOQ is confirmed in your quote."
+                "text": "Yes. List the documents you need against the relevant BOM lines, or tell us they apply to the whole order. We will confirm which documents we can supply before you order."
               }
             },
             {
               "@type": "Question",
-              "name": "Are the components genuine and traceable?",
+              "name": "What should I send for a replacement part on a drive or UPS board?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
+                "text": "Send the complete part number from the removed component, its package, and the name or reference of the board. Add the quantity and whether you will consider an alternative."
               }
             },
             {
               "@type": "Question",
-              "name": "Do you supply defence and aerospace vendors?",
+              "name": "How many pieces should I include for a prototype?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We have supplied defence units since 1999. Tell us which documents your vendor process needs, and we confirm what we can provide."
+                "text": "Enter the exact quantity your build needs. If you expect to place a larger order later, add that quantity as a separate note. The quote will confirm the quantities available for each part."
               }
-            },
-            {
-              "@type": "Question",
-              "name": "How quickly can you dispatch to Jeedimetla, Patancheru or HITEC City?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "We reply to quote requests within 24 hours, and the quote confirms stock and dispatch timing for your zone. Mention your deadline in the RFQ."
-              }
-            }
-          ]
-        },
-        {
-          "@type": "ItemList",
-          "name": "Popular Power MOSFETs Supplied in Hyderabad",
-          "itemListElement": [
-            {
-              "@type": "Product",
-              "position": 1,
-              "name": "STP60NF06 N-channel Power MOSFET",
-              "model": "STP60NF06",
-              "brand": {
-                "@type": "Brand",
-                "name": "STMicroelectronics"
-              },
-              "description": "STP60NF06 N-channel MOSFET in TO-220 package (60 V, 16 mΩ max at 10 V). Suitable for 24V to 48V motor, battery and DC-DC stages. Available with Certificate of Conformance from Mirai Technologies."
-            },
-            {
-              "@type": "Product",
-              "position": 2,
-              "name": "IRL3803 N-channel logic level Power MOSFET",
-              "model": "IRL3803",
-              "brand": {
-                "@type": "Brand",
-                "name": "Infineon"
-              },
-              "description": "IRL3803 N-channel logic level MOSFET in TO-220 package (30 V, 6 mΩ max at 10 V). Suitable for 12V stages driven from 5V logic. Available with Certificate of Conformance from Mirai Technologies."
-            },
-            {
-              "@type": "Product",
-              "position": 3,
-              "name": "SPP11N60C3 N-channel Power MOSFET",
-              "model": "SPP11N60C3",
-              "brand": {
-                "@type": "Brand",
-                "name": "Infineon"
-              },
-              "description": "SPP11N60C3 N-channel MOSFET in TO-220 package (650 V, 0.38 Ω). Suitable for Mains-side SMPS and drive stages. Available with Certificate of Conformance from Mirai Technologies."
-            },
-            {
-              "@type": "Product",
-              "position": 4,
-              "name": "STW20NK50Z N-channel Power MOSFET",
-              "model": "STW20NK50Z",
-              "brand": {
-                "@type": "Brand",
-                "name": "STMicroelectronics"
-              },
-              "description": "STW20NK50Z N-channel MOSFET in TO-247 package (500 V, 0.25 Ω). Suitable for Higher-power mains-side stages. Available with Certificate of Conformance from Mirai Technologies."
-            },
-            {
-              "@type": "Product",
-              "position": 5,
-              "name": "IRF7311 Dual N-channel Power MOSFET",
-              "model": "IRF7311",
-              "brand": {
-                "@type": "Brand",
-                "name": "Infineon"
-              },
-              "description": "IRF7311 Dual N-channel MOSFET in SO-8 package (20 V, 29 mΩ). Suitable for Compact load switching and small DC-DC stages. Available with Certificate of Conformance from Mirai Technologies."
-            },
-            {
-              "@type": "Product",
-              "position": 6,
-              "name": "IRF7404 P-channel Power MOSFET",
-              "model": "IRF7404",
-              "brand": {
-                "@type": "Brand",
-                "name": "Infineon"
-              },
-              "description": "IRF7404 P-channel MOSFET in SO-8 package (-20 V, 40 mΩ). Suitable for Compact reverse-polarity protection and high-side load switching. Available with Certificate of Conformance from Mirai Technologies."
-            },
-            {
-              "@type": "Product",
-              "position": 7,
-              "name": "Si4410DY N-channel Power MOSFET",
-              "model": "Si4410DY",
-              "brand": {
-                "@type": "Brand",
-                "name": "Vishay"
-              },
-              "description": "Si4410DY N-channel MOSFET in SO-8 package (30 V, 13.5 mΩ at 10 V). Suitable for Low-voltage converters and compact power stages. Available with Certificate of Conformance from Mirai Technologies."
             }
           ]
         }
@@ -27576,284 +27141,18 @@
     "city": "Mumbai",
     "state": "Maharashtra",
     "slug": "/electronic-component-distributor-in-mumbai",
-    "metaTitle": "Electronic Components Supplier in Mumbai | Mirai Tech",
-    "metaDescription": "Electronic components supplier on Lamington Road, Mumbai, since 1999: genuine ICs, MOSFETs, passives and relays with CoC, GST invoice and low MOQ.",
-    "primaryKeyword": "electronic components suppliers in Mumbai, electronic components distributor in Mumbai, electronic components Lamington Road",
-    "secondaryKeywords": "electronic components dealer in Mumbai, MOSFET distributor in Mumbai, buy electronic components Mumbai, semiconductor distributor Mumbai, electronic components Lamington Road, electronic components wholesale Mumbai, MOSFET dealer Mumbai, power MOSFET supplier Mumbai, IC distributor Mumbai, capacitor and resistor supplier Mumbai, electronic components Andheri MIDC, electronic components with GST invoice, IRFZ44N Mumbai, IRF540N Mumbai, STP55NF06 Mumbai",
-    "h1": "Electronic Components Supplier and Distributor in Mumbai: Genuine Parts from Lamington Road",
-    "heroSub": "Genuine active and passive electronic components for Mumbai's manufacturers, repair engineers and design teams, from power MOSFETs and ICs to capacitors, resistors, connectors and relays. Every genuine part comes with a Certificate of Conformance and a proper GST invoice.",
+    "metaTitle": "Electronic Component Distributor in Mumbai | Mirai Tech",
+    "metaDescription": "Looking for an electronic component distributor in Mumbai? Send your BOM to our Lamington Road office for a GST quote, availability check and dispatch.",
+    "primaryKeyword": "electronic component distributor in Mumbai",
+    "secondaryKeywords": "electronic components Lamington Road, electronic components supplier Mumbai, MOSFET supplier Mumbai, IC distributor Mumbai, electronic components with GST invoice",
+    "h1": "Electronic Component Distributor in Mumbai, Lamington Road",
     "trustBadges": [
-      "Authorized distributor and stockist since 1999",
-      "Certificate of Conformance on genuine parts",
-      "GST invoice for Input Tax Credit",
-      "Low MOQ, from repair quantities to production lots",
-      "Quote within 24 hours; dispatch and pickup confirmed in the quote"
+      "GST invoice with every B2B order",
+      "Dispatched from Lamington Road, Mumbai",
+      "Lead time confirmed on the quote",
+      "Cross-referenced alternatives suggested"
     ],
-    "heroButtons": [
-      {
-        "text": "Request a GST Quote",
-        "action": "rfq"
-      },
-      {
-        "text": "Browse Products",
-        "link": "/products"
-      }
-    ],
-    "whoWeAre": {
-      "h2": "Who We Are in Mumbai",
-      "content": [
-        "Mumbai has more places to buy electronic components than any other Indian city, and that is the problem. Anyone can sell you a part across a counter. Fewer can tell you where it came from.",
-        "Mirai Technologies has supplied active and passive components from Mumbai since 1999. Our office is at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007, in the middle of the city's electronics market. We source from manufacturers or authorized franchise lines, so when your quality team, your customer or your auditor asks where a lot came from, you have a document to show.",
-        "OEMs, EMS companies, R&D labs and defence units have relied on us for more than 25 years."
-      ]
-    },
-    "whyTrust": {
-      "h2": "Why Mumbai Buyers Choose Mirai",
-      "points": [
-        "100% genuine components. Sourced from manufacturers or authorized franchise lines, with a Certificate of Conformance.",
-        "One supplier for most of your BOM. Power MOSFETs, IGBTs, microcontrollers, optocouplers, ICs, and over 1,700 passive component SKUs.",
-        "Low MOQ flexibility. Prototype, repair or production, you buy what you need and keep your working capital free.",
-        "Complete GST invoicing. Every B2B order carries a GST invoice so you can claim Input Tax Credit.",
-        "Cross-referencing support. When a part is on allocation or end-of-life, our team suggests alternatives."
-      ]
-    },
-    "whatWeSupply": {
-      "h2": "What We Supply in Mumbai",
-      "groups": [
-        {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors for motor control, switching and signal processing",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values from 1 Ohm to 2.2M Ohm, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic capacitors and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs in 3mm/5mm through-hole and 0805 to 5050 SMD",
-            "Crystals and crystal oscillators"
-          ]
-        },
-        {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC connectors, USB and DC power connectors",
-            "Tactile, slide, DIP, toggle, rocker and limit switches",
-            "Electromechanical relays with 3V to 48V coils and contacts up to 20A 250VAC, plus reed relays"
-          ]
-        }
-      ]
-    },
-    "industriesBuy": {
-      "h2": "What Mumbai's Industries Buy",
-      "items": [
-        {
-          "h3": "Repair and service engineers",
-          "content": "Lamington Road is where technicians from across the city come to replace a burnt output transistor, a failed capacitor or a blown diode. For this work the exact part number, genuine source and a small quantity matter most."
-        },
-        {
-          "h3": "Power backup, UPS and inverter makers",
-          "content": "Bridge and boost stages use power MOSFETs, rectifiers, electrolytic capacitors and relays."
-        },
-        {
-          "h3": "SMPS and LED driver builders",
-          "content": "Switch-mode designs need MOSFETs, Schottky diodes, inductors, voltage regulators and MLCCs."
-        },
-        {
-          "h3": "Industrial automation and panel builders",
-          "content": "Relays, terminal blocks, switches, microcontrollers and TVS protection."
-        },
-        {
-          "h3": "Consumer electronics and EMS assembly",
-          "content": "SMD resistors and capacitors, USB connectors, crystals and ICs."
-        },
-        {
-          "h3": "Prototype and R&D teams",
-          "content": "A handful of ICs, MCUs and connectors to validate a board before a production order."
-        }
-      ]
-    },
-    "mosfetDistributor": {
-      "h2": "MOSFET Distributor in Mumbai",
-      "intro": "Power MOSFETs are one of the most requested parts at our Lamington Road office, and one of the most counterfeited in the market. We supply genuine MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay with a Certificate of Conformance.",
-      "applications": [
-        "Solar inverters, UPS and battery backup: N-channel MOSFETs in bridge and boost stages, usually TO-220 or TO-247.",
-        "SMPS and LED drivers: main switching element.",
-        "Motor drives and fan controllers: efficient switching.",
-        "Battery management and chargers: low R_DS(on) parts reduce heat; P-channel parts give reverse-polarity protection."
-      ],
-      "popularParts": [
-        {
-          "partNumber": "IRFZ44N",
-          "brand": "Infineon",
-          "channel": "N-channel",
-          "vds": "55 V",
-          "id": "49 A",
-          "rdsOn": "17.5 mΩ",
-          "package": "TO-220",
-          "application": "Motor drivers, DC-DC, battery systems"
-        },
-        {
-          "partNumber": "IRF540N",
-          "brand": "Infineon",
-          "channel": "N-channel",
-          "vds": "100 V",
-          "id": "33 A",
-          "rdsOn": "44 mΩ",
-          "package": "TO-220",
-          "application": "Inverter stages, SMPS"
-        },
-        {
-          "partNumber": "STP55NF06",
-          "brand": "STMicroelectronics",
-          "channel": "N-channel",
-          "vds": "60 V",
-          "id": "50 A",
-          "rdsOn": "18 mΩ",
-          "package": "TO-220",
-          "application": "Motor control, DC-DC"
-        },
-        {
-          "partNumber": "FDD4141",
-          "brand": "ON Semi",
-          "channel": "P-channel",
-          "vds": "-40 V",
-          "id": "30 A",
-          "rdsOn": "12 mΩ",
-          "package": "TO-252 (DPAK)",
-          "application": "Reverse-polarity protection, load switching"
-        },
-        {
-          "partNumber": "IRF7103",
-          "brand": "Infineon",
-          "channel": "Dual N-channel",
-          "vds": "50 V",
-          "id": "3 A",
-          "rdsOn": "130 mΩ",
-          "package": "SO-8",
-          "application": "Small loads, compact boards"
-        },
-        {
-          "partNumber": "SI2302",
-          "brand": "Vishay",
-          "channel": "N-channel logic level",
-          "vds": "20 V",
-          "id": "2.6 A",
-          "rdsOn": "57 mΩ",
-          "package": "SOT-23",
-          "application": "3.3 V and 5 V microcontroller switching"
-        },
-        {
-          "partNumber": "IRFP260N",
-          "brand": "Infineon",
-          "channel": "N-channel",
-          "vds": "200 V",
-          "id": "50 A",
-          "rdsOn": "40 mΩ",
-          "package": "TO-247",
-          "application": "High-power inverters, welding supplies"
-        }
-      ],
-      "howToPick": {
-        "title": "How to Pick a MOSFET",
-        "tips": [
-          "Voltage (V_DS): leave real margin above the highest voltage in the circuit, including spikes.",
-          "Current (I_D): the headline rating is usually at 25°C case temperature. Derate for your real operating temperature.",
-          "R_DS(on): lower means less heat, but R_DS(on) rises as the junction heats up.",
-          "Gate drive: logic-level types turn on fully at 4.5 V or lower; standard types need about 10 V.",
-          "Package: TO-220 and TO-247 suit heatsinks; TO-252 and SO-8 rely on PCB copper; SOT-23 is for small loads.",
-          "Channel: N-channel for low-side switching; P-channel for high-side switching and reverse-polarity protection."
-        ]
-      }
-    },
-    "mosfetCalculator": {
-      "h2": "MOSFET Thermal and Power Loss Calculator",
-      "defaultPart": "IRFZ44N",
-      "defaultIrms": 10,
-      "defaultRdsOn": 17.5,
-      "defaultTa": 40,
-      "defaultThetaJa": 62,
-      "workedExample": "Worked Example: IRFZ44N, I_RMS 10 A, R_DS(on) 17.5 mΩ, T_A 40°C, θ_JA 62°C/W. Conduction loss P_cond = 1.75 W. Temperature rise = 108.5°C. T_J = 148.5°C, just under the limit. If R_DS(on) rises to ~30 mΩ when hot, loss becomes 3 W and T_J reaches ~226°C, which fails. That is why designers add a heatsink or pick a lower-resistance part.",
-      "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
-    },
-    "serviceAreas": {
-      "h2": "Mumbai Areas We Serve",
-      "areas": "Lamington Road: our home, with walk-in and courier access to the city's component market. Andheri MIDC (Andheri East): electronics, engineering and assembly units. Kanjurmarg: industrial and technology units on the eastern line. Also Tardeo, Dadar, Ghatkopar, Vikhroli, Goregaon, Malad and the wider Mumbai region. We dispatch across India."
-    },
-    "qualityCompliance": {
-      "h2": "Quality, Traceability and Paperwork",
-      "points": [
-        "Certificate of Conformance on genuine parts sourced from manufacturers or authorized franchise lines.",
-        "ISO 9001:2015 certified quality management.",
-        "ANSI/ESD S20.20 compliant handling, because MOSFET gates and ICs are static-sensitive.",
-        "RoHS and REACH compliance verification.",
-        "GST invoice on every B2B order (intra-state CGST & SGST for Maharashtra buyers).",
-        "Buffer stock under rolling forecasts, and cross-referencing for allocation or end-of-life parts."
-      ]
-    },
-    "howToOrder": {
-      "h2": "How to Order",
-      "steps": [
-        "Send your BOM, part numbers or requirement by email or the quote form.",
-        "We reply within 24 hours with pricing, availability and traceability.",
-        "We confirm dispatch or pickup for your area.",
-        "Your order ships with GST invoice and CoC.",
-        "For repeat parts, share a monthly forecast and we plan stock with you."
-      ]
-    },
-    "faqs": [
-      {
-        "q": "Are your electronic components genuine?",
-        "a": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance. We are ISO 9001:2015 certified and verify RoHS/REACH compliance."
-      },
-      {
-        "q": "Will I get a GST invoice for Input Tax Credit?",
-        "a": "Yes, on every B2B order. For Maharashtra buyers the supply is intra-state, so the invoice carries CGST and SGST. Send your GSTIN with the RFQ."
-      },
-      {
-        "q": "What is the minimum order quantity?",
-        "a": "We offer low MOQ flexibility, from repair quantities to production lots. The exact MOQ depends on the part and is confirmed in your quote."
-      },
-      {
-        "q": "Do you supply MOSFETs and other components together?",
-        "a": "Yes. Send one BOM covering MOSFETs, ICs, passives, connectors and relays, and we quote it in one reply."
-      },
-      {
-        "q": "How fast can you deliver to Andheri MIDC, Kanjurmarg or Lamington Road?",
-        "a": "We reply to quotes within 24 hours, and the quote confirms stock, dispatch timing and delivery or pickup options for your area. Mention your deadline in the RFQ."
-      },
-      {
-        "q": "What if my part is out of stock or obsolete?",
-        "a": "Send the part number and application. Our team suggests cross-referenced alternatives."
-      },
-      {
-        "q": "Can I collect parts in Mumbai?",
-        "a": "Yes. You can collect confirmed orders directly from our trade counter at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007, or choose courier dispatch across Mumbai and Navi Mumbai."
-      }
-    ],
-    "contactInfo": {
-      "phones": [
-        "+91 93213 98188",
-        "+91 98201 22744",
-        "+91 91368 10360"
-      ],
-      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
-      "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
-    },
+    "bodyMarkdown": "# Electronic Component Distributor in Mumbai, Lamington Road\n\nMirai Technologies is an electronic component distributor in Mumbai, supplying active and passive components for repair, prototyping and production. Paste your BOM or part list into our [quote form](https://miraitechnologies.net/contact) to request a GST quote; we will reply with pricing and availability for each line. Your order ships from our Lamington Road office with a GST invoice.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n\n## Repair Spares and Production BOMs from Lamington Road\n\nOur office and trade counter are at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007, in Mumbai's electronics market. We dispatch orders from this address across Mumbai and the rest of India.\n\n### What Mumbai Buyers Purchase\n\nMumbai repair engineers, UPS and inverter builders, and panel manufacturers typically buy different parts in different quantities. In December 2026, the [Press Information Bureau](https://pib.gov.in/PressReleasePage.aspx?PRID=2354055) reported that only 4 of the 104 Maharashtra companies listed under central electronics manufacturing schemes (PLI, M-SIPS, SPECS and ECMS) were in Mumbai district, compared with 58 in Pune district. The table below lists what these buyers, along with assembly units and R&D labs, typically order.\n\n| Buyer | Parts typically needed | What to specify in your request |\n|---|---|---|\n| UPS, inverter and SMPS repair engineers | [MOSFETs](https://miraitechnologies.net/products/mosfet-transistor), rectifiers, [electrolytic capacitors](https://miraitechnologies.net/products/electrolytic-capacitor) | Exact part number as marked on the component, package, and number of failed units; mark each line that must not be substituted |\n| UPS and inverter manufacturers | Power MOSFETs, [rectifier and Schottky diodes](https://miraitechnologies.net/products/rectifier-schottky-diode), [relays](https://miraitechnologies.net/products/relay) | Full BOM, units per batch, and whether alternative manufacturers are acceptable |\n| SMPS and LED driver builders | Switching MOSFETs, [inductors](https://miraitechnologies.net/products/inductor), [voltage regulators](https://miraitechnologies.net/products/voltage-regulator), [ceramic capacitors](https://miraitechnologies.net/products/smd-ceramic-capacitor) | Capacitance, voltage rating, dielectric, and inductance with current rating |\n| Control panel builders | Relays, [terminal blocks](https://miraitechnologies.net/products/terminal-block), [switches](https://miraitechnologies.net/products/switch), [TVS diodes](https://miraitechnologies.net/products/tvs-diode) | Relay coil voltage, contact rating, terminal pitch and pin count |\n| Assembly units and R&D labs | [Integrated circuits](https://miraitechnologies.net/products/integrated-circuit), [microcontrollers](https://miraitechnologies.net/products/microcontroller), [SMD resistors](https://miraitechnologies.net/products/smd-resistor), [connectors](https://miraitechnologies.net/products/connectors) | Complete order code including suffix, resistance tolerance, and connector pitch |\n\n### Replacing a Failed MOSFET\n\nIf the marking on a failed device is unreadable, check the circuit: maximum drain voltage, load current, gate-drive voltage and package. Two MOSFETs in the same TO-220 package can differ in threshold voltage and gate charge, so give us these values when asking for an alternative. We suggest cross-referenced alternatives when a part is out of stock or at end of life; your engineer should check the pinout and ratings before fitting one. See also our [UPS and inverter components](https://miraitechnologies.net/applications/ups-inverter-components) and [SMPS repair parts](https://miraitechnologies.net/applications/smps-repair-parts).\n\n## GST Invoice and Other Documents for Mumbai Orders\n\nEvery B2B order comes with a GST invoice. For buyers in Maharashtra, the supply is intra-state, so the invoice carries CGST + SGST. Put your company's GSTIN and billing name in the message field of the quote form.\n\n| Order detail | What we provide or need from you |\n|---|---|\n| Quote | Pricing and availability for the parts and quantities you send |\n| Invoice | GST invoice with CGST + SGST for Maharashtra buyers |\n| Certificates and test reports | State your required documents in the BOM request; we will confirm which documents we can supply for those parts |\n| Quantity | Enter the quantity you need for each line; order quantities are confirmed on the quote |\n\n## Dispatch across Mumbai\n\nWe dispatch from Lamington Road to Andheri MIDC, Kanjurmarg, Tardeo, Dadar, Ghatkopar, Vikhroli, Goregaon and Malad, among other areas. Add your delivery PIN code and the date you need the parts. Lead time and dispatch arrangements are confirmed on the quote.\n\nFor repeat parts, include your expected monthly usage so we can discuss stock planning. You can look up individual devices with our [IC part search](https://miraitechnologies.net/ic-part-search).\n\n## Frequently Asked Questions\n\n### Can I send one BOM for MOSFETs, ICs and passive components?\n\nYes. Send one BOM covering MOSFETs, ICs, passive components, connectors and relays, and we will quote the whole list in one reply.\n\n### How do I identify a replacement part if I only have the marking on the device?\n\nType the marking, the package and the equipment it came from into the quote form. Small SMD devices often carry shortened markings shared by several parts, so add the schematic reference or board details if you have them.\n\n### Which GST is charged to Mumbai buyers?\n\nMumbai is in Maharashtra, where we are based, so your GST invoice carries CGST + SGST. Include your GSTIN in the request.\n\n### Where is your Mumbai office?\n\nOur office and trade counter are at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007. If you have a preferred way to receive your order, mention it in your request; we will confirm the arrangement in the quote.\n\n### How do I get in touch with someone about my quote?\n\nSubmit the form with your name, company and part list.\n\nBuyers elsewhere in the region can also see our pages for [Thane](https://miraitechnologies.net/electronic-component-distributor-in-thane), [Navi Mumbai](https://miraitechnologies.net/electronic-component-distributor-in-navi-mumbai), [Vasai-Virar](https://miraitechnologies.net/electronic-component-distributor-in-vasai-virar) and [Pune](https://miraitechnologies.net/electronic-component-distributor-in-pune).\n\n## Request a GST Quote from Lamington Road\n\nSend us your repair list or production BOM, along with your GSTIN and delivery PIN code.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n",
     "internalLinks": [
       {
         "text": "Thane",
@@ -27888,39 +27187,11 @@
         "url": "/market-area"
       }
     ],
-    "productLinks": [
-      {
-        "text": "MOSFETs",
-        "url": "/products/mosfet-transistor"
-      },
-      {
-        "text": "Integrated Circuits",
-        "url": "/products/integrated-circuit"
-      },
-      {
-        "text": "Microcontrollers",
-        "url": "/products/microcontroller"
-      },
-      {
-        "text": "Capacitors",
-        "url": "/products/capacitor"
-      },
-      {
-        "text": "Resistors",
-        "url": "/products/resistor"
-      },
-      {
-        "text": "Diodes",
-        "url": "/products/diode"
-      },
-      {
-        "text": "Relays",
-        "url": "/products/relay"
-      }
-    ],
     "canonicalUrl": "https://miraitechnologies.net/electronic-component-distributor-in-mumbai",
+    "ogTitle": "Electronic Component Distributor in Mumbai | Mirai Tech",
+    "ogDescription": "Looking for an electronic component distributor in Mumbai? Send your BOM to our Lamington Road office for a GST quote, availability check and dispatch.",
     "hasDetailedBlueprint": true,
-    "schemaTypeFlags": "LocalBusiness, FAQPage, BreadcrumbList",
+    "schemaTypeFlags": "LocalBusiness, Organization, BreadcrumbList, FAQPage",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -27942,6 +27213,25 @@
           "areaServed": "Mumbai"
         },
         {
+          "@type": "Organization",
+          "@id": "https://miraitechnologies.net/#organization",
+          "name": "Mirai Technologies",
+          "url": "https://miraitechnologies.net/",
+          "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+          "description": "Electronic component distributor in Mumbai, supplying active and passive components for repair, prototyping and production.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400007",
+            "addressCountry": "IN"
+          },
+          "sameAs": [
+            "https://www.indiamart.com/mirai-technologies/"
+          ]
+        },
+        {
           "@type": "BreadcrumbList",
           "itemListElement": [
             {
@@ -27953,13 +27243,14 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Locations",
+              "name": "Market Area",
               "item": "https://miraitechnologies.net/market-area"
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Mumbai"
+              "name": "Mumbai",
+              "item": "https://miraitechnologies.net/electronic-component-distributor-in-mumbai"
             }
           ]
         },
@@ -27968,50 +27259,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Are your electronic components genuine?",
+              "name": "Can I send one BOM for MOSFETs, ICs and passive components?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance. We are ISO 9001:2015 certified and verify RoHS/REACH compliance."
+                "text": "Yes. Send one BOM covering MOSFETs, ICs, passive components, connectors and relays, and we will quote the whole list in one reply."
               }
             },
             {
               "@type": "Question",
-              "name": "Will I get a GST invoice for Input Tax Credit?",
+              "name": "How do I identify a replacement part if I only have the marking on the device?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, on every B2B order. For Maharashtra buyers the supply is intra-state, so the invoice carries CGST and SGST. Send your GSTIN with the RFQ."
+                "text": "Type the marking, the package and the equipment it came from into the quote form. Small SMD devices often carry shortened markings shared by several parts, so add the schematic reference or board details if you have them."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the minimum order quantity?",
+              "name": "Which GST is charged to Mumbai buyers?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We offer low MOQ flexibility, from repair quantities to production lots. The exact MOQ depends on the part and is confirmed in your quote."
+                "text": "Mumbai is in Maharashtra, where we are based, so your GST invoice carries CGST + SGST. Include your GSTIN in the request."
               }
             },
             {
               "@type": "Question",
-              "name": "Do you supply MOSFETs and other components together?",
+              "name": "Where is your Mumbai office?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Send one BOM covering MOSFETs, ICs, passives, connectors and relays, and we quote it in one reply."
+                "text": "Our office and trade counter are at 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007. If you have a preferred way to receive your order, mention it in your request; we will confirm the arrangement in the quote."
               }
             },
             {
               "@type": "Question",
-              "name": "How fast can you deliver to Andheri MIDC, Kanjurmarg or Lamington Road?",
+              "name": "How do I get in touch with someone about my quote?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We reply to quotes within 24 hours, and the quote confirms stock, dispatch timing and delivery or pickup options for your area. Mention your deadline in the RFQ."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "What if my part is out of stock or obsolete?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Send the part number and application. Our team suggests cross-referenced alternatives."
+                "text": "Submit the form with your name, company and part list."
               }
             }
           ]
@@ -28023,324 +27306,18 @@
     "city": "Pune",
     "state": "Maharashtra",
     "slug": "/electronic-component-distributor-in-pune",
-    "metaTitle": "Electronic Components Supplier in Pune | Mirai Tech",
-    "metaDescription": "Electronic components supplier for Pune and PCMC: genuine ICs, MOSFETs and passives with CoC and GST bill. Quotes within 24 hours for Chakan and Bhosari MIDC.",
-    "primaryKeyword": "electronic components supplier in Pune, electronic components in Pune, electronic components distributor in Pune",
-    "secondaryKeywords": "electronic components dealer in Pune, MOSFET distributor in Pune, buy electronic components Pune, semiconductor distributor Pune, MOSFET dealer Pune, power MOSFET supplier Pune, MOSFET for BLDC motor controller, EV electronic components Pune, electronic components Bhosari MIDC, electronic components Chakan, electronic components Pimpri-Chinchwad, electronic components Ranjangaon, electronic components with GST invoice, IRF3205 Pune, IRFB4110 Pune, IRF3710 Pune",
-    "h1": "Electronic Components Supplier and Distributor in Pune: Genuine Parts for Auto, EV and Embedded Teams",
-    "heroSub": "From Bhosari workshops to Chakan assembly lines and Hinjewadi design teams, Pune's makers get authentic power MOSFETs, ICs, passives, connectors and relays from Mirai Technologies, with a Certificate of Conformance and GST invoice.",
+    "metaTitle": "Electronic Component Distributor in Pune | Mirai Tech",
+    "metaDescription": "Electronic component distributor for Pune and PCMC: send production BOMs or spare part lists for a GST quote, availability check and dispatch from Mumbai.",
+    "primaryKeyword": "electronic component distributor in Pune",
+    "secondaryKeywords": "electronic components supplier Pune, semiconductor distributor Pune, electronic components Pimpri-Chinchwad, electronic components Chakan, electronic components with GST invoice",
+    "h1": "Electronic Component Distributor in Pune",
     "trustBadges": [
-      "Authorized distributor and stockist since 1999",
-      "Certificate of Conformance on genuine parts",
-      "GST invoice for Input Tax Credit",
-      "Low MOQ, from prototype to production",
-      "Dispatch from Mumbai to Pune; timing confirmed in your quote"
+      "GST invoice with every B2B order",
+      "Dispatched from Lamington Road, Mumbai",
+      "Lead time confirmed on the quote",
+      "Cross-referenced alternatives suggested"
     ],
-    "heroButtons": [
-      {
-        "text": "Request a GST Quote",
-        "action": "rfq"
-      },
-      {
-        "text": "Browse Products",
-        "link": "/products"
-      }
-    ],
-    "whoWeAre": {
-      "h2": "Why Pune Buyers Choose Mirai",
-      "content": [
-        "Pune builds vehicles, motors, machine tools and, increasingly, electric mobility products and embedded systems. A buyer here usually needs three things together: the right part, proof that it is genuine, and a supplier who understands engineering rather than just selling boxes.",
-        "Mirai Technologies has supplied active and passive electronic components since 1999. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance. We work from Lamington Road in Mumbai, around 150 km from Pune, and dispatch to Pune and across India. That means Pune buyers get the same range and paperwork that Mumbai buyers do, without having to travel."
-      ]
-    },
-    "landscape": {
-      "h2": "The Pune Industrial Picture",
-      "items": [
-        {
-          "h3": "Chakan",
-          "content": "a large cluster of automotive and engineering plants and their suppliers. Buyers here work on forecasts, audits and tight line schedules."
-        },
-        {
-          "h3": "Ranjangaon",
-          "content": "a mix of automotive, appliance and consumer-goods manufacturing, where volume and consistent supply matter."
-        },
-        {
-          "h3": "Bhosari MIDC and Pimpri-Chinchwad",
-          "content": "the older engineering heartland. Hundreds of small and mid-size machine shops, panel builders, tool-makers and auto ancillaries supply the bigger plants."
-        },
-        {
-          "h3": "Hinjewadi, Hadapsar and the IT corridors",
-          "content": "embedded design houses, IoT start-ups and R&D teams that need small quantities of ICs, MCUs and connectors."
-        },
-        {
-          "h3": "Talegaon and the western belt",
-          "content": "growing industrial units and EV-related suppliers."
-        }
-      ]
-    },
-    "whatWeSupply": {
-      "h2": "What We Supply in Pune",
-      "categories": {
-        "active": {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        "passives": {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        "diodes": {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        "connectors": {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC connectors and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
-          ]
-        }
-      },
-      "groups": [
-        {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC connectors and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
-          ]
-        }
-      ]
-    },
-    "mosfetDistributor": {
-      "h2": "MOSFET Distributor in Pune",
-      "intro": "Pune is where many of India's EV and motor-drive designs are built, and MOSFETs sit at the centre of them.",
-      "applications": [
-        "BLDC motor controllers for e-bikes, e-scooters and light EVs, usually 48V to 72V systems that call for 75V to 100V rated N-channel parts in TO-220 or TO-247.",
-        "Battery management and charger designs, where low R_DS(on) reduces heat in the charge and discharge path.",
-        "Industrial drives, pump controllers and machine-tool power stages around Bhosari and Pimpri-Chinchwad.",
-        "DC-DC converters and automotive accessories, where reverse-polarity protection uses P-channel types.",
-        "Small-signal switching in IoT and embedded boards."
-      ],
-      "popularParts": [
-        {
-          "partNumber": "IRF3205",
-          "manufacturer": "Infineon",
-          "polarity": "N-channel",
-          "ratings": "55 V | 8 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "Low-voltage motor drives and battery systems",
-          "brand": "Infineon",
-          "channel": "N-channel",
-          "type": "N-channel",
-          "vDs": "55 V",
-          "rDsOn": "8 mΩ max at 10 V"
-        },
-        {
-          "partNumber": "IRFB4110",
-          "manufacturer": "Infineon",
-          "polarity": "N-channel",
-          "ratings": "100 V | 4.5 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "Higher-voltage BLDC and e-mobility controllers",
-          "brand": "Infineon",
-          "channel": "N-channel",
-          "type": "N-channel",
-          "vDs": "100 V",
-          "rDsOn": "4.5 mΩ max at 10 V"
-        },
-        {
-          "partNumber": "IRF3710",
-          "manufacturer": "Infineon",
-          "polarity": "N-channel",
-          "ratings": "100 V | 23 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "General motor control and DC-DC stages",
-          "brand": "Infineon",
-          "channel": "N-channel",
-          "type": "N-channel",
-          "vDs": "100 V",
-          "rDsOn": "23 mΩ max at 10 V"
-        },
-        {
-          "partNumber": "STP75NF75",
-          "manufacturer": "STMicroelectronics",
-          "polarity": "N-channel",
-          "ratings": "75 V | 11 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "48V to 60V motor and battery systems",
-          "brand": "STMicroelectronics",
-          "channel": "N-channel",
-          "type": "N-channel",
-          "vDs": "75 V",
-          "rDsOn": "11 mΩ max at 10 V"
-        },
-        {
-          "partNumber": "IRLZ44N",
-          "manufacturer": "Infineon",
-          "polarity": "N-channel logic level",
-          "ratings": "55 V | 22 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "Microcontroller-driven switching at 5 V gate drive",
-          "brand": "Infineon",
-          "channel": "N-channel logic level",
-          "type": "N-channel logic level",
-          "vDs": "55 V",
-          "rDsOn": "22 mΩ max at 10 V"
-        },
-        {
-          "partNumber": "IRF9540N",
-          "manufacturer": "Infineon",
-          "polarity": "P-channel",
-          "ratings": "-100 V | 117 mΩ max at -10 V",
-          "package": "TO-220",
-          "application": "High-side switching and reverse-polarity protection",
-          "brand": "Infineon",
-          "channel": "P-channel",
-          "type": "P-channel",
-          "vDs": "-100 V",
-          "rDsOn": "117 mΩ max at -10 V"
-        },
-        {
-          "partNumber": "SI2302",
-          "manufacturer": "Vishay",
-          "polarity": "N-channel logic level",
-          "ratings": "20 V | 57 mΩ max at 4.5 V",
-          "package": "SOT-23",
-          "application": "3.3 V and 5 V embedded boards",
-          "brand": "Vishay",
-          "channel": "N-channel logic level",
-          "type": "N-channel logic level",
-          "vDs": "20 V",
-          "rDsOn": "57 mΩ max at 4.5 V"
-        }
-      ],
-      "howToPick": {
-        "title": "How to Pick a MOSFET for a Motor Controller",
-        "tips": [
-          "Voltage: allow real margin above the battery's maximum voltage, including regenerative and switching spikes.",
-          "Current: derate the headline rating, which is quoted at 25°C case temperature.",
-          "R_DS(on): lower is cooler, but it rises as the junction heats up.",
-          "Gate drive: check that your driver supplies enough gate voltage and current for the part's gate charge.",
-          "Package: TO-220 and TO-247 work with heatsinks. Surface-mount types rely on board copper.",
-          "Parallel carefully: matched parts, equal gate resistors and a symmetrical layout."
-        ]
-      }
-    },
-    "mosfetCalculator": {
-      "h2": "MOSFET Thermal and Power Loss Calculator",
-      "defaultPart": "IRFB4110",
-      "defaultIrms": 20,
-      "defaultRdsOn": 4.5,
-      "defaultTa": 45,
-      "defaultThetaJa": 62,
-      "workedExample": {
-        "part": "IRFB4110",
-        "note": "Worked Example (IRFB4110): IRFB4110 in a BLDC motor controller. R_DS(on) 4.5 mΩ, T_A 40°C, θ_JA 62°C/W (TO-220, free air). At 10 A: P_cond = 10 x 10 x 0.0045 = 0.45 W. Temp rise = 27.9°C. T_J = 67.9°C (Safe). At 20 A: P_cond = 1.8 W. Temp rise = 111.6°C. T_J = 151.6°C (Warning). Heat grows with the square of the current, so a heatsink is essential."
-      },
-      "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
-    },
-    "qualityCompliance": {
-      "h2": "Supply for Pune's Vehicle and Engineering Plants",
-      "points": [
-        "Certificate of Conformance with genuine parts sourced from manufacturers or authorized franchise lines.",
-        "ISO 9001:2015 certified quality management.",
-        "ANSI/ESD S20.20 compliant handling.",
-        "RoHS and REACH compliance verification.",
-        "Buffer stock under rolling forecasts: share your monthly forecast and we plan stock with you.",
-        "Cross-referencing support when a part goes on allocation or end-of-life."
-      ]
-    },
-    "serviceAreas": {
-      "h2": "Pune Areas We Serve",
-      "areas": "Bhosari MIDC, Pimpri-Chinchwad, Chakan, Ranjangaon, Talegaon, Hinjewadi, Hadapsar, Akurdi, Nigdi, Kharadi and the wider Pune region. Tell us your location in the RFQ, and we confirm dispatch details in the quote."
-    },
-    "howToOrder": {
-      "h2": "How to Order from Pune",
-      "steps": [
-        "Send your BOM, part numbers or requirement by email or the quote form.",
-        "We reply within 24 hours with pricing, availability and traceability.",
-        "We confirm dispatch details for your Pune location.",
-        "Your order ships from Mumbai with GST invoice and CoC.",
-        "For repeat parts, share a forecast so we can plan stock."
-      ]
-    },
-    "faqs": [
-      {
-        "q": "Do you have a shop, office or warehouse in Pune?",
-        "a": "No. We dispatch from our Lamington Road office in Mumbai to Pune and across India. Your quote confirms the dispatch arrangement for your location."
-      },
-      {
-        "q": "Will I get a GST invoice for ITC, and how does the tax work for Pune?",
-        "a": "Yes, every B2B order carries a GST invoice. Because we are in Maharashtra, a sale to a Pune buyer is an intra-state supply, so the invoice carries CGST and SGST. Send your GSTIN with the RFQ."
-      },
-      {
-        "q": "What is the minimum order quantity?",
-        "a": "We offer low MOQ flexibility, from prototype quantities for a Hinjewadi design team to production lots for a Chakan plant. The exact MOQ is confirmed in your quote."
-      },
-      {
-        "q": "Are the components genuine and traceable?",
-        "a": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
-      },
-      {
-        "q": "How quickly can you dispatch to Bhosari, Chakan or Ranjangaon?",
-        "a": "We reply to quote requests within 24 hours, and the quote confirms stock and dispatch timing for your MIDC zone. Mention your deadline in the RFQ."
-      },
-      {
-        "q": "Can you help if my MOSFET is out of stock?",
-        "a": "Yes. Send the part number and application and we suggest cross-referenced alternatives."
-      }
-    ],
-    "contactInfo": {
-      "phones": [
-        "+91 93213 98188",
-        "+91 98201 22744",
-        "+91 91368 10360"
-      ],
-      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
-      "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
-    },
+    "bodyMarkdown": "# Electronic Component Distributor in Pune\n\nIf you need an electronic component distributor in Pune or Pimpri-Chinchwad, send your production BOM, prototype list or machine-repair parts to Mirai Technologies in Mumbai for a GST quote. Enter your part list in our [quote form](https://miraitechnologies.net/contact) to check availability; orders are dispatched from Mumbai with a GST invoice.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n\n## What Electronics and Engineering Buyers in Pune Order\n\n### Electronics Manufacturing in Ranjangaon and Pimpri\n\nAs of December 2026, Pune district accounted for 58 of the 104 Maharashtra companies listed under central electronics manufacturing schemes, according to the [Press Information Bureau](https://pib.gov.in/PressReleasePage.aspx?PRID=2354055). The same release reports support for an Electronics Manufacturing Cluster of about 297 acres at Ranjangaon and a Common Facility Centre in the Pimpri Industrial Area. Manufacturers and EMS companies in these areas typically buy complete BOMs in batch quantities and need the same order codes on repeat purchases.\n\n### Vehicle Electronics, EVs and Machine Tools\n\nPlants and suppliers in Chakan, Ranjangaon and Talegaon buy for automotive electronics, EV motor controllers, battery management systems and chargers. Panel builders and machine shops in Bhosari and Pimpri-Chinchwad typically order relays, connectors and drive components, while embedded and IoT designers in Hinjewadi and Hadapsar buy microcontrollers and passives for prototype boards.\n\n| Application | Components to check | Specifications that decide the part |\n|---|---|---|\n| BLDC motor controllers for EVs | [MOSFETs](https://miraitechnologies.net/products/mosfet-transistor), gate-control ICs, current-sense resistors | Drain-source voltage, R_DS(on) at the actual gate voltage, package and thermal limits |\n| EV chargers and battery management | [Voltage regulators](https://miraitechnologies.net/products/voltage-regulator), [optocouplers](https://miraitechnologies.net/optocoupler-distributor), [TVS diodes](https://miraitechnologies.net/products/tvs-diode) | Input voltage range, isolation requirement, clamping voltage |\n| Industrial drives and machine tools | [IGBTs](https://miraitechnologies.net/igbt-distributor), [relays](https://miraitechnologies.net/products/relay), [terminal blocks](https://miraitechnologies.net/products/terminal-block) | Collector-emitter voltage, current, relay coil voltage, terminal pitch |\n| SMT production boards | [SMD resistors](https://miraitechnologies.net/products/smd-resistor), [ceramic capacitors](https://miraitechnologies.net/products/smd-ceramic-capacitor), [power inductors](https://miraitechnologies.net/products/smd-power-inductor) | Chip size, tolerance, dielectric, voltage rating, tape-and-reel or cut-tape requirement |\n| Embedded and IoT prototypes | [Microcontrollers](https://miraitechnologies.net/products/microcontroller), [crystal oscillators](https://miraitechnologies.net/products/crystal-oscillator), [FFC/FPC connectors](https://miraitechnologies.net/products/ffc-fpc-connector) | Full microcontroller suffix, flash and package, frequency, plus load capacitance for crystals or supply voltage for oscillators |\n\nRelated categories: [MOSFETs and IGBTs for EVs](https://miraitechnologies.net/applications/mosfet-igbt-for-ev), [EV charger components](https://miraitechnologies.net/applications/ev-charger-components) and [motor drive components](https://miraitechnologies.net/applications/motor-drive-components).\n\n## Preparing a Pune Production BOM for Quotation\n\n### Use the Complete Order Code\n\nAutomotive and industrial versions of a device often have different part-number suffixes for temperature grade, qualification and packaging. If your design requires an automotive-grade part, write the exact order code and the grade on that line. We will check availability for that code and tell you what we can supply.\n\n### Separate Trial Builds from Repeat Batches\n\nIf you need parts for a trial run and then for regular production, list both quantities separately. Add your expected monthly consumption for repeat lines and mention any scheduled delivery dates you are planning. Availability and lead time for each quantity are confirmed on the quote.\n\n### Alternatives for Discontinued Parts\n\nWhen a MOSFET, IC or passive part is out of stock or at end of life, we suggest cross-referenced alternatives. Tell us which lines may be substituted. Before changing a production BOM, compare pinout, footprint, electrical ratings and operating temperature against the original datasheet.\n\n## CGST + SGST Invoice and Order Documents\n\nEvery B2B order carries a GST invoice. Both Pune and our Mumbai office are in Maharashtra, so the supply is intra-state and the invoice carries CGST + SGST. Include your Maharashtra GSTIN and plant address in the request.\n\nIf your purchase order requires a Certificate of Conformance, test report or RoHS and REACH documentation, state your required documents in the BOM request. We will confirm which documents accompany the parts quoted.\n\n## Dispatch from Mumbai to Pune and PCMC\n\nOur dispatch address is 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007. From there we send orders to Bhosari MIDC, Chakan, Ranjangaon, Talegaon, Hinjewadi, Hadapsar, Akurdi, Nigdi, Kharadi and other parts of Pune. Add the plant's delivery PIN code and your required date to the form.\n\n## Frequently Asked Questions\n\n### Do you dispatch Pune orders from Mumbai or from Pune?\n\nWe dispatch Pune orders from our Lamington Road office in Mumbai. The quote confirms the dispatch details for your plant or design office.\n\n### Which GST applies to a delivery in Pimpri-Chinchwad or Chakan?\n\nSupply from Mumbai to a buyer in Maharashtra is intra-state, so the GST invoice carries CGST + SGST. Include your GSTIN when requesting the quote.\n\n### Can you quote the same BOM for prototype and production quantities?\n\nYes. Enter each part once and write the prototype quantity and the production quantity beside it, clearly labelled. We will check availability for both.\n\n### What if my engineering drawing specifies a different grade of the same IC?\n\nSend the complete part number exactly as written on the drawing or BOM. If a different grade is acceptable to your engineers, say so on that line.\n\n### Can I request replacement parts for a single machine?\n\nYes. Send the part number, package and quantity of the machine-repair parts you need. The quote will confirm availability and the quantity we can supply.\n\nOther Maharashtra buyers supplied from Mumbai include those in [Mumbai](https://miraitechnologies.net/electronic-component-distributor-in-mumbai), [Thane](https://miraitechnologies.net/electronic-component-distributor-in-thane), [Nashik](https://miraitechnologies.net/electronic-component-distributor-in-nashik) and [Kolhapur](https://miraitechnologies.net/electronic-component-distributor-in-kolhapur).\n\n## Request a GST Quote for Pune and PCMC\n\nPaste your BOM with full order codes, quantities and your GSTIN.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n",
     "internalLinks": [
       {
         "text": "Mumbai",
@@ -28359,39 +27336,11 @@
         "url": "/market-area"
       }
     ],
-    "productLinks": [
-      {
-        "text": "MOSFETs",
-        "url": "/products/mosfet-transistor"
-      },
-      {
-        "text": "Integrated Circuits",
-        "url": "/products/integrated-circuit"
-      },
-      {
-        "text": "Microcontrollers",
-        "url": "/products/microcontroller"
-      },
-      {
-        "text": "Capacitors",
-        "url": "/products/capacitor"
-      },
-      {
-        "text": "Resistors",
-        "url": "/products/resistor"
-      },
-      {
-        "text": "Diodes",
-        "url": "/products/diode"
-      },
-      {
-        "text": "Relays",
-        "url": "/products/relay"
-      }
-    ],
     "canonicalUrl": "https://miraitechnologies.net/electronic-component-distributor-in-pune",
+    "ogTitle": "Electronic Component Distributor in Pune | Mirai Tech",
+    "ogDescription": "Electronic component distributor for Pune and PCMC: send production BOMs or spare part lists for a GST quote, availability check and dispatch from Mumbai.",
     "hasDetailedBlueprint": true,
-    "schemaTypeFlags": "LocalBusiness, FAQPage, BreadcrumbList",
+    "schemaTypeFlags": "LocalBusiness, Organization, BreadcrumbList, FAQPage",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -28413,6 +27362,25 @@
           "areaServed": "Pune"
         },
         {
+          "@type": "Organization",
+          "@id": "https://miraitechnologies.net/#organization",
+          "name": "Mirai Technologies",
+          "url": "https://miraitechnologies.net/",
+          "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+          "description": "Electronic component distributor in Mumbai, supplying active and passive components for repair, prototyping and production.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400007",
+            "addressCountry": "IN"
+          },
+          "sameAs": [
+            "https://www.indiamart.com/mirai-technologies/"
+          ]
+        },
+        {
           "@type": "BreadcrumbList",
           "itemListElement": [
             {
@@ -28424,13 +27392,14 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Locations",
+              "name": "Market Area",
               "item": "https://miraitechnologies.net/market-area"
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Pune"
+              "name": "Pune",
+              "item": "https://miraitechnologies.net/electronic-component-distributor-in-pune"
             }
           ]
         },
@@ -28439,127 +27408,44 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Do you have a shop, office or warehouse in Pune?",
+              "name": "Do you dispatch Pune orders from Mumbai or from Pune?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. We dispatch from our Lamington Road office in Mumbai to Pune and across India. Your quote confirms the dispatch arrangement for your location."
+                "text": "We dispatch Pune orders from our Lamington Road office in Mumbai. The quote confirms the dispatch details for your plant or design office."
               }
             },
             {
               "@type": "Question",
-              "name": "Will I get a GST invoice for ITC, and how does the tax work for Pune?",
+              "name": "Which GST applies to a delivery in Pimpri-Chinchwad or Chakan?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, every B2B order carries a GST invoice. Because we are in Maharashtra, a sale to a Pune buyer is an intra-state supply, so the invoice carries CGST and SGST. Send your GSTIN with the RFQ."
+                "text": "Supply from Mumbai to a buyer in Maharashtra is intra-state, so the GST invoice carries CGST + SGST. Include your GSTIN when requesting the quote."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the minimum order quantity?",
+              "name": "Can you quote the same BOM for prototype and production quantities?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We offer low MOQ flexibility, from prototype quantities for a Hinjewadi design team to production lots for a Chakan plant. The exact MOQ is confirmed in your quote."
+                "text": "Yes. Enter each part once and write the prototype quantity and the production quantity beside it, clearly labelled. We will check availability for both."
               }
             },
             {
               "@type": "Question",
-              "name": "Are the components genuine and traceable?",
+              "name": "What if my engineering drawing specifies a different grade of the same IC?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
+                "text": "Send the complete part number exactly as written on the drawing or BOM. If a different grade is acceptable to your engineers, say so on that line."
               }
             },
             {
               "@type": "Question",
-              "name": "How quickly can you dispatch to Bhosari, Chakan or Ranjangaon?",
+              "name": "Can I request replacement parts for a single machine?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We reply to quote requests within 24 hours, and the quote confirms stock and dispatch timing for your MIDC zone. Mention your deadline in the RFQ."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "Can you help if my MOSFET is out of stock?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "Yes. Send the part number and application and we suggest cross-referenced alternatives."
+                "text": "Yes. Send the part number, package and quantity of the machine-repair parts you need. The quote will confirm availability and the quantity we can supply."
               }
             }
-          ]
-        }
-      ]
-    },
-    "whatWeSupplyDetailed": {
-      "h2": "What We Supply in Pune",
-      "categories": {
-        "active": {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        "passives": {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        "diodes": {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        "connectors": {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC connectors and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
-          ]
-        }
-      },
-      "groups": [
-        {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC connectors and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
           ]
         }
       ]
@@ -40089,354 +38975,18 @@
     "city": "Bengaluru",
     "state": "Karnataka",
     "slug": "/electronic-component-distributor-in-bengaluru",
-    "metaTitle": "Electronic Components Distributor in Bangalore | Mirai",
-    "metaDescription": "Electronic components supplier for Bangalore: genuine ICs, MOSFETs, passives and relays for Peenya, Electronic City and Whitefield, with CoC and GST invoice.",
-    "primaryKeyword": "electronic components distributor in Bangalore, electronic components suppliers in Bangalore, electronic components distributor in Bengaluru",
-    "secondaryKeywords": "buy electronic components Bangalore, semiconductor distributor Bangalore, MOSFET dealer Bangalore, power MOSFET supplier Bangalore, MOSFET for BLDC motor controller, EV electronic components Bangalore, drone electronic components Bangalore, electronic components Peenya, electronic components Electronic City, electronic components Whitefield, alternative to SP Road electronic components, electronic components with GST invoice, IRFB7430 Bangalore, IRFB4110 Bangalore, IRF1405 Bangalore",
-    "h1": "Electronic Components Distributor and Supplier in Bangalore (Bengaluru) for Peenya, Electronic City and Whitefield",
-    "heroSub": "Embedded design teams, EV and drone builders, EMS lines, machine-tool makers and repair engineers in Bengaluru get authentic MOSFETs, ICs, passives, connectors and relays from Mirai Technologies, with a Certificate of Conformance and a proper GST invoice.",
+    "metaTitle": "Electronic Component Distributor in Bengaluru | Mirai",
+    "metaDescription": "Electronic component distributor for Bengaluru and Bangalore: send prototype or production BOMs for a GST quote, availability check and dispatch from Mumbai.",
+    "primaryKeyword": "electronic component distributor in Bengaluru",
+    "secondaryKeywords": "electronic component distributor in Bangalore, electronic components supplier Bangalore, semiconductor distributor Bangalore, electronic components Peenya, electronic components with GST invoice",
+    "h1": "Electronic Component Distributor in Bengaluru (Bangalore)",
     "trustBadges": [
-      "Authorized distributor and stockist since 1999",
-      "Certificate of Conformance on genuine parts",
-      "GST invoice for Input Tax Credit",
-      "Low MOQ, from prototype to production",
-      "Dispatch from our Mumbai office; timing confirmed in your quote"
+      "GST invoice with every B2B order",
+      "Dispatched from Lamington Road, Mumbai",
+      "Lead time confirmed on the quote",
+      "Cross-referenced alternatives suggested"
     ],
-    "heroButtons": [
-      {
-        "text": "Request a GST Quote",
-        "action": "rfq"
-      },
-      {
-        "text": "Browse Products",
-        "link": "/products"
-      }
-    ],
-    "whyTrust": {
-      "h2": "Why Bengaluru Buyers Choose Mirai",
-      "content": [
-        "Bengaluru has an electronics market of its own. S.P. Road has served engineers and repairers for decades, and for a single urgent part it is hard to beat. This page is not about replacing that.",
-        "It is about the other situation: when your product is going into production, your customer wants a Certificate of Conformance, or your design uses a part that no counter keeps in stock. At that point you need a distributor who sources from manufacturers or authorized franchise lines and can document it. Mirai Technologies has done that since 1999 from Lamington Road, Mumbai, and ships to Bengaluru with a GST invoice and a CoC on genuine parts."
-      ]
-    },
-    "landscape": {
-      "h2": "The Bengaluru Industrial Picture",
-      "items": [
-        {
-          "h3": "Peenya Industrial Area",
-          "content": "One of the largest industrial estates in the country, with machine tools, engineering, electrical and electronics units, and a huge number of small firms that supply bigger plants."
-        },
-        {
-          "h3": "Electronic City",
-          "content": "A major technology and manufacturing cluster, with design houses, EMS lines, test labs and product companies."
-        },
-        {
-          "h3": "Whitefield and ITPL belt",
-          "content": "Embedded, telecom and product-engineering teams that buy small quantities of ICs, MCUs and connectors for prototypes."
-        },
-        {
-          "h3": "Bommasandra, Jigani and Harohalli",
-          "content": "Industrial areas on the southern and south-western sides, with manufacturing, auto-ancillary and process units."
-        },
-        {
-          "h3": "Aerospace and defence supply chain",
-          "content": "Bengaluru is widely seen as India's aerospace and defence hub, and suppliers around the city work with documented, traceable parts. We have supplied defence units since 1999."
-        },
-        {
-          "h3": "Startups and R&D",
-          "content": "EV, drone, robotics, IoT and medical-device teams prototype here constantly and need small lots, fast."
-        },
-        {
-          "h3": "Repair and service",
-          "content": "A large trade that maintains drives, UPS units, welders and machine controllers across Karnataka."
-        }
-      ]
-    },
-    "whatWeSupply": {
-      "h2": "What We Supply in Bengaluru",
-      "categories": {
-        "active": {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        "passives": {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors (case sizes A to D)",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        "diodes": {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        "connectors": {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
-          ]
-        }
-      },
-      "groups": [
-        {
-          "title": "Active Components",
-          "items": [
-            "Integrated circuits from Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices",
-            "Power MOSFETs from Infineon, ON Semi, STMicroelectronics and Vishay",
-            "BJT transistors, plus IGBTs on request (send part numbers to confirm availability)",
-            "Microcontrollers for industrial automation, IoT and embedded electronics",
-            "Voltage regulators: buck, linear and LDO"
-          ]
-        },
-        {
-          "title": "Passive Components (1,700+ SKUs)",
-          "items": [
-            "SMD chip resistors, 1% precision, 0402 to 1210, rated -55°C to +155°C",
-            "Through-hole resistors, E24 values, 1/4W to 1W (1,300+ resistor SKUs in total)",
-            "SMD ceramic capacitors (MLCC), 384+ SKUs, 0402 to 1812, C0G/NP0 and X7R, 16V to 100V",
-            "Radial electrolytic and SMD tantalum capacitors",
-            "SMD power inductors, 390+ SKUs, 1nH to 220uH"
-          ]
-        },
-        {
-          "title": "Diodes, LEDs and Timing (485+ Diode SKUs)",
-          "items": [
-            "Zener, Schottky, rectifier and TVS diodes",
-            "LEDs and crystal oscillators"
-          ]
-        },
-        {
-          "title": "Connectors and Electromechanical (340+ Connectors, 185+ Electromechanical)",
-          "items": [
-            "Pin headers, JST connectors, terminal blocks, FFC/FPC and USB/DC connectors",
-            "Switches, electromechanical relays with 3V to 48V coils and contacts up to 20A, and reed relays"
-          ]
-        }
-      ]
-    },
-    "mosfetDistributor": {
-      "h2": "MOSFET Distributor in Bengaluru",
-      "intro": "Bengaluru's MOSFET demand is dominated by low-voltage, high-current designs: electric two-wheelers, e-bikes, drones, robots and battery systems. These designs push very low R_DS(on) and clean gate-drive layouts, and many also need small-signal MOSFETs for embedded boards.",
-      "applications": [
-        "BLDC motor controllers: E-bikes, scooters, e-rickshaws and light EVs, typically on 24V to 72V battery packs.",
-        "Drone and robotics motor drivers: High power density where weight, size and switching efficiency matter.",
-        "Battery management systems (BMS): Charge and discharge switches, electronic fusing and pack protection.",
-        "DC-DC converters and power stages: Telecom equipment and embedded boards.",
-        "Load switches and level shifting: Microcontroller systems and peripheral logic.",
-        "Repair of failed drives, UPS units and chargers: Original spec parts ensure repairs hold up."
-      ],
-      "popularParts": [
-        {
-          "partNumber": "IRFB7430",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "vDs": "40 V",
-          "vds": "40 V",
-          "iD": "195 A",
-          "id": "195 A",
-          "rDsOn": "1.3 mΩ at 10 V",
-          "rdsOn": "1.3 mΩ at 10 V",
-          "package": "TO-220",
-          "application": "Very-low-resistance 12V to 24V stages"
-        },
-        {
-          "partNumber": "IRF1405",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "vDs": "55 V",
-          "vds": "55 V",
-          "iD": "169 A",
-          "id": "169 A",
-          "rDsOn": "5 mΩ at 10 V",
-          "rdsOn": "5 mΩ at 10 V",
-          "package": "TO-220",
-          "application": "24V to 36V controllers and battery switches"
-        },
-        {
-          "partNumber": "IRFB4110",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "vDs": "100 V",
-          "vds": "100 V",
-          "iD": "180 A",
-          "id": "180 A",
-          "rDsOn": "4.5 mΩ max at 10 V",
-          "rdsOn": "4.5 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "48V to 72V e-mobility controllers"
-        },
-        {
-          "partNumber": "IRFB4115",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "N-channel",
-          "channel": "N-channel",
-          "vDs": "150 V",
-          "vds": "150 V",
-          "iD": "104 A",
-          "id": "104 A",
-          "rDsOn": "11 mΩ max at 10 V",
-          "rdsOn": "11 mΩ max at 10 V",
-          "package": "TO-220",
-          "application": "Higher-voltage battery and bridge stages"
-        },
-        {
-          "partNumber": "IRLZ44N",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "N-channel logic level",
-          "channel": "N-channel logic level",
-          "vDs": "55 V",
-          "vds": "55 V",
-          "iD": "47 A",
-          "id": "47 A",
-          "rDsOn": "22 mΩ",
-          "rdsOn": "22 mΩ",
-          "package": "TO-220",
-          "application": "Microcontroller-driven switching on 12V to 24V rails"
-        },
-        {
-          "partNumber": "IRLML6402",
-          "manufacturer": "Infineon",
-          "brand": "Infineon",
-          "polarity": "P-channel logic level",
-          "channel": "P-channel logic level",
-          "vDs": "-20 V",
-          "vds": "-20 V",
-          "iD": "-3.7 A",
-          "id": "-3.7 A",
-          "rDsOn": "65 mΩ at -4.5 V",
-          "rdsOn": "65 mΩ at -4.5 V",
-          "package": "SOT-23",
-          "application": "Small battery load switches"
-        },
-        {
-          "partNumber": "BSS138",
-          "manufacturer": "ON Semiconductor",
-          "brand": "ON Semi",
-          "polarity": "N-channel small-signal",
-          "channel": "N-channel small-signal",
-          "vDs": "50 V",
-          "vds": "50 V",
-          "iD": "0.22 A",
-          "id": "0.22 A",
-          "rDsOn": "3.5 Ω max at 10 V",
-          "rdsOn": "3.5 Ω max at 10 V",
-          "package": "SOT-23",
-          "application": "Level shifting and signal switching on embedded boards"
-        }
-      ],
-      "howToPick": {
-        "title": "How to Pick a MOSFET for an EV or Drone Controller",
-        "tips": [
-          "Voltage: A 48V pack can reach about 54V when charged, and regeneration and switching spikes add more, so 100V parts are common for 48V systems.",
-          "Current: Package-limited ratings are lower than silicon ratings, and the headline figure is at 25°C case temperature, so derate it.",
-          "R_DS(on): Lower resistance means less heat, but gate charge rises, so a slower driver adds switching loss.",
-          "Gate drive: Use a proper driver with enough peak current, plus a gate resistor and a pull-down.",
-          "Layout: Keep power loops short, because stray inductance causes voltage spikes.",
-          "Parallel carefully: Use matched parts, equal gate resistors and a symmetrical layout."
-        ]
-      }
-    },
-    "mosfetCalculator": {
-      "h2": "MOSFET Thermal and Power Loss Calculator",
-      "defaultPart": "IRFB7430",
-      "defaultIrms": 30,
-      "defaultRdsOn": 1.3,
-      "defaultTa": 45,
-      "defaultThetaJa": 62,
-      "workedExample": {
-        "part": "IRFB7430",
-        "iRms": 30,
-        "rDsOn": 1.3,
-        "tA": 45,
-        "thetaJa": 62,
-        "note": "IRFB7430 in an e-bike controller. R_DS(on) 1.3 mΩ, T_A 45°C (inside sealed controller box), θ_JA 62°C/W (TO-220, free air). At 30 A: P_cond = 30 x 30 x 0.0013 = 1.17 W. Temp rise = 72.5°C. T_J = 117.5°C (Safe). At 50 A: P_cond = 3.25 W. Temp rise = 201.5°C. T_J = 246.5°C (Warning). Heat grows with the square of the current; a heatsink or metal enclosure is mandatory."
-      },
-      "disclaimer": "Disclaimer: this is a quick estimate. Real designs also include switching loss, duty cycle, PCB cooling and the rise of R_DS(on) with temperature. Check the datasheet. R_DS(on) is quoted at 25°C and rises considerably when the junction is hot."
-    },
-    "qualityCompliance": {
-      "h2": "Supply for Product Teams and Documented Buyers",
-      "points": [
-        "Certificate of Conformance with genuine parts.",
-        "ISO 9001:2015 certified quality management.",
-        "ANSI/ESD S20.20 compliant handling, which protects static-sensitive MOSFETs and ICs.",
-        "RoHS and REACH compliance verification.",
-        "Low MOQ, so a design team can buy ten pieces to validate a board and scale up with the same supplier.",
-        "Buffer stock under rolling forecasts: share a forecast and we plan stock with you.",
-        "Cross-referencing support when a part goes on allocation or end-of-life.",
-        "Tantalum capacitors in case sizes A to D and wide-temperature SMD resistors (-55°C to +155°C) for compact, high-reliability designs."
-      ],
-      "registeredAddressNote": "We have supplied defence units since 1999. Tell us which documents your vendor process needs. Our registered address is B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034."
-    },
-    "serviceAreas": {
-      "h2": "Bengaluru Areas We Serve",
-      "areas": "Peenya, Electronic City (Phase 1 and 2), Whitefield, Bommasandra, Jigani, Harohalli, Hebbal, Yeshwanthpur, Rajajinagar, Yelahanka, Kengeri, Bidadi, Hoskote, Doddaballapur, Nelamangala, Devanahalli and the wider Bengaluru region. Tell us your location in the RFQ and we confirm dispatch details in the quote."
-    },
-    "howToOrder": {
-      "h2": "How to Order from Bengaluru",
-      "steps": [
-        "Send your BOM, part numbers or requirement by email or the quote form.",
-        "We reply within 24 hours with pricing, availability and traceability.",
-        "We confirm dispatch for your Bengaluru location.",
-        "Your order ships from Mumbai with GST invoice and CoC.",
-        "For repeat parts, share a forecast so we can plan stock."
-      ]
-    },
-    "faqs": [
-      {
-        "q": "Do you have a shop, office or warehouse in Bangalore?",
-        "a": "No. We dispatch from our Lamington Road office in Mumbai to Bengaluru and across India. Your quote confirms the arrangement and timing for your location."
-      },
-      {
-        "q": "Will I get a GST invoice for ITC, and which tax applies?",
-        "a": "Yes, every B2B order carries a GST invoice. Because we are in Maharashtra and you are in Karnataka, a sale to you is an inter-state supply, so the invoice carries IGST. Confirm treatment with your accountant, and send your GSTIN with the RFQ."
-      },
-      {
-        "q": "What is the minimum order quantity?",
-        "a": "We offer low MOQ flexibility, from prototype quantities for a design team to production lots for an EMS line. The exact MOQ is confirmed in your quote."
-      },
-      {
-        "q": "Are the components genuine and traceable?",
-        "a": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
-      },
-      {
-        "q": "Can you help if my MOSFET or IC is on allocation?",
-        "a": "Yes. Send the part number and the application, and we suggest cross-referenced alternatives."
-      },
-      {
-        "q": "How quickly can you dispatch to Peenya or Electronic City?",
-        "a": "We reply to quote requests within 24 hours, and the quote confirms stock and dispatch timing for your zone. Mention your deadline in the RFQ."
-      }
-    ],
-    "contactInfo": {
-      "phones": [
-        "+91 93213 98188",
-        "+91 98201 22744",
-        "+91 91368 10360"
-      ],
-      "office": "401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007",
-      "registered": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034"
-    },
+    "bodyMarkdown": "# Electronic Component Distributor in Bengaluru (Bangalore)\n\nProduct designers and purchase engineers looking for an electronic component distributor in Bengaluru can send Mirai Technologies a prototype or production BOM for a GST quote. We check availability against your part numbers and dispatch orders from Mumbai with a GST invoice. Paste the list into our [quote form](https://miraitechnologies.net/contact).\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n\n## From Prototype Boards to Production in Bengaluru\n\nKarnataka's [electronic system design and manufacturing policy](https://eitbt.karnataka.gov.in/esdm/public/policy/en) describes the state as contributing 10% of India's electronic industrial output and as home to 85 chip design companies. Its [focus sectors](https://eitbt.karnataka.gov.in/esdm/public/132/policy-pillars/en) include automotive electronics, industrial automation and robotics, and medical and consumer electronics. In Bengaluru, that mix covers design teams in Whitefield and Electronic City, electronics manufacturers in Bommasandra and Jigani, and machine builders in Peenya.\n\nThe Ministry of MSME's Technology Centre at Devanahalli focuses on electronics system design and manufacturing and has an SMT line and testing laboratories, according to a [September 2026 PIB release](https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2307913). Buyers preparing boards for SMT assembly need to specify chip size and packaging, because a part chosen for hand-soldered prototypes may need a different order code or packing format for an automated line.\n\n### Prototype, Pilot and Production Quantities\n\n| Build stage | What the BOM usually needs | How to write the request |\n|---|---|---|\n| First prototype | [Microcontrollers](https://miraitechnologies.net/products/microcontroller), [integrated circuits](https://miraitechnologies.net/products/integrated-circuit), [ceramic capacitors](https://miraitechnologies.net/products/smd-ceramic-capacitor), [pin headers](https://miraitechnologies.net/products/pin-header) | Send the board revision and the quantity per board; note any line where an alternative is acceptable for testing |\n| Pilot run | [SMD resistors](https://miraitechnologies.net/products/smd-resistor), [tantalum capacitors](https://miraitechnologies.net/products/tantalum-capacitor), [connectors](https://miraitechnologies.net/products/connectors) | Remove components marked \"do not populate\" and state whether the assembler needs cut tape or reels |\n| Production | Full BOM with fixed manufacturers and order codes | Give the number of boards, total quantity per line, and monthly forecast |\n| Service and repair | [MOSFETs](https://miraitechnologies.net/products/mosfet-transistor), [rectifier and Schottky diodes](https://miraitechnologies.net/products/rectifier-schottky-diode), [relays](https://miraitechnologies.net/products/relay) | Send the original part number and the equipment or board reference |\n\n### Motor, Battery and Automation Power Stages\n\nDesigners of drones, robots, electric vehicles and battery systems typically select low-voltage MOSFETs by their on-resistance, gate charge and thermal resistance. Include the gate-drive voltage when you ask for an alternative MOSFET: an R_DS(on) value quoted at 10 V does not describe the same device driven at 3.3 V or 4.5 V. Automation and control-panel buyers can browse our [industrial automation components](https://miraitechnologies.net/applications/industrial-automation-components).\n\n### Aerospace and Defence Supply Chains\n\nThe Karnataka Aerospace Policy 2026–2031 received Cabinet clearance in September 2026, as reported by [The Hindu](https://www.thehindu.com/news/national/karnataka/karnataka-cabinet-approves-aerospace-policy-expecting-bout60000croreinvestment-in-five-years/article71448106.ece). Aerospace suppliers and electronics manufacturers building for them usually need traceable lots and restricted substitutions. List the documents and traceability details required by your customer, and identify every BOM line that must remain with the specified manufacturer.\n\n## IGST Invoice and Documents for Bengaluru Orders\n\nEvery B2B order includes a GST invoice. We supply from Maharashtra to Karnataka, which makes the supply inter-state, so the invoice carries IGST. Add your Karnataka GSTIN, billing details and delivery PIN code to the enquiry.\n\nState your required documents in the BOM request, such as a Certificate of Conformance, date-code information or RoHS and REACH documents. We will confirm in the quote which documents we can provide for the parts ordered.\n\n## Checking Availability and Dispatching from Mumbai\n\nOur shipping address is 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007. We dispatch from there to Peenya, Electronic City, Whitefield, Bommasandra, Jigani, Yelahanka, Devanahalli and other Bengaluru areas. Lead time to your PIN code is confirmed on the quote.\n\nUse [IC part search](https://miraitechnologies.net/ic-part-search) to look up a device before adding it to your list. If a part is on allocation or at end of life, send its part number and application; we suggest cross-referenced alternatives for you to evaluate.\n\n## Frequently Asked Questions\n\n### Where does an order for Bengaluru ship from?\n\nEvery Bengaluru order is dispatched from our office on Lamington Road, Mumbai. Add your delivery PIN code so we can confirm dispatch details in the quote.\n\n### Is the invoice for Bangalore buyers charged with IGST?\n\nYes. A supply from Mumbai to Karnataka is an inter-state supply, and the GST invoice carries IGST.\n\n### Can I get a new quote for a revised BOM after a prototype test?\n\nYes. Send the revised list with the revision number, and mark the parts and values that changed. This helps us quote the new lines without confusing them with the earlier build.\n\n### Can I ask for parts from a specific manufacturer?\n\nYes. We supply ICs from brands such as Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices, and MOSFETs from brands such as Infineon, onsemi, STMicroelectronics and Vishay. Write the manufacturer beside each part number, and indicate whether another brand may be quoted.\n\n### What should I include if a component is obsolete?\n\nInclude the obsolete part number, package, supply voltage and function in the circuit. Mark whether a different package is acceptable, since that would require a PCB change.\n\nWe also dispatch from Mumbai to [Hosur](https://miraitechnologies.net/electronic-component-distributor-in-hosur), [Mysuru](https://miraitechnologies.net/electronic-component-distributor-in-mysuru), [Hubballi-Dharwad](https://miraitechnologies.net/electronic-component-distributor-in-hubballi-dharwad) and [Tumakuru](https://miraitechnologies.net/electronic-component-distributor-in-tumakuru).\n\n## Get a GST Quote for Your Bengaluru Build\n\nPaste your prototype, pilot or production BOM into the quote form.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n",
     "internalLinks": [
       {
         "text": "Hosur",
@@ -40459,39 +39009,11 @@
         "url": "/market-area"
       }
     ],
-    "productLinks": [
-      {
-        "text": "MOSFETs",
-        "url": "/products/mosfet-transistor"
-      },
-      {
-        "text": "Integrated Circuits",
-        "url": "/products/integrated-circuit"
-      },
-      {
-        "text": "Microcontrollers",
-        "url": "/products/microcontroller"
-      },
-      {
-        "text": "Capacitors",
-        "url": "/products/capacitor"
-      },
-      {
-        "text": "Resistors",
-        "url": "/products/resistor"
-      },
-      {
-        "text": "Diodes",
-        "url": "/products/diode"
-      },
-      {
-        "text": "Relays",
-        "url": "/products/relay"
-      }
-    ],
     "canonicalUrl": "https://miraitechnologies.net/electronic-component-distributor-in-bengaluru",
+    "ogTitle": "Electronic Component Distributor in Bengaluru | Mirai",
+    "ogDescription": "Electronic component distributor for Bengaluru and Bangalore: send prototype or production BOMs for a GST quote, availability check and dispatch from Mumbai.",
     "hasDetailedBlueprint": true,
-    "schemaTypeFlags": "LocalBusiness, FAQPage, BreadcrumbList",
+    "schemaTypeFlags": "LocalBusiness, Organization, BreadcrumbList, FAQPage",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
@@ -40513,6 +39035,25 @@
           "areaServed": "Bengaluru"
         },
         {
+          "@type": "Organization",
+          "@id": "https://miraitechnologies.net/#organization",
+          "name": "Mirai Technologies",
+          "url": "https://miraitechnologies.net/",
+          "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+          "description": "Electronic component distributor in Mumbai, supplying active and passive components for repair, prototyping and production.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400007",
+            "addressCountry": "IN"
+          },
+          "sameAs": [
+            "https://www.indiamart.com/mirai-technologies/"
+          ]
+        },
+        {
           "@type": "BreadcrumbList",
           "itemListElement": [
             {
@@ -40524,13 +39065,14 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Locations",
+              "name": "Market Area",
               "item": "https://miraitechnologies.net/market-area"
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Bengaluru"
+              "name": "Bengaluru",
+              "item": "https://miraitechnologies.net/electronic-component-distributor-in-bengaluru"
             }
           ]
         },
@@ -40539,62 +39081,48 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Do you have a shop, office or warehouse in Bangalore?",
+              "name": "Where does an order for Bengaluru ship from?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. We dispatch from our Lamington Road office in Mumbai to Bengaluru and across India. Your quote confirms the arrangement and timing for your location."
+                "text": "Every Bengaluru order is dispatched from our office on Lamington Road, Mumbai. Add your delivery PIN code so we can confirm dispatch details in the quote."
               }
             },
             {
               "@type": "Question",
-              "name": "Will I get a GST invoice for ITC, and which tax applies?",
+              "name": "Is the invoice for Bangalore buyers charged with IGST?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, every B2B order carries a GST invoice. Because we are in Maharashtra and you are in Karnataka, a sale to you is an inter-state supply, so the invoice carries IGST. Confirm treatment with your accountant, and send your GSTIN with the RFQ."
+                "text": "Yes. A supply from Mumbai to Karnataka is an inter-state supply, and the GST invoice carries IGST."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the minimum order quantity?",
+              "name": "Can I get a new quote for a revised BOM after a prototype test?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "We offer low MOQ flexibility, from prototype quantities for a design team to production lots for an EMS line. The exact MOQ is confirmed in your quote."
+                "text": "Yes. Send the revised list with the revision number, and mark the parts and values that changed. This helps us quote the new lines without confusing them with the earlier build."
               }
             },
             {
               "@type": "Question",
-              "name": "Are the components genuine and traceable?",
+              "name": "Can I ask for parts from a specific manufacturer?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. We source from manufacturers or authorized franchise lines, and genuine parts ship with a Certificate of Conformance."
+                "text": "Yes. We supply ICs from brands such as Texas Instruments, STMicroelectronics, NXP, Microchip and Analog Devices, and MOSFETs from brands such as Infineon, onsemi, STMicroelectronics and Vishay. Write the manufacturer beside each part number, and indicate whether another brand may be quoted."
               }
             },
             {
               "@type": "Question",
-              "name": "Can you help if my MOSFET or IC is on allocation?",
+              "name": "What should I include if a component is obsolete?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Send the part number and the application, and we suggest cross-referenced alternatives."
-              }
-            },
-            {
-              "@type": "Question",
-              "name": "How quickly can you dispatch to Peenya or Electronic City?",
-              "acceptedAnswer": {
-                "@type": "Answer",
-                "text": "We reply to quote requests within 24 hours, and the quote confirms stock and dispatch timing for your zone. Mention your deadline in the RFQ."
+                "text": "Include the obsolete part number, package, supply voltage and function in the circuit. Mark whether a different package is acceptable, since that would require a PCB change."
               }
             }
           ]
         }
       ]
-    },
-    "relatedCities": [
-      {
-        "text": "Mysuru",
-        "url": "/electronic-component-distributor-in-mysuru"
-      }
-    ]
+    }
   },
   {
     "city": "Shivamogga",
@@ -51099,76 +49627,45 @@
     }
   },
   {
-    "sNo": 64,
     "city": "Kochi",
     "state": "Kerala",
     "slug": "/electronic-component-distributor-in-kochi",
-    "metaTitle": "Component Distributor in Kochi | Mirai Tech",
-    "metaDescription": "Electronic components distributor for Kochi: MOSFETs, IGBTs, ICs and passives, with authorized TI, ST, Microchip and onsemi lines. Call +91 93213 98188.",
-    "h1": "Electronic Component Distributor in Kochi — Power MOSFETs, IGBTs & ICs",
-    "h2s": [
-      "Why Procurement Engineers in Kochi Trust Mirai Technologies",
-      "Semiconductor Products Available for Delivery to Kochi",
-      "Industries We Serve in Kochi & Surrounding Region",
-      "Why Sourcing from an Authorized Distributor Matters",
-      "Get a Quote for Components Delivered to Kochi",
-      "Frequently Asked Questions — Component Supply in Kochi"
+    "metaTitle": "Electronic Component Distributor in Kochi | Mirai Tech",
+    "metaDescription": "Electronic component distributor for Kochi: send your BOM or repair part list for a GST quote, check part availability, and get orders dispatched from Mumbai.",
+    "primaryKeyword": "electronic component distributor in Kochi",
+    "secondaryKeywords": "electronic components supplier Kochi, semiconductor distributor Kochi, IC supplier Kochi, power MOSFET supplier Kochi, IGBT supplier Kochi",
+    "h1": "Electronic Component Distributor in Kochi",
+    "trustBadges": [
+      "GST invoice with every B2B order",
+      "Dispatched from Lamington Road, Mumbai",
+      "Lead time confirmed on the quote",
+      "Cross-referenced alternatives suggested"
     ],
-    "primaryKeyword": "electronic component distributor in kochi",
-    "secondaryKeywords": "power mosfet distributor in kochi, igbt distributor in kochi, semiconductor distributor in kochi, ic chip supplier in kochi, thyristor distributor in kochi, transistor supplier in kochi, buy power mosfet kochi, authorized semiconductor dealer kochi, stmicroelectronics distributor kochi, infineon distributor kochi",
-    "targetIndustries": "IT, Ports, Tourism, Retail, Shipbuilding",
-    "heroContent": "Mirai Technologies — Mumbai's authorized semiconductor distributor — delivers genuine Power MOSFETs, IGBTs, Integrated Circuits, Thyristors, Optocouplers and passive components to procurement teams across Kochi. Whether you are an OEM, EMS provider, R&D lab or a system integrator in Kochi, we stock what you need and ship pan-India with full traceability documentation.",
-    "introduction": "Finding a reliable, authorized electronic component distributor in Kochi is one of the most critical procurement decisions for any engineering team. Counterfeit components entering the supply chain cause product failures, warranty claims and — in mission-critical applications — safety hazards. Mirai Technologies, established in 1999 and headquartered in Mumbai, bridges that gap. We are an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi, and we also stock active and passive components from makers such as Infineon, NXP and Vishay. Customers in Kochi receive RoHS-compliant components with manufacturer documentation, with factory traceability on our authorized lines. We serve OEMs, EMS companies, R&D institutions and defence contractors across India with competitive pricing, low MOQ flexibility and quotations within 24 hours. Call us at +91 93213 98188 or write to sales@miraitechnologies.net to get started.",
-    "whyMirai": "Procurement engineers in Kochi face a consistent challenge: long lead times from distributors who carry limited stock, inflated prices from grey-market traders, and zero post-sales technical support. Mirai Technologies was built to solve exactly these problems. Since 1999, we have served companies in Kochi and across India's industrial corridors — from automotive OEMs requiring IGBT modules for motor drives, to power electronics manufacturers sourcing Power MOSFETs for inverter designs. Our core advantages: (1) Genuine components, with factory traceability on our authorized TI, ST, Microchip and onsemi lines. (2) Competitive pricing with transparent GST invoicing — critical for B2B procurement compliance. (3) Engineering support team available on phone and email to assist with cross-reference, datasheet review and application suitability checks. (4) Export capability to Nepal, Bangladesh, Saudi Arabia, Tanzania and Russia for companies in Kochi with global supply chains. Contact us: +91 93213 98188 | sales@miraitechnologies.net.",
-    "productCategories": "Our component portfolio covers the main categories that manufacturers, EMS providers and R&D teams in Kochi buy:\n\nPOWER MOSFETs: IRFP4668 (200V/130A, TO-247), IRFP460 (500V/20A, TO-247), STP55NF06 (60V/50A, TO-220), STW4N150 (1500V/4A, TO-247), F4N65 (650V/4A, ITO-220AB) and hundreds of other N/P-Channel MOSFET types covering voltage ratings from 30V to 1500V — ideal for motor drives, SMPS, solar inverters and industrial UPS.\n\nIGBTs: High-voltage IGBT transistors (600V–1700V) for inverter drives, welding equipment, traction and renewable energy converters, including onsemi IGBTs such as the FGL60N100 from our authorized onsemi line.\n\nINTEGRATED CIRCUITS: Logic gates (CD4011BE, HEF4049BT), comparators (LM339L), op-amps (LM358L), Darlington driver arrays (ULN2003), RTC ICs (DS1307, PCF85163T), microcontrollers (STM8S003F3P6TR) — from NXP, Texas Instruments, STMicroelectronics and UTC.\n\nDIODES & RECTIFIERS: Bridge rectifiers (MB6S, MB10S), Zener diodes, Schottky diodes, fast-recovery diodes across 20V to 1000V.\n\nOPTOCOUPLERS & TRANSISTORS: 4N33M optocouplers, PC817 series; MJE2955T PNP power transistors; NTC thermistors (10D11) for inrush current limiting.\n\nAll components ship with original manufacturer packaging, datasheet and Certificate of Conformance.",
-    "industriesWeServe": "Kochi is a significant industrial centre — Kerala's commercial capital; IT & ports — creating consistent demand for high-quality electronic components across multiple segments:\n\nIT sector companies in Kochi require Power MOSFETs and IGBTs for motor control, variable frequency drives and power conversion equipment. Telecom and IT infrastructure companies need reliable ICs, logic gates and microcontrollers for embedded system design and PCB assembly. Industrial automation firms and PLC manufacturers depend on optocouplers for galvanic isolation between signal and power circuits. Power electronics companies in the region need high-voltage bridge rectifiers and thyristors for AC-DC conversion and soft-starter designs. Defence and aerospace units in and around Kochi demand MIL-spec equivalents with full traceability — Mirai Technologies provides origin documentation for all supplied components. R&D laboratories and engineering colleges also source prototyping components from us at no-MOQ and single-piece pricing.",
-    "whyAuthorizedDistributor": "Counterfeit components are a real risk for procurement teams who rely on open-market traders. Mirai Technologies provides: (a) A factory-authorized supply chain on our TI, ST, Microchip and onsemi lines — components traceable to the manufacturer's lot number and date code. (b) RoHS & REACH compliance documentation — essential for export to Europe, US and Gulf markets. (c) ESD-safe packaging — preventing electrostatic damage during transit to Kochi. (d) Manufacturer support on our authorized lines — failed components handled through the maker's channels, not discarded. (e) GST-compliant invoicing — enabling smooth input tax credit for your Kochi-based entity.",
-    "technicalSupport": "Mirai Technologies' engineering support team assists procurement engineers in Kochi with: component cross-referencing (finding equivalent parts when a part number is obsolete or unavailable), datasheet interpretation for voltage/current derating in specific application environments, package conversion advice (e.g., through-hole TO-220 to SMD D2PAK), REACH/RoHS compliance verification, and BOM (Bill of Materials) optimisation for cost reduction. Reach our technical team at +91 93213 98188 Monday–Saturday, 9:30 AM to 6:30 PM IST.",
-    "ctaText": "📞 Call: +91 93213 98188\n📧 Email: sales@miraitechnologies.net\n🌐 Website: https://miraitechnologies.net\n\nSend us your BOM or part number list — we respond with pricing and availability within 24 hours. Minimum order: No fixed MOQ for most components. We ship to Kochi via professional courier with ESD-safe, moisture-barrier packaging.",
-    "footerGeoText": "Mirai Technologies serves clients in Kochi, Kerala and all major industrial zones in the region. We are a Mumbai-based distributor, authorized for TI, ST, Microchip and onsemi, with pan-India delivery. Contact: +91 93213 98188 | sales@miraitechnologies.net | https://miraitechnologies.net",
-    "canonicalUrl": "https://miraitechnologies.net/electronic-component-distributor-in-kochi",
-    "ogTitle": "Electronic Component Distributor in Kochi — Mirai Technologies",
-    "ogDescription": "Genuine Power MOSFETs, IGBTs, ICs & semiconductors delivered to Kochi. Authorized distributor since 1999. Call +91 93213 98188.",
-    "robotsMeta": "index, follow",
-    "altHero": "Mirai Technologies warehouse showing electronic components and semiconductors ready for delivery to Kochi",
-    "altProduct1": "Power MOSFET transistors IRFP4668 and IRFP460 available from Mirai Technologies for customers in Kochi",
-    "altProduct2": "IGBT modules and thyristors in ESD-safe packaging shipped to Kochi by Mirai Technologies Mumbai",
-    "altProduct3": "Integrated circuits ICs optocouplers and logic gates supplied by Mirai Technologies to Kochi industries",
-    "altProduct4": "Bridge rectifiers diodes and passive electronic components available for bulk order delivery to Kochi",
-    "breadcrumbText": "Home > Electronic Components > Distributor in Kochi",
-    "faqs": [
+    "bodyMarkdown": "# Electronic Component Distributor in Kochi\n\nIf you need an electronic component distributor in Kochi, Mirai Technologies can price your spare-parts list or production BOM. Enter your part numbers and quantities in our [quote form](https://miraitechnologies.net/contact). We will reply with availability and a GST quote, and dispatch confirmed orders from Mumbai.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n\n## Components for Kochi's Shipyards, Electronics Units and Hardware Teams\n\n### Shipbuilding and Ship Repair\n\n[Cochin Shipyard Limited](https://cochinshipyard.in/) in Kochi is a Government of India company engaged in shipbuilding and ship repair, and it built INS Vikrant. Electrical maintenance teams and contractors working on ships typically need replacement components for control panels, motor starters, power supplies and battery chargers. When a vessel is in for repair, the removed component's markings and the board or equipment reference are often the best starting point for identifying a spare.\n\nBefore ordering a replacement for marine equipment, check the equipment maker's specification for the operating temperature range, vibration requirements and any certification the installation needs. Write those requirements into your request.\n\n### Electronics Manufacturing at KINFRA Parks\n\nKochi and its surrounding area also have electronics manufacturers and product developers. [BusinessLine](https://www.thehindubusinessline.com/news/national/kerala-gets-electronics-manufacturing-boost-as-major-investments-take-off/article70595297.ece) and [The New Indian Express](https://www.newindianexpress.com/cities/kochi/2026/Feb/06/two-mega-projects-at-kinfra-parks-ready-to-boost-electronics-sector) have reported on the V-Guard Innovation Campus, an R&D and learning hub at the KINFRA Electronics Manufacturing Cluster in Kakkanad, and on Kaynes Technology's first Kerala manufacturing unit at KINFRA Industrial Park, Perumbavoor, which serves aviation, defence and automobile sectors. R&D teams typically buy small quantities across several part numbers, while assembly units buy full BOMs with fixed packages for each board revision.\n\n### IT Parks and Embedded Product Development\n\nThe [Press Information Bureau](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2012014) reported the inauguration of a Software Technology Parks of India (STPI) centre in Kochi in March 2024. Hardware developers in Kochi's IT parks and startups typically buy microcontrollers, logic ICs, regulators and connectors to build and test embedded devices, and need to freeze those part numbers before moving to a larger order.\n\n| Kochi buyer | Typical components | What to put in the request |\n|---|---|---|\n| Ship electrical and repair teams | [Relays](https://miraitechnologies.net/products/relay), [rectifier diodes](https://miraitechnologies.net/products/diode), [electrolytic capacitors](https://miraitechnologies.net/products/electrolytic-capacitor), [terminal blocks](https://miraitechnologies.net/products/terminal-block) | Original markings, equipment reference, relay coil voltage, capacitor value and voltage rating |\n| Marine and industrial drive maintenance | [Power MOSFETs](https://miraitechnologies.net/products/mosfet-transistor), [IGBTs](https://miraitechnologies.net/igbt-distributor), [optocouplers](https://miraitechnologies.net/optocoupler-distributor) | Voltage and current ratings, package, and whether a cross-referenced alternative may be quoted |\n| Electronics assembly in Kakkanad and Perumbavoor | [SMD resistors](https://miraitechnologies.net/products/smd-resistor), [ceramic capacitors](https://miraitechnologies.net/products/smd-ceramic-capacitor), [power inductors](https://miraitechnologies.net/products/smd-power-inductor) | Chip size, tolerance, dielectric, total quantity and packing format |\n| Embedded developers in Kochi's IT parks | [Microcontrollers](https://miraitechnologies.net/products/microcontroller), [logic ICs](https://miraitechnologies.net/products/logic-ic), [voltage regulators](https://miraitechnologies.net/products/voltage-regulator), [connectors](https://miraitechnologies.net/products/connectors) | Full manufacturer order code, prototype quantity and expected later quantity |\n\n## IGST Invoice, Certificates and Packaging Requirements\n\n### GST for Kerala Buyers\n\nEvery B2B order comes with a GST invoice. Goods supplied from our office in Maharashtra to a buyer in Kerala are an inter-state supply, so the invoice carries IGST. Include your GSTIN and the billing and delivery addresses if they differ, for example when parts are billed to an office and delivered to a repair site.\n\n### Documents You Can Ask About\n\nState your required documents in the BOM request. If your receiving inspection needs a Certificate of Conformance, date codes or RoHS and REACH documents, name the lines they apply to. Include any packaging requirements as well, particularly for moisture-sensitive SMD devices. We will confirm availability and documentation for those parts in the quote.\n\n## Dispatch from Mumbai to Kochi\n\nWe dispatch Kochi orders from 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007. Send the receiving address and PIN code, for example in Kakkanad, Perumbavoor or elsewhere in the Kochi area. Lead time and shipping arrangements are confirmed on the quote.\n\nFor a part that is obsolete or out of stock, send the part number and a short description of the circuit. We suggest cross-referenced alternatives; your engineer should verify the footprint and ratings before use. You can also search for devices with our [IC part search](https://miraitechnologies.net/ic-part-search).\n\n## Frequently Asked Questions\n\n### Do you supply electronic components to Kochi from Mumbai?\n\nYes. All Kochi orders are dispatched from Mumbai. Your quote will confirm availability and the dispatch arrangement for your delivery address.\n\n### Which GST will appear on an invoice for a Kochi delivery?\n\nThe GST invoice will carry IGST, because the supply is from Maharashtra to Kerala. Add your GSTIN to the BOM request.\n\n### How do I order a spare when the part on an old board is hard to read?\n\nSend whatever markings are legible, the package type, the reference designator on the board and the equipment model. If the component is a capacitor or relay, include the values printed on its body.\n\n### Can I request only a few components for a repair?\n\nYes, you can send a request for the quantity your repair needs. Enter each part and its quantity in the form; the quote will confirm the quantities available.\n\n### How can I send a long BOM?\n\nPaste the part numbers and quantities into the message field, with one component per line. Add the manufacturer, substitution rules and document requirements on the same line where they apply.\n\nWe also dispatch from Mumbai to buyers in [Kozhikode](https://miraitechnologies.net/electronic-component-distributor-in-kozhikode). See [all areas we supply](https://miraitechnologies.net/market-area) for other cities.\n\n## Send Your Kochi Part List for a GST Quote\n\nPaste your spares list or production BOM, and include your GSTIN and Kochi delivery PIN code.\n\n**[Send your BOM / Request a GST quote](https://miraitechnologies.net/contact)**\n\nOur contact details are shown after you submit the form.\n",
+    "internalLinks": [
       {
-        "q": "Do you supply electronic components to Kochi?",
-        "a": "Yes. Mirai Technologies ships pan-India including to all areas of Kochi and Kerala. We use professional courier partners with ESD-safe packaging. Most orders within Maharashtra reach in 1-2 days; other states typically 2-4 business days. Contact us at +91 93213 98188 for express delivery options."
+        "text": "Kozhikode",
+        "url": "/electronic-component-distributor-in-kozhikode"
       },
       {
-        "q": "What is the minimum order quantity for Power MOSFETs delivered to Kochi?",
-        "a": "Mirai Technologies has low MOQ flexibility, from prototype to production lots; exact MOQ confirmed in your quote"
-      },
-      {
-        "q": "Are you an authorized distributor or an open-market trader in Kochi?",
-        "a": "Mirai Technologies has supplied active and passive electronic components since 1999 and is an authorized distributor for Texas Instruments, STMicroelectronics, Microchip and onsemi. We source from manufacturers and their authorized distribution networks — not from open market or grey channels. All components come with original manufacturer packaging, date codes and Certificate of Conformance. We do not supply re-reeled, re-marked or counterfeit parts."
-      },
-      {
-        "q": "Which semiconductor brands do you distribute in Kochi?",
-        "a": "We are an authorized distributor for Texas Instruments, STMicroelectronics, Microchip Technology and onsemi. We also supply components from Infineon Technologies, NXP Semiconductors, Vishay, Rohm Semiconductor, International Rectifier (IR), UTC Unisonic Technologies and others. If you need a specific manufacturer's components for your Kochi facility, contact us at +91 93213 98188 to check authorisation and availability."
-      },
-      {
-        "q": "Do you provide RoHS and REACH compliance documentation for components shipped to Kochi?",
-        "a": "Yes. RoHS (Restriction of Hazardous Substances) and REACH compliance documentation is available for all components we supply. This is essential for companies in Kochi that export products to Europe, USA, Japan or Gulf markets. We also provide manufacturer's Certificate of Conformance, datasheet, and country-of-origin documentation on request."
+        "text": "Market Area Hub",
+        "url": "/market-area"
       }
     ],
-    "internalLinks": "Homepage | / | Power MOSFETs | /mosfet-distributor | IGBTs | /igbt-distributor | ICs | /ic-distributor | Contact | /contact",
-    "schemaTypeFlags": "LocalBusiness, Product, FAQPage, BreadcrumbList",
+    "canonicalUrl": "https://miraitechnologies.net/electronic-component-distributor-in-kochi",
+    "ogTitle": "Electronic Component Distributor in Kochi | Mirai Tech",
+    "ogDescription": "Electronic component distributor for Kochi: send your BOM or repair part list for a GST quote, check part availability, and get orders dispatched from Mumbai.",
+    "hasDetailedBlueprint": true,
+    "schemaTypeFlags": "CollectionPage, ItemList, Organization, BreadcrumbList, FAQPage",
     "schema": {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "CollectionPage",
-          "@id": "https://miraitechnologies.net/electronic-component-distributor-in-kochi/#webpage",
+          "@id": "https://miraitechnologies.net/electronic-component-distributor-in-kochi#webpage",
           "url": "https://miraitechnologies.net/electronic-component-distributor-in-kochi",
-          "name": "Electronic Component Distributor in Kochi | Mirai Technologies",
-          "description": "Distributor of Power MOSFETs, IGBTs, ICs & semiconductors in Kochi, authorized for TI, ST, Microchip and onsemi. Genuine parts, fast delivery. Call +91 93213 98188 or email sales@miraitechnol...",
+          "name": "Electronic Component Distributor in Kochi | Mirai Tech",
+          "description": "Electronic component distributor for Kochi: send your BOM or repair part list for a GST quote, check part availability, and get orders dispatched from Mumbai.",
           "isPartOf": {
             "@id": "https://miraitechnologies.net/#website"
           }
@@ -51180,38 +49677,129 @@
             {
               "@type": "ListItem",
               "position": 1,
-              "name": "Power MOSFET Transistors",
-              "url": "https://miraitechnologies.net/products/mosfet-transistor"
+              "name": "Relays",
+              "url": "https://miraitechnologies.net/products/relay"
             },
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "IGBT Transistors",
-              "url": "https://miraitechnologies.net/products"
+              "name": "Rectifier diodes",
+              "url": "https://miraitechnologies.net/products/diode"
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Integrated Circuits",
-              "url": "https://miraitechnologies.net/products/integrated-circuit"
+              "name": "Electrolytic capacitors",
+              "url": "https://miraitechnologies.net/products/electrolytic-capacitor"
             },
             {
               "@type": "ListItem",
               "position": 4,
-              "name": "Diodes and Rectifiers",
-              "url": "https://miraitechnologies.net/products"
+              "name": "Terminal blocks",
+              "url": "https://miraitechnologies.net/products/terminal-block"
             },
             {
               "@type": "ListItem",
               "position": 5,
-              "name": "Optocouplers",
-              "url": "https://miraitechnologies.net/products/transistor"
+              "name": "Power MOSFETs",
+              "url": "https://miraitechnologies.net/products/mosfet-transistor"
             },
             {
               "@type": "ListItem",
               "position": 6,
-              "name": "NTC Thermistors",
-              "url": "https://miraitechnologies.net/products"
+              "name": "IGBTs",
+              "url": "https://miraitechnologies.net/igbt-distributor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "Optocouplers",
+              "url": "https://miraitechnologies.net/optocoupler-distributor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "SMD resistors",
+              "url": "https://miraitechnologies.net/products/smd-resistor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "Ceramic capacitors",
+              "url": "https://miraitechnologies.net/products/smd-ceramic-capacitor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "Power inductors",
+              "url": "https://miraitechnologies.net/products/smd-power-inductor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "Microcontrollers",
+              "url": "https://miraitechnologies.net/products/microcontroller"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "Logic ICs",
+              "url": "https://miraitechnologies.net/products/logic-ic"
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "name": "Voltage regulators",
+              "url": "https://miraitechnologies.net/products/voltage-regulator"
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "name": "Connectors",
+              "url": "https://miraitechnologies.net/products/connectors"
+            }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://miraitechnologies.net/#organization",
+          "name": "Mirai Technologies",
+          "url": "https://miraitechnologies.net/",
+          "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
+          "description": "Electronic component distributor in Mumbai, supplying active and passive components for repair, prototyping and production.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
+            "addressLocality": "Mumbai",
+            "addressRegion": "Maharashtra",
+            "postalCode": "400007",
+            "addressCountry": "IN"
+          },
+          "sameAs": [
+            "https://www.indiamart.com/mirai-technologies/"
+          ],
+          "contactPoint": [
+            {
+              "@type": "ContactPoint",
+              "telephone": "+91-93213-98188",
+              "contactType": "sales",
+              "email": "sales@miraitechnologies.net",
+              "areaServed": "IN",
+              "availableLanguage": [
+                "en",
+                "hi",
+                "mr"
+              ]
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "+91-98201-22744",
+              "contactType": "sales"
+            },
+            {
+              "@type": "ContactPoint",
+              "telephone": "+91-91368-10360",
+              "contactType": "sales"
             }
           ]
         },
@@ -51227,13 +49815,14 @@
             {
               "@type": "ListItem",
               "position": 2,
-              "name": "Locations",
+              "name": "Market Area",
               "item": "https://miraitechnologies.net/market-area"
             },
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Kochi"
+              "name": "Kochi",
+              "item": "https://miraitechnologies.net/electronic-component-distributor-in-kochi"
             }
           ]
         },
@@ -51242,26 +49831,42 @@
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Do you supply electronic components to Kochi?",
+              "name": "Do you supply electronic components to Kochi from Mumbai?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Mirai Technologies ships pan-India including Kochi, Kerala. Contact +919321398188 or sales@miraitechnologies.net."
+                "text": "Yes. All Kochi orders are dispatched from Mumbai. Your quote will confirm availability and the dispatch arrangement for your delivery address."
               }
             },
             {
               "@type": "Question",
-              "name": "Are you an authorized distributor?",
+              "name": "Which GST will appear on an invoice for a Kochi delivery?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes, for Texas Instruments, STMicroelectronics, Microchip and onsemi. Mirai Technologies has supplied components since 1999 and sources from manufacturer-authorized channels. All components carry original packaging, date codes and Certificate of Conformance."
+                "text": "The GST invoice will carry IGST, because the supply is from Maharashtra to Kerala. Add your GSTIN to the BOM request."
               }
             },
             {
               "@type": "Question",
-              "name": "What is the minimum order quantity?",
+              "name": "How do I order a spare when the part on an old board is hard to read?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No fixed MOQ. We supply from single-piece prototype quantities to bulk production volumes. Email your BOM to sales@miraitechnologies.net."
+                "text": "Send whatever markings are legible, the package type, the reference designator on the board and the equipment model. If the component is a capacitor or relay, include the values printed on its body."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I request only a few components for a repair?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, you can send a request for the quantity your repair needs. Enter each part and its quantity in the form; the quote will confirm the quantities available."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I send a long BOM?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Paste the part numbers and quantities into the message field, with one component per line. Add the manufacturer, substitution rules and document requirements on the same line where they apply."
               }
             }
           ]

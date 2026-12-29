@@ -2,9 +2,12 @@ import React from 'react';
 import { Zap, Building2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useContact } from '../context/ContactContext';
+import { getEmails, getPhones } from '../utils/contactDetails';
+import { PhoneLink } from './DirectContact';
 
 const Footer = () => {
   const { isUnlocked, openModal } = useContact();
+  const [email] = getEmails();
   return (
     <footer className="bg-[#030712] pt-24 pb-8 text-slate-400 relative overflow-hidden">
       {/* Huge background text */}
@@ -86,8 +89,8 @@ const Footer = () => {
                <ul className="space-y-4 text-sm">
                  {isUnlocked ? (
                    <>
-                     <li><span className="block text-slate-600 text-xs mb-1">Sales Hotline</span> <a href="tel:+919321398188" className="hover:text-white transition-colors text-slate-300">+91 93213 98188</a></li>
-                     <li><span className="block text-slate-600 text-xs mb-1">RFQ Email</span> <a href="mailto:sales@miraitechnologies.net" className="hover:text-white transition-colors text-slate-300">sales@miraitechnologies.net</a></li>
+                     <li><span className="block text-slate-600 text-xs mb-1">Sales Hotline</span> <PhoneLink phone={getPhones()[0]} source="footer" className="hover:text-white transition-colors text-slate-300" /></li>
+                     <li><span className="block text-slate-600 text-xs mb-1">RFQ Email</span> <a href={`mailto:${email}`} className="hover:text-white transition-colors text-slate-300">{email}</a></li>
                    </>
                  ) : (
                    <li className="pt-1 pb-1">
