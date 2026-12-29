@@ -52,9 +52,10 @@ function cardFields(p) {
 }
 
 // ── Product pages ──────────────────────────────────────────────────────────────
-// Related cards: same URL folder and same category, most popular first, as the page used to compute
-// from the whole category file.
+// Related cards: same URL folder and same category, most popular first, and parts in stock before
+// parts quoted on request.
 const PRIORITY = { High: 0, Medium: 1, Low: 2 };
+const onRequest = (p) => (p.stockStatus === 'In Stock' ? 0 : 1);
 const byFolder = new Map();
 for (const p of products) {
   const folder = p.fullSlug.split('/')[0];
@@ -68,7 +69,7 @@ for (const p of products) {
   if (!SAFE_SLUG.test(p.fullSlug)) throw new Error(`build_page_data: unsafe product slug "${p.fullSlug}"`);
   const related = byFolder.get(p.fullSlug.split('/')[0])
     .filter(q => q.category === p.category && q.id !== p.id)
-    .sort((a, b) => (PRIORITY[a.priority] ?? 1) - (PRIORITY[b.priority] ?? 1))
+    .sort((a, b) => (PRIORITY[a.priority] ?? 1) - (PRIORITY[b.priority] ?? 1) || onRequest(a) - onRequest(b))
     .slice(0, 4)
     .map(cardFields);
   writeJson(`product/${p.fullSlug}.json`, { product: p, related });

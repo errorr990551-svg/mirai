@@ -1,5 +1,5 @@
 {
- "about": "Limits copied from the Vishay datasheets named in sources, for the case, value and voltage combinations in the catalog. volts is the rating of the Vishay part: where the datasheets list no part at the catalog voltage it is the next higher voltage made in the same case.",
+ "about": "Limits copied from the Vishay datasheets named in sources, for the case, value and voltage combinations in the catalog. volts is the rating of the Vishay part: where the datasheets list no part at the catalog voltage it is the next higher voltage made in the same case. made lists every voltage Vishay makes for a value in each case size, from its product table and datasheets (molded parts, and the coated 595D and 594D whose case codes match the EIA sizes); ratings in development or at +40 °C only are left out and noted in exceptions. Catalog sizes with no row are quoted on request. bodies holds the body of a Vishay part where it differs from the EIA case.",
  "cases": {
   "A": { "eia": "3216-18", "l": 3.2, "w": 1.6, "h": 1.6, "tol": 0.2 },
   "B": { "eia": "3528-21", "l": 3.5, "w": 2.8, "h": 1.9, "tol": 0.2 },
@@ -273,7 +273,45 @@
   "D|150|16": { "series": "293D", "src": 0, "volts": 16, "code": "157", "tol": "±10 % or ±20 %", "dcl": 24, "df": 8, "esr": [0.6], "ripple": [0.5], "tr3": [0.06, 0.4] },
   "D|220|4": { "series": "293D", "src": 0, "volts": 4, "code": "227", "tol": "±10 % or ±20 %", "dcl": 8.8, "df": 8, "esr": [0.6], "ripple": [0.5], "tr3": [0.05, 0.15] },
   "D|220|6.3": { "series": "293D", "src": 0, "volts": 6.3, "code": "227", "tol": "±10 % or ±20 %", "dcl": 13.2, "df": 8, "esr": [0.6], "ripple": [0.5], "tr3": [0.05, 0.15] },
-  "D|220|10": { "series": "293D", "src": 0, "volts": 10, "code": "227", "tol": "±10 % or ±20 %", "dcl": 22, "df": 8, "esr": [0.6], "ripple": [0.5], "tr3": [0.05, 0.15] }
+  "D|220|10": { "series": "293D", "src": 0, "volts": 10, "code": "227", "tol": "±10 % or ±20 %", "dcl": 22, "df": 8, "esr": [0.6], "ripple": [0.5], "tr3": [0.05, 0.15] },
+  "A|150|4": { "series": "TMCM", "src": 4, "part": "TMCMA0G157KTRF", "volts": 4, "code": "157", "tol": "±10 % or ±20 %", "dcl": 60, "df": 30, "esr": [1.8], "ripple": [0.208], "v125": 2.5, "work": 2, "voltCode": "0G", "mark": ["G", "E8"] },
+  "A|220|4": { "series": "TMCM", "src": 4, "part": "TMCMA0G227MTRF", "volts": 4, "code": "227", "tol": "±20 %", "dcl": 88, "df": 30, "esr": [1.8], "ripple": [0.208], "v125": 2.5, "work": 2, "voltCode": "0G", "mark": ["G", "J8"] },
+  "A|68|6.3": { "series": "TMCM", "src": 4, "part": "TMCMA0J686KTRF", "volts": 6.3, "code": "686", "tol": "±10 % or ±20 %", "dcl": 8.6, "df": 20, "esr": [2], "ripple": [0.197], "v125": 4, "work": 3.1, "voltCode": "0J", "mark": ["J", "W7"] },
+  "A|47|10": { "series": "TMCM", "src": 4, "part": "TMCMA1A476MTRF", "volts": 10, "code": "476", "tol": "±20 %", "dcl": 9.4, "df": 20, "esr": [2.6], "ripple": [0.173], "v125": 6.3, "work": 5, "voltCode": "1A", "mark": ["A", "S7"] },
+  "A|22|16": { "series": "TMCM", "src": 4, "part": "TMCMA1C226MTRF", "volts": 16, "code": "226", "tol": "±20 %", "dcl": 7, "df": 16, "esr": [2.9], "ripple": [0.164], "v125": 10, "work": 8, "voltCode": "1C", "mark": ["C", "J7"] },
+  "A|2.2|35": { "series": "TMCM", "src": 4, "part": "TMCMA1V225MTRF", "volts": 35, "code": "225", "tol": "±20 %", "dcl": 0.8, "df": 8, "esr": [4.4], "ripple": [0.133], "v125": 22, "work": 17.5, "voltCode": "1V", "mark": ["V", "J6"] },
+  "C|68|16": { "series": "TMCM", "src": 4, "part": "TMCMC1C686KTRF", "volts": 16, "code": "686", "tol": "±10 % or ±20 %", "dcl": 10.9, "df": 20, "esr": [1.1], "ripple": [0.302], "v125": 10, "work": 8, "voltCode": "1C" },
+  "C|100|16": { "series": "TMCM", "src": 4, "part": "TMCMC1C107MTRF", "volts": 16, "code": "107", "tol": "±20 %", "dcl": 16, "df": 20, "esr": [1.7], "ripple": [0.243], "v125": 10, "work": 8, "voltCode": "1C" },
+  "A|10|25": { "series": "298D", "src": 5, "part": "298D106X9025A2T", "volts": 25, "code": "106", "tol": "±10 % or ±20 %", "dcl": 2.5, "df": 10, "esr": [3.5], "ripple": [0.146], "v125": 17, "lowEsr": { "series": "TR8", "src": 6, "esr": [2.5] } },
+  "C|33|25": { "series": "595D", "src": 7, "part": "595D336X9025C2T", "volts": 25, "code": "336", "tol": "±10 % or ±20 %", "dcl": 8.3, "df": 6, "esr": [0.45], "ripple": [0.49], "v125": 17 },
+  "C|220|10": { "series": "595D", "src": 7, "part": "595D227X9010C2T", "volts": 10, "code": "227", "tol": "±10 % or ±20 %", "dcl": 22, "df": 8, "esr": [0.2], "ripple": [0.74], "v125": 7, "lowEsr": { "series": "594D", "src": 8, "esr": [0.1] } },
+  "D|220|16": { "series": "595D", "src": 7, "part": "595D227X9016D2T", "volts": 16, "code": "227", "tol": "±10 % or ±20 %", "dcl": 35.2, "df": 12, "esr": [0.15], "ripple": [1], "v125": 10, "lowEsr": { "series": "594D", "src": 8, "esr": [0.08] } },
+  "E|4.7|35": { "series": "293D", "src": 0, "volts": 50, "code": "475", "esr": [1.1], "ripple": [0.34] },
+  "E|10|35": { "series": "TR3", "src": 1, "volts": 35, "code": "106", "esr": [0.2, 0.25], "ripple": [0.81, 0.91] },
+  "E|22|25": { "series": "293D", "src": 0, "volts": 25, "code": "226", "esr": [0.8], "ripple": [0.45] },
+  "E|22|35": { "series": "293D", "src": 0, "volts": 35, "code": "226", "esr": [0.6], "ripple": [0.57] },
+  "E|33|16": { "series": "293D", "src": 0, "volts": 25, "code": "336", "esr": [0.6], "ripple": [0.52] },
+  "E|33|25": { "series": "293D", "src": 0, "volts": 25, "code": "336", "esr": [0.6], "ripple": [0.52] },
+  "E|33|35": { "series": "293D", "src": 0, "volts": 35, "code": "336", "esr": [0.7], "ripple": [0.49] },
+  "E|47|16": { "series": "293D", "src": 0, "volts": 16, "code": "476", "esr": [0.8], "ripple": [0.45] },
+  "E|47|25": { "series": "293D", "src": 0, "volts": 25, "code": "476", "esr": [0.6], "ripple": [0.52] },
+  "E|47|35": { "series": "293D", "src": 0, "volts": 35, "code": "476", "esr": [0.6], "ripple": [0.52] },
+  "E|68|10": { "series": "293D", "src": 0, "volts": 10, "code": "686", "esr": [0.8], "ripple": [0.45] },
+  "E|68|16": { "series": "293D", "src": 0, "volts": 16, "code": "686", "esr": [0.8], "ripple": [0.45] },
+  "E|68|25": { "series": "293D", "src": 0, "volts": 25, "code": "686", "esr": [0.6], "ripple": [0.52] },
+  "E|100|10": { "series": "293D", "src": 0, "volts": 10, "code": "107", "esr": [0.7], "ripple": [0.49] },
+  "E|100|16": { "series": "293D", "src": 0, "volts": 16, "code": "107", "esr": [0.6], "ripple": [0.52] },
+  "E|100|25": { "series": "293D", "src": 0, "volts": 25, "code": "107", "esr": [0.5], "ripple": [0.57] },
+  "E|150|6.3": { "series": "293D", "src": 0, "volts": 6.3, "code": "157", "esr": [0.5], "ripple": [0.57] },
+  "E|150|10": { "series": "293D", "src": 0, "volts": 10, "code": "157", "esr": [0.5], "ripple": [0.57] },
+  "E|150|16": { "series": "293D", "src": 0, "volts": 16, "code": "157", "esr": [0.5], "ripple": [0.57] },
+  "E|220|6.3": { "series": "293D", "src": 0, "volts": 6.3, "code": "227", "esr": [0.5], "ripple": [0.57] },
+  "E|220|10": { "series": "293D", "src": 0, "volts": 10, "code": "227", "esr": [0.5], "ripple": [0.57] },
+  "E|220|16": { "series": "293D", "src": 0, "volts": 16, "code": "227", "esr": [0.5], "ripple": [0.57] },
+  "E|150|25": { "series": "T59", "src": 9, "volts": 30, "code": "157", "esr": [0.05, 0.15], "ripple": [1.713, 3.114] },
+  "E|150|35": { "series": "T59", "src": 9, "volts": 35, "code": "157", "esr": [0.05, 0.1], "ripple": [2.098, 2.966] },
+  "B|0.15|35": { "series": "293D", "src": 0, "volts": 50, "code": "154", "esr": [14], "ripple": [0.08] },
+  "C|15|35": { "series": "293D", "src": 0, "volts": 35, "code": "156", "esr": [0.9], "ripple": [0.35] }
  },
  "sources": [
   {
@@ -303,8 +341,111 @@
    "docNumber": "40192",
    "revision": "05-Nov-2025",
    "url": "https://www.vishay.com/docs/40192/typperfmoldchipcaps.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "TMCM Solid Tantalum Surface Mount Chip Capacitors, Molded Case, Extended Range",
+   "docNumber": "40178",
+   "revision": "01-Apr-2021",
+   "url": "https://www.vishay.com/docs/40178/tmcm.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "298D and 298W MicroTan Solid Tantalum Chip Capacitors, Leadframeless Molded",
+   "docNumber": "40065",
+   "revision": "23-Jun-2026",
+   "url": "https://www.vishay.com/docs/40065/298d298w.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "TR8 MicroTan Solid Tantalum Chip Capacitors, Low ESR, Leadframeless Molded",
+   "docNumber": "40114",
+   "revision": "17-Nov-2026",
+   "url": "https://www.vishay.com/docs/40114/tr8.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "595D Solid Tantalum Chip Capacitors, Conformal Coated, Maximum CV",
+   "docNumber": "40007",
+   "revision": "23-Mar-2022",
+   "url": "https://www.vishay.com/docs/40007/595d.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "594D Solid Tantalum Chip Capacitors, Conformal Coated, Maximum CV, Low ESR",
+   "docNumber": "40006",
+   "revision": "06-Nov-2025",
+   "url": "https://www.vishay.com/docs/40006/594d.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "T59 vPolyTan Polymer Surface-Mount Chip Capacitors, Low ESR, Leadframeless Molded",
+   "docNumber": "40191",
+   "revision": "20-May-2026",
+   "url": "https://www.vishay.com/docs/40191/t59.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "Solid Tantalum Capacitors (With MnO2 Electrolyte) Voltage Derating",
+   "docNumber": "40246",
+   "revision": "07-Sep-2022",
+   "url": "https://www.vishay.com/docs/40246/tantcapsvoltderautoindapp.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "Guide for Molded Tantalum Capacitors",
+   "docNumber": "40074",
+   "revision": "30-Nov-2026",
+   "url": "https://www.vishay.com/docs/40074/moldedguide.pdf"
+  },
+  {
+   "maker": "Vishay",
+   "title": "Tantalum capacitors: product table",
+   "revision": "checked 29-Dec-2026",
+   "url": "https://www.vishay.com/en/capacitors/tantalum/"
   }
  ],
  "range293D": { "A": [0.1, 100], "B": [0.15, 220], "C": [0.47, 220], "D": [1, 680], "E": [4.7, 1000] },
- "reel7": { "A": 2000, "B": 2000, "C": 500, "D": 500, "E": 400 }
+ "reel7": { "A": 2000, "B": 2000, "C": 500, "D": 500, "E": 400 },
+ "made": {
+  "0.1": { "A": [25, 35, 50, 75] },
+  "0.15": { "A": [35, 50], "B": [50, 75] },
+  "0.22": { "A": [35, 50], "B": [50, 75] },
+  "0.33": { "A": [25, 35, 50], "B": [50, 75] },
+  "0.47": { "A": [10, 20, 25, 35, 50], "B": [35, 50, 75], "C": [50] },
+  "0.68": { "A": [15, 16, 20, 25, 35, 50], "B": [25, 35, 50, 75], "C": [50, 75] },
+  "1": { "A": [10, 15, 16, 20, 25, 35, 50], "B": [20, 25, 35, 50, 63], "C": [50], "D": [75] },
+  "1.5": { "A": [6, 6.3, 10, 15, 16, 20, 25, 35], "B": [16, 20, 25, 35, 50, 75], "C": [35, 50, 75], "D": [50, 75] },
+  "2.2": { "A": [4, 6, 6.3, 7, 10, 16, 20, 25, 35], "B": [10, 15, 16, 20, 25, 35, 50], "C": [25, 35, 50], "D": [50, 75] },
+  "3.3": { "A": [4, 6, 6.3, 7, 10, 16, 20, 25], "B": [6.3, 10, 15, 16, 20, 25, 35], "C": [20, 25, 35, 50], "D": [35, 50, 63, 75] },
+  "4.7": { "A": [4, 6, 6.3, 7, 10, 16, 20, 25], "B": [4, 6, 6.3, 10, 15, 16, 20, 25, 35], "C": [10, 16, 20, 25, 35, 50, 63], "D": [25, 35, 50, 63], "E": [24, 50, 75] },
+  "6.8": { "A": [2.5, 4, 6.3, 7, 10, 16, 20], "B": [4, 6, 6.3, 7, 10, 16, 20, 25, 35], "C": [10, 16, 20, 25, 35, 50], "D": [25, 35, 50], "E": [35, 50] },
+  "10": { "A": [2.5, 4, 6.3, 10, 16, 20, 25], "B": [4, 6, 6.3, 7, 10, 16, 20, 25, 35], "C": [6.3, 10, 15, 16, 20, 25, 35], "D": [16, 20, 25, 35, 50, 63], "E": [21, 35, 50, 63] },
+  "15": { "A": [2.5, 4, 6.3, 10, 16], "B": [4, 6.3, 7, 10, 16, 20, 25], "C": [4, 6, 6.3, 10, 16, 20, 25, 35], "D": [20, 25, 35, 50], "E": [25, 35, 50, 63, 75] },
+  "22": { "A": [2.5, 4, 6, 6.3, 10, 16], "B": [2.5, 4, 6.3, 7, 10, 16, 20, 25], "C": [4, 6, 6.3, 7, 10, 16, 20, 25], "D": [8, 10, 15, 16, 20, 25, 35], "E": [8, 25, 35, 50, 63, 75] },
+  "33": { "A": [2.5, 4, 6.3, 10], "B": [2.5, 4, 6, 6.3, 10, 16, 20], "C": [4, 6, 6.3, 7, 10, 16, 20, 25], "D": [10, 15, 16, 20, 25, 35], "E": [25, 35] },
+  "47": { "A": [2.5, 4, 6.3, 10], "B": [2.5, 4, 6, 6.3, 10, 16], "C": [4, 6, 6.3, 7, 10, 16, 20], "D": [6, 6.3, 7, 10, 16, 20, 25, 35], "E": [16, 20, 25, 35, 50] },
+  "68": { "A": [2.5, 4, 6.3], "B": [2.5, 4, 6.3, 10], "C": [2.5, 4, 6.3, 10, 16, 20], "D": [4, 6, 6.3, 7, 10, 16, 20, 25], "E": [10, 16, 20, 25] },
+  "100": { "A": [2.5, 4, 6.3, 7], "B": [2.5, 3, 4, 6, 6.3, 10], "C": [2.5, 4, 6.3, 10, 16, 20], "D": [4, 6, 6.3, 7, 10, 16, 20, 25], "E": [5, 6.3, 10, 16, 20, 25] },
+  "120": { "C": [4, 6.3, 10], "D": [4, 6.3, 10], "E": [10] },
+  "150": { "A": [2.5, 4], "B": [2.5, 3, 4, 6.3], "C": [2.5, 4, 6.3, 10], "D": [2.5, 4, 6, 6.3, 7, 10, 16, 20], "E": [6, 6.3, 10, 16, 30, 35] },
+  "180": { "D": [4, 6.3, 10] },
+  "220": { "A": [2.5, 4], "B": [2.5, 4, 6.3], "C": [2.5, 4, 6, 6.3, 10], "D": [2.5, 4, 6, 6.3, 7, 10, 16], "E": [4, 6, 6.3, 10, 16] },
+  "270": { "C": [4], "D": [4] },
+  "330": { "B": [2.5, 4], "C": [2.5, 4, 6.3], "D": [2.5, 3, 4, 6.3, 7, 10], "E": [4, 6, 6.3, 10, 16] },
+  "390": { "D": [4] },
+  "470": { "B": [2.5], "C": [2.5, 4], "D": [2.5, 3, 4, 6.3, 7], "E": [4, 6.3, 10, 16] },
+  "680": { "D": [2.5, 3, 4, 6.3], "E": [4, 6.3] },
+  "1000": { "D": [2.5], "E": [4, 6.3] }
+ },
+ "exceptions": {
+  "A|100|10": { "src": 5, "note": "Vishay's one 100 µF 10 V part in case A, the 298W107X0010A2T, holds 10 V only up to +40 °C. At +85 °C, where tantalum capacitors are normally rated, its limit is 6.3 V. With a full 10 V rating, the most Vishay fits into case A is 47 µF.", "answer": "Not with a full 10 V rating at Vishay. Its 298W107X0010A2T holds 10 V up to +40 °C, but only 6.3 V at +85 °C." },
+  "D|150|25": { "src": 2, "note": "Vishay lists this size only as a polymer part still in development, the T55D157M025C0050. The most it makes in case D at 25 V today is 100 µF.", "answer": "Vishay lists it only as a polymer part still in development." }
+ },
+ "bodies": {
+  "TMCM|C": { "l": 5.8, "w": 3.2, "h": 2.5, "tol": 0.2 },
+  "595D|C": { "lMax": 7.1, "w": 3.2, "h": 2.5 },
+  "595D|D": { "lMax": 7.4, "w": 4.3, "h": 2.8 },
+  "T59|E": { "l": 7.3, "w": 4.3, "hMax": 4.3 }
+ }
 }

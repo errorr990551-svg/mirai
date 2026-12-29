@@ -29,16 +29,43 @@ const addTo = (p, sections, sources, faqs) => {
 
 // ── Tantalum capacitors ─────────────────────────────────────────────────────────────────────
 // content/tantalum-reference.json holds the limits of the Vishay part in the same case with the
-// same value, at the page's voltage or, where none is made, the next voltage up. Pages whose size
-// none of the datasheets lists get no guide.
+// same value, at the page's voltage or, where none is made, the next voltage up. A page whose size
+// Vishay does not list has no row: it is quoted on request and names the nearest sizes instead.
 const TANT_ID = /^tantalum-case([a-d])-(\d+(?:p\d+)?)uf-(\d+(?:\.\d+)?)v-capacitor$/;
+const TANT_VOLTS = [4, 6.3, 10, 16, 25, 35];
 const tantSlug = (k, c, v) => `capacitor/tantalum-case${k.toLowerCase()}-${String(c).replace('.', 'p')}uf-${v}v-capacitor`;
+const elecSlug = (c, v) => `capacitor/electrolytic-${String(c).replace('.', 'p')}uf-${v}v-capacitor`;
 const tantVolt = (v) => (v === 6.3 ? '6R3' : String(v).padStart(3, '0'));
-const tantPart = (r, k) => (r.series === '293D'
+const tantPart = (r, k) => r.part || (r.series === '293D'
   ? `293D${r.code}X${r.tol === '±20 %' ? 0 : 9}${tantVolt(r.volts)}${k}2TE3`
   : `T55${k}${r.code}M${tantVolt(r.volts)}C`);
 const range = (xs, unit) => (xs.length > 1 ? `${num(xs[0])} to ${num(xs[1])} ${unit}` : `${num(xs[0])} ${unit}`);
 const mm3 = (c) => `${c.l.toFixed(1)} × ${c.w.toFixed(1)} × ${c.h.toFixed(1)} mm`;
+const tantSource = (ref, docNumber) => ref.sources.find(s => s.docNumber === docNumber);
+const caseList = (ks) => `${ks.length > 1 ? 'cases' : 'case'} ${listJoin(ks)}`;
+// Three-digit value code: two digits and the number of zeros, in picofarads.
+const pfCode = (uF) => {
+  const s = String(Math.round(uF * 1e6));
+  return `${s.slice(0, 2)}${s.length - 2}`;
+};
+const pfCodeText = (code) => `${code}: ${code.slice(0, 2)} followed by ${ZEROS[Number(code[2])]}, in picofarads`;
+// Body of the Vishay part: its own size where the datasheet differs from the EIA case.
+const tantBody = (ref, series, k) => {
+  const b = ref.bodies[`${series}|${k}`] || ref.cases[k];
+  if (b.lMax) return `Up to ${mm3({ ...b, l: b.lMax })}`;
+  if (b.hMax) return `${b.l.toFixed(1)} × ${b.w.toFixed(1)} mm, up to ${b.hMax.toFixed(1)} mm high`;
+  return mm3(b);
+};
+const TANT_TYPE = { T55: 'polymer', T59: 'polymer', '595D': 'coated type' };
+// One line of a size table: body, ESR and ripple current of the Vishay part.
+const tantLine = (ref, r, k, V) => {
+  const notes = [TANT_TYPE[r.series], r.volts !== V && `${r.volts} V part`].filter(Boolean);
+  return `${tantBody(ref, r.series, k)}; ${range(r.esr, 'Ω')} ESR, ${range(r.ripple, 'A')} ripple${notes.length ? ` (${notes.join(', ')})` : ''}`;
+};
+// Values Vishay makes in a case for at least v volts, smallest first.
+const tantValues = (ref, k, v) => Object.keys(ref.made).map(Number)
+  .filter(c => (ref.made[c][k] || []).some(x => x >= v)).sort((a, b) => a - b);
+const tantBodyText = (box) => `is EIA size ${box.eia}. The first four digits give the length and width in tenths of a millimetre, and the last two the maximum height, ${num(Number((box.h + box.tol).toFixed(1)))} mm.`;
 
 // Vishay's recommended rating for a supply rail (Typical Performance Characteristics, below 85 °C).
 const tantRail = {
@@ -49,6 +76,111 @@ const tantRail = {
   25: 'It recommends 25 V parts for a 12 V rail.',
   35: 'It recommends 35 V parts for a 15 V rail.',
 };
+// The rating and the one below it (Vishay's voltage derating note), for sizes that need a lower voltage.
+const tantRailPair = {
+  10: '10 V parts for a 5 V rail and 6.3 V parts for 3.3 V or less',
+  16: '16 V parts for an 8 V rail and 10 V parts for 5 V',
+  25: '25 V parts for a 12 V rail and 16 V parts for 8 V',
+  35: '35 V parts for a 15 V rail and 25 V parts for 12 V',
+};
+
+// How to read the part number, by Vishay series. 293D and T55 are worded in addTantalumGuides.
+const tantSeriesIntro = (r, K) => {
+  const x9 = `X9 means ±10 % (X0 is ±20 %), ${tantVolt(r.volts)} is ${r.volts} V, ${K} the case and 2T tin terminals on a 7-inch reel.`;
+  return {
+    TMCM: `Vishay makes this size in its extended-range TMCM series, as ${r.part}. ${K} is the case, ${r.voltCode} means ${r.volts} V, ${r.code} is the value, ${r.tol === '±20 %' ? 'M ±20 %' : 'K ±10 % (M is ±20 %)'} and TRF a 7-inch reel with lead-free terminals. Its limits at 25 °C:`,
+    '298D': `Vishay makes this size in its MicroTan range, as ${r.part}. ${x9} The terminals are under the body. Its limits at 25 °C:`,
+    '595D': `Vishay makes this size as a conformal-coated part, ${r.part}. ${x9} The case code is the same as on molded parts, but Vishay gives slightly different pads for it, so check your board layout before you order. Its limits at 25 °C:`,
+  }[r.series];
+};
+
+// A size Vishay does not list. The page stops claiming stock, says what Vishay makes in this case
+// and links to the nearest sizes that have a part.
+function tantalumOnRequest(p, { ref, K, C, V, page, slugs }) {
+  const box = ref.cases[K];
+  const volts = (k, c) => ref.made[c]?.[k] || [];
+  const row = (k, c) => TANT_VOLTS.filter(v => v >= V).map(v => ref.rows[`${k}|${c}|${v}`]).find(Boolean);
+  const fit = ['A', 'B', 'C', 'D', 'E'].filter(k => volts(k, C).some(v => v >= V));
+  const small = C < tantValues(ref, K, 0)[0];
+  // The value nearest to C in this case; for a size made in no case, the largest in D and E too.
+  const inCase = small ? tantValues(ref, K, V) : tantValues(ref, K, V).reverse();
+  const largest = (k) => tantValues(ref, k, V).at(-1);
+  const near = fit.length ? [...fit.map(k => [k, C]), [K, inCase[0]]]
+    : [[K, inCase[0]], ['D', largest('D')], ['E', largest('E')]].filter(([k], i, a) => a.findIndex(x => x[0] === k) === i);
+  const exception = ref.exceptions[`${K}|${C}|${V}`];
+  const elec = !small && slugs.has(elecSlug(C, V));
+  // Vishay's product table, the one source with no document number.
+  const used = new Set([tantSource(ref, undefined)]);
+  if (exception) used.add(ref.sources[exception.src]);
+
+  const sections = [{
+    heading: 'Check this size before you order',
+    paras: [
+      exception?.note || (small
+        ? `Vishay's product list has no ${C} µF tantalum capacitor in case ${K}. It makes ${C} µF only in ${caseList(fit)}, and case ${K} starts at ${tantValues(ref, K, 0)[0]} µF.`
+        : `Vishay's product list has no ${C} µF ${V} V tantalum capacitor in case ${K}. In case ${K} it makes ${C} µF only up to ${Math.max(...volts(K, C))} V, and at ${V} V nothing above ${inCase[0]} µF.`),
+      'We quote this size on request. Other makers\' ranges differ, so if your BOM names a make and part number, send it and we will check it.',
+    ],
+  }];
+
+  const paras = [small
+    ? `The same value in ${caseList(fit)}, and the smallest value made in case ${K}. Vishay's limits at 25 °C:`
+    : fit.length
+      ? `The same value and voltage in ${fit.length > 1 ? 'larger cases' : 'a larger case'}, and the largest value made in case ${K} at ${V} V. Vishay's limits at 25 °C:`
+      : `Vishay makes no ${C} µF ${V} V part in any case from A to E. The largest values it makes at ${V} V:`];
+  const after = [];
+  if (!small && tantRailPair[V]) {
+    after.push(`Check the rating you need too. Vishay recommends ${tantRailPair[V]}, so if your supply voltage is lower, you have more sizes to choose from.`);
+    used.add(tantSource(ref, '40246'));
+  }
+  if (!fit.length) {
+    const half = [C / 2, 47, 33].find(c => page('D', c, V) && c * 2 > C * 0.9 && c * 2 < C * 1.1);
+    if (half) after.push(`Capacitors in parallel add up: two ${half} µF ${V} V parts in case D give ${half * 2} µF.`);
+  }
+  if (elec) after.push(`We also list ${C} µF ${V} V as a radial aluminium electrolytic, for boards with room for a through-hole part.`);
+  const links = near.map(([k, c]) => (page(k, c, V) ? [k, c] : k === K ? [K, inCase.find(x => page(K, x, V))] : null))
+    .filter(x => x && x[1]).map(([k, c]) => ({ href: page(k, c, V), label: `${c}uF ${V}V tantalum, case ${k}` }));
+  sections.push({
+    heading: 'Nearest sizes Vishay makes',
+    paras,
+    rows: near.map(([k, c]) => {
+      used.add(ref.sources[row(k, c).src]);
+      return [`${c} µF ${V} V, case ${k}`, tantLine(ref, row(k, c), k, V)];
+    }),
+    note: `Each case has its own pads, so a change of case means a change to the board layout.${near.some(([k]) => k === 'E') ? ' Cases D and E share one footprint, but E is taller.' : ''}${near.some(([k, c]) => row(k, c).series === 'T59') ? ' The case E part here is Vishay\'s T59; its EL version suits the pads of standard molded parts.' : ''}`,
+    links: [...links, ...(elec ? [{ href: `/product/${elecSlug(C, V)}`, label: `${C}uF ${V}V radial electrolytic` }] : [])],
+  });
+  if (after.length) sections.push({ heading: 'Other options', paras: after });
+
+  const code = pfCode(C);
+  sections.push({
+    heading: `${C} µF ${V} V in case ${K}: size and value code`,
+    paras: [`Case ${K} ${tantBodyText(box)}`],
+    rows: [
+      ['Body (L × W × H)', `${mm3(box)}, ±${box.tol} mm`],
+      ['Value code', `${pfCodeText(code)} (${grp(C * 1e6)} pF)`],
+    ],
+  });
+
+  const send = 'Other makers\' ranges differ, so send us the part number if your BOM names one.';
+  const others = fit.filter(k => k !== K);
+  p.stockStatus = 'On request';
+  p.bulkNote = 'Price and availability are quoted on request.';
+  p.shortDescription = `${C}uF SMD tantalum capacitor in EIA case ${K} (${p.packageSize}), rated ${V}V, quoted on request. ${small
+    ? `Vishay makes ${C} µF in ${caseList(fit)} only.`
+    : fit.length ? `Vishay makes ${C} µF at ${V} V or more in ${caseList(fit)}.`
+      : `At ${V} V Vishay makes up to ${largest('D')} µF in case D and ${largest('E')} µF in case E.`}`;
+  p.metaDescription = `Get a quote for a ${C}uF ${V}V SMD tantalum capacitor, EIA case ${K} (${box.eia}), and see the nearest sizes Vishay makes. GST invoice, pan-India delivery.`;
+  p.longDescription = p.longDescription.replace(/Mirai Technologies stocks this value .*$/, 'This size is quoted on request: send the make and part number on your BOM, and price and availability come with the quote, with a GST invoice and pan-India delivery.');
+  addTo(p, sections, ref.sources.filter(s => used.has(s)), [
+    { q: `Is a ${C}uF ${V}V tantalum capacitor made in case ${K}?`, a: `${exception?.answer || (small
+      ? `Not by Vishay, which makes ${C} µF only in ${caseList(fit)}.`
+      : `Not by Vishay, whose largest value in case ${K} at ${V} V is ${inCase[0]} µF.`)} ${send}` },
+    { q: `What can I use instead of a ${C}uF ${V}V tantalum capacitor in case ${K}?`, a: others.length
+      ? `The same value and voltage in ${caseList(others).replace(' and ', ' or ')}, or ${inCase[0]} µF in case ${K} if the circuit allows it. Each case has its own footprint, so check the pads first.`
+      : `At ${V} V the largest values Vishay makes are ${largest('D')} µF in case D and ${largest('E')} µF in case E.${elec ? ` Where there is room for a through-hole part, a radial aluminium electrolytic also comes in ${C} µF ${V} V.` : ''}` },
+  ]);
+}
 
 export function addTantalumGuides(products, ref) {
   const slugs = new Set(products.map(p => p.fullSlug));
@@ -65,97 +197,112 @@ export function addTantalumGuides(products, ref) {
     const K = m[1].toUpperCase();
     const C = Number(m[2].replace('p', '.'));
     const V = Number(m[3]);
-    const r = ref.rows[`${K}|${C}|${V}`];
-    if (!r) continue;
     const box = ref.cases[K];
+    // Checked against the datasheet: the EIA body, for both kinds of page.
+    p.faqs = (p.faqs || []).map(f => (/^What EIA case size/.test(f.q) ? { q: f.q, a: `Case ${K}, EIA ${box.eia}: ${box.l.toFixed(1)} x ${box.w.toFixed(1)} mm and ${box.h.toFixed(1)} mm high.` }
+      : /^What voltage rating does it support/.test(f.q) ? { q: f.q, a: `It is rated for ${V}V. That is the limit, so choose a supply voltage below it.` } : f));
+    n++;
+    const r = ref.rows[`${K}|${C}|${V}`];
+    if (!r) {
+      tantalumOnRequest(p, { ref, K, C, V, page, slugs });
+      continue;
+    }
     const poly = r.series === 'T55';
+    const coated = r.series === '595D';
     const same = r.volts === V;
     const part = tantPart(r, K);
-    const zeros = Number(r.code[2]);
-    const codeText = `${r.code}: ${r.code.slice(0, 2)} followed by ${ZEROS[zeros]}, in picofarads`;
+    const codeText = pfCodeText(r.code);
     const pF = `${grp(C * 1e6)} pF`;
-    const maxH = num(Number((box.h + box.tol).toFixed(1)));
+    const v125 = r.v125 ?? ref.category125[r.volts];
+    const ownBody = ref.bodies[`${r.series}|${K}`];
     const sections = [];
     // Datasheets quoted on this page, for its Sources line.
-    const used = new Set(poly ? [sT55] : [s293, sPerf]);
-    if (r.tr3 || (!poly && !same)) used.add(sTr3);
+    const used = new Set([ref.sources[r.src]]);
+    if (r.series === '293D') used.add(sPerf);
+    if (r.tr3 || (r.series === '293D' && !same)) used.add(sTr3);
+    if (r.lowEsr) used.add(ref.sources[r.lowEsr.src]);
+    // The TMCM datasheet has its own voltage table; the 298D and 595D ones point to the derating note.
+    if (r.v125 && !r.work) used.add(tantSource(ref, '40246'));
+    if (coated) used.add(tantSource(ref, '40074'));
 
     sections.push({
       heading: `${C} µF ${V} V in case ${K}: size, code and marking`,
-      paras: [`Case ${K} is EIA size ${box.eia}. The first four digits give the length and width in tenths of a millimetre, and the last two the maximum height, ${maxH} mm.`],
+      paras: [`Case ${K} ${tantBodyText(box)}`],
       rows: [
         ['Body (L × W × H)', `${mm3(box)}, ±${box.tol} mm`],
+        ownBody ? [`Body of Vishay's ${r.series}`, `${tantBody(ref, r.series, K)}${ownBody.tol ? `, ±${ownBody.tol} mm` : ''}`] : null,
         ['Value code', `${codeText} (${pF})`],
-        poly ? null : ['Printed on Vishay parts', K === 'A'
-          ? `Band at the positive end, the letter ${ref.voltLetter[r.volts]} for ${r.volts} V and the code ${r.code}`
+        poly ? null : coated ? ['Positive end of the 595D', 'Marked by a small nib of tantalum wire'] : ['Printed on Vishay parts', K === 'A'
+          ? `Band at the positive end, the letter ${r.mark?.[0] || ref.voltLetter[r.volts]} for ${r.volts} V and the code ${r.mark?.[1] || r.code}`
           : `Band at the positive end, ${C} for µF and ${r.volts === 6.3 ? '6 for 6.3 V' : `${r.volts} for volts`}`],
       ].filter(Boolean),
     });
 
-    const intro = poly
+    const intro = tantSeriesIntro(r, K) || (poly
       ? `Vishay lists this size as a polymer tantalum, the T55 series: ${part} followed by an ESR code. Its limits at 25 °C:`
       : same
         ? `Vishay's standard part in this size is ${part}. ${r.tol === '±20 %' ? 'X0 means ±20 %' : 'X9 means ±10 % (X0 is ±20 %)'}, ${tantVolt(r.volts)} is ${r.volts} V, ${K} the case and 2TE3 a 7-inch reel with lead-free terminals. Its limits at 25 °C:`
-        : `Vishay's 293D and TR3 datasheets list no ${C} µF case ${K} part at ${V} V. The next voltage up is ${r.volts} V, as ${part}. A part with a higher voltage rating in the same case also works on a lower-voltage circuit, with more margin. Its limits at 25 °C:`;
+        : `Vishay's 293D and TR3 datasheets list no ${C} µF case ${K} part at ${V} V. The next voltage up is ${r.volts} V, as ${part}. A part with a higher voltage rating in the same case also works on a lower-voltage circuit, with more margin. Its limits at 25 °C:`);
+    const lowEsr = r.tr3 ? ['TR3', r.tr3[0] === r.tr3[1] ? [r.tr3[0]] : r.tr3] : r.lowEsr ? [r.lowEsr.series, r.lowEsr.esr] : null;
     sections.push({
       heading: `Maker's limits: Vishay ${part}`,
       paras: [intro],
       rows: [
-        ['Rated voltage', poly ? `${r.volts} V up to +105 °C` : `${r.volts} V up to +85 °C, falling to ${ref.category125[r.volts]} V at +125 °C`],
+        ['Rated voltage', poly ? `${r.volts} V up to +105 °C` : `${r.volts} V up to +85 °C, falling to ${v125} V at +125 °C`],
         ['Tolerance', r.tol],
         ['Max. leakage current', `${num(r.dcl)} µA at rated voltage`],
         ['Max. dissipation factor', `${num(r.df)} % at 120 Hz`],
         ['Max. ESR', `${range(r.esr, 'Ω')} at 100 kHz${r.esr.length > 1 ? ', depending on the version' : ''}`],
         ['Max. ripple current', `${range(r.ripple, 'A')} RMS at 100 kHz`],
-        r.tr3 ? ['Low-ESR version', `Vishay TR3 series, ${range(r.tr3[0] === r.tr3[1] ? [r.tr3[0]] : r.tr3, 'Ω')} in the same case at ${r.volts} V`] : null,
+        lowEsr ? ['Low-ESR version', `Vishay ${lowEsr[0]} series, ${range(lowEsr[1], 'Ω')} in the same case at ${r.volts} V`] : null,
       ].filter(Boolean),
       note: `These are Vishay's limits for its own part. We list this capacitor by value, so tell us the make, tolerance and ESR you need when you ask for a quote.`,
     });
 
-    const up = [4, 6.3, 10, 16, 25, 35].filter(v => v > V).map(v => page(K, C, v) && { href: page(K, C, v), label: `${C}uF ${v}V tantalum, case ${K}` }).filter(Boolean).slice(0, 2);
+    const up = TANT_VOLTS.filter(v => v > V).map(v => page(K, C, v) && { href: page(K, C, v), label: `${C}uF ${v}V tantalum, case ${K}` }).filter(Boolean).slice(0, 2);
+    // Vishay's advice for this rating, as a sentence.
+    const advice = r.work ? `For the TMCM series Vishay recommends no more than ${num(r.work)} V on a ${V} V part, below +85 °C.` : tantRail[V];
     sections.push({
       heading: `What supply voltage a ${V} V part suits`,
       paras: poly
         ? [`${V} V is the limit, not the working voltage. Polymer tantalum capacitors need less margin than the standard manganese dioxide type: Vishay recommends no more than ${ref.polymerMax[V]} V on a ${V} V part, up to +105 °C.`,
           `If your make is a standard tantalum, keep to about half its rating instead.`]
-        : [`${V} V is the limit, not the working voltage. Vishay advises running solid tantalum capacitors at about half their rating, for reliability and to guard against sudden failure. ${tantRail[V]}`,
-          `Above +85 °C the limit itself falls, to ${ref.category125[V]} V at +125 °C for a ${V} V part.`],
+        : [`${V} V is the limit, not the working voltage. ${r.work ? '' : 'Vishay advises running solid tantalum capacitors at about half their rating, for reliability and to guard against sudden failure. '}${advice}`,
+          `Above +85 °C the limit itself falls, to ${r.v125 ?? ref.category125[V]} V at +125 °C for a ${V} V part.`],
       links: up,
     });
 
-    const elec = `capacitor/electrolytic-${String(C).replace('.', 'p')}uf-${V}v-capacitor`;
     sections.push({
-      heading: 'Polarity: the band is the positive end',
-      paras: ['Tantalum capacitors are polarised. The band printed on the case marks the anode, the positive end. On aluminium electrolytic capacitors the stripe marks the negative lead, so check which type you are fitting. Reverse voltage damages the capacitor.'],
-      links: slugs.has(elec) ? [{ href: `/product/${elec}`, label: `${C}uF ${V}V radial electrolytic` }] : [],
+      heading: coated ? 'Polarity: finding the positive end' : 'Polarity: the band is the positive end',
+      paras: [`Tantalum capacitors are polarised. ${coated ? 'On molded parts the' : 'The'} band printed on the case marks the anode, the positive end. ${coated ? 'Vishay\'s coated 595D has a small nib of tantalum wire at that end instead. ' : ''}On aluminium electrolytic capacitors the stripe marks the negative lead, so check which type you are fitting. Reverse voltage damages the capacitor.`],
+      links: slugs.has(elecSlug(C, V)) ? [{ href: `/product/${elecSlug(C, V)}`, label: `${C}uF ${V}V radial electrolytic` }] : [],
     });
 
     const others = ['A', 'B', 'C', 'D'].filter(k => k !== K && page(k, C, V));
     if (others.length) {
       const line = (k) => {
         const q = ref.rows[`${k}|${C}|${V}`];
-        used.add(q.series === 'T55' ? sT55 : s293);
-        return `${mm3(ref.cases[k])}; ${range(q.esr, 'Ω')} ESR, ${range(q.ripple, 'A')} ripple${q.series === 'T55' ? ' (polymer)' : ''}${q.volts !== V ? ` (${q.volts} V part)` : ''}`;
+        used.add(ref.sources[q.src]);
+        return tantLine(ref, q, k, V);
       };
       sections.push({
         heading: `${C} µF ${V} V in other case sizes`,
-        paras: [`The same value is listed in ${others.length > 1 ? 'cases' : 'case'} ${listJoin(others)}. A larger case usually has lower ESR and carries more ripple current; a smaller one saves board space. Vishay's limits side by side:`],
+        paras: [`The same value is listed in ${caseList(others)}. A larger case usually has lower ESR and carries more ripple current; a smaller one saves board space. Vishay's limits side by side:`],
         rows: [K, ...others].sort().map(k => [`Case ${k}${k === K ? ' (this page)' : ''}`, line(k)]),
         links: others.map(k => ({ href: page(k, C, V), label: `${C}uF ${V}V tantalum, case ${k}` })),
       });
     }
 
-    p.faqs = (p.faqs || []).map(f => (/^What EIA case size/.test(f.q) ? { q: f.q, a: `Case ${K}, EIA ${box.eia}: ${box.l.toFixed(1)} x ${box.w.toFixed(1)} mm and ${box.h.toFixed(1)} mm high.` }
-      : /^What voltage rating does it support/.test(f.q) ? { q: f.q, a: `It is rated for ${V}V. That is the limit, so choose a supply voltage below it.` } : f));
     p.metaDescription = String(p.metaDescription || '').replace(`EIA case ${K}.`, `EIA case ${K} (${box.eia}), value code ${r.code}.`);
-    addTo(p, sections, [s293, sTr3, sT55, sPerf].filter(x => used.has(x)), [
+    addTo(p, sections, ref.sources.filter(x => used.has(x)), [
       { q: `What is the code for a ${C}uF tantalum capacitor?`, a: `${codeText}, which is ${pF} or ${C} µF. Makers use it in part numbers, such as Vishay's ${part}${poly ? ' series' : ''}.` },
       { q: `What supply voltage can I use a ${V}V tantalum capacitor on?`, a: poly
         ? `Up to ${ref.polymerMax[V]} V for a polymer type such as Vishay's T55, up to +105 °C. For a standard tantalum capacitor keep to about half the rating.`
-        : `${V} V is the absolute limit. Vishay advises using about half the rating. ${tantRail[V]}` },
-      { q: 'Which end of a tantalum capacitor is positive?', a: 'The end with the printed band. This is the opposite of an aluminium electrolytic capacitor, where the stripe marks the negative lead.' },
+        : `${V} V is the absolute limit. ${r.work ? '' : 'Vishay advises using about half the rating. '}${advice}` },
+      { q: 'Which end of a tantalum capacitor is positive?', a: coated
+        ? 'On molded parts, the end with the printed band. On Vishay\'s coated 595D, the end with the small nib of tantalum wire. An aluminium electrolytic capacitor is the opposite: its stripe marks the negative lead.'
+        : 'The end with the printed band. This is the opposite of an aluminium electrolytic capacitor, where the stripe marks the negative lead.' },
     ]);
-    n++;
   }
   return n;
 }
@@ -749,11 +896,12 @@ function tantalumCategoryGuide(products, ref) {
   const example = { A: ['A', 10, 16], B: ['B', 33, 10], C: ['C', 10, 35], D: ['D', 220, 10] };
   const common = [['A', 1, 35], ['A', 4.7, 16], ['A', 10, 16], ['B', 10, 25], ['C', 10, 35], ['B', 22, 16], ['C', 22, 25], ['B', 33, 10], ['C', 47, 16], ['D', 47, 25], ['B', 100, 6.3], ['C', 100, 10], ['D', 100, 16], ['C', 150, 6.3], ['D', 220, 10]]
     .map(([k, c, v]) => ({ k, c, v, r: ref.rows[`${k}|${c}|${v}`] })).filter(x => x.r && x.r.volts === x.v && x.r.series === '293D');
+  const topVolts = [6.3, 10, 16, 25, 35];
   const codes = [['104', 0.1], ['105', 1], ['475', 4.7], ['106', 10], ['226', 22], ['336', 33], ['476', 47], ['107', 100], ['157', 150], ['227', 220]];
   return {
     updated: UPDATED,
     heading: 'Tantalum Capacitor Case Sizes A, B, C, D and E Compared',
-    intro: `We list ${count} SMD tantalum capacitors in cases A to D, from 0.1 µF to 220 µF and 4 V to 35 V. The case letter fixes the footprint. The figures on this page come from Vishay's datasheets for its 293D, TR3 and T55 parts; most makers use the same letters for cases A to D.`,
+    intro: `We list ${count} SMD tantalum capacitors in cases A to D, from 0.1 µF to 220 µF and 4 V to 35 V. The case letter fixes the footprint. The figures on this page come from Vishay's product table and its datasheets for 293D, TR3 and T55 parts; most makers use the same letters for cases A to D.`,
     sections: [
       {
         heading: 'Case A vs case B vs case C vs case D',
@@ -769,6 +917,18 @@ function tantalumCategoryGuide(products, ref) {
           'A larger case holds more capacitance at a higher voltage, usually has lower ESR and carries more ripple current. A smaller case saves board space. Cases have different pads, so a B part does not fit an A or C footprint.',
           'Cases D and E share one footprint. E is taller, so check the height above the board before you swap them. Some makers call the taller size X.',
         ],
+      },
+      {
+        heading: 'Largest value made in each case',
+        paras: ['The higher the voltage, the less capacitance fits into a case. These are the largest values in Vishay\'s range:'],
+        table: {
+          head: ['Case', ...topVolts.map(v => `${v} V`)],
+          rows: ['A', 'B', 'C', 'D', 'E'].map(k => [k, ...topVolts.map((v) => {
+            const c = tantValues(ref, k, v).at(-1);
+            return cell(k, c, v, `${c} µF`);
+          })]),
+        },
+        note: 'Small values go the other way: Vishay makes 0.1 µF only in case A, 0.22 and 0.33 µF in cases A and B, and 0.47 µF in cases A, B and C. Sizes outside these limits are marked On Request in our list, and each of those pages shows the nearest sizes made. Other makers\' ranges differ, so send us the part number on your BOM.',
       },
       {
         heading: 'Which voltage rating for which supply?',
@@ -815,10 +975,11 @@ function tantalumCategoryGuide(products, ref) {
     faqs: [
       { q: 'What is the difference between case A, case B and case C tantalum capacitors?', a: 'The size. Case A is 3.2 x 1.6 mm, case B 3.5 x 2.8 mm and case C 6.0 x 3.2 mm. The larger the case, the more capacitance and voltage it can hold, and the lower its ESR usually is. Each has its own footprint.' },
       { q: 'What does 107 mean on a tantalum capacitor?', a: '10 followed by seven zeros in picofarads, which is 100 µF. In the same way 106 is 10 µF and 105 is 1 µF.' },
+      { q: 'What is the largest tantalum capacitor in case A?', a: `It depends on the voltage. Vishay's largest values in case A are ${listJoin(TANT_VOLTS.map(v => `${tantValues(ref, 'A', v).at(-1)} µF at ${v} V`))}.` },
       { q: 'Can I replace a tantalum capacitor with one of a higher voltage?', a: 'Yes, if the capacitance and case are the same. A higher rating adds margin. Compare the ESR as well, because some regulator circuits depend on it.' },
       { q: 'Do you supply SMD tantalum capacitors in bulk?', a: 'Yes. We supply cases A to D from Mumbai to customers across India, with a GST invoice. Send the value, voltage, case and quantity for a quote.' },
     ],
-    sources: [s293, sTr3, sT55, sPerf],
+    sources: [s293, sTr3, sT55, sPerf, tantSource(ref, undefined)],
   };
 }
 

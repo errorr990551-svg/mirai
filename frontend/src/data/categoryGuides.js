@@ -781,7 +781,7 @@ export const categoryGuides = {
   "tantalum-capacitor": {
     "updated": "2026-12-29",
     "heading": "Tantalum Capacitor Case Sizes A, B, C, D and E Compared",
-    "intro": "We list 384 SMD tantalum capacitors in cases A to D, from 0.1 µF to 220 µF and 4 V to 35 V. The case letter fixes the footprint. The figures on this page come from Vishay's datasheets for its 293D, TR3 and T55 parts; most makers use the same letters for cases A to D.",
+    "intro": "We list 384 SMD tantalum capacitors in cases A to D, from 0.1 µF to 220 µF and 4 V to 35 V. The case letter fixes the footprint. The figures on this page come from Vishay's product table and its datasheets for 293D, TR3 and T55 parts; most makers use the same letters for cases A to D.",
     "sections": [
       {
         "heading": "Case A vs case B vs case C vs case D",
@@ -847,6 +847,113 @@ export const categoryGuides = {
           "A larger case holds more capacitance at a higher voltage, usually has lower ESR and carries more ripple current. A smaller case saves board space. Cases have different pads, so a B part does not fit an A or C footprint.",
           "Cases D and E share one footprint. E is taller, so check the height above the board before you swap them. Some makers call the taller size X."
         ]
+      },
+      {
+        "heading": "Largest value made in each case",
+        "paras": [
+          "The higher the voltage, the less capacitance fits into a case. These are the largest values in Vishay's range:"
+        ],
+        "table": {
+          "head": [
+            "Case",
+            "6.3 V",
+            "10 V",
+            "16 V",
+            "25 V",
+            "35 V"
+          ],
+          "rows": [
+            [
+              "A",
+              {
+                "text": "100 µF",
+                "href": "/product/capacitor/tantalum-casea-100uf-6.3v-capacitor"
+              },
+              {
+                "text": "47 µF",
+                "href": "/product/capacitor/tantalum-casea-47uf-10v-capacitor"
+              },
+              {
+                "text": "22 µF",
+                "href": "/product/capacitor/tantalum-casea-22uf-16v-capacitor"
+              },
+              {
+                "text": "10 µF",
+                "href": "/product/capacitor/tantalum-casea-10uf-25v-capacitor"
+              },
+              {
+                "text": "2.2 µF",
+                "href": "/product/capacitor/tantalum-casea-2p2uf-35v-capacitor"
+              }
+            ],
+            [
+              "B",
+              {
+                "text": "220 µF",
+                "href": "/product/capacitor/tantalum-caseb-220uf-6.3v-capacitor"
+              },
+              {
+                "text": "100 µF",
+                "href": "/product/capacitor/tantalum-caseb-100uf-10v-capacitor"
+              },
+              {
+                "text": "47 µF",
+                "href": "/product/capacitor/tantalum-caseb-47uf-16v-capacitor"
+              },
+              {
+                "text": "22 µF",
+                "href": "/product/capacitor/tantalum-caseb-22uf-25v-capacitor"
+              },
+              {
+                "text": "10 µF",
+                "href": "/product/capacitor/tantalum-caseb-10uf-35v-capacitor"
+              }
+            ],
+            [
+              "C",
+              "330 µF",
+              {
+                "text": "220 µF",
+                "href": "/product/capacitor/tantalum-casec-220uf-10v-capacitor"
+              },
+              {
+                "text": "100 µF",
+                "href": "/product/capacitor/tantalum-casec-100uf-16v-capacitor"
+              },
+              {
+                "text": "33 µF",
+                "href": "/product/capacitor/tantalum-casec-33uf-25v-capacitor"
+              },
+              "15 µF"
+            ],
+            [
+              "D",
+              "680 µF",
+              "330 µF",
+              {
+                "text": "220 µF",
+                "href": "/product/capacitor/tantalum-cased-220uf-16v-capacitor"
+              },
+              {
+                "text": "100 µF",
+                "href": "/product/capacitor/tantalum-cased-100uf-25v-capacitor"
+              },
+              {
+                "text": "47 µF",
+                "href": "/product/capacitor/tantalum-cased-47uf-35v-capacitor"
+              }
+            ],
+            [
+              "E",
+              "1000 µF",
+              "470 µF",
+              "470 µF",
+              "150 µF",
+              "150 µF"
+            ]
+          ]
+        },
+        "note": "Small values go the other way: Vishay makes 0.1 µF only in case A, 0.22 and 0.33 µF in cases A and B, and 0.47 µF in cases A, B and C. Sizes outside these limits are marked On Request in our list, and each of those pages shows the nearest sizes made. Other makers' ranges differ, so send us the part number on your BOM."
       },
       {
         "heading": "Which voltage rating for which supply?",
@@ -1139,6 +1246,10 @@ export const categoryGuides = {
         "a": "10 followed by seven zeros in picofarads, which is 100 µF. In the same way 106 is 10 µF and 105 is 1 µF."
       },
       {
+        "q": "What is the largest tantalum capacitor in case A?",
+        "a": "It depends on the voltage. Vishay's largest values in case A are 220 µF at 4 V, 100 µF at 6.3 V, 47 µF at 10 V, 22 µF at 16 V, 10 µF at 25 V and 2.2 µF at 35 V."
+      },
+      {
         "q": "Can I replace a tantalum capacitor with one of a higher voltage?",
         "a": "Yes, if the capacitance and case are the same. A higher rating adds margin. Compare the ESR as well, because some regulator circuits depend on it."
       },
@@ -1175,6 +1286,12 @@ export const categoryGuides = {
         "docNumber": "40192",
         "revision": "05-Nov-2025",
         "url": "https://www.vishay.com/docs/40192/typperfmoldchipcaps.pdf"
+      },
+      {
+        "maker": "Vishay",
+        "title": "Tantalum capacitors: product table",
+        "revision": "checked 29-Dec-2026",
+        "url": "https://www.vishay.com/en/capacitors/tantalum/"
       }
     ]
   },

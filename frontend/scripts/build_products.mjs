@@ -1100,7 +1100,7 @@ const passiveCategories = [
     name: 'Capacitors (SMD Ceramic & MLCC)',
     slug: 'capacitor',
     metaTitle: 'Capacitors Distributor India | MLCC, Electrolytic, Tantalum',
-    metaDescription: '900+ capacitors in stock in India: MLCC from 0402 to 1812, radial aluminium electrolytics up to 10,000uF and SMD tantalum in cases A to D. GST invoice.',
+    metaDescription: 'Buy capacitors in India: 900+ types, MLCC from 0402 to 1812, radial aluminium electrolytics up to 10,000uF and SMD tantalum in cases A to D. GST invoice.',
     h1: 'Capacitors Catalog – Ceramic, Electrolytic and Tantalum',
     h2Tags: 'Capacitor Types, MLCC Packages, Dielectric Ratings, Request a Quote',
     primaryKeyword: 'capacitor distributor India',
