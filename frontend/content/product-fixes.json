@@ -1,5 +1,5 @@
 {
- "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json). \"related\" adds links under \"See Also\": [{ part, label, slug }]. A replaced picture gets a new file name (-v2), because Cloudflare and browsers keep the old file for 7 days. A picture field set to \"\" takes that picture off the page.",
+ "_about": "Corrections to the Excel brief's product text (extracted_products.json). Each entry with \"verified\": true was checked line by line against the maker's datasheet named in \"source\" on \"checked\". Applied by scripts/build_products.mjs. Each \"set\" value is the full corrected text of that brief field; entries with \"verified\": false fix or remove claims without a datasheet in hand and show no \"checked\" note. A \"Category\" and \"URL Slug\" pair moves a row out of the wrong category (old URL 301s via src/data/legacyRedirects.json). \"guideSources\" names the datasheets behind a \"guide\" and \"moreFaqs\" when they belong to other parts (a page about equivalents), so those show on an unverified entry too. \"updated\" is the day the page text changed, for the sitemap. \"related\" adds links under \"See Also\": [{ part, label, slug }]. A replaced picture gets a new file name (-v2), because Cloudflare and browsers keep the old file for 7 days. A picture field set to \"\" takes that picture off the page.",
  "SN74LS06N": {
   "checked": "2026-12-17",
   "verified": true,
@@ -1770,11 +1770,117 @@
   ]
  },
  "17N80C3": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-29",
+  "updated": "2026-12-29",
   "verified": false,
   "set": {
-   "Pinout Image Filename": "17n80c3-pinout-diagram-v2.webp"
-  }
+   "Alternatives": "SPP17N80C3, SPA17N80C3, STP18NM80, FCPF290N80",
+   "Meta Title (≤60 chars)": "17N80C3 – 800V 17A CoolMOS MOSFET, Equivalents | Mirai",
+   "Meta Description (≤160 chars)": "17N80C3 (SPP17N80C3, SPA17N80C3) 800V 17A CoolMOS MOSFET from Mirai, Mumbai. ST and onsemi equivalents compared: STP18NM80, FCPF290N80. GST invoice.",
+   "FAQ Q2": "What are the voltage and current ratings of the 17N80C3?",
+   "FAQ A2": "800V from drain to source and 17A of drain current at a case temperature of 25°C, with a maximum on-resistance of 0.29 ohm.",
+   "Pinout Image Filename": "17n80c3-pinout-diagram-v2.webp",
+   "Datasheet URL": ""
+  },
+  "guideSources": [
+   {
+    "maker": "STMicroelectronics",
+    "title": "STB18NM80, STF18NM80, STP18NM80, STW18NM80: N-channel 800 V MDmesh Power MOSFET",
+    "docNumber": "DS6113",
+    "revision": "Rev 6, October 2025",
+    "url": "https://www.st.com/resource/en/datasheet/stp18nm80.pdf"
+   },
+   {
+    "maker": "onsemi",
+    "title": "FCPF290N80: N-channel SUPERFET II MOSFET, 800 V, 17 A",
+    "docNumber": "FCPF290N80/D",
+    "revision": "Rev. 2, January 2024",
+    "url": "https://www.onsemi.com/pdf/datasheet/fcpf290n80-d.pdf"
+   },
+   {
+    "maker": "onsemi",
+    "title": "FCP290N80: N-channel SuperFET II MOSFET, 800 V, 17 A",
+    "docNumber": "FCP290N80",
+    "revision": "Rev. 1.0, December 2015",
+    "url": "https://www.onsemi.com/pdf/datasheet/fcp290n80-d.pdf"
+   }
+  ],
+  "guide": [
+   {
+    "heading": "17N80C3 equivalents from ST and onsemi",
+    "paras": [
+     "17N80C3 is the core of the part number. The full Infineon name gives the package: SPP17N80C3 is TO-220, SPA17N80C3 is an insulated TO-220, SPB17N80C3 is TO-263 and SPW17N80C3 is TO-247. Check which one is printed on your part, because the package decides which equivalent fits."
+    ],
+    "rows": [
+     [
+      "STP18NM80 (ST), TO-220",
+      "800 V, 17 A, 295 mΩ maximum, gate charge 70 nC typical, 190 W"
+     ],
+     [
+      "STW18NM80 (ST), TO-247",
+      "Same ratings as the STP18NM80"
+     ],
+     [
+      "STB18NM80 (ST), D²PAK (TO-263)",
+      "Same ratings as the STP18NM80"
+     ],
+     [
+      "STF18NM80 (ST), insulated TO-220FP",
+      "800 V, 17 A, 295 mΩ maximum, 40 W, insulated to 2.5 kV"
+     ],
+     [
+      "FCPF290N80 (onsemi), insulated TO-220F",
+      "800 V, 17 A, 290 mΩ maximum, gate charge 58 nC typical, 40 W"
+     ],
+     [
+      "FCP290N80 (onsemi), TO-220",
+      "800 V, 17 A, 290 mΩ maximum, 212 W. Discontinued, so only for repairs"
+     ]
+    ],
+    "note": "Currents are at a case temperature of 25 °C. The insulated parts get rid of less heat, so they reach 17 A only while the chip stays below 150 °C."
+   },
+   {
+    "heading": "Before you fit an equivalent",
+    "paras": [
+     "These parts share the main ratings, not every detail. Compare these points with your circuit:"
+    ],
+    "rows": [
+     [
+      "Gate drive",
+      "All are specified at 10 V. The MOSFET starts to turn on with 3 V to 5 V on the gate (ST) or 2.5 V to 4.5 V (onsemi). The gate limit is ±30 V for ST and ±20 V DC for onsemi"
+     ],
+     [
+      "Switching speed",
+      "A part with less gate charge switches faster and can make more noise, so the gate resistor may need a new value"
+     ],
+     [
+      "Heatsink",
+      "The metal tab of a TO-220 or TO-247 part is connected to the drain and needs an insulator. TO-220FP and TO-220F are already insulated"
+     ],
+     [
+      "Bridge circuits",
+      "Compare the reverse recovery of the body diode as well"
+     ]
+    ],
+    "note": "Send the full marking, the circuit (for example PFC or flyback) and the quantity. We quote the original number or an equivalent, and you approve any change first. For circuits that need less current, see these 800 V parts:",
+    "links": [
+     {
+      "href": "/product/mosfet-transistor/tk10a80e",
+      "label": "TK10A80E, 800 V 10 A"
+     },
+     {
+      "href": "/product/mosfet-transistor/fqp8n80c",
+      "label": "FQP8N80C, 800 V 8 A"
+     }
+    ]
+   }
+  ],
+  "moreFaqs": [
+   {
+    "q": "Which equivalent of the 17N80C3 can I buy in India?",
+    "a": "For a TO-220 part, ask for the STP18NM80 from STMicroelectronics: 800V, 17A, 0.295 ohm maximum, and in production. For an insulated part, ask for the STF18NM80 or the FCPF290N80 from onsemi. We are an authorized distributor for ST and onsemi, quote these parts on request and deliver across India with a GST invoice."
+   }
+  ]
  },
  "20D511K": {
   "checked": "2026-12-23",

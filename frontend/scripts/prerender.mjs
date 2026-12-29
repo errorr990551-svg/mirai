@@ -1957,7 +1957,7 @@ cityPages.forEach(page => {
         ${sec.intro ? `<p style="margin-top: 10px; color: #334155;">${sec.intro}</p>` : ''}
         ${(sec.items || []).map(it => `
           <div style="margin-top: 16px;">
-            <h3>${it.h3}</h3>
+            <h3>${it.href ? `<a href="${it.href}">${it.h3}</a>` : it.h3}</h3>
             <p style="margin-top: 6px; line-height: 1.7; color: #475569;">${it.content}</p>
           </div>
         `).join('')}

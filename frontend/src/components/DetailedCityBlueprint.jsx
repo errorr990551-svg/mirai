@@ -251,10 +251,10 @@ const DetailedCityBlueprint = ({
                     </ul>
                   </div>
                   <Link 
-                    to="/products/smd-ceramic-capacitor" 
+                    to="/products/passive-components" 
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800 pt-4 border-t border-slate-100"
                   >
-                    Browse 1,700+ Passive SKUs <ArrowRight className="w-3.5 h-3.5" />
+                    Browse Passive Components <ArrowRight className="w-3.5 h-3.5" />
                   </Link>
                 </div>
               )}
@@ -513,7 +513,9 @@ const DetailedCityBlueprint = ({
                   <div key={iIdx} className="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm text-left flex flex-col justify-between">
                     <div>
                       <h3 className="font-heading font-bold text-base text-slate-900 mb-2">
-                        {item.h3}
+                        {item.href ? (
+                          <Link to={item.href} className="text-mirai-primary underline underline-offset-4 decoration-blue-200 hover:text-blue-800">{item.h3}</Link>
+                        ) : item.h3}
                       </h3>
                       <p className="text-slate-600 text-sm leading-relaxed">
                         {item.content}

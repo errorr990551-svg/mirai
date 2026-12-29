@@ -9,7 +9,7 @@
 
 import { icFamilies } from '../src/data/icFamilies.js';
 
-const num = (v) => String(Number(v));
+export const num = (v) => String(Number(v));
 // "Diodes Incorporated's", "STMicroelectronics'"
 const poss = (name) => (/s$/.test(name) ? `${name}'` : `${name}'s`);
 
@@ -433,7 +433,7 @@ export function addRelayGuides(products) {
 // the JEDEC 1N4728A-1N4764A limits from Microchip's datasheet and SOD-123 (500 mW) pages get
 // onsemi's MMSZ52xxB limits, both from content/zener-reference.json; SOD-323 (0.3 W) pages have
 // no matching reference series there and get the general sections only.
-const E24 = [1.0, 1.1, 1.2, 1.3, 1.5, 1.6, 1.8, 2.0, 2.2, 2.4, 2.7, 3.0, 3.3, 3.6, 3.9, 4.3, 4.7, 5.1, 5.6, 6.2, 6.8, 7.5, 8.2, 9.1];
+export const E24 = [1.0, 1.1, 1.2, 1.3, 1.5, 1.6, 1.8, 2.0, 2.2, 2.4, 2.7, 3.0, 3.3, 3.6, 3.9, 4.3, 4.7, 5.1, 5.6, 6.2, 6.8, 7.5, 8.2, 9.1];
 // Largest E24 value at or below x (so the current is at least the design value).
 const e24Below = (x) => {
   const dec = 10 ** Math.floor(Math.log10(x));
@@ -443,7 +443,7 @@ const e24Below = (x) => {
 };
 const fmtW = (w) => (w >= 1 ? `${num(w)} W` : `${Math.round(w * 1000)} mW`);
 const fmtP = (w) => `${Number(w.toFixed(w < 0.1 ? 3 : 2))} W`;
-const fmtR = (r) => (r >= 1000 ? `${num(r / 1000)} kΩ` : `${num(r)} Ω`);
+export const fmtR = (r) => (r >= 1000 ? `${num(r / 1000)} kΩ` : `${num(r)} Ω`);
 const ZENER_PKG = { 'do-41': 'DO-41', 'sod-123': 'SOD-123', 'sod-323': 'SOD-323' };
 const ZENER_POWER = { 'do-41': 1, 'sod-123': 0.5, 'sod-323': 0.3 };
 const zSlug = (v) => String(v).replace('.', 'p');
@@ -643,7 +643,7 @@ export function addTerminalBlockGuides(products) {
 // src/data/categoryGuides.js). Ranges are worked out from the catalog, so the text follows the
 // listings; part numbers, test currents and marking codes come from the datasheets in
 // content/zener-reference.json. Table cells are strings or { text, href }.
-const listJoin = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+export const listJoin = (xs) => (xs.length < 2 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
 const sortNum = (xs) => [...xs].sort((a, b) => Number(a) - Number(b));
 
 const TB_INCH = { '2.54': '0.1 inch', '3.81': '0.15 inch', '5.08': '0.2 inch', '7.62': '0.3 inch' };

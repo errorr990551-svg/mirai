@@ -13,6 +13,7 @@ import { fileURLToPath, pathToFileURL } from 'url';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import { isAuthorizedBrand } from '../src/utils/brandAuth.js';
 import { addTvsGuides, addElectrolyticGuides, addSwitchGuides, addRelayGuides, addZenerGuides, addTerminalBlockGuides, buildCategoryGuides } from './product_guides.mjs';
+import { addTantalumGuides, addChipResistorGuides, addThroughHoleResistorGuides, addInductorGuides, addCeramicGuides, addLedGuides, buildPassiveCategoryGuides } from './passive_guides.mjs';
 import XLSX from 'xlsx';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -320,7 +321,7 @@ const masterProducts = masterData.map(raw => {
       { q: raw['FAQ Q2'] || '', a: (raw['FAQ A2'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
       { q: raw['FAQ Q3'] || '', a: (raw['FAQ A3'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
       // Extra questions written from the datasheet in content/product-fixes.json.
-      ...(raw.__fix?.verified ? raw.__fix.moreFaqs || [] : []),
+      ...(raw.__fix?.verified || raw.__fix?.guideSources ? raw.__fix.moreFaqs || [] : []),
     ].filter(faq => faq.q),
     heroImage: {
       filename: raw['Hero Image Filename'] || '',
@@ -342,8 +343,11 @@ const masterProducts = masterData.map(raw => {
     fbtLinks,
     // "source" is one datasheet or a list (a part made by two of the listed makers).
     specCheck: raw.__fix?.verified && raw.__fix.source ? { checked: raw.__fix.checked, sources: [].concat(raw.__fix.source) } : null,
-    // Reference sections written from the same datasheet (content/product-fixes.json "guide").
-    guide: raw.__fix?.verified && raw.__fix.guide?.length ? { sections: raw.__fix.guide, sources: [].concat(raw.__fix.source) } : undefined,
+    // Reference sections written from the same datasheet, or from the ones "guideSources" names
+    // (content/product-fixes.json "guide").
+    guide: raw.__fix?.guide?.length && (raw.__fix.verified || raw.__fix.guideSources)
+      ? { sections: raw.__fix.guide, sources: [].concat(raw.__fix.guideSources || raw.__fix.source) } : undefined,
+    updated: raw.__fix?.updated,
     titleSet: Boolean(raw.__fix?.set?.['Meta Title (≤60 chars)']),
     descSet: Boolean(raw.__fix?.set?.['Meta Description (≤160 chars)']),
   };
@@ -723,6 +727,13 @@ const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
   const zenerRef = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'zener-reference.json'), 'utf8'));
   console.log(`    Zener sections: ${addZenerGuides(products, zenerRef)} pages`);
   console.log(`    Terminal block sections: ${addTerminalBlockGuides(products)} pages`);
+  const readRef = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', file), 'utf8'));
+  console.log(`    Tantalum capacitor sections: ${addTantalumGuides(products, readRef('tantalum-reference.json'))} pages`);
+  console.log(`    Ceramic capacitor sections: ${addCeramicGuides(products, readRef('ceramic-reference.json'))} pages`);
+  console.log(`    SMD resistor sections: ${addChipResistorGuides(products, readRef('resistor-reference.json'))} pages`);
+  console.log(`    Through-hole resistor sections: ${addThroughHoleResistorGuides(products)} pages`);
+  console.log(`    Inductor sections: ${addInductorGuides(products, readRef('inductor-reference.json'))} pages`);
+  console.log(`    LED sections: ${addLedGuides(products)} pages`);
 }
 if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts.length - products.length} product pages`);
 
@@ -1105,13 +1116,13 @@ const passiveCategories = [
     id: 'passive-components',
     name: 'Passive Components',
     slug: 'passive-components',
-    metaTitle: 'Passive Electronic Components Distributor India | Resistors & Capacitors — Mirai',
-    metaDescription: 'Buy passive components in bulk across India: 2,600+ resistors, ceramic, electrolytic and tantalum capacitors and SMD inductors in stock, with GST invoice.',
-    h1: 'Passive Electronic Components Catalog',
+    metaTitle: 'Passive Components Distributor in Mumbai, India | Mirai',
+    metaDescription: 'Passive components distributor and stockist in Mumbai: 2,600+ resistors, ceramic, electrolytic and tantalum capacitors and inductors, supplied across India.',
+    h1: 'Passive Components Distributor in Mumbai, India',
     h2Tags: 'Passive Components Overview, Resistors, Capacitors, OEM Sourcing',
     primaryKeyword: 'passive components distributor India',
     lsiKeywords: 'buy passive components online, SMD resistors and capacitors Mumbai, electronics manufacturing components',
-    description: 'Mirai Technologies supplies over 2,600 passive component SKUs: SMD chip and axial through-hole resistors, SMD ceramic (MLCC), radial electrolytic and SMD tantalum capacitors, and SMD inductors, for industrial and consumer electronics manufacturing.',
+    description: 'Mirai Technologies is a passive components distributor on Lamington Road, Mumbai. We list over 2,600 parts: SMD chip and axial through-hole resistors, SMD ceramic (MLCC), radial electrolytic and SMD tantalum capacitors, and SMD inductors, for industrial and consumer electronics manufacturing across India.',
     featuredProducts: [],
     filters: 'Category, Package, Spec',
     sortOptions: 'Popularity, Name A-Z',
@@ -1173,12 +1184,12 @@ const passiveCategories = [
     id: 'tantalum-capacitor',
     name: 'SMD Tantalum Capacitors',
     slug: 'tantalum-capacitor',
-    metaTitle: 'SMD Tantalum Capacitors Distributor India | Case A-D — Mirai Technologies',
-    metaDescription: 'Buy SMD tantalum capacitors in EIA Case A, B, C and D (0.1uF to 220uF, 4V to 35V) for decoupling and power filtering. GST invoice, pan-India delivery.',
+    metaTitle: 'SMD Tantalum Capacitors: Case A to D Supplier, India | Mirai',
+    metaDescription: 'Buy SMD tantalum capacitors in case A, B, C and D (0.1uF to 220uF, 4V to 35V). Case size chart, value codes and voltage guide. GST invoice, pan-India delivery.',
     h1: 'SMD Tantalum Capacitors (Case A-D)',
     h2Tags: 'Tantalum Capacitor Specifications, EIA Case Sizes, Voltage & Capacitance Ratings',
     primaryKeyword: 'SMD tantalum capacitor distributor India',
-    lsiKeywords: 'case A tantalum cap, case B 10uH tantalum, low ESR tantalum capacitor India, surface mount tantalum',
+    lsiKeywords: 'case A tantalum cap, case B 10uF tantalum, low ESR tantalum capacitor India, surface mount tantalum',
     description: 'SMD tantalum capacitors in EIA case sizes A (3.2 x 1.6 mm), B (3.5 x 2.8 mm), C (6.0 x 3.2 mm) and D (7.3 x 4.3 mm), from 0.1uF to 220uF and 4V to 35V, for decoupling and power filtering.',
     featuredProducts: [],
     filters: 'Package, Capacitance, Voltage Rating',
@@ -1582,8 +1593,13 @@ export const getCategoryById = (id) => categories.find(c => c.id === id || c.slu
 
   // Buying guides for selected category pages, read by ProductsPage.jsx and scripts/prerender.mjs.
   const zenerRefForGuides = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'zener-reference.json'), 'utf8'));
-  const categoryGuides = buildCategoryGuides(gen.products, zenerRefForGuides);
-  fs.writeFileSync(path.join(ROOT, 'src', 'data', 'categoryGuides.js'), `// AUTO-GENERATED by scripts/build_products.mjs from scripts/product_guides.mjs (buildCategoryGuides).
+  const readContent = (file) => JSON.parse(fs.readFileSync(path.join(ROOT, 'content', file), 'utf8'));
+  const categoryGuides = {
+    ...buildCategoryGuides(gen.products, zenerRefForGuides),
+    ...buildPassiveCategoryGuides(gen.products, { tantalum: readContent('tantalum-reference.json'), resistor: readContent('resistor-reference.json') }),
+  };
+  fs.writeFileSync(path.join(ROOT, 'src', 'data', 'categoryGuides.js'), `// AUTO-GENERATED by scripts/build_products.mjs from scripts/product_guides.mjs and
+// scripts/passive_guides.mjs (buildCategoryGuides, buildPassiveCategoryGuides).
 // Buying guides shown under the product grid on these category pages.
 
 export const categoryGuides = ${JSON.stringify(categoryGuides, null, 2)};

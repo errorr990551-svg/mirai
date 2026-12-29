@@ -5,6 +5,7 @@ import { categories, products, getProductsByCategory } from '../src/data/product
 import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
 import { icFamilies } from '../src/data/icFamilies.js';
+import { categoryGuides } from '../src/data/categoryGuides.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -35,7 +36,8 @@ function addUrl(loc, priority = '0.5', changefreq = 'weekly', lastmod = null) {
 
   xml += `  <url>\n`;
   xml += `    <loc>${fullUrl}</loc>\n`;
-  // Only real modification dates; a build date on every URL is ignored by Google
+  // Only real modification dates; a build date on every URL is ignored by Google. After a deploy,
+  // .github/scripts/indexnow.mjs submits the pages whose date changed to Bing.
   if (lastmod) xml += `    <lastmod>${lastmod}</lastmod>\n`;
   xml += `    <changefreq>${changefreq}</changefreq>\n`;
   xml += `    <priority>${priority}</priority>\n`;
@@ -68,17 +70,17 @@ applicationsData.forEach(app => {
 // Add category pages (using getProductsByCategory to capture grouped categories)
 const activeCategories = categories.filter(cat => getProductsByCategory(cat.slug).length > 0);
 activeCategories.forEach(category => {
-  addUrl(`/products/${category.slug}`, '0.7', 'weekly');
+  addUrl(`/products/${category.slug}`, '0.7', 'weekly', categoryGuides[category.id]?.updated);
 });
 
 // Add product pages
 products.forEach(product => {
-  addUrl(`/product/${product.fullSlug}`, '0.6', 'weekly');
+  addUrl(`/product/${product.fullSlug}`, '0.6', 'weekly', product.updated);
 });
 
 // Add IC family guides and the IC part search page
 icFamilies.forEach(f => {
-  addUrl(f.url, '0.8', 'monthly', f.lastReviewed);
+  addUrl(f.url, '0.8', 'monthly', f.updated || f.lastReviewed);
 });
 addUrl('/ic-part-search', '0.7', 'monthly');
 
@@ -92,7 +94,7 @@ addUrl('/market-area', '0.7', 'weekly');
 
 // Add city pages
 cityPages.forEach(page => {
-  addUrl(page.slug, '0.6', 'weekly');
+  addUrl(page.slug, '0.6', 'weekly', page.updated);
 });
 
 xml += `</urlset>\n`;

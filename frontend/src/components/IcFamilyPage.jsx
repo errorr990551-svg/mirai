@@ -137,6 +137,7 @@ export default function IcFamilyPage({ id }) {
                 {b.type === 'text' && b.bullets && <ul className="list-disc pl-5 space-y-1 text-slate-700 mb-3">{b.bullets.map((x, j) => <li key={j}>{x}</li>)}</ul>}
                 {b.type === 'table' && <Table columns={b.columns} rows={b.rows} />}
                 {b.note && <p className="mt-3 text-sm text-slate-500 flex gap-2"><Info className="w-4 h-4 mt-0.5 shrink-0" />{b.note}</p>}
+                {b.links?.map(l => <p key={l.href} className="mt-3"><Link to={l.href} className="font-semibold text-mirai-primary underline">{l.label}</Link></p>)}
                 <SourceRefs ids={b.sources} sources={sources} />
               </section>
             ))}

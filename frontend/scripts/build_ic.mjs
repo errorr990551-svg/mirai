@@ -105,7 +105,7 @@ const index = published.map(f => ({
   id: f.id, url: f.url, name: f.name, h1: f.h1, summary: f.summary,
   category: f.category, categoryLabel: CATEGORY_LABELS[f.category], subcategory: f.subcategory || '',
   makers: [...new Set((f.sources || []).map(s => s.maker))],
-  metaTitle: f.metaTitle, metaDescription: f.metaDescription, lastReviewed: f.lastReviewed,
+  metaTitle: f.metaTitle, metaDescription: f.metaDescription, lastReviewed: f.lastReviewed, updated: f.updated,
   partRegex: f.partRegex || null,
   // Seed query for the part-number search link (the id itself is not always a searchable prefix, e.g. "78xx").
   searchQuery: (f.searchQuery || f.id).toUpperCase(),

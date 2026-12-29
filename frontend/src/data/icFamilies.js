@@ -17,6 +17,7 @@ export const icFamilies = [
   "metaTitle": "74HC595 Shift Register: Pinout, Specs & HC vs HCT | Mirai",
   "metaDescription": "74HC595 shift register from TI, onsemi and ST compared from their datasheets: pinout, cascading, LED current limits, 3.3 V use, HC vs HCT and order codes.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-29",
   "partRegex": "^(SN|SNJ|CD|MC|NLV|XNLV|SC|MM|M|TC|PT|NTE)?(54|74)HCT?595(?![0-9])",
   "searchQuery": "74HC595",
   "partCount": 156

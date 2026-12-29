@@ -18,7 +18,9 @@
   "M74HC595",
   "74HC595 datasheet",
   "shift register IC",
-  "74HC595 price India"
+  "74HC595 price India",
+  "74HC165",
+  "74HC595 vs 74HC165"
  ],
  "summary": "The 74HC595 is an 8-bit serial-in, parallel-out shift register with a separate storage register and 3-state outputs: a few microcontroller pins drive eight outputs, and chips can be chained for more. This guide compares the TI, onsemi and ST datasheets: pin names, timing, output current limits, 3.3 V operation, HC versus HCT, and order codes.",
  "published": "2026-12-09",
@@ -54,6 +56,14 @@
    "docNumber": "SCHS353A",
    "revision": "revised February 2022",
    "url": "https://www.ti.com/lit/ds/symlink/cd74hc595.pdf"
+  },
+  {
+   "id": "ti165",
+   "maker": "Texas Instruments",
+   "title": "SNx4HC165 8-Bit Parallel-Load Shift Registers",
+   "docNumber": "SCLS116H",
+   "revision": "revised December 2015",
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc165.pdf"
   },
   {
    "id": "onsemi",
@@ -406,6 +416,54 @@
   },
   {
    "type": "table",
+   "title": "74HC595 or 74HC165: outputs or inputs",
+   "sources": [
+    "ti",
+    "ti165"
+   ],
+   "intro": "The 74HC165 is the opposite of the 74HC595. The 595 takes serial data in and drives eight outputs. The 165 reads eight inputs and sends them out as serial data. Many boards use both.",
+   "columns": [
+    "",
+    "74HC595",
+    "74HC165"
+   ],
+   "rows": [
+    [
+     "Direction",
+     "Serial in, parallel out",
+     "Parallel in, serial out"
+    ],
+    [
+     "Gives you",
+     "8 more outputs, for LEDs, displays or drivers",
+     "8 more inputs, for switches, keys or sensors"
+    ],
+    [
+     "Control pins",
+     "SRCLK (shift), RCLK (latch), OE, SRCLR",
+     "CLK (shift), SH/LD (load), CLK INH"
+    ],
+    [
+     "Serial pins",
+     "SER in on 14, QH' out on 9",
+     "SER in on 10, QH out on 9, inverted output on 7"
+    ],
+    [
+     "Supply voltage",
+     "2 V to 6 V",
+     "2 V to 6 V"
+    ]
+   ],
+   "note": "Both come in 16-pin packages, but the pins differ, so one cannot replace the other in the same socket.",
+   "links": [
+    {
+     "href": "/product/logic-ic/74hc165",
+     "label": "74HC165 shift register"
+    }
+   ]
+  },
+  {
+   "type": "table",
    "title": "Order codes",
    "sources": [
     "ti",
@@ -564,6 +622,14 @@
     "st"
    ],
    "a": "SN74HC595N is TI's order code for its 74HC595 in a 16-pin DIP (PDIP) package, 25 per tube, rated −40 to 85 °C. onsemi's MC74HC595A and ST's M74HC595 have the same function and pin numbers; their ratings differ in the details shown in the comparison table."
+  },
+  {
+   "q": "What is the opposite of the 74HC595?",
+   "sources": [
+    "ti165"
+   ],
+   "a": "The 74HC165, a parallel-in, serial-out shift register. It reads eight inputs, such as switches, and passes them to the microcontroller on one data line. TI's SN74HC165 also runs from 2 V to 6 V in 16-pin packages, but its pin-out is different."
   }
- ]
+ ],
+ "updated": "2026-12-29"
 }

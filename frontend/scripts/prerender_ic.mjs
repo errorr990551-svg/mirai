@@ -67,6 +67,7 @@ export function renderIcFamily(meta) {
       parts.push(table(b.columns, b.rows));
     }
     if (b.note) parts.push(`<p>${esc(b.note)}</p>`);
+    for (const l of b.links || []) parts.push(`<p><a href="${esc(l.href)}">${esc(l.label)}</a></p>`);
     parts.push(srcLine(b.sources, sources));
   }
   if (f.faqs?.length) {

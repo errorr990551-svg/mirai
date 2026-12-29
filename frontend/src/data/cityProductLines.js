@@ -3,6 +3,7 @@ export const CITY_PRODUCT_LINES = [
   { name: 'MOSFETs', slug: 'mosfet-transistor' },
   { name: 'Integrated Circuits', slug: 'integrated-circuit' },
   { name: 'Microcontrollers', slug: 'microcontroller' },
+  { name: 'Passive Components', slug: 'passive-components' },
   { name: 'Capacitors', slug: 'capacitor' },
   { name: 'Resistors', slug: 'resistor' },
   { name: 'Diodes', slug: 'diode' },

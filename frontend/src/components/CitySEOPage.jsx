@@ -843,7 +843,7 @@ const CitySEOPage = ({ page }) => {
               </h2>
               
               <p className="text-slate-600 leading-relaxed text-sm sm:text-base mb-6">
-                {page.whyAuthorisedDistributor}
+                {page.whyAuthorizedDistributor}
               </p>
               
               <ul className="space-y-3.5">
