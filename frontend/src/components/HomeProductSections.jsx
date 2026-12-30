@@ -155,7 +155,7 @@ const HomeProductSections = () => {
                   SMD Ceramic Capacitors (MLCC)
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  384+ MLCC SKUs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 100V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.
+                  MLCCs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 100V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.
                 </p>
               </div>
               <Link to="/products/smd-ceramic-capacitor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">
@@ -197,7 +197,7 @@ const HomeProductSections = () => {
                   SMD Power Inductors
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed mb-4">
-                  390+ SMD inductors from 1nH to 220uH in 0402 to 1812, for DC-DC converters, filtering and RF circuits. See the full inductor catalog.
+                  SMD inductors from 1nH to 220uH in 0402 to 1812, for DC-DC converters, filtering and RF circuits. See the full inductor catalog.
                 </p>
               </div>
               <Link to="/products/smd-power-inductor" className="inline-flex items-center gap-1.5 text-xs font-bold text-mirai-primary hover:text-blue-800">

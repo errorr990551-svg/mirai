@@ -21,11 +21,21 @@ const withAn = (x) => (typeof x === 'string'
   ? x.replace(/\b([Aa]) (?=(?:1812|8\d{0,2}|11|18)(?:[.,]\d+)*(?!\d))/g, '$1n ')
   : Array.isArray(x) ? x.map(withAn)
     : x && typeof x === 'object' ? Object.fromEntries(Object.entries(x).map(([k, v]) => [k, withAn(v)])) : x);
-const addTo = (p, sections, sources, faqs) => {
+const addTo = (p, sections, sources, faqs, updated = UPDATED) => {
   p.guide = { sections: withAn(sections), sources };
   p.faqs = [...(p.faqs || []), ...withAn(faqs)];
-  p.updated = UPDATED;
+  p.updated = updated;
 };
+// Wording for a size that none of the checked makers lists: the page stops claiming stock.
+const ON_REQUEST = {
+  ask: 'We quote this size on request. Other makers\' ranges differ, so if your BOM names a make and part number, send it and we will check it.',
+  send: 'Other makers\' ranges differ, so send us the part number if your BOM names one.',
+  note: 'Price and availability are quoted on request.',
+  stock: 'This size is quoted on request: send the make and part number on your BOM, and price and availability come with the quote, with a GST invoice and pan-India delivery.',
+};
+// The stock sentence that ends the brief text of these pages.
+const SUPPLY_TEXT = /Mirai Technologies (?:stocks|supplies) this [\s\S]*$/;
+const cap = (s) => s[0].toUpperCase() + s.slice(1);
 
 // ── Tantalum capacitors ─────────────────────────────────────────────────────────────────────
 // content/tantalum-reference.json holds the limits of the Vishay part in the same case with the
@@ -34,6 +44,8 @@ const addTo = (p, sections, sources, faqs) => {
 const TANT_ID = /^tantalum-case([a-d])-(\d+(?:p\d+)?)uf-(\d+(?:\.\d+)?)v-capacitor$/;
 const TANT_VOLTS = [4, 6.3, 10, 16, 25, 35];
 const tantSlug = (k, c, v) => `capacitor/tantalum-case${k.toLowerCase()}-${String(c).replace('.', 'p')}uf-${v}v-capacitor`;
+// Values of the radial electrolytic pages, in µF.
+const ELEC_VALUES = [1, 2.2, 3.3, 4.7, 10, 22, 33, 47, 100, 220, 330, 470, 1000, 2200, 3300, 4700, 10000];
 const elecSlug = (c, v) => `capacitor/electrolytic-${String(c).replace('.', 'p')}uf-${v}v-capacitor`;
 const tantVolt = (v) => (v === 6.3 ? '6R3' : String(v).padStart(3, '0'));
 const tantPart = (r, k) => r.part || (r.series === '293D'
@@ -119,7 +131,7 @@ function tantalumOnRequest(p, { ref, K, C, V, page, slugs }) {
       exception?.note || (small
         ? `Vishay's product list has no ${C} µF tantalum capacitor in case ${K}. It makes ${C} µF only in ${caseList(fit)}, and case ${K} starts at ${tantValues(ref, K, 0)[0]} µF.`
         : `Vishay's product list has no ${C} µF ${V} V tantalum capacitor in case ${K}. In case ${K} it makes ${C} µF only up to ${Math.max(...volts(K, C))} V, and at ${V} V nothing above ${inCase[0]} µF.`),
-      'We quote this size on request. Other makers\' ranges differ, so if your BOM names a make and part number, send it and we will check it.',
+      ON_REQUEST.ask,
     ],
   }];
 
@@ -162,20 +174,19 @@ function tantalumOnRequest(p, { ref, K, C, V, page, slugs }) {
     ],
   });
 
-  const send = 'Other makers\' ranges differ, so send us the part number if your BOM names one.';
   const others = fit.filter(k => k !== K);
   p.stockStatus = 'On request';
-  p.bulkNote = 'Price and availability are quoted on request.';
+  p.bulkNote = ON_REQUEST.note;
   p.shortDescription = `${C}uF SMD tantalum capacitor in EIA case ${K} (${p.packageSize}), rated ${V}V, quoted on request. ${small
     ? `Vishay makes ${C} µF in ${caseList(fit)} only.`
     : fit.length ? `Vishay makes ${C} µF at ${V} V or more in ${caseList(fit)}.`
       : `At ${V} V Vishay makes up to ${largest('D')} µF in case D and ${largest('E')} µF in case E.`}`;
   p.metaDescription = `Get a quote for a ${C}uF ${V}V SMD tantalum capacitor, EIA case ${K} (${box.eia}), and see the nearest sizes Vishay makes. GST invoice, pan-India delivery.`;
-  p.longDescription = p.longDescription.replace(/Mirai Technologies stocks this value .*$/, 'This size is quoted on request: send the make and part number on your BOM, and price and availability come with the quote, with a GST invoice and pan-India delivery.');
+  p.longDescription = p.longDescription.replace(SUPPLY_TEXT, ON_REQUEST.stock);
   addTo(p, sections, ref.sources.filter(s => used.has(s)), [
     { q: `Is a ${C}uF ${V}V tantalum capacitor made in case ${K}?`, a: `${exception?.answer || (small
       ? `Not by Vishay, which makes ${C} µF only in ${caseList(fit)}.`
-      : `Not by Vishay, whose largest value in case ${K} at ${V} V is ${inCase[0]} µF.`)} ${send}` },
+      : `Not by Vishay, whose largest value in case ${K} at ${V} V is ${inCase[0]} µF.`)} ${ON_REQUEST.send}` },
     { q: `What can I use instead of a ${C}uF ${V}V tantalum capacitor in case ${K}?`, a: others.length
       ? `The same value and voltage in ${caseList(others).replace(' and ', ' or ')}, or ${inCase[0]} µF in case ${K} if the circuit allows it. Each case has its own footprint, so check the pads first.`
       : `At ${V} V the largest values Vishay makes are ${largest('D')} µF in case D and ${largest('E')} µF in case E.${elec ? ` Where there is room for a through-hole part, a radial aluminium electrolytic also comes in ${C} µF ${V} V.` : ''}` },
@@ -429,7 +440,6 @@ export function addChipResistorGuides(products, ref) {
 // ── Through-hole resistors ──────────────────────────────────────────────────────────────────
 const DIGIT_COLOUR = ['black', 'brown', 'red', 'orange', 'yellow', 'green', 'blue', 'violet', 'grey', 'white'];
 const MULT_COLOUR = { '-2': ['silver', '× 0.01'], '-1': ['gold', '× 0.1'], 0: ['black', '× 1'], 1: ['brown', '× 10'], 2: ['red', '× 100'], 3: ['orange', '× 1,000'], 4: ['yellow', '× 10,000'], 5: ['green', '× 100,000'] };
-const cap = (s) => s[0].toUpperCase() + s.slice(1);
 // Four bands for 5 % (two digits), five bands for 1 % (three digits).
 const colourBands = (ohm, digits) => {
   const e = Math.floor(Math.log10(ohm) + 1e-9) - (digits - 1);
@@ -514,12 +524,45 @@ export function addThroughHoleResistorGuides(products) {
   return n;
 }
 
+// ── SMD inductors and ceramic capacitors: shared ────────────────────────────────────────────
+// The day these pages were checked size by size against the makers' tables (their lastmod date).
+const CHECKED = '2026-12-30';
+const COUNT = ['', '', 'two', 'three', 'four'];
+const orList = (xs) => listJoin(xs).replace(' and ', ' or ');
+// How to name the listed values next to a missing one: with a value on one side only, the size ends there.
+const aroundName = (below, above, size) => (below && above ? `the nearest values in ${size}` : `the ${above ? 'smallest' : 'largest'} value we list in ${size}`);
+// Close enough to be worth suggesting as a replacement.
+const closeTo = (v) => (c) => c >= v / 3 && c <= v * 3;
+// Common values first: E3, then E6, then the rest of E12.
+const rarity = (v) => {
+  const m = Math.round(v / 10 ** (Math.floor(Math.log10(v) + 1e-9) - 1));
+  return [10, 22, 47].includes(m) ? 0 : [15, 33, 68].includes(m) ? 1 : 3;
+};
+// The fewest listed parts that add up to the target: any two, else up to `max` equal ones.
+const addUp = (values, target, { pair, equal, max }) => {
+  const off = (sum) => Math.abs(sum - target) / target;
+  const pairs = values.flatMap((a, i) => values.slice(0, i + 1).map(b => [a, b].sort((x, y) => y - x)))
+    .filter(q => off(q[0] + q[1]) <= pair)
+    .sort((x, y) => rarity(x[0]) + rarity(x[1]) - rarity(y[0]) - rarity(y[1]) || off(x[0] + x[1]) - off(y[0] + y[1]));
+  if (pairs.length) return pairs[0];
+  for (let n = 2; n <= max; n++) {
+    const v = values.filter(c => off(n * c) <= equal).sort((x, y) => off(n * x) - off(n * y))[0];
+    if (v) return Array(n).fill(v);
+  }
+  return null;
+};
+const sumText = (parts, fmt) => {
+  const sum = fmt(Number(parts.reduce((a, b) => a + b, 0).toPrecision(6)));
+  return parts.every(v => v === parts[0]) ? `${COUNT[parts.length]} ${fmt(parts[0])} parts give ${sum}` : `${fmt(parts[0])} and ${fmt(parts[1])} give ${sum}`;
+};
+
 // ── SMD inductors ───────────────────────────────────────────────────────────────────────────
-// Sections only where Vishay lists the size and value, plus the small 0402 values that other
-// makers offer as multilayer chips. The catalog gives one current per size, so each page says
-// that the real figure depends on the value and make.
+// content/inductor-reference.json holds the limits of maker parts in the page's size and value. A page
+// with no such part stays in stock only where the reference names another maker's part (otherMakers);
+// the others are quoted on request and name the nearest sizes instead. The catalog gives one current
+// per size, so each page says that the real figure depends on the value and make.
+const IND_ID = /^(\d{4})-((\d+(?:p\d+)?)(nh|uh))-power-inductor$/;
 const IND_METRIC = { '0402': ['1005', '1.0 × 0.5'], '0603': ['1608', '1.6 × 0.8'], '0805': ['2012', '2.0 × 1.25'], '1206': ['3216', '3.2 × 1.6'], '1210': ['3225', '3.2 × 2.5'], '1812': ['4532', '4.5 × 3.2'] };
-const IND_0402_CHIPS = new Set([470, 680, 1000, 1500, 2200]);
 const indText = (nH) => (nH >= 1000 ? `${num(nH / 1000)} µH` : `${num(nH)} nH`);
 const indCode = (nH) => {
   if (nH < 10) return nH.toFixed(1).replace('.', 'N');
@@ -541,94 +584,107 @@ const indCodeText = (nH) => {
 };
 const fmtHz = (f) => (f >= 1e9 ? `${num(f / 1e9)} GHz` : f >= 1e6 ? `${num(f / 1e6)} MHz` : `${num(f / 1e3)} kHz`);
 const fmtX = (x) => (x >= 1000 ? `${sig(x / 1000, 3)} kΩ` : `${sig(x, 3)} Ω`);
+const nearestTo = (size) => (a, b) => Math.abs(a - size) - Math.abs(b - size);
+
+// A size that none of the checked series lists. Returns its sections and questions, and changes the
+// page's stock status and short texts.
+function inductorOnRequest(x, { ref, pages, line, makerOf, srcOf, codeRows, used }) {
+  const { p, size, nH, label } = x;
+  const T = indText(nH);
+  const code = indCode(nH);
+  const small = nH < 10;
+  // One series per maker: the one that starts lowest or goes up highest in this size.
+  const nearest = {};
+  for (const [s, v] of Object.entries(ref.series)) {
+    if (v.size !== size || !v.max) continue;
+    const maker = makerOf(s);
+    if (!nearest[maker] || (small ? v.min < nearest[maker].min : v.max > nearest[maker].max)) nearest[maker] = { s, ...v };
+  }
+  const makers = Object.keys(nearest);
+  const checked = `The ${listJoin(makers)} series we checked`;
+  const reach = Object.entries(nearest).map(([maker, v]) => {
+    used.add(srcOf(v.s));
+    const between = nH > v.min && nH < v.max;
+    const what = between ? `has ${indText(v.values.filter(n => n < nH).at(-1))} and then ${indText(v.values.find(n => n > nH))}`
+      : small ? `starts at ${indText(v.min)}` : `goes up to ${indText(v.max)}`;
+    return { between, text: `${maker}'s ${v.s} series ${what}` };
+  }).sort((a, b) => b.between - a.between).map(r => r.text).join(', and ');
+
+  const stocked = pages.filter(o => o.stock);
+  const inSize = stocked.filter(o => o.size === size).sort((a, b) => a.nH - b.nH);
+  const below = inSize.filter(o => o.nH < nH).at(-1);
+  const above = inSize.find(o => o.nH > nH);
+  const around = [below, above].filter(Boolean);
+  const same = stocked.filter(o => o.nH === nH).sort((a, b) => nearestTo(Number(size))(Number(a.size), Number(b.size))).slice(0, 3)
+    .sort((a, b) => Number(a.size) - Number(b.size));
+  const aroundText = aroundName(below, above, size);
+  const sections = [{
+    heading: 'Check this size before you order',
+    paras: [`${checked} do not list ${T} in ${size}. ${reach}.`, ON_REQUEST.ask],
+  }, {
+    heading: 'Nearest sizes we list',
+    paras: [`${same.length ? `The same value in ${same.length > 1 ? `${small ? 'smaller' : 'larger'} sizes` : `a ${small ? 'smaller' : 'larger'} size`}, and ${aroundText}` : cap(aroundText)}, with the rated current of a maker's part where we have its datasheet:`],
+    rows: [...same, ...around].map(o => [`${indText(o.nH)}, ${o.size}`, o.rows.length || o.power.length ? line(o, used) : `${IND_METRIC[o.size][1]} mm; the rated current depends on the make`]),
+    note: `Each size has its own pads, so a change of size means a change to the board layout.${small ? '' : ' At the same value a larger part usually carries more current.'}`,
+    links: [...same, ...around].map(o => ({ href: o.href, label: `${o.label} ${o.size} inductor` })),
+  }];
+
+  const sum = small ? null : addUp(inSize.map(o => o.nH), nH, { pair: 0.075, equal: 0, max: 0 });
+  const other = small
+    ? 'At a few nanohenries, the pads and tracks around a large chip add inductance of the same order, so 0402 and 0603 parts are the usual choice for values like this.'
+    : sum && `Inductors in series add up, if they are far enough apart not to couple: ${sumText(sum, indText)}. Their DC resistances add up too, and each one must carry the full current.`;
+  if (other) sections.push({ heading: 'Other options', paras: [other] });
+  sections.push({ heading: `${T} in ${size}: code and size`, rows: codeRows });
+
+  p.stockStatus = 'On request';
+  p.bulkNote = ON_REQUEST.note;
+  // The catalog's current per size says nothing about a part that no maker was found for.
+  delete p.specs['Rated Current'];
+  p.keySpecsRaw = String(p.keySpecsRaw || '').split('\n').filter(l => !/Rated Current/.test(l)).join('\n');
+  p.shortDescription = `${label} SMD ${nH < 1000 ? 'chip inductor' : 'inductor'} in ${size} package (code ${code}), quoted on request. ${checked} do not list this value in ${size}.`;
+  p.metaDescription = `Get a quote for a ${label} ${size} SMD inductor (${IND_METRIC[size][0]} metric, code ${code}), and see the nearest sizes we list. GST invoice, pan-India delivery.`;
+  p.longDescription = p.longDescription.replace(SUPPLY_TEXT, ON_REQUEST.stock);
+  const close = around.map(o => o.nH).filter(closeTo(nH));
+  const instead = [same.length && `${T} in ${orList(same.map(o => o.size))}`, close.length && `${orList(close.map(indText))} in ${size} if the circuit allows it`].filter(Boolean).join(', or ');
+  const faqs = [
+    { q: `Is a ${label} inductor made in ${size}?`, a: `Not in the ${listJoin(makers)} series we checked. ${reach}. ${ON_REQUEST.send}` },
+    { q: `What can I use instead of a ${label} ${size} inductor?`, a: `${cap(instead)}. Each size has its own pads, so check the board layout first.` },
+  ];
+  return { sections, faqs };
+}
 
 export function addInductorGuides(products, ref) {
-  const slugs = new Set(products.map(p => p.fullSlug));
-  const slugFor = (size, val) => `inductor/${size}-${val}-power-inductor`;
   const srcOf = (s) => ref.sources[ref.series[s].source];
-  let n = 0;
-  for (const p of products) {
-    if (p.category !== 'smd-power-inductor') continue;
-    const m = /^(\d{4})-((\d+(?:p\d+)?)(nh|uh))-power-inductor$/.exec(p.id || '');
-    if (!m || !IND_METRIC[m[1]]) continue;
-    const [, size, val] = m;
+  const makerOf = (s) => srcOf(s).maker;
+  const pages = products.filter(p => p.category === 'smd-power-inductor').map((p) => {
+    const m = IND_ID.exec(p.id || '');
+    if (!m || !IND_METRIC[m[1]]) return null;
     const nH = Number((Number(m[3].replace('p', '.')) * (m[4] === 'uh' ? 1000 : 1)).toPrecision(6));
-    const rows = ref.rows[`${size}|${num(nH)}`];
-    if (!rows && !(size === '0402' && IND_0402_CHIPS.has(nH))) continue;
+    const rows = ref.rows[`${m[1]}|${num(nH)}`] || [];
+    return { p, size: m[1], nH, rows, power: ref.power[`${m[1]}|${num(nH)}`] || [], stock: rows.length > 0 || Boolean(ref.otherMakers[p.id]), href: `/product/${p.fullSlug}`, label: p.specs.Inductance };
+  }).filter(Boolean);
+  // One line of a size table: the part with the highest rated current that we have data for.
+  const line = (x, used) => {
+    const b = [...x.rows.map(r => ({ s: r.s, a: r.ma / 1000, dcr: r.dcr })), ...x.power.map(r => ({ s: r.s, a: r.heat, dcr: r.dcr / 1000 }))].reduce((a, r) => (r.a > a.a ? r : a));
+    used.add(srcOf(b.s));
+    return `${fmtI(b.a)}, up to ${num(Number(b.dcr.toPrecision(4)))} Ω DC resistance (${makerOf(b.s)} ${b.s})`;
+  };
+
+  for (const x of pages) {
+    const { p, size, nH, rows, power, label } = x;
     const T = indText(nH);
-    const label = p.specs.Inductance;
     const listed = p.specs['Rated Current'];
     const code = indCode(nH);
     const [metric, body] = IND_METRIC[size];
     const rf = nH < 100;
     const mid = nH >= 100 && nH < 1000;
+    const maker = rows.length ? makerOf(rows[0].s) : null;
     const used = new Set();
-    const sections = [];
-
-    // Reactance at frequencies the part can work at (half the lowest guaranteed self-resonance).
-    const srf = rows ? Math.max(...rows.map(r => r.srf)) * 1e6 : Infinity;
-    const freqs = (rf ? [1e8, 9e8, 2.4e9] : mid ? [1e6, 1e7, 1e8] : [1e5, 1e6, 1e7]).filter(f => f <= srf / 2);
-    sections.push({
-      heading: `${T} in ${size}: code, size and reactance`,
-      rows: [
-        ['Value code', indCodeText(nH)],
-        ['Same value written as', nH >= 1000 ? `${grp(nH)} nH` : `${num(nH / 1000)} µH`],
-        ['Body', `${body} mm (${size} inch, ${metric} metric)`],
-        freqs.length ? ['Reactance (2πfL)', freqs.map(f => `${fmtX(2 * Math.PI * f * nH * 1e-9)} at ${fmtHz(f)}`).join(', ')] : null,
-      ].filter(Boolean),
-    });
-
-    if (rows) {
-      rows.forEach(r => used.add(srcOf(r.s)));
-      const multi = rows.length > 1;
-      const each = (f) => rows.map(r => `${f(r)}${multi ? ` (${r.s})` : ''}`).join('; ');
-      const name = (r) => `${ref.series[r.s].type} ${r.s} series${r.part ? ` (${r.part})` : ''}`;
-      const notes = [...new Set(rows.map(r => ref.series[r.s].currentNote).filter(Boolean))];
-      sections.push({
-        heading: `Maker's limits: Vishay ${multi ? rows.map(r => r.s).join(' and ') : rows[0].part || rows[0].s}`,
-        paras: [multi
-          ? `Vishay makes ${T} in ${size} in two types: the ${name(rows[0])} and the ${name(rows[1])}. Their limits side by side:`
-          : `Vishay makes ${T} in ${size} in its ${name(rows[0])}. Its limits:`],
-        rows: [
-          ['Tolerance', each(r => r.tol)],
-          ['Max. DC resistance', each(r => `${num(r.dcr)} Ω`)],
-          ['Rated DC current', `${each(r => fmtI(r.ma / 1000))}${notes.length === 1 && !multi ? `, ${notes[0]}` : ''}`],
-          ['Min. self-resonant frequency', each(r => fmtHz(r.srf * 1e6))],
-          ['Min. Q', each(r => num(r.q))],
-        ],
-        note: `These are Vishay's limits for its own parts. The ${listed} shown on this page is a general figure for the ${size} size: the real rating depends on the value, type and make. Tell us the current you need and we will quote a part that carries it.`,
-      });
-    }
-
-    sections.push(rf ? {
-      heading: `Where a ${T} inductor is used`,
-      paras: [`${T} is a radio-frequency value: antenna and amplifier matching, RF filters and chokes. Tolerance, Q and self-resonant frequency matter more here than current. Choose a part that resonates well above your working frequency, because above resonance it behaves like a capacitor.`],
-    } : mid ? {
-      heading: `Where a ${T} inductor is used`,
-      paras: [`${T} suits RF chokes, VHF and HF filters and noise filtering on signal and supply lines. Very fast DC-DC converters also use values in this range, but they need a power type with a high enough saturation current. Tell us which of these you need.`],
-    } : {
-      heading: `Choosing a ${T} ${size} inductor for a power circuit`,
-      paras: [`Check two currents. The saturation current is where the inductance starts to collapse, and it must be above the peak current of the converter. The temperature-rise current must be above its average current. At the same size, both fall as the inductance goes up.`,
-        size === '0402' || size === '0603'
-          ? `Parts this small are for filters and low-current converters. For more current use ${T} in a larger size.`
-          : `If your supply needs more current than a ${size} part can carry, ask us for a shielded power inductor of ${T} in a larger case.`],
-    });
-
-    const others = Object.keys(IND_METRIC).sort().filter(s => s !== size && ref.rows[`${s}|${num(nH)}`] && slugs.has(slugFor(s, val)));
-    if (others.length) {
-      const line = (s) => {
-        const list = ref.rows[`${s}|${num(nH)}`];
-        const best = list.reduce((a, r) => (r.ma > a.ma ? r : a));
-        used.add(srcOf(best.s));
-        return `${fmtI(best.ma / 1000)}, up to ${num(best.dcr)} Ω DC resistance (${best.s})`;
-      };
-      sections.push({
-        heading: `${T} in other sizes`,
-        paras: ['The highest-rated Vishay chip of this value in each size:'],
-        rows: [...(rows ? [size] : []), ...others].sort().map(s => [`${s}${s === size ? ' (this page)' : ''}`, line(s)]),
-        links: others.map(s => ({ href: `/product/${slugFor(s, val)}`, label: `${label} ${s} inductor` })),
-      });
-    }
+    const codeRows = [
+      ['Value code', indCodeText(nH)],
+      ['Same value written as', nH >= 1000 ? `${grp(nH)} nH` : `${num(nH / 1000)} µH`],
+      ['Body', `${body} mm (${size} inch, ${metric} metric)`],
+    ];
 
     // The brief text gave every value the same DC-DC wording, a wirewound body and a ferrite core;
     // small RF values are none of these by default, and construction depends on the make.
@@ -646,24 +702,109 @@ export function addInductorGuides(products, ref) {
       p.metaTitle = String(p.metaTitle || '').replace('SMD Power Inductor', `SMD Power Inductor (${code})`);
     }
     p.metaDescription = String(p.metaDescription || '').replace(/, rated current [^.]+(?:\.\d+)?m?A\./, ` (${metric} metric, code ${code})${rf || mid ? ' for RF matching and filters' : ' for filters and DC-DC converters'}.`);
+    const chips = rows.length > 1
+      ? `${T} chips are rated ${listJoin(rows.map(r => `${fmtI(r.ma / 1000)} (${r.s})`))}`
+      : rows.map(r => `${T} ${r.s} chip is rated ${fmtI(r.ma / 1000)}`)[0];
+    const heat = power.map(r => r.heat).sort((a, b) => a - b);
     p.faqs = (p.faqs || []).map(f => (/^What is the rated current/.test(f.q)
-      ? { q: f.q, a: `We list ${listed} for the ${size} size in general, but the real rating depends on the make and type.${rows ? ` Vishay's ${T} ${size} chip${rows.length > 1 ? 's are' : ' is'} rated ${listJoin([...new Set(rows.map(r => fmtI(r.ma / 1000)))])}.` : ''} Tell us the current you need.` }
+      ? { q: f.q, a: x.stock
+        ? `We list ${listed} for the ${size} size in general, but the real rating depends on the make and type.${chips ? ` ${maker}'s ${chips}.` : ''}${heat.length ? ` Vishay's shielded power type${heat.length > 1 ? 's' : ''} in this size and value carr${heat.length > 1 ? 'y' : 'ies'} ${[...new Set([heat[0], heat.at(-1)])].map(fmtI).join(' to ')}.` : ''} Tell us the current you need.`
+        : 'It depends on the make and type, so it comes with the quote. Tell us the current you need.' }
       : /^What is it typically used for/.test(f.q) && (rf || mid)
         ? { q: f.q, a: 'RF matching, filters, chokes and noise suppression.' }
         : f));
+    const codeFaq = { q: `What is the code for a ${label} inductor?`, a: `${indCodeText(nH)}. It appears in makers' part numbers${rows.find(r => r.part) ? `, such as ${maker}'s ${rows.find(r => r.part).part}` : ''}.` };
+
+    if (!x.stock) {
+      const { sections, faqs } = inductorOnRequest(x, { ref, pages, line, makerOf, srcOf, codeRows, used });
+      addTo(p, sections, ref.sources.filter(s => used.has(s)), [...faqs, codeFaq], CHECKED);
+      continue;
+    }
+
+    const sections = [];
+    // Reactance at frequencies the part can work at: half the best listed self-resonance, and well
+    // below it for sizes whose datasheet we have not read.
+    const srf = rows.length ? Math.max(...rows.map(r => r.srf)) * 1e6 : nH >= 10000 ? 2e6 : rf && Number(size) > 805 ? 2e8 : Infinity;
+    const freqs = (rf ? [1e8, 9e8, 2.4e9] : mid ? [1e6, 1e7, 1e8] : [1e5, 1e6, 1e7]).filter(f => f <= srf / 2);
+    sections.push({
+      heading: `${T} in ${size}: code, size and reactance`,
+      rows: [...codeRows, freqs.length ? ['Reactance (2πfL)', freqs.map(f => `${fmtX(2 * Math.PI * f * nH * 1e-9)} at ${fmtHz(f)}`).join(', ')] : null].filter(Boolean),
+    });
+
+    if (rows.length) {
+      rows.forEach(r => used.add(srcOf(r.s)));
+      const multi = rows.length > 1;
+      const each = (f) => rows.map(r => `${f(r)}${multi ? ` (${r.s})` : ''}`).join('; ');
+      const name = (r) => `${ref.series[r.s].type} ${r.s} series${r.part ? ` (${r.part})` : ''}`;
+      // The current rating with its condition: "1.05 A (IMCH-1812, for at most 10 % less inductance)".
+      const current = (r) => {
+        const notes = [multi && r.s, ref.series[r.s].currentNote].filter(Boolean).join(', ');
+        return `${fmtI(r.ma / 1000)}${!notes ? '' : multi ? ` (${notes})` : `, ${notes}`}`;
+      };
+      sections.push({
+        heading: `Maker's limits: ${maker} ${multi ? rows.map(r => r.s).join(' and ') : rows[0].part || rows[0].s}`,
+        paras: [multi
+          ? `Two ${maker} types in this size and value are the ${name(rows[0])} and the ${name(rows[1])}. Their limits side by side:`
+          : `${maker} makes ${T} in ${size} in its ${name(rows[0])}. Its limits:`],
+        rows: [
+          ['Tolerance', each(r => r.tol)],
+          ['Max. DC resistance', each(r => `${num(r.dcr)} Ω`)],
+          ['Rated DC current', rows.map(current).join('; ')],
+          [`${ref.series[rows[0].s].srfTyp ? 'Typical' : 'Min.'} self-resonant frequency`, each(r => fmtHz(r.srf * 1e6))],
+          rows[0].q ? ['Min. Q', each(r => `${num(r.q)}${r.qAt ? ` at ${fmtHz(r.qAt * 1e6)}` : ''}`)] : null,
+        ].filter(Boolean),
+        note: `These are ${maker}'s limits for its own parts. The ${listed} shown on this page is a general figure for the ${size} size: the real rating depends on the value, type and make. Tell us the current you need and we will quote a part that carries it.`,
+      });
+    }
+
+    if (power.length) {
+      power.forEach(r => used.add(srcOf(r.s)));
+      sections.push({
+        heading: `Shielded power types of ${T} in ${size}`,
+        paras: ['For DC-DC converters Vishay also makes this value and size as a shielded power inductor:'],
+        rows: power.map(r => [`Vishay ${r.s}`, `${fmtI(r.heat)} heating current, ${fmtI(r.sat)} saturation current, max. ${num(r.dcr)} mΩ (${r.part})`]),
+        note: `The heating current warms the part by about 40 °C. At the saturation current the inductance has dropped by about ${ref.series[power[0].s].drop} %. Keep the average current of the converter below the first and its peak current below the second.`,
+      });
+    }
+
+    sections.push(rf ? {
+      heading: `Where a ${T} inductor is used`,
+      paras: [`${T} is a radio-frequency value: antenna and amplifier matching, RF filters and chokes. Tolerance, Q and self-resonant frequency matter more here than current. Choose a part that resonates well above your working frequency, because above resonance it behaves like a capacitor.`],
+    } : mid ? {
+      heading: `Where a ${T} inductor is used`,
+      paras: [`${T} suits RF chokes, VHF and HF filters and noise filtering on signal and supply lines. Very fast DC-DC converters also use values in this range, but they need a power type with a high enough saturation current${power.length ? ', such as the shielded types above' : ''}. Tell us which of these you need.`],
+    } : {
+      heading: `Choosing a ${T} ${size} inductor for a power circuit`,
+      paras: [`Check two currents. The saturation current is where the inductance starts to collapse, and it must be above the peak current of the converter. The temperature-rise current must be above its average current. At the same size, both fall as the inductance goes up.`,
+        power.length
+          ? `The shielded types above are made for this job; the other chips in this size suit filters and supply lines with little current. For more current, ask us for ${T} in a larger case.`
+          : size === '0402' || size === '0603'
+            ? `Parts this small are for filters and low-current converters. For more current use ${T} in a larger size.`
+            : `If your supply needs more current than a ${size} part can carry, ask us for a shielded power inductor of ${T} in a larger case.`],
+    });
+
+    const others = pages.filter(o => o.nH === nH && o.size !== size && o.rows.length);
+    if (others.length) {
+      sections.push({
+        heading: `${T} in other sizes`,
+        paras: ['One part of this value in each size, with its rated current and maximum DC resistance:'],
+        rows: [...(rows.length ? [x] : []), ...others].sort((a, b) => a.size.localeCompare(b.size)).map(o => [`${o.size}${o === x ? ' (this page)' : ''}`, line(o, used)]),
+        links: others.map(o => ({ href: o.href, label: `${o.label} ${o.size} inductor` })),
+      });
+    }
 
     addTo(p, sections, ref.sources.filter(s => used.has(s)), [
-      { q: `What is the code for a ${label} inductor?`, a: `${indCodeText(nH)}. It appears in makers' part numbers${rows?.find(r => r.part) ? `, such as Vishay's ${rows.find(r => r.part).part}` : ''}.` },
+      codeFaq,
       { q: `What size is a ${size} inductor in millimetres?`, a: `${body} mm. ${size} is the inch code; the metric code for the same size is ${metric}, which some makers use in their part numbers.` },
-    ]);
-    n++;
+    ], CHECKED);
   }
-  return n;
+  return pages.length;
 }
 
 // ── SMD ceramic capacitors ──────────────────────────────────────────────────────────────────
-// content/ceramic-reference.json says which value and voltage combinations the Vishay VJ series
-// lists. Pages for combinations it does not list, at this voltage or a higher one, get no guide.
+// content/ceramic-reference.json says which value and voltage combinations the checked Vishay and
+// KEMET series list. A size that none of them lists at the page's voltage stays in stock only where
+// the reference names another maker's part (otherMakers); the others are quoted on request.
 const CER_ID = /^(\d{4})-(\d+(?:p\d+)?)(pf|nf|uf)-(x7r|c0g)-(\d+)v-capacitor$/;
 const capText = (pF) => (pF >= 1e6 ? `${num(pF / 1e6)} µF` : pF >= 1000 ? `${num(pF / 1000)} nF` : `${num(pF)} pF`);
 const capCode = (pF) => {
@@ -673,55 +814,196 @@ const capCode = (pF) => {
   while (u >= 100) { u = Math.round(u) / 10; e += 1; }
   return `${Math.round(u)}${e}`;
 };
+const capValue = (code) => (code.includes('R') ? Number(code.replace('R', '.')) : Number(code.slice(0, 2)) * 10 ** Number(code[2]));
+const CER_TOL = { BCD: '±0.1, ±0.25 and ±0.5 pF', FGJK: '±1 %, ±2 %, ±5 % and ±10 %', FGJKM: '±1 %, ±2 %, ±5 %, ±10 % and ±20 %', JKM: '±5 %, ±10 % and ±20 %', KM: '±10 % and ±20 %', K: '±10 % only', J: '±5 % only' };
+const CER_SERIES = {
+  VJ: 'Vishay\'s VJ Commercial series',
+  W1BC: 'Vishay\'s Basic Commodity series (W1BC)',
+  OMD: 'Vishay\'s Open Mode Design (OMD) series, made for boards that flex,',
+  KX7R: 'KEMET\'s commercial X7R series',
+  KC0G: 'KEMET\'s commercial C0G series',
+};
+const KEMET_VOLT = { 16: '4', 25: '3', 50: '5', 100: '1' };
+const ratings = (row, series) => [...new Set(series.flatMap(s => row[s] || []))].sort((a, b) => a - b);
+
+// A size that none of the checked series lists at the page's voltage. All of these pages are X7R.
+function ceramicOnRequest(x, { ref, pages, partOf, makerOf, srcOf, codeRow, slugs, used }) {
+  const { p, size, pF, V, code, row, label } = x;
+  const T = capText(pF);
+  const box = ref.sizes[size];
+  // The series that cover this size, as text: W1BC ends at 1210, and OMD was read for 1812 only.
+  const series = ['VJ', size === '1812' ? 'OMD' : 'W1BC', 'KX7R'];
+  series.forEach(s => used.add(srcOf(s)));
+  const who = `Vishay's VJ Commercial and ${ref.series[series[1]].name} series and KEMET's commercial X7R series`;
+  const low = Math.max(0, ...ratings(row, series));
+  const lists = low ? `list ${T} X7R in ${size} only up to ${low} V` : `do not list ${T} X7R in ${size}`;
+  // What they do list in this size at this voltage, next to the value asked for.
+  const values = Object.entries(ref.rows).filter(([k, r]) => k.startsWith(`X7R|${size}|`) && ratings(r, series).includes(V)).map(([k]) => capValue(k.split('|')[2])).sort((a, b) => a - b);
+  const lower = values.filter(c => c < pF).at(-1);
+  const higher = values.find(c => c > pF);
+  const near = higher ? `The nearest values they list in this size at ${V} V are ${capText(lower)} and ${capText(higher)}.` : `The largest value they list in this size at ${V} V is ${capText(lower)}.`;
+
+  const stocked = pages.filter(o => o.stock && o.D === 'X7R');
+  const inSize = stocked.filter(o => o.size === size).sort((a, b) => a.pF - b.pF);
+  const below = inSize.filter(o => o.pF < pF).at(-1);
+  const above = inSize.find(o => o.pF > pF);
+  const around = [below, above].filter(Boolean);
+  const sameValue = stocked.filter(o => o.pF === pF).sort((a, b) => a.size.localeCompare(b.size));
+  // 1812 is the largest size listed, so there the same value exists only in smaller parts at 50 V.
+  const larger = sameValue.filter(o => o.V >= V).slice(0, 2);
+  const lessVolts = larger.length ? [] : sameValue.slice(-1);
+  const same = [...larger, ...lessVolts];
+  const aroundText = aroundName(below, above, size);
+  const line = (o) => {
+    const a = partOf(o);
+    const b = ref.sizes[o.size];
+    if (a) used.add(srcOf(a.s));
+    return `${dim(b.l)} × ${dim(b.w)} mm${a ? `, up to ${num(a.h)} mm high (${makerOf(a.s)} ${a.part})` : ''}`;
+  };
+  const sections = [{
+    heading: 'Check this size before you order',
+    paras: [`${who} ${lists}. ${near}`, ON_REQUEST.ask],
+  }, {
+    heading: 'Nearest sizes we list',
+    paras: [`${larger.length ? `The same value in ${larger.length > 1 ? 'larger sizes' : 'a larger size'}, and ${aroundText}` : lessVolts.length ? `The same value for up to ${lessVolts[0].V} V in ${lessVolts[0].size}, and ${aroundText}` : cap(aroundText)}:`],
+    rows: [...same, ...around].map(o => [`${capText(o.pF)} ${o.V} V, ${o.size}`, line(o)]),
+    note: same.length ? `Each size has its own pads, so a change of size means a change to the board layout.${larger.length ? ' Under the same DC voltage a larger X7R part usually keeps more of its capacitance.' : ''}` : undefined,
+    links: [...same, ...around].map(o => ({ href: o.href, label: `${o.label} X7R ${o.V}V, ${o.size}` })),
+  }];
+
+  const options = [];
+  if (above) options.push(`For decoupling and supply filtering the exact value rarely matters, so ${capText(above.pF)} in ${size} is the simple choice.`);
+  const sum = addUp(inSize.map(o => o.pF), pF, { pair: 0.05, equal: 0.15, max: 4 });
+  if (sum) options.push(`Capacitors in parallel add up: ${sumText(sum, capText)}.`);
+  const x5r = Math.max(0, ...(ref.rows[`X5R|${size}|${code}`]?.W1BC || []));
+  if (x5r) {
+    used.add(srcOf('W1BC'));
+    options.push(`X5R parts hold more capacitance in the same size, but are rated up to +85 °C only. Vishay's W1BC series lists ${T} X5R in ${size} up to ${num(x5r)} V.`);
+  }
+  // With no larger value in this size, a radial electrolytic is the usual way to more capacitance.
+  const uF = pF / 1e6;
+  const elec = above ? null : ELEC_VALUES.find(c => c >= uF && slugs.has(elecSlug(c, V)));
+  if (elec) options.push(`${elec === uF ? `We also list ${T} ${V} V as a radial aluminium electrolytic` : `As a radial aluminium electrolytic, the next value up that we list is ${elec} µF ${V} V`}, for boards with room for a through-hole part. It is polarised and has a higher ESR than a ceramic, so keep a small ceramic capacitor next to it.`);
+  if (options.length) {
+    sections.push({ heading: 'Other options', paras: options, links: elec ? [{ href: `/product/${elecSlug(elec, V)}`, label: `${elec}uF ${V}V radial electrolytic` }] : [] });
+  }
+  sections.push({
+    heading: `${T} ${V} V X7R in ${size}: value code and body`,
+    rows: [codeRow, ['Body', `${dim(box.l)} × ${dim(box.w)} mm (${size} inch, ${box.metric} metric)`]],
+  });
+
+  p.stockStatus = 'On request';
+  p.bulkNote = ON_REQUEST.note;
+  p.shortDescription = `${label} X7R multilayer ceramic capacitor (MLCC) in ${size} package, rated ${V}V, quoted on request. The Vishay and KEMET series we checked ${low ? `list this value in ${size} only up to ${low} V` : `do not list this value in ${size}`}.`;
+  p.metaDescription = `Get a quote for a ${label} ${V}V X7R ceramic capacitor in ${size} (${box.metric} metric, code ${code}), and see the nearest sizes we list. GST invoice, pan-India delivery.`;
+  p.longDescription = p.longDescription.replace(SUPPLY_TEXT, ON_REQUEST.stock);
+  const close = around.map(o => o.pF).filter(closeTo(pF));
+  const instead = [
+    larger.length ? `${T} in ${orList(larger.map(o => o.size))}` : lessVolts.length ? `${T} in ${lessVolts[0].size} if ${lessVolts[0].V} V is enough` : null,
+    close.length ? `${orList(close.map(capText))} in ${size} if the circuit allows it` : null,
+    elec ? `a radial aluminium electrolytic of ${elec} µF ${V} V if the board has room for a through-hole part` : null,
+  ].filter(Boolean).join(', or ');
+  const faqs = [
+    { q: `Is a ${label} ${V}V X7R capacitor made in ${size}?`, a: `Not in the maker series we checked: ${who} ${lists}. ${ON_REQUEST.send}` },
+    { q: `What can I use instead of a ${label} ${V}V X7R capacitor in ${size}?`, a: `${cap(instead)}.${same.length ? ' Each size has its own pads, so check the board layout first.' : ''}` },
+  ];
+  return { sections, faqs };
+}
 
 export function addCeramicGuides(products, ref) {
   const slugs = new Set(products.map(p => p.fullSlug));
-  let n = 0;
-  for (const p of products) {
-    if (p.category !== 'smd-ceramic-capacitor') continue;
+  const makerOf = (s) => ref.series[s].maker;
+  const srcOf = (s) => ref.sources[ref.series[s].source];
+  const pages = products.filter(p => p.category === 'smd-ceramic-capacitor').map((p) => {
     const m = CER_ID.exec(p.id || '');
-    if (!m) continue;
+    if (!m) return null;
     const [, size, digits, unit, diel, volts] = m;
-    const V = Number(volts);
     const pF = Number((Number(digits.replace('p', '.')) * { pf: 1, nf: 1e3, uf: 1e6 }[unit]).toPrecision(6));
-    const code = capCode(pF);
-    const x7r = diel === 'x7r';
-    const D = x7r ? 'X7R' : 'C0G';
-    const list = ref.rows[`${D}|${size}|${code}`] || [];
-    const volt = list.find(v => v >= V);
-    if (!volt || !ref.voltCode[volt]) continue;
+    const D = diel.toUpperCase();
+    const V = Number(volts);
+    const row = ref.rows[`${D}|${size}|${capCode(pF)}`] || {};
+    const made = Object.values(row).some(l => l.some(v => v >= V));
+    return { p, size, pF, D, V, code: capCode(pF), row, made, stock: made || Boolean(ref.otherMakers[p.id]), href: `/product/${p.fullSlug}`, label: p.specs.Capacitance, c0g: `capacitor/${size}-${digits}${unit}-c0g-${volts}v-capacitor` };
+  }).filter(Boolean);
+  // The maker part shown for a page: the one the reference names, or VJ Commercial at the page's
+  // voltage (at the next voltage up where no series lists the exact one).
+  const partOf = (x) => {
+    if (!x.made) return null;
+    const own = ref.parts[`${x.D}|${x.size}|${x.code}|${x.V}`];
+    if (own) return own;
+    const x7r = x.D === 'X7R';
+    const v = x.row.VJ.find(n => n >= x.V);
+    return {
+      s: 'VJ', v, h: ref.sizes[x.size].t, tol: x7r ? 'JKM' : x.pF >= 10 ? 'FGJK' : 'BCD', df: x7r ? (v > 25 ? 2.5 : 3.5) : 0.1,
+      part: `VJ${x.size}${x7r ? 'Y' : 'A'}${x.code}${x7r ? 'K' : x.pF >= 10 ? 'J' : 'C'}X${ref.voltCode[v]}`,
+    };
+  };
+  // What the order code says.
+  const readPart = (x, a) => {
+    const tol = x.D === 'X7R' ? 'K ±10 %' : x.pF >= 10 ? 'J ±5 %' : 'C ±0.25 pF';
+    if (makerOf(a.s) === 'KEMET') return `${x.size} is the size, ${x.code} the value, ${tol}, ${KEMET_VOLT[a.v]} ${a.v} V, ${x.D === 'X7R' ? 'R' : 'G'} the ${x.D} dielectric and TU a 7-inch reel.`;
+    const start = `${x.size} is the size, ${x.D === 'X7R' ? 'Y' : 'A'} the ${x.D} dielectric, ${x.code} the value, ${tol}, X tin-plated ends`;
+    if (a.s === 'VJ') return `${start} and ${ref.voltCode[a.v]} ${a.v} V. Marking and reel codes follow.`;
+    if (a.s === 'W1BC') return `${start}, ${ref.voltCode[a.v]} ${a.v} V, ${a.part.at(-5)} a 7-inch reel and W1BC the series.`;
+    return `${start}, ${ref.voltCode[a.v]} ${a.v} V, A an unmarked part, T a 7-inch reel and 4X the series.`;
+  };
+  // The highest rating listed for a value in one size, and by whom.
+  const top = (row) => {
+    const v = Math.max(...Object.values(row).flat());
+    return { v, who: listJoin([...new Set(Object.keys(row).filter(s => row[s].includes(v)).map(makerOf))]) };
+  };
+
+  for (const x of pages) {
+    const { p, size, pF, D, V, code, row, label } = x;
+    const x7r = D === 'X7R';
     const box = ref.sizes[size];
     const T = capText(pF);
-    const label = p.specs.Capacitance;
-    const tolCode = x7r || pF >= 10 ? (x7r ? 'K' : 'J') : 'C';
-    const tolText = { K: '±10 %', J: '±5 %', C: '±0.25 pF' }[tolCode];
-    const part = `VJ${size}${x7r ? 'Y' : 'A'}${code}${tolCode}X${ref.voltCode[volt]}`;
-    const more = list.filter(v => v > V);
+    const used = new Set();
     const codeText = pF < 10 ? `${code}: R marks the decimal point, in picofarads` : `${code}: ${code.slice(0, 2)} followed by ${ZEROS[Number(code[2])]}, in picofarads`;
-    const sections = [];
+    const codeRow = ['Value code', `${codeText}${pF >= 1000 ? ` (${grp(pF)} pF)` : ''}`];
+    const part = partOf(x);
+    const codeFaq = { q: `What is the code for a ${label} ceramic capacitor?`, a: `${codeText}${pF >= 1000 ? `, which is ${grp(pF)} pF or ${num(pF / 1e6)} µF` : ''}. It appears in makers' part numbers${part ? `, such as ${makerOf(part.s)}'s ${part.part}` : ''}.` };
 
-    sections.push({
-      heading: `${T} ${V} V ${D} in ${size}: code, size and part number`,
-      paras: [volt === V
-        ? `In Vishay's VJ range this capacitor is ${part}: ${size} is the size, ${x7r ? 'Y' : 'A'} the ${D} dielectric, ${code} the value, ${tolCode} ${tolText}, X tin-plated ends and ${ref.voltCode[volt]} ${volt} V. Marking and reel codes follow. Other makers use their own codes, so send us the one on your BOM.`
-        : `Vishay's VJ range lists this value from ${volt} V, as ${part}: ${size} is the size, ${x7r ? 'Y' : 'A'} the ${D} dielectric, ${code} the value, ${tolCode} ${tolText}, X tin-plated ends and ${ref.voltCode[volt]} ${volt} V. A ${volt} V part can be used on a ${V} V circuit.`],
-      rows: [
-        ['Value code', `${codeText}${pF >= 1000 ? ` (${grp(pF)} pF)` : ''}`],
-        ['Body', `${dim(box.l)} × ${dim(box.w)} mm (${size} inch, ${box.metric} metric), up to ${num(box.t)} mm high on Vishay parts`],
-        ['Tolerances offered', x7r ? '±5 %, ±10 % and ±20 %' : pF < 10 ? '±0.1, ±0.25 and ±0.5 pF' : '±1 %, ±2 %, ±5 % and ±10 %'],
-        ['Voltage ratings listed', `${listJoin(list.map(String))} V`],
-        ['Max. dissipation factor', x7r ? `${volt > 25 ? '2.5' : '3.5'} %` : '0.1 %'],
-      ],
-    });
+    if (!x.stock) {
+      const { sections, faqs } = ceramicOnRequest(x, { ref, pages, partOf, makerOf, srcOf, codeRow, slugs, used });
+      addTo(p, sections, ref.sources.filter(s => used.has(s)), [...faqs, codeFaq], CHECKED);
+      continue;
+    }
+
+    const sections = [];
+    if (part) {
+      const own = Object.keys(row).filter(s => makerOf(s) === makerOf(part.s));
+      own.forEach(s => used.add(srcOf(s)));
+      sections.push({
+        heading: `${T} ${V} V ${D} in ${size}: code, size and part number`,
+        paras: [part.v === V
+          ? `In ${CER_SERIES[part.s]} this capacitor is ${part.part}: ${readPart(x, part)} Other makers use their own codes, so send us the one on your BOM.`
+          : `${CER_SERIES[part.s]} lists this value from ${part.v} V, as ${part.part}: ${readPart(x, part)} A ${part.v} V part can be used on a ${V} V circuit.`],
+        rows: [
+          codeRow,
+          ['Body', `${dim(box.l)} × ${dim(box.w)} mm (${size} inch, ${box.metric} metric), up to ${num(part.h)} mm high ${part.s === 'VJ' ? 'in this series' : 'on this part'}`],
+          ['Tolerances offered', CER_TOL[part.tol]],
+          ['Voltage ratings listed', `${listJoin(ratings(row, own).map(num))} V (${listJoin(own.map(s => ref.series[s].name))} series)`],
+          part.df ? ['Max. dissipation factor', `${num(part.df)} %`] : pF < 30 ? ['Min. Q', num(400 + 20 * pF)] : ['Max. dissipation factor', '0.1 %'],
+        ],
+      });
+    } else {
+      sections.push({
+        heading: `${T} ${V} V ${D} in ${size}: code and size`,
+        rows: [codeRow, ['Body', `${dim(box.l)} × ${dim(box.w)} mm (${size} inch, ${box.metric} metric)`]],
+      });
+    }
 
     if (x7r) {
       const lo = pF * 0.9 * 0.85;
       const hi = pF * 1.1 * 1.15;
-      const c0g = `capacitor/${size}-${digits}${unit}-c0g-${volts}v-capacitor`;
+      const ageing = part && makerOf(part.s) === 'Vishay'
+        ? 'It also loses up to 1 % per tenfold increase in age, and its capacitance falls when DC voltage is applied.'
+        : 'It also loses a little capacitance as it ages, and more when DC voltage is applied.';
       sections.push({
         heading: 'What X7R does to the value',
-        paras: [`X7R may change by up to ±15 % between −55 and +125 °C. Added to a ±10 % tolerance, a ${T} part can measure anywhere from ${capText(Number(lo.toPrecision(3)))} to ${capText(Number(hi.toPrecision(3)))}. It also loses up to 1 % per tenfold increase in age, and its capacitance falls when DC voltage is applied. That is fine for decoupling and filtering. For timing and tuned circuits use a C0G type instead.`],
-        links: slugs.has(c0g) ? [{ href: `/product/${c0g}`, label: `${label} C0G ${size}` }] : [],
+        paras: [`X7R may change by up to ±15 % between −55 and +125 °C. Added to a ±10 % tolerance, a ${T} part can measure anywhere from ${capText(Number(lo.toPrecision(3)))} to ${capText(Number(hi.toPrecision(3)))}. ${ageing} That is fine for decoupling and filtering. For timing and tuned circuits use a C0G type instead.`],
+        links: slugs.has(x.c0g) ? [{ href: `/product/${x.c0g}`, label: `${label} C0G ${size}` }] : [],
       });
     } else {
       sections.push({
@@ -730,25 +1012,26 @@ export function addCeramicGuides(products, ref) {
       });
     }
 
-    const others = products.filter(q => q.category === 'smd-ceramic-capacitor' && q !== p && new RegExp(`^\\d{4}-${digits}${unit}-${diel}-\\d+v-capacitor$`).test(q.id))
-      .map((q) => { const o = CER_ID.exec(q.id); return { size: o[1], volts: Number(o[5]), href: `/product/${q.fullSlug}`, list: ref.rows[`${D}|${o[1]}|${code}`] || [] }; })
-      .filter(o => o.list.some(v => v >= o.volts));
+    const others = pages.filter(o => o !== x && o.D === D && o.pF === pF && o.made);
     if (others.length) {
+      const all = [...(part ? [x] : []), ...others].sort((a, b) => a.size.localeCompare(b.size));
+      all.forEach(o => Object.keys(o.row).forEach(s => used.add(srcOf(s))));
       sections.push({
         heading: `${T} ${D} in other sizes`,
-        paras: [`A larger case is made for higher voltages and is easier to solder by hand. Vishay lists ${T} ${D} up to these voltages:`],
-        rows: [{ size, list }, ...others].sort((a, b) => a.size.localeCompare(b.size)).map(o => [`${o.size}${o.size === size ? ' (this page)' : ''}`, `${Math.max(...o.list)} V`]),
-        links: others.map(o => ({ href: o.href, label: `${label} ${D} ${o.volts}V, ${o.size}` })),
+        paras: [`A larger case is made for higher voltages and is easier to solder by hand. The highest rating of ${T} ${D} in each size, in the maker series listed under Sources:`],
+        rows: all.map((o) => { const t = top(o.row); return [`${o.size}${o === x ? ' (this page)' : ''}`, `${num(t.v)} V (${t.who})`]; }),
+        links: others.map(o => ({ href: o.href, label: `${label} ${D} ${o.V}V, ${o.size}` })),
       });
     }
 
-    addTo(p, sections, ref.sources, [
-      { q: `What is the code for a ${label} ceramic capacitor?`, a: `${codeText}${pF >= 1000 ? `, which is ${grp(pF)} pF or ${num(pF / 1e6)} µF` : ''}. It appears in makers' part numbers, such as Vishay's ${part}.` },
-      { q: `Can I use a higher voltage capacitor than ${V}V?`, a: `Yes, if it has the same value, dielectric and size.${more.length ? ` In ${size}, Vishay lists ${T} ${D} up to ${Math.max(...more)} V.` : ` In ${size}, Vishay lists ${T} ${D} only up to ${volt} V, so a higher rating needs a larger size.`} ${x7r ? 'An X7R part also loses less capacitance when it runs well below its rated voltage.' : 'The higher rating only adds safety margin.'}` },
-    ]);
-    n++;
+    const t = part && top(row);
+    const upTo = !t ? '' : t.v > V ? ` In ${size}, ${t.who} ${t.who.includes(' and ') ? 'list' : 'lists'} ${T} ${D} up to ${num(t.v)} V.` : ` In ${size}, the series we checked list ${T} ${D} only up to ${num(t.v)} V, so a higher rating may need a larger size.`;
+    addTo(p, sections, ref.sources.filter(s => used.has(s)), [
+      codeFaq,
+      { q: `Can I use a higher voltage capacitor than ${V}V?`, a: `Yes, if it has the same value, dielectric and size.${upTo} ${x7r ? 'An X7R part also loses less capacitance when it runs well below its rated voltage.' : 'The higher rating only adds safety margin.'}` },
+    ], CHECKED);
   }
-  return n;
+  return pages.length;
 }
 
 // ── LEDs ────────────────────────────────────────────────────────────────────────────────────

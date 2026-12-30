@@ -644,7 +644,7 @@ const homeBody = `
     </div>
     <div style="margin-top: 16px;">
       <h3>SMD Ceramic Capacitors (MLCC)</h3>
-      <p>384+ MLCC SKUs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 100V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.</p>
+      <p>MLCCs in 0402 to 1812 packages with C0G/NP0 and X7R dielectrics, rated 16V to 100V. Used for RF tuning, decoupling and filtering. See the full capacitor catalog.</p>
     </div>
     <div style="margin-top: 16px;">
       <h3>Radial Electrolytic Capacitors</h3>
@@ -656,7 +656,7 @@ const homeBody = `
     </div>
     <div style="margin-top: 16px;">
       <h3>SMD Power Inductors</h3>
-      <p>390+ SMD inductors from 1nH to 220uH in 0402 to 1812, for DC-DC converters, filtering and RF circuits. See the full inductor catalog.</p>
+      <p>SMD inductors from 1nH to 220uH in 0402 to 1812, for DC-DC converters, filtering and RF circuits. See the full inductor catalog.</p>
     </div>
     <p style="margin-top: 16px;"><a href="/products" style="color: #2563eb; font-weight: bold;">View all passive components &rarr;</a></p>
   </section>
