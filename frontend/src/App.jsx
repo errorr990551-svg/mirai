@@ -22,6 +22,7 @@ const HomePage = lazyPage(() => import('./components/HomePage'));
 const AboutUs = lazyPage(() => import('./components/AboutUs'));
 const Certifications = lazyPage(() => import('./components/Certifications'));
 const Contact = lazyPage(() => import('./components/Contact'));
+const PrivacyPolicy = lazyPage(() => import('./components/PrivacyPolicy'));
 const ProductsPage = lazyPage(() => import('./components/ProductsPage'));
 const ProductDetailPage = lazyPage(() => import('./components/ProductDetailPage'));
 const BlogPage = lazyPage(() => import('./components/BlogPage'));
@@ -105,6 +106,7 @@ function App() {
             <Route path="/" element={<HomePage />} />
             <Route path="/about" element={<AboutUs />} />
             <Route path="/certificate" element={<Certifications />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             
             {/* Dedicated Pillar & Distributor Routes */}
             <Route path="/authorized-distributor-brands" element={<AuthorizedBrandsPage />} />

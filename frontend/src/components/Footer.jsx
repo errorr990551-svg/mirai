@@ -58,6 +58,7 @@ const Footer = () => {
                 <li><Link to="/applications" className="hover:text-white transition-colors">Applications &amp; BOMs</Link></li>
                 <li><Link to="/blog" className="hover:text-white transition-colors">Technical Articles</Link></li>
                 <li><Link to="/market-area" className="hover:text-white transition-colors">Delivery Hubs</Link></li>
+                <li><Link to="/contact" className="hover:text-white transition-colors">Contact Us</Link></li>
               </ul>
             </div>
 
@@ -144,6 +145,7 @@ const Footer = () => {
             <p className="leading-relaxed text-center md:text-left">
               &copy; 2026 Mirai Technologies. All rights reserved. Registered Address: B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034.
             </p>
+            <Link to="/privacy-policy" className="shrink-0 hover:text-white transition-colors">Privacy Policy</Link>
           </div>
 
 

@@ -5,6 +5,8 @@ import { categories, products, getProductsByCategory } from '../src/data/product
 import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
 import { PAGE_META, categoryMeta } from '../src/data/pageMeta.js';
+import { ORG_SCHEMA, LOCAL_BUSINESS_SCHEMA } from '../src/data/business.js';
+import { privacyPolicy } from '../src/data/privacyPolicy.js';
 import { categoryDistributorData } from '../src/data/categoryDistributorData.js';
 import authorizedBrands from '../src/data/authorizedBrands.js';
 import homeFaqs from '../src/data/homeFaqs.js';
@@ -16,6 +18,7 @@ import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from '.
 import { distributorForProduct, distributorsForCategory, distributorNoteHtml } from '../src/utils/distributorLinks.js';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import { parseCityBody, inlineParts, supplyCategories, trustParagraphs } from '../src/utils/cityContent.js';
+import { htmlToMarkdown, withoutContactDetails } from './html_to_markdown.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -124,75 +127,6 @@ function mdToHtml(md) {
   flush();
   return out.join('\n');
 }
-
-// Global schemas
-const ORG_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://miraitechnologies.net/#organization",
-  "name": "Mirai Technologies",
-  "url": "https://miraitechnologies.net/",
-  "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
-  "foundingDate": "1999",
-  "description": "Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "postalCode": "400007",
-    "addressCountry": "IN"
-  },
-  "contactPoint": [
-    {
-      "@type": "ContactPoint",
-      "telephone": "+91-93213-98188",
-      "contactType": "sales",
-      "email": "sales@miraitechnologies.net",
-      "areaServed": "IN",
-      "availableLanguage": ["en", "hi", "mr"]
-    },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+91-98201-22744",
-      "contactType": "sales"
-    },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+91-91368-10360",
-      "contactType": "sales"
-    }
-  ],
-  "sameAs": ["https://www.indiamart.com/mirai-technologies/"]
-};
-
-const LOCAL_BUSINESS_SCHEMA = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "@id": "https://miraitechnologies.net/#localbusiness",
-  "name": "Mirai Technologies",
-  "url": "https://miraitechnologies.net/",
-  "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
-  "image": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
-  "telephone": "+91-93213-98188",
-  "priceRange": "$$",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
-    "addressLocality": "Mumbai",
-    "addressRegion": "Maharashtra",
-    "postalCode": "400007",
-    "addressCountry": "IN"
-  },
-  "openingHoursSpecification": [
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-      "opens": "10:00",
-      "closes": "19:00"
-    }
-  ]
-};
 
 const HOME_FAQ_SCHEMA = {
   "@context": "https://schema.org",
@@ -337,6 +271,7 @@ const PAGE_MODULE = {
   blog: 'src/components/BlogPage.jsx',
   'market-area': 'src/components/MarketArea.jsx',
   'ic-part-search': 'src/components/IcPartSearch.jsx',
+  'privacy-policy': 'src/components/PrivacyPolicy.jsx',
 };
 const cityRoutes = new Set(cityPages.map(p => p.slug.replace(/^\/+|\/+$/g, '')));
 const icFamilyByRoute = new Map(icFamilies.map(f => [f.url.replace(/^\/+|\/+$/g, ''), f.id]));
@@ -581,6 +516,7 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
             <a href="/market-area">View all cities &rarr;</a>
           </p>
         </div>
+        <p><a href="/about">About Us</a> | <a href="/contact">Contact Us</a> | <a href="/privacy-policy">Privacy Policy</a></p>
         <p>&copy; 2026 Mirai Technologies. All rights reserved. 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007.</p>
       </footer>
     </div>
@@ -603,6 +539,23 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
   if (flatFile) {
     fs.writeFileSync(flatFile, html, 'utf8');
   }
+
+  // The page as Markdown, for AI agents that ask for it (rule 8 in public/.htaccess)
+  const markdownFile = path.join(DIST, '_md', `${cleanRoute || 'index'}.md`);
+  fs.mkdirSync(path.dirname(markdownFile), { recursive: true });
+  const withoutDetails = (text) => withoutContactDetails(text, cleanRoute || 'home page');
+  fs.writeFileSync(markdownFile, `---
+title: ${JSON.stringify(pageTitle)}
+description: ${JSON.stringify(withoutDetails(pageDesc))}
+url: ${ogUrl}
+---
+
+${withoutDetails(htmlToMarkdown(bodyHtml))}
+
+---
+
+Mirai Technologies, electronic components distributor in Mumbai, India. [Ask for a quote](https://miraitechnologies.net/contact) | [Guide to this site](https://miraitechnologies.net/llms.txt)
+`, 'utf8');
 }
 
 console.log('🏁 Starting Static Site Prerendering for SEO...');
@@ -1108,6 +1061,25 @@ prerenderPage('/certificate', {
   ...PAGE_META['/certificate']
 }, certBody, [ORG_SCHEMA]);
 console.log('✅ Prerendered: /certificate');
+
+// 4a. Privacy policy: the same text as PrivacyPolicy.jsx
+const policyInline = (text) => inlineParts(text).map(({ text: t, bold, href }) => {
+  const node = href ? `<a href="${href}">${escHtml(t)}</a>` : escHtml(t);
+  return bold ? `<strong>${node}</strong>` : node;
+}).join('');
+const privacyBody = `
+  <h1>${escHtml(privacyPolicy.h1)}</h1>
+  <p>${escHtml(privacyPolicy.intro)}</p>
+  <p>Last updated: ${privacyPolicy.updatedText}</p>
+  ${privacyPolicy.sections.map(s => `<h2>${escHtml(s.h2)}</h2>
+  ${s.blocks.map(b => Array.isArray(b)
+    ? `<ul>${b.map(item => `<li>${policyInline(item)}</li>`).join('')}</ul>`
+    : `<p>${policyInline(b)}</p>`).join('\n  ')}`).join('\n  ')}
+`;
+prerenderPage('/privacy-policy', {
+  ...PAGE_META['/privacy-policy']
+}, privacyBody, [ORG_SCHEMA]);
+console.log('✅ Prerendered: /privacy-policy');
 
 // 4b. Authorized Distributor Brands Page
 // All text comes from src/data/authorizedBrands.js, the object AuthorizedBrandsPage.jsx renders.

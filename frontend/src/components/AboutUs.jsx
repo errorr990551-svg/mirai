@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { updateMeta, updateSchemaScripts } from '../utils/seo';
 import { PAGE_META } from '../data/pageMeta';
+import { ORG_SCHEMA } from '../data/business';
 import { useContact } from '../context/ContactContext';
 
 const AboutUs = () => {
@@ -22,46 +23,6 @@ const AboutUs = () => {
       'Mirai Technologies',
       'Mirai Technologies'
     );
-
-    const orgSchema = {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "@id": "https://miraitechnologies.net/#organization",
-      "name": "Mirai Technologies",
-      "url": "https://miraitechnologies.net/",
-      "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
-      "foundingDate": "1999",
-      "description": "Authorized electronic components distributor in Mumbai since 1999. Genuine ICs, MOSFETs, microcontrollers, capacitors, resistors and connectors with CoC, GST invoice and pan-India delivery.",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "401, Aditya Residency, Chunam Lane, Lamington Road",
-        "addressLocality": "Mumbai",
-        "addressRegion": "Maharashtra",
-        "postalCode": "400007",
-        "addressCountry": "IN"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-93213-98188",
-          "contactType": "sales",
-          "email": "sales@miraitechnologies.net",
-          "areaServed": "IN"
-        },
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-98201-22744",
-          "contactType": "customer service",
-          "areaServed": "IN"
-        },
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-91368-10360",
-          "contactType": "technical support",
-          "areaServed": "IN"
-        }
-      ]
-    };
 
     const faqSchema = {
       "@context": "https://schema.org",
@@ -110,7 +71,7 @@ const AboutUs = () => {
       ]
     };
 
-    updateSchemaScripts([orgSchema, faqSchema]);
+    updateSchemaScripts([ORG_SCHEMA, faqSchema]);
   }, []);
 
   const cities = [

@@ -6,6 +6,7 @@ import { blogPosts } from '../src/data/blog.js';
 import { applicationsData } from '../src/data/applicationsData.js';
 import { icFamilies } from '../src/data/icFamilies.js';
 import { categoryGuides } from '../src/data/categoryGuides.js';
+import { privacyPolicy } from '../src/data/privacyPolicy.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -49,6 +50,7 @@ addUrl('/', '1.0', 'daily');
 addUrl('/about', '0.8', 'monthly');
 addUrl('/certificate', '0.8', 'monthly');
 addUrl('/contact', '0.8', 'monthly');
+addUrl('/privacy-policy', '0.3', 'yearly', privacyPolicy.updated);
 addUrl('/products', '0.8', 'daily');
 addUrl('/blog', '0.8', 'daily');
 addUrl('/applications', '0.8', 'weekly');

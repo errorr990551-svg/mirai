@@ -1,4 +1,5 @@
 import { fitTitle, fitDescription } from './metaFit';
+import { ORG_SCHEMA, LOCAL_BUSINESS_SCHEMA } from '../data/business';
 
 export function updatePageSEO(title, description, canonical, robots, ogTitle, ogDescription, keywords, author, publisher) {
   const finalTitle = fitTitle(title || 'Mirai Technologies');
@@ -144,67 +145,7 @@ export function updateSchemaScripts(schemas, alsoDrop = []) {
 }
 
 export function injectOrganizationSchema() {
-  const orgSchema = {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": "https://miraitechnologies.net/#organization",
-    "name": "Mirai Technologies",
-    "url": "https://miraitechnologies.net/",
-    "logo": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
-    "description": "Independent B2B stockist and distributor of ICs, MOSFETs, IGBTs, transistors, optocouplers & microcontrollers in Mumbai, India. Est. 1999.",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "postalCode": "400034",
-      "addressCountry": "IN"
-    },
-    "contactPoint": {
-      "@type": "ContactPoint",
-      "telephone": "+91-93213-98188",
-      "contactType": "sales",
-      "email": "sales@miraitechnologies.net",
-      "areaServed": "IN",
-      "availableLanguage": ["en", "hi", "mr"]
-    },
-    "sameAs": [
-      "https://www.indiamart.com/mirai-technologies/"
-    ]
-  };
-
-  const localBusinessSchema = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Mirai Technologies - Mumbai Headquarters",
-    "image": "https://miraitechnologies.net/images/mirai-technologies-logo.webp",
-    "telephone": "+91-93213-98188",
-    "email": "sales@miraitechnologies.net",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal",
-      "addressLocality": "Mumbai",
-      "addressRegion": "Maharashtra",
-      "postalCode": "400034",
-      "addressCountry": "IN"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 18.9712,
-      "longitude": 72.8152
-    },
-    "url": "https://miraitechnologies.net/",
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
-        "opens": "09:30",
-        "closes": "18:30"
-      }
-    ]
-  };
-
-  updateSchemaScripts([orgSchema, localBusinessSchema]);
+  updateSchemaScripts([ORG_SCHEMA, LOCAL_BUSINESS_SCHEMA]);
 }
 
 export function injectProductSchema(product, categorySlug) {

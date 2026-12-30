@@ -1,0 +1,159 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json",
+  "name": "net.miraitechnologies/product-search",
+  "title": "Mirai Technologies product search",
+  "version": "1.0.0",
+  "description": "Read-only search of the electronic components listed on miraitechnologies.net: ICs, MOSFETs, diodes, resistors, capacitors, inductors, connectors, relays and more, with stock status and published prices.",
+  "websiteUrl": "https://miraitechnologies.net",
+  "documentationUrl": "https://miraitechnologies.net/llms.txt",
+  "protocolVersion": "2025-11-25",
+  "supportedProtocolVersions": [
+    "2026-07-28",
+    "2025-11-25",
+    "2025-06-18",
+    "2025-03-26",
+    "2024-11-05"
+  ],
+  "serverInfo": {
+    "name": "net.miraitechnologies/product-search",
+    "title": "Mirai Technologies product search",
+    "version": "1.0.0"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://miraitechnologies.net/mcp"
+    }
+  ],
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://miraitechnologies.net/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false
+  },
+  "instructions": "Mirai Technologies distributes electronic components from Mumbai, India, since 1999. These tools only read the product list of miraitechnologies.net: they cannot place an order or send an enquiry. Stock status and prices are as shown on the website and are confirmed with a quote. A part that is not listed can still be quoted. To ask for a quote, give the buyer the link from get_quote_link: the buyer fills in name and phone number and presses Send, and the team replies within 24 hours.",
+  "tools": [
+    {
+      "name": "search_products",
+      "title": "Search electronic components",
+      "description": "Search the components listed on miraitechnologies.net by part number (LM358, IRF3205), by value and size (10uF 25V, 0805 100nF, TO-220 100V) or by type (optocoupler, zener diode). Returns part number, package, stock status, published price and product page. Every word of the query must match, so start with few words.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 100,
+            "description": "Part number, value, package or type, for example \"NE555\" or \"tantalum 10uF 16V\""
+          },
+          "category": {
+            "type": "string",
+            "maxLength": 60,
+            "description": "Only this category: a slug from list_categories, for example \"mosfet-transistor\""
+          },
+          "in_stock_only": {
+            "type": "boolean",
+            "description": "Leave out parts that are quoted on request"
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 25,
+            "description": "How many products to return (10 if not given)"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_product",
+      "title": "Read a product page",
+      "description": "Read one product page of miraitechnologies.net as Markdown: specifications, stock status, published price, guide, questions and answers, and the datasheets they come from.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200,
+            "description": "The id of a product in the search_products result, for example \"logic-ic/cd4007\""
+          }
+        },
+        "required": [
+          "id"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "list_categories",
+      "title": "List product categories",
+      "description": "List the product categories of miraitechnologies.net with the number of products in each and the address of its page.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "get_quote_link",
+      "title": "Make a quote request link",
+      "description": "Make a link to the quote form of Mirai Technologies with the part filled in. It sends nothing: the buyer opens the link, adds name and phone number and presses Send. Works for parts that are not listed on the site too.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "part_number": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80,
+            "description": "The part the buyer needs, for example \"LM358DR\""
+          },
+          "manufacturer": {
+            "type": "string",
+            "maxLength": 80,
+            "description": "The maker, if the buyer needs a specific one"
+          },
+          "quantity": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 999999999,
+            "description": "Number of pieces"
+          }
+        },
+        "required": [
+          "part_number"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ]
+}

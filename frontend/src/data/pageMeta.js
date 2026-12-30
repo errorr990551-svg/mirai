@@ -15,6 +15,10 @@ export const PAGE_META = {
     title: 'Quality Certificates & Compliance | Mirai Tech',
     description: 'ISO 9001:2015 certified and ANSI/ESD S20.20 compliant. How Mirai Technologies inspects, documents and traces the electronic components it supplies.',
   },
+  '/privacy-policy': {
+    title: 'Privacy Policy | Mirai Technologies',
+    description: 'What miraitechnologies.net collects when you browse or send an enquiry, which companies handle it, and how to have your details corrected or deleted.',
+  },
   '/products': {
     title: 'Electronic Components Catalog India | Mirai Tech',
     description: 'Shop genuine electronic components – ICs, MOSFETs, microcontrollers, capacitors, resistors. Supplying industry since 1999. Pan-India delivery & GST invoice.',

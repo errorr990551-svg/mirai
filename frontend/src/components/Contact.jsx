@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { 
   Phone, Mail, Globe, MapPin, Building2,
@@ -24,17 +25,19 @@ const Contact = () => {
     );
   }, []);
   const [formData, setFormData] = useState(() => {
-    // Prefill from part search / family pages: /contact?part=LM358DR&mfr=Texas%20Instruments
+    // Prefill from part search / family pages and from the links AI agents make (public/mcp.php):
+    // /contact?part=LM358DR&mfr=Texas%20Instruments&qty=500
     const q = typeof window !== 'undefined' ? new URLSearchParams(window.location.search) : null;
     const part = (q?.get('part') || '').slice(0, 80);
     const mfr = (q?.get('mfr') || '').slice(0, 80);
+    const qty = /^\d{1,9}$/.test(q?.get('qty') || '') ? q.get('qty') : '';
     return {
       name: '',
       phone: '',
       email: '',
       location: '',
       company: '',
-      message: part ? `Please quote: ${part}${mfr ? ` (${mfr})` : ''}\nQuantity: ` : ''
+      message: part ? `Please quote: ${part}${mfr ? ` (${mfr})` : ''}\nQuantity: ${qty}` : ''
     };
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -308,7 +311,8 @@ const Contact = () => {
                     </button>
                   </div>
                   <p className="text-center text-xs text-slate-500 mt-4">
-                    By submitting, you agree that our team may contact you about your inquiry. We never share your data.
+                    By submitting, you agree that our team may contact you about your inquiry. We never sell your data.{' '}
+                    <Link to="/privacy-policy" className="underline hover:text-mirai-primary">Privacy policy</Link>
                   </p>
                 </form>
               </motion.div>

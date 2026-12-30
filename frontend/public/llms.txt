@@ -1,0 +1,131 @@
+# Mirai Technologies
+
+> Electronic components distributor in Mumbai, India, since 1999. Supplies ICs, MOSFETs, transistors, IGBTs, optocouplers, voltage regulators, microcontrollers, diodes, resistors, capacitors, inductors, connectors, switches and relays to manufacturers, repairers and labs across India, with a GST invoice.
+
+- Quotes: buyers send a part list or BOM through the [contact page](https://miraitechnologies.net/contact), and the team replies within 24 hours. Phone numbers and email are shown after an enquiry is sent.
+- Stock and prices: each product page says "In Stock" or "On request". Where a price is published it is in rupees, per piece for 1–9 pieces, plus 18% GST.
+- Office and trade counter: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007.
+- Authorized lines: Texas Instruments, STMicroelectronics, Microchip (including Atmel) and onsemi (including Fairchild).
+- Markdown: every page is also served as Markdown. Request the same address with the header "Accept: text/markdown".
+- Product search for agents: a read-only MCP server at https://miraitechnologies.net/mcp (streamable HTTP, no sign-in) with the tools search_products, get_product, list_categories, get_quote_link. Its description is at https://miraitechnologies.net/.well-known/mcp/server-card.json.
+
+## Company
+
+- [About Mirai Technologies](https://miraitechnologies.net/about): Mirai Technologies supplies genuine, factory-traceable electronic components from Mumbai since 1999. ISO 9001:2015 certified with pan-India delivery.
+- [Contact and quote form](https://miraitechnologies.net/contact): Contact Mirai Technologies Mumbai. Send your BOM for fast RFQ pricing on genuine active and passive electronic components.
+- [Quality certificates](https://miraitechnologies.net/certificate): ISO 9001:2015 certified and ANSI/ESD S20.20 compliant. How Mirai Technologies inspects, documents and traces the electronic components it supplies.
+- [Makers we supply](https://miraitechnologies.net/authorized-distributor-brands): which makers are authorized lines and which others we supply
+- [Cities we deliver to](https://miraitechnologies.net/market-area): Explore the major electronics manufacturing clusters we serve across India including Mumbai, Pune, Noida, Bengaluru, Chennai, Hyderabad, and Ahmedabad.
+- [Privacy policy](https://miraitechnologies.net/privacy-policy): What miraitechnologies.net collects when you browse or send an enquiry, which companies handle it, and how to have your details corrected or deleted.
+
+## Products
+
+- [All products](https://miraitechnologies.net/products): 4,470 product pages and part guides
+- [Integrated Circuits](https://miraitechnologies.net/products/integrated-circuit): 208 pages
+- [Logic ICs](https://miraitechnologies.net/products/logic-ic): 229 pages
+- [MOSFET Transistors](https://miraitechnologies.net/products/mosfet-transistor): 81 pages
+- [BJT Transistors](https://miraitechnologies.net/products/transistor): 8 pages
+- [Microcontrollers (MCU)](https://miraitechnologies.net/products/microcontroller): 6 pages
+- [Voltage Regulators](https://miraitechnologies.net/products/voltage-regulator): 42 pages
+- [SMD Ceramic Capacitors](https://miraitechnologies.net/products/smd-ceramic-capacitor): 384 pages
+- [Through-Hole Resistors](https://miraitechnologies.net/products/through-hole-resistor): 612 pages
+- [SMD Chip Resistors](https://miraitechnologies.net/products/smd-resistor): 714 pages
+- [Resistors (SMD & Through-Hole)](https://miraitechnologies.net/products/resistor): 1,326 pages
+- [Capacitors (SMD Ceramic & MLCC)](https://miraitechnologies.net/products/capacitor): 904 pages
+- [Passive Components](https://miraitechnologies.net/products/passive-components): 2,620 pages
+- [SMD Power Inductors](https://miraitechnologies.net/products/smd-power-inductor): 390 pages
+- [Inductors (SMD & Power Chokes)](https://miraitechnologies.net/products/inductor): 390 pages
+- [Radial Electrolytic Capacitors](https://miraitechnologies.net/products/electrolytic-capacitor): 136 pages
+- [SMD Tantalum Capacitors](https://miraitechnologies.net/products/tantalum-capacitor): 384 pages
+- [Zener Diodes](https://miraitechnologies.net/products/zener-diode): 111 pages
+- [Rectifier & Schottky Diodes](https://miraitechnologies.net/products/rectifier-schottky-diode): 120 pages
+- [TVS Diodes (Transient Voltage Suppressors)](https://miraitechnologies.net/products/tvs-diode): 258 pages
+- [Diodes & Rectifiers](https://miraitechnologies.net/products/diode): 500 pages
+- [LEDs & Optoelectronics](https://miraitechnologies.net/products/led): 108 pages
+- [Crystals & Crystal Oscillators](https://miraitechnologies.net/products/crystal-oscillator): 140 pages
+- [Pin Headers & Male Connectors](https://miraitechnologies.net/products/pin-header): 120 pages
+- [JST & Wire-to-Board Connectors](https://miraitechnologies.net/products/jst-wire-connector): 72 pages
+- [Terminal Blocks & Screw Terminals](https://miraitechnologies.net/products/terminal-block): 80 pages
+- [FFC / FPC Flexible Ribbon Connectors](https://miraitechnologies.net/products/ffc-fpc-connector): 56 pages
+- [USB & DC Power Connectors](https://miraitechnologies.net/products/usb-power-connector): 15 pages
+- [Connectors & Interconnects](https://miraitechnologies.net/products/connectors): 343 pages
+- [Switches (Tactile, Slide, Toggle, Rocker)](https://miraitechnologies.net/products/switch): 67 pages
+- [Relays (Electromechanical & Reed)](https://miraitechnologies.net/products/relay): 118 pages
+- [Electromechanical Components](https://miraitechnologies.net/products/electromechanical): 185 pages
+
+## Part guides from the makers' datasheets
+
+- [74HC595 / 74HCT595 8-bit shift register](https://miraitechnologies.net/product/integrated-circuit/74hc595): Logic: 8-bit shift register with output latch
+- [78xx (7805 to 7824)](https://miraitechnologies.net/product/voltage-regulator/78xx): Fixed positive linear regulator
+- [AT24C02 / 24C02 to 24C16 I2C serial EEPROM](https://miraitechnologies.net/product/integrated-circuit/at24c02): Memory: I2C serial EEPROM, 1 Kbit to 16 Kbit
+- [AT89S52 / AT89S51 8051 microcontroller](https://miraitechnologies.net/product/microcontroller/at89s52): 8-bit 8051-compatible microcontroller with in-system programmable Flash
+- [CD4011B / CD4011UB / MC14011B quad 2-input NAND gate](https://miraitechnologies.net/product/integrated-circuit/cd4011b): Logic: CMOS quad 2-input NAND gate (4000 series)
+- [CD4017B / MC14017B decade counter](https://miraitechnologies.net/product/integrated-circuit/cd4017b): Logic: CMOS decade counter with 10 decoded outputs (4000 series)
+- [CD4051B / MC14051B / 74HC4051 8-channel analog multiplexer](https://miraitechnologies.net/product/integrated-circuit/cd4051b): Analog switch: 8-channel analog multiplexer/demultiplexer (4000 and 74HC series)
+- [IR2110 / IR2113 high- and low-side gate driver](https://miraitechnologies.net/product/integrated-circuit/ir2110): Power management: 500 V / 600 V high- and low-side gate driver for MOSFETs and IGBTs
+- [LM1117 / NCP1117 / LD1117 (1117 LDO)](https://miraitechnologies.net/product/voltage-regulator/lm1117): Low-dropout (LDO) linear regulator
+- [LM2596 (3.3 V, 5 V, 12 V and adjustable)](https://miraitechnologies.net/product/voltage-regulator/lm2596): Step-down (buck) switching regulator
+- [LM317 / LM317B / LM217](https://miraitechnologies.net/product/voltage-regulator/lm317): Adjustable positive linear regulator
+- [LM324 / LM2902](https://miraitechnologies.net/product/integrated-circuit/lm324): Quad operational amplifier
+- [LM339 / LM2901](https://miraitechnologies.net/product/integrated-circuit/lm339): Quad voltage comparator
+- [LM358 / LM2904](https://miraitechnologies.net/product/integrated-circuit/lm358): Dual operational amplifier
+- [LM393 / LM2903](https://miraitechnologies.net/product/integrated-circuit/lm393): Dual voltage comparator
+- [MAX232 / MAX232E / MAX202 / ST232 RS-232 transceivers](https://miraitechnologies.net/product/integrated-circuit/max232): Interface: dual RS-232 driver and receiver with charge pump, single 5 V supply
+- [MOC3021 / MOC3022 / MOC3023 triac driver optocoupler](https://miraitechnologies.net/product/integrated-circuit/moc3021): Optocoupler: random-phase triac driver output, 400 V peak (250 V for MOC301xM)
+- [NE555 / LM555 (555 timer)](https://miraitechnologies.net/product/integrated-circuit/ne555): 555 timer
+- [PCF8574 / PCF8574A I2C I/O expander](https://miraitechnologies.net/product/integrated-circuit/pcf8574): Interface: 8-bit quasi-bidirectional I/O expander for the I2C bus
+- [TL431 / TL432](https://miraitechnologies.net/product/integrated-circuit/tl431): Adjustable shunt voltage reference
+- [TL494 / KA7500C PWM controller](https://miraitechnologies.net/product/integrated-circuit/tl494): Power management: fixed-frequency PWM controller for switching power supplies
+- [UC3842 / UC3843 / UC3844 / UC3845 current-mode PWM controllers](https://miraitechnologies.net/product/integrated-circuit/uc3842): Power management: current-mode PWM controller for off-line and DC-DC switching power supplies
+- [ULN2003](https://miraitechnologies.net/product/integrated-circuit/uln2003): Seven-channel Darlington driver
+
+## Buying guides by type of part
+
+- [Power MOSFET Distributor and Supplier in India](https://miraitechnologies.net/mosfet-distributor): Power MOSFET distributor and supplier in India with authorized ST and onsemi lines: logic-level, automotive AEC-Q101, high-voltage and TO-252 parts.
+- [Transistor Distributor in India: BJT, Darlington and Power Transistors](https://miraitechnologies.net/transistor-distributor): Transistor distributor in India for OEM and EMS buyers: small-signal and power BJTs, Darlingtons and complementary pairs, with authorized onsemi and ST lines.
+- [Microcontroller Distributor and Wholesale MCU Supplier in India](https://miraitechnologies.net/microcontroller-distributor): Microcontroller distributor and wholesale MCU supplier in India, authorized for Microchip (PIC, AVR, 8051), ST (STM32, STM8) and TI (MSP430).
+- [Voltage Regulator IC Distributor in India: Linear, LDO and Switching Regulators](https://miraitechnologies.net/voltage-regulator-distributor): Voltage regulator distributor and linear regulator wholesaler in India: 78xx, LM317, 1117 LDOs, LM2596 buck and TL431, with authorized TI, ST and onsemi lines.
+- [Diode and Rectifier Distributor in India: Rectifier, Schottky, Zener and TVS Diodes](https://miraitechnologies.net/diode-rectifier-distributor): Diode and rectifier distributor in India: rectifier, ultrafast, Schottky, zener and TVS diodes and bridge rectifiers, with authorized onsemi and ST lines.
+- [Optocoupler Distributor in India](https://miraitechnologies.net/optocoupler-distributor): Optocoupler distributor in India: phototransistor, triac-driver, logic-output and IGBT gate-drive optocouplers, with an authorized onsemi line. GST invoice.
+- [IGBT Supplier and Distributor in India](https://miraitechnologies.net/igbt-distributor): IGBT supplier and distributor in India for UPS, welding, solar and motor-drive makers: 600 V to 1000 V discrete IGBTs from authorized onsemi and ST lines.
+- [Integrated Circuits (IC) Distributor in India](https://miraitechnologies.net/ic-distributor): Integrated circuits distributor in India with authorized TI, ST, Microchip and onsemi lines: op-amps, comparators, timers, power management and logic ICs.
+
+## Parts by application
+
+- [Solar Inverter Power Semiconductors & Component BOM Guide](https://miraitechnologies.net/applications/solar-inverter-components): Complete technical BOM guide for string solar inverters: High-voltage MOSFETs (1500V), IGBT modules, MPPT controllers, optocouplers & comparators.
+- [Inverter Welding Machine IGBTs, MOSFETs & Repair Parts](https://miraitechnologies.net/applications/welding-machine-components): Technical guide on inverter welder topology, IGBT thermal stress, switching frequency & repair sourcing. In-stock FGL60N100, IRFP460 & IR2110.
+- [Industrial SMPS Repair Components & Troubleshooting Guide](https://miraitechnologies.net/applications/smps-repair-parts): Industrial power supply & SMPS repair guide: Identifying blown switching MOSFETs, PWM controllers, bridge rectifiers & optocouplers with replacement specs.
+- [EV Charger Power Electronics & Component Selection Guide](https://miraitechnologies.net/applications/ev-charger-components): AC & DC EV charger power conversion guide: High-current MOSFETs, IGBTs, automotive-qualified rectifiers & gate drivers for EV charging stations.
+- [Motor Drive & Variable Frequency Drive (VFD) Components](https://miraitechnologies.net/applications/motor-drive-components): Three-phase motor drive & VFD component guide: Inverter bridge IGBTs, gate drivers, optocouplers & Darlington arrays for motor speed control.
+- [UPS & Home Inverter Power Components & Repair BOM](https://miraitechnologies.net/applications/ups-inverter-components): Home inverter & online UPS power component guide: low-RDS(on) MOSFETs (IRF3205), TRIACs, battery charger components & comparator ICs.
+- [MOSFET & IGBT Distributor for EV Manufacturers](https://miraitechnologies.net/applications/mosfet-igbt-for-ev): Power MOSFETs and IGBTs for EV motor controllers, chargers and battery management systems in India, with authorized STMicroelectronics and onsemi lines.
+- [Electronic Components for Renewable Energy & Solar Inverters](https://miraitechnologies.net/applications/components-for-renewable-energy): MOSFET, IGBT & IC distributor for solar inverter and renewable energy manufacturers in India, with authorized ST, onsemi, TI and Microchip lines.
+- [Electronic Components for Industrial Automation & Control](https://miraitechnologies.net/applications/industrial-automation-components): Distributor of microcontrollers, ICs, optocouplers & MOSFETs for industrial automation and PLC manufacturers in India.
+
+## Articles
+
+- [What Is a Semiconductor Distributor and Why OEMs Need One](https://miraitechnologies.net/blog/what-is-a-semiconductor-distributor): What a semiconductor distributor does, how it differs from buying direct from the maker, the types of distributor and how OEMs in India compare and choose one.
+- [Complete Guide to Electronic Component Sourcing in India](https://miraitechnologies.net/blog/electronic-component-sourcing-india): How OEMs and EMS companies in India source electronic components: supplier types, import duty and GST, landed cost, second sourcing and BOM quotes.
+- [Top Challenges in Semiconductor Procurement and How to Solve Them](https://miraitechnologies.net/blog/semiconductor-procurement-challenges): The seven recurring semiconductor procurement challenges, from lead times and allocation to EOL, single sources and MOQs, and the practical fix for each.
+- [Authorized (Franchised) vs Independent Semiconductor Distributors](https://miraitechnologies.net/blog/authorized-vs-independent-semiconductor-distributors): Franchised (authorized) vs independent distributors and brokers compared: traceability, documents, price, risk, and when buying on the open market makes sense.
+- [How BOM Sourcing Reduces Manufacturing Costs](https://miraitechnologies.net/blog/how-bom-sourcing-reduces-manufacturing-costs): What BOM sourcing is, the cost levers that work without a redesign, what a BOM scrub checks, and how to choose a procurement partner for OEM production.
+- [Complete Guide to Microcontrollers (MCUs)](https://miraitechnologies.net/blog/complete-guide-to-microcontrollers): Microcontrollers explained: MCU vs MPU, 8-bit vs 16-bit vs 32-bit, the main MCU families, the peripherals that decide selection, and a checklist for OEMs.
+- [Understanding MOSFETs and Their Applications](https://miraitechnologies.net/blog/understanding-mosfets-and-applications): How power MOSFETs work, N-channel vs P-channel, the datasheet specs that matter, where MOSFETs are used, and how to choose the package and heatsinking.
+- [IGBT vs MOSFET: Which Should You Choose?](https://miraitechnologies.net/blog/igbt-vs-mosfet-which-to-choose): IGBT vs MOSFET compared by voltage, current and switching frequency: conduction and switching losses, a decision table by application, and where SiC fits.
+- [What Are Integrated Circuits (ICs)?](https://miraitechnologies.net/blog/what-are-integrated-circuits): Integrated circuits explained: how an IC is made, analog, digital, mixed-signal and power ICs, common parts OEMs buy, IC packages, and IC sourcing notes.
+- [Semiconductor Supply Chain Management Best Practices](https://miraitechnologies.net/blog/semiconductor-supply-chain-best-practices): Ten semiconductor supply chain practices for OEM and EMS buyers: exact BOMs, forecasts, alternates, buffer stock, change notices, scorecards and traceability.
+- [Counterfeit Electronic Components: How to Avoid Them](https://miraitechnologies.net/blog/counterfeit-electronic-components-how-to-avoid): Counterfeit electronic components: the main types, how they enter supply chains, detection methods from visual checks to decapsulation, and how to avoid them.
+- [How to Choose an Electronic Components Supplier](https://miraitechnologies.net/blog/how-to-choose-electronic-components-supplier): How to choose an electronic components supplier: a 12-point checklist covering authorization, traceability, stock, terms and support, plus red flags.
+- [Industrial Automation Components Guide](https://miraitechnologies.net/blog/industrial-automation-components-guide): The electronics inside PLCs, VFDs and 24 V power supplies: the ICs, MOSFETs, IGBTs, optocouplers and protection parts industrial automation OEMs buy, and why.
+- [Semiconductor Trends for Manufacturing Companies](https://miraitechnologies.net/blog/semiconductor-trends-for-manufacturers): SiC and GaN, AI-driven demand, mature-node and package changes, regional fabs and India's chip projects: the semiconductor trends changing component sourcing.
+- [Components Used in EV Electronics](https://miraitechnologies.net/blog/components-used-in-ev-electronics): The semiconductors inside EVs and chargers: traction inverters, on-board chargers, DC-DC converters and BMS, plus AEC-Q order codes and 2W/3W controllers.
+- [Components Used in Renewable Energy Systems](https://miraitechnologies.net/blog/components-used-in-renewable-energy-systems): The electronics inside solar inverters, MPPT charge controllers, solar pumps, battery storage and wind converters: switches, DC-link capacitors and protection.
+- [Components Used in Consumer Electronics](https://miraitechnologies.net/blog/components-used-in-consumer-electronics): The parts inside consumer electronics, from MCUs and power ICs to USB-C, MLCCs and crystals, and how OEMs in India cut BOM cost without adding supply risk.
+- [EMS Procurement Best Practices](https://miraitechnologies.net/blog/ems-procurement-best-practices): EMS procurement explained: turnkey vs consignment, clear-to-build, customer BOMs and AVLs, NCNR and excess liability, kitting, attrition and shortages.
+- [Global Semiconductor Market Outlook](https://miraitechnologies.net/blog/global-semiconductor-market-outlook): How to read the semiconductor market outlook: who publishes forecasts, how each segment behaves, what drives demand and how to turn it into buying decisions.
+- [Complete BOM Management Guide for Manufacturers](https://miraitechnologies.net/blog/complete-bom-management-guide): BOM management for electronics manufacturers: what a complete BOM contains, EBOM vs MBOM, revision control, AVLs, lifecycle flags and a 10-point BOM audit.
+
+## Optional
+
+- [IC part number search](https://miraitechnologies.net/ic-part-search): part numbers we can quote that have no page of their own
+- [Sitemap](https://miraitechnologies.net/sitemap.xml): the address of every page
