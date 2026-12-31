@@ -139,7 +139,6 @@ export const CONTACT_DETAIL = new RegExp(`${PHONE}|${EMAIL}`);
 const FORM = `[contact page](${SITE}/contact)`;
 const REWRITES = [
   [new RegExp(`Call us at ${PHONE} or write to ${EMAIL} to get started\\.`, 'g'), `Send us your part list through the ${FORM} to get started.`],
-  [new RegExp(`Reach our technical team at ${PHONE} `, 'g'), 'Our technical team is available '],
   [new RegExp(`([Cc]ontact us) at ${PHONE}`, 'g'), '$1'],
   [new RegExp(`(Send [\\w ]*?BOM) to ${EMAIL}(?: or)? (through|for)`, 'g'), (all, start, next) => `${start} ${next === 'for' ? 'through our quote form for' : 'through'}`],
   [new RegExp(`Email it to ${EMAIL}, or send the part list`, 'g'), 'Send the part list'],
