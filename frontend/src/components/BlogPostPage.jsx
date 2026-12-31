@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { getPostBySlug, getRelatedPosts } from '../data/blog';
 import { updateMeta, injectFAQSchema } from '../utils/seo';
+import ContactText from './ContactText';
 
 // Cleanup helper to strip prefix markers like "H2: " or "**" from TOC items and headings
 const cleanHeadingText = (text) => {
@@ -147,11 +148,11 @@ const getCleanBody = (body) => {
   return cleaned;
 };
 
-// Helper to parse bold markdown and link syntaxes in paragraphs
+// Helper to parse bold markdown, links and our hidden contact details ({{email}}) in paragraphs
 const parseInlineContent = (text) => {
   if (!text) return '';
   const elements = [];
-  const regex = /(\*\*(.*?)\*\*|\[(.*?)\]\((.*?)\))/g;
+  const regex = /(\*\*(.*?)\*\*|\[(.*?)\]\((.*?)\)|\{\{(?:phone|email)\}\})/g;
   
   let match;
   let lastIndex = 0;
@@ -166,6 +167,8 @@ const parseInlineContent = (text) => {
     
     if (match[1].startsWith('**')) {
       elements.push(<strong key={key++} className="font-bold text-slate-800">{match[2]}</strong>);
+    } else if (match[1].startsWith('{{')) {
+      elements.push(<ContactText key={key++} text={match[1]} source="blog" linkClass="text-mirai-primary hover:text-mirai-accent" />);
     } else if (match[1].startsWith('[')) {
       const linkText = match[3];
       const url = match[4];

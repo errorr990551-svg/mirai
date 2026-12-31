@@ -2,6 +2,8 @@
 // it (Accept: text/markdown, see public/.htaccess). It handles the tags those bodies use, not HTML in
 // general: headings, paragraphs, lists, tables, links, bold, italics and code.
 
+import { CONTACT_LABELS } from '../src/utils/contactDetails.js';
+
 const SITE = 'https://miraitechnologies.net';
 const TAG = /<!--[\s\S]*?-->|<(\/?)([a-zA-Z][a-zA-Z0-9-]*)((?:"[^"]*"|'[^']*'|[^'">])*)>/g;
 const DROPPED = new Set(['script', 'style', 'button', 'input', 'select', 'textarea', 'label', 'svg', 'iframe', 'hr']);
@@ -131,11 +133,13 @@ function blocks(node) {
 
 export const htmlToMarkdown = (html) => blocks(parse(html)).join('\n\n');
 
-// Phone numbers and email addresses are shown only after an enquiry (see src/utils/contactDetails.js).
-// Older page texts still name them in the static HTML; the Markdown sends readers to the contact page.
-const PHONE = String.raw`\+?91[ -]?\d{5}[ -]?\d{5}`;
-const EMAIL = String.raw`[\w.+-]+@[\w-]+(?:\.[\w-]+)+`;
-export const CONTACT_DETAIL = new RegExp(`${PHONE}|${EMAIL}`);
+// Phone numbers and email addresses are shown only after an enquiry (see src/utils/contactDetails.js),
+// so no page text may spell one out. Where the page has a "Show phone number" link, the Markdown
+// says it in words that make sense without a button.
+export const CONTACT_DETAIL = /\+?91[ -]?\d{5}[ -]?\d{5}|[\w.+-]+@[\w-]+(?:\.[\w-]+)+/;
+const hidden = (label) => `\\[${label}\\]\\(${SITE}/contact\\)`;
+const PHONE = hidden(CONTACT_LABELS.phone);
+const EMAIL = hidden(CONTACT_LABELS.email);
 const FORM = `[contact page](${SITE}/contact)`;
 const REWRITES = [
   [new RegExp(`Call us at ${PHONE} or write to ${EMAIL} to get started\\.`, 'g'), `Send us your part list through the ${FORM} to get started.`],
@@ -143,10 +147,8 @@ const REWRITES = [
   [new RegExp(`(Send [\\w ]*?BOM) to ${EMAIL}(?: or)? (through|for)`, 'g'), (all, start, next) => `${start} ${next === 'for' ? 'through our quote form for' : 'through'}`],
   [new RegExp(`Email it to ${EMAIL}, or send the part list`, 'g'), 'Send the part list'],
   [new RegExp(`Email your BOM to ${EMAIL} or send it`, 'g'), 'Send your BOM'],
-  [new RegExp(`email ${EMAIL} or use the contact page`, 'g'), 'use the contact page'],
-  // Whole lines and short sentences that only hold contact details
-  [new RegExp(`^(?:\\*\\*)?(?:Phone|Email|Contact):.*(?:${PHONE}|${EMAIL}).*\\n?`, 'gm'), ''],
-  [new RegExp(` ?(?:Call|Contact us:|Contact:) ${PHONE}(?: or email)?(?: \\| ${EMAIL})?(?:\\.| \\| ${SITE})`, 'g'), ''],
+  // Short sentences that only hold contact details
+  [new RegExp(` ?(?:Contact us|Contact): ${PHONE} \\| ${EMAIL}(?:\\.| \\| ${SITE})`, 'g'), ''],
 ];
 
 export function withoutContactDetails(markdown, page) {
@@ -154,7 +156,7 @@ export function withoutContactDetails(markdown, page) {
   for (const [pattern, to] of REWRITES) out = out.replace(pattern, to);
   const left = CONTACT_DETAIL.exec(out);
   if (left) {
-    throw new Error(`html_to_markdown: ${page} still shows a phone number or email address: "${out.slice(Math.max(0, left.index - 80), left.index + 40)}". Add a rewrite.`);
+    throw new Error(`html_to_markdown: ${page} still shows a phone number or email address: "${out.slice(Math.max(0, left.index - 80), left.index + 40)}". Write {{phone}} or {{email}} in the page text instead.`);
   }
   return out.replace(/\n{3,}/g, '\n\n').trim();
 }

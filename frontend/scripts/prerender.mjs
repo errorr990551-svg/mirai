@@ -18,6 +18,7 @@ import { renderIcFamily, renderPartSearch, familyLinks, esc as escHtml } from '.
 import { distributorForProduct, distributorsForCategory, distributorNoteHtml } from '../src/utils/distributorLinks.js';
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import { parseCityBody, inlineParts, supplyCategories, trustParagraphs } from '../src/utils/cityContent.js';
+import { CONTACT_LABELS, CONTACT_MARK } from '../src/utils/contactDetails.js';
 import { htmlToMarkdown, withoutContactDetails } from './html_to_markdown.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -312,8 +313,16 @@ function pagePreloads(cleanRoute) {
   ];
 }
 
+// Our phone numbers and email address are shown only after a visitor has sent a form, so the static HTML
+// has none in its text (only the telephone and email fields of its JSON-LD). Where the page shows
+// "Show phone number" as a button (components/ContactText.jsx), this is a link to the contact page.
+const CONTACT_AFTER_FORM = '<strong>Phone and email:</strong> shown after you send our <a href="/contact">contact form</a>';
+const linkContactMarks = (html) => html.replace(new RegExp(CONTACT_MARK, 'g'),
+  (mark, kind) => `<a href="/contact">${CONTACT_LABELS[kind]}</a>`);
+
 // Main prerender helper
-function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
+function prerenderPage(route, seoDetails, body, schemas = []) {
+  const bodyHtml = linkContactMarks(body);
   // Normalize route to clean path without leading or trailing slashes
   let cleanRoute = route.replace(/^\//, '').replace(/\/+$/, '');
   let targetFile = path.join(DIST, 'index.html'); // Fallback for root homepage
@@ -534,6 +543,8 @@ function prerenderPage(route, seoDetails, bodyHtml, schemas = []) {
     preloads.push(`<link rel="preload" href="${img.href}" as="image" media="${img.media}" fetchpriority="high">`);
   }
   if (preloads.length) html = html.replace(/<\/head>/i, `  ${preloads.join('\n  ')}\n</head>`);
+
+  if (CONTACT_MARK.test(html)) throw new Error(`prerender: ${cleanRoute || 'home page'} shows a raw {{phone}} or {{email}} mark`);
 
   fs.writeFileSync(targetFile, html, 'utf8');
   if (flatFile) {
@@ -817,8 +828,7 @@ const homeBody = `
   <section>
     <h2>Talk to Our Sourcing Team in Mumbai</h2>
     <p>Planning a production run? Send your RFQ, BOM or part number list and we'll respond within 24 hours.</p>
-    <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
-    <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
+    <p>${CONTACT_AFTER_FORM}</p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
     <p style="margin-top: 20px;"><a href="/contact" style="display: inline-block; padding: 10px 20px; background-color: #2563eb; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold;">Get a Quote</a></p>
@@ -1015,8 +1025,7 @@ const aboutBody = `
   <section>
     <h2>Let's Talk About Your Next Production Run</h2>
     <p>Send your RFQ, BOM or part number list. We'll respond within 24 hours.</p>
-    <p><strong>Phone:</strong> +91 93213 98188 | +91 98201 22744 | +91 91368 10360</p>
-    <p><strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
+    <p>${CONTACT_AFTER_FORM}</p>
     <p><strong>Office / Shipping Address:</strong> 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007</p>
     <p><strong>Registered Address:</strong> B-1101, Kinjal Heights Wing B, Wadia Street, Near Tardeo Bus Terminal, Mumbai 400034</p>
     <p style="margin-top: 20px;">
@@ -1245,7 +1254,7 @@ distributorPages.forEach(data => {
     <section style="margin-top: 32px;">
       <h2>B2B Procurement & Sourcing Support</h2>
       <p style="line-height: 1.7; color: #334155;">Mirai Technologies supplies OEM and EMS manufacturers across India with a Certificate of Conformance (CoC) on authorized-line orders and full GST invoicing. Send your Bill of Materials (BOM) or list of part numbers and we reply with pricing and availability within 24 hours.</p>
-      <p style="margin-top: 12px;"><strong>Phone:</strong> +91 93213 98188 | <strong>Email:</strong> <!--email_off-->sales@miraitechnologies.net<!--/email_off--></p>
+      <p style="margin-top: 12px;">${CONTACT_AFTER_FORM}</p>
       <p style="margin-top: 12px;"><a href="/contact" style="color: #2563eb; font-weight: bold; text-decoration: underline;">Submit Your RFQ Online &rarr;</a></p>
     </section>
   `;
@@ -2015,7 +2024,7 @@ cityPages.forEach(page => {
     const contactInfoHtml = page.contactInfo ? `
       <section style="margin-top: 32px; background-color: #f8fafc; padding: 20px; border-radius: 8px;">
         <h2>Contact & Dispatch Details</h2>
-        <p><strong>Phone:</strong> ${page.contactInfo.phones?.join(' | ') || '+91 93213 98188'}</p>
+        <p>${CONTACT_AFTER_FORM}</p>
         <p><strong>Office / Shipping:</strong> ${page.contactInfo.office || ''}</p>
         <p><strong>Registered Address:</strong> ${page.contactInfo.registered || ''}</p>
       </section>

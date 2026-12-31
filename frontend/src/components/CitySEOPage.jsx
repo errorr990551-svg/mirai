@@ -15,6 +15,8 @@ import DetailedCityBlueprint from './DetailedCityBlueprint';
 import { sendEnquiry } from '../utils/sendEnquiry';
 import { useContact } from '../context/ContactContext';
 import { decodeSchemaContacts } from '../utils/contactDetails';
+import ContactText from './ContactText';
+import DirectContact from './DirectContact';
 import { track } from '../utils/track';
 
 const getNearbyCities = (currentCity, currentState) => {
@@ -208,7 +210,7 @@ const renderParagraphs = (text, customClass = "mb-4 text-slate-600 leading-relax
   if (!text) return null;
   return text.split('\n').filter(Boolean).map((para, idx) => (
     <p key={idx} className={customClass}>
-      {para}
+      <ContactText text={para} source="city" />
     </p>
   ));
 };
@@ -239,7 +241,7 @@ const formatIntroText = (text) => {
         
         {closingParagraph && (
           <p className="text-slate-600 leading-relaxed text-sm sm:text-base text-left border-t border-slate-100 pt-4 font-medium">
-            {closingParagraph}
+            <ContactText text={closingParagraph} source="city" linkClass="text-mirai-primary hover:text-blue-700" />
           </p>
         )}
       </div>
@@ -285,7 +287,7 @@ const formatCommitmentText = (text) => {
         </ul>
         {contactText && (
           <p className="text-white/80 text-xs sm:text-sm font-semibold pt-3 border-t border-white/10 mt-4 leading-relaxed text-left">
-            {contactText}
+            <ContactText text={contactText} source="city" linkClass="text-white hover:text-white/80" />
           </p>
         )}
       </div>
@@ -359,11 +361,8 @@ const CitySEOPage = ({ page }) => {
     setStatusMessage(sent && page.bodyMarkdown ? 'Your request has been sent.' : message);
     if (sent) {
       setFormData({ name: '', phone: '', email: '', company: '', message: '' });
-      // The standard layout below (e.g. Kozhikode) is not part of this yet: it still prints its numbers.
-      if (page.hasDetailedBlueprint) {
-        unlockDetails();
-        track('generate_lead', { source: 'city_rfq', city: page.city });
-      }
+      unlockDetails();
+      track('generate_lead', { source: 'city_rfq', city: page.city });
     }
     setIsSubmitting(false);
   };
@@ -928,7 +927,7 @@ const CitySEOPage = ({ page }) => {
                     {isOpen && (
                         <div className="anim-fade-in overflow-hidden">
                           <p className="text-slate-600 text-sm sm:text-base leading-relaxed pt-3 pb-2 text-left">
-                            {faq.a}
+                            <ContactText text={faq.a} source="city" linkClass="text-mirai-primary hover:text-blue-700" />
                           </p>
                         </div>
                       )}
@@ -960,7 +959,7 @@ const CitySEOPage = ({ page }) => {
               </h2>
               
               <div className="text-slate-300 text-sm sm:text-base leading-relaxed whitespace-pre-line">
-                {page.ctaText}
+                <ContactText text={page.ctaText} source="city" linkClass="text-white hover:text-blue-300" />
               </div>
 
 
@@ -1054,6 +1053,12 @@ const CitySEOPage = ({ page }) => {
                     {statusMessage}
                   </div>
                 )}
+                {submitStatus === 'success' && (
+                  <DirectContact
+                    source="city_rfq"
+                    message={`Hello Mirai Technologies, I have just sent a quote request from your ${page.city} page.`}
+                  />
+                )}
 
                 <button 
                   type="submit" 
@@ -1102,7 +1107,7 @@ const CitySEOPage = ({ page }) => {
 
           {/* Geo location text block */}
           <div className="mt-8 text-xs text-slate-500 text-center leading-relaxed">
-            {page.footerGeoText}
+            <ContactText text={page.footerGeoText} source="city" linkClass="text-slate-300 hover:text-white" />
           </div>
 
         </div>

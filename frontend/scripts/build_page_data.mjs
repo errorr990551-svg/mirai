@@ -19,6 +19,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath, pathToFileURL } from 'url';
 import { encodeSchemaContacts } from '../src/utils/contactDetails.js';
+import { CONTACT_DETAIL } from './html_to_markdown.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -96,9 +97,12 @@ writeJson('products/all.json', products.map(cardFields));
 for (const page of cityPages) {
   const slug = page.slug.replace(/^\/+|\/+$/g, '');
   if (!SAFE_SLUG.test(slug)) throw new Error(`build_page_data: unsafe city slug "${page.slug}"`);
-  // The rewritten pages show no phone or email before an enquiry is sent, so their public file has none
-  // in readable form either; CitySEOPage.jsx decodes the ones their JSON-LD carries.
-  writeJson(`city/${slug}.json`, page.bodyMarkdown ? { ...page, schema: encodeSchemaContacts(page.schema) } : page);
+  // City pages show no phone or email before a form is sent, so their public file has none in readable
+  // form either; CitySEOPage.jsx decodes the ones their JSON-LD carries.
+  const data = { ...page, schema: encodeSchemaContacts(page.schema) };
+  const readable = CONTACT_DETAIL.exec(JSON.stringify(data));
+  if (readable) throw new Error(`build_page_data: ${slug} spells out "${readable[0]}". Write {{phone}} or {{email}} instead.`);
+  writeJson(`city/${slug}.json`, data);
 }
 
 // Data files are for the app only: keep them out of search results, and revalidate them on every

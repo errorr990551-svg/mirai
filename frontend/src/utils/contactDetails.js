@@ -8,6 +8,12 @@ export const getEmails = () => EMAILS.map((e) => atob(e)); // the first is the s
 export const telHref = (phone) => `tel:${phone.replace(/\s/g, '')}`;
 export const whatsAppHref = (text) => `https://wa.me/${getPhones()[0].replace(/\D/g, '')}?text=${encodeURIComponent(text)}`;
 
+// Page texts name them as {{phone}} and {{email}}. Until the visitor has sent a form, these labels show
+// in their place: buttons that open the contact form (components/ContactText.jsx), and in the static
+// HTML links to the contact page (scripts/prerender.mjs).
+export const CONTACT_MARK = /\{\{(phone|email)\}\}/;
+export const CONTACT_LABELS = { phone: 'Show phone number', email: 'Show email address' };
+
 // The JSON-LD of a city page may name a telephone and email. The city's public data file carries them
 // encoded (scripts/build_page_data.mjs) and the page decodes them, so its JSON-LD equals the static HTML.
 const MARK = 'b64:';

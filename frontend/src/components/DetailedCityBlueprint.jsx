@@ -11,6 +11,7 @@ import MosfetCalculator from './MosfetCalculator';
 import { useContact } from '../context/ContactContext';
 import CityContent, { CityBlocks } from './CityContent';
 import DirectContact from './DirectContact';
+import { getPhones } from '../utils/contactDetails';
 import { parseCityBody, supplyCategories, trustParagraphs } from '../utils/cityContent';
 
 const DetailedCityBlueprint = ({
@@ -697,7 +698,7 @@ const DetailedCityBlueprint = ({
                       <Phone className="w-4 h-4 text-mirai-primary" /> Phone
                     </div>
                     {isUnlocked ? (
-                      <p className="font-mono text-xs text-slate-700">{page.contactInfo.phones?.join(' | ') || "+91 93213 98188"}</p>
+                      <p className="font-mono text-xs text-slate-700">{getPhones().join(' | ')}</p>
                     ) : (
                       <button 
                         onClick={openModal}
