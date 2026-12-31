@@ -14,12 +14,22 @@ import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import { isAuthorizedBrand } from '../src/utils/brandAuth.js';
 import { addTvsGuides, addElectrolyticGuides, addSwitchGuides, addRelayGuides, addZenerGuides, addTerminalBlockGuides, buildCategoryGuides } from './product_guides.mjs';
 import { addTantalumGuides, addChipResistorGuides, addThroughHoleResistorGuides, addInductorGuides, addCeramicGuides, addLedGuides, buildPassiveCategoryGuides } from './passive_guides.mjs';
+import { applyProductMeta } from './product_meta.mjs';
 import XLSX from 'xlsx';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 
 // ── 1. Helper Functions ──────────────────────────────────────────────────────
+
+// The sheets say "Contact via WhatsApp +91… or fill our enquiry form." The site shows phone and email
+// only after a form is sent, so the answers point to the quote form.
+function contactWording(text) {
+  return String(text || '')
+    .replace(/Contact via WhatsApp \+?[\d ]+ or fill our enquiry form\.?/gi, 'Send the part number and quantity with the Request a Quote button on this page.')
+    .replace(/WhatsApp \+?\d+/gi, 'the quote form')
+    .replace(/via WhatsApp/gi, 'via quote form');
+}
 
 function parseAEOFAQ(faqStr) {
   if (!faqStr) return [];
@@ -28,11 +38,7 @@ function parseAEOFAQ(faqStr) {
   parts.forEach(p => {
     const qMatch = p.match(/Q:\s*(.*?)\s*A:\s*(.*)/i);
     if (qMatch) {
-      let a = qMatch[2].trim()
-        .replace(/Contact via WhatsApp \+?\d+ or fill our enquiry form\./gi, 'Submit an RFQ online or contact our sales desk.')
-        .replace(/WhatsApp \+?\d+/gi, 'phone or email')
-        .replace(/via WhatsApp/gi, 'via quote form');
-      faqs.push({ q: qMatch[1].trim(), a });
+      faqs.push({ q: qMatch[1].trim(), a: contactWording(qMatch[2].trim()) });
     }
   });
   return faqs;
@@ -317,9 +323,9 @@ const masterProducts = masterData.map(raw => {
     bulkNote:        price.bulkNote || '',
     gstRate:         price.gstRate || '18% GST applicable',
     faqs: [
-      { q: raw['FAQ Q1'] || '', a: (raw['FAQ A1'] || '').replace(/Contact via WhatsApp \+?\d+ or fill our enquiry form\./gi, 'Submit an RFQ online or contact our sales desk.').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
-      { q: raw['FAQ Q2'] || '', a: (raw['FAQ A2'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
-      { q: raw['FAQ Q3'] || '', a: (raw['FAQ A3'] || '').replace(/WhatsApp \+?\d+/gi, 'phone or email').replace(/via WhatsApp/gi, 'via quote form') },
+      { q: raw['FAQ Q1'] || '', a: contactWording(raw['FAQ A1']) },
+      { q: raw['FAQ Q2'] || '', a: contactWording(raw['FAQ A2']) },
+      { q: raw['FAQ Q3'] || '', a: contactWording(raw['FAQ A3']) },
       // Extra questions written from the datasheet in content/product-fixes.json.
       ...(raw.__fix?.verified || raw.__fix?.guideSources ? raw.__fix.moreFaqs || [] : []),
     ].filter(faq => faq.q),
@@ -851,6 +857,27 @@ if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts
     if (!suffix && fits(spec, m[3])) suffix = m[3];
     return `${m[1]}${spec}${suffix}`;
   };
+  // "National Semiconductor / TI" → "Texas Instruments": the authorized maker behind a product brand.
+  const authorizedMakers = (brand) => [...new Set(String(brand).split(/\s*[/,&]\s*/).map((name) =>
+    /^(?:texas|ti$|national)/i.test(name) ? 'Texas Instruments' : /^st/i.test(name) ? 'STMicroelectronics'
+      : /^(?:microchip|atmel)/i.test(name) ? 'Microchip' : 'onsemi'))].join(' and ');
+  // The brief's FAQ sentences in plain English: "is used for High-voltage …" gets a small letter,
+  // "has 2V–6V supply voltage" becomes "runs from a 2V–6V supply", and the datasheet is mentioned
+  // only where the page links to one.
+  const plainAnswer = (answer, p) => {
+    let a = answer
+      .replace(/( is used for )([A-Z][a-z]+)(?=[ ,-])/, (all, lead, word) => (word === 'Arduino' ? all : lead + word.toLowerCase()))
+      .replace(/^(The \S+) has (.+?) supply voltage\./, '$1 runs from a $2 supply.');
+    if (!p.datasheetUrl) a = a.replace(/\s*See the official \S+ datasheet for complete electrical specifications\./, '');
+    return a;
+  };
+  // A transistor or diode has a voltage rating, not a supply voltage: its answer is written in
+  // content/product-fixes.json.
+  const DISCRETE = /^(?:mosfet-transistor|transistor|diode|rectifier-schottky-diode)$/;
+  const checkAnswer = (f, p) => {
+    if (DISCRETE.test(p.category) && /supply voltage/i.test(f.q)) throw new Error(`${p.partNumber}: a discrete part has no supply voltage ("${f.q}")`);
+    if (!p.datasheetUrl && /datasheet linked on this page|See the official/i.test(f.a)) throw new Error(`${p.partNumber}: an answer names a datasheet that the page does not link`);
+  };
   let auth = 0, cut = 0, faqDropped = 0, faqAuth = 0, titles = 0;
   for (const p of products) {
     const authorized = isAuthorizedBrand(p.brand);
@@ -872,11 +899,14 @@ if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts
       const before = p.faqs.length;
       p.faqs = p.faqs.filter(f => !/\b(?:has|is) — /.test(f.a || ''));
       faqDropped += before - p.faqs.length;
-      if (!authorized) {
-        for (const f of p.faqs) {
-          const a = String(f.a || '').replace(/\s*–\s*authori[sz]ed distributor since (\d{4})/gi, ', supplying electronic components since $1');
-          if (a !== f.a) { f.a = a; faqAuth++; }
-        }
+      for (const f of p.faqs) {
+        // 1999 is the year the company started, not the year of an authorization, so an authorized
+        // brand is named and the year is said separately.
+        const claim = authorized ? `, an authorized distributor for ${authorizedMakers(p.brand)}` : '';
+        const a = String(f.a || '').replace(/\s*–\s*authori[sz]ed distributor since (\d{4})/gi, `${claim}, supplying electronic components since $1`);
+        if (a !== f.a) { f.a = a; if (!authorized) faqAuth++; }
+        f.a = plainAnswer(f.a, p);
+        checkAnswer(f, p);
       }
     }
   }
@@ -915,6 +945,13 @@ if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts
   const dupes = [...left].filter(([, n]) => n > 1);
   console.log(`    Meta titles: ${fixed} variant titles made unique, ${dupes.length} duplicate titles left`);
   dupes.slice(0, 5).forEach(([t, n]) => console.log(`      ${n}x ${t}`));
+}
+
+// ── 6b. Search titles, descriptions and headings ─────────────────────────────
+
+{
+  const m = applyProductMeta(products);
+  console.log(`    Search titles: ${m.titles} written, ${m.withStock} with "In Stock" or "Get a Quote", ${m.withBrand} with our name`);
 }
 
 // ── 7. Build Categories Array ────────────────────────────────────────────────

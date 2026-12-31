@@ -5,12 +5,13 @@
  "category": "integrated-circuit",
  "subcategory": "Seven-channel Darlington driver",
  "name": "ULN2003",
- "h1": "ULN2003 Darlington Transistor Array: Pinout, Versions and Order Codes",
- "metaTitle": "ULN2003 Darlington Driver: Pinout & Order Codes | Mirai",
- "metaDescription": "ULN2003A from TI and ST compared using their datasheets: seven 500 mA, 50 V Darlington outputs, input versions, temperature grades, pinout and order codes.",
+ "h1": "ULN2003, ULN2003A and ULN2003D Darlington Arrays: Pinout, Versions and Order Codes",
+ "metaTitle": "ULN2003 / ULN2003D Darlington Driver - Buy in India | Mirai",
+ "metaDescription": "ULN2003, ULN2003A and ULN2003D Darlington arrays (TI, ST datasheets): 7 outputs, 50 V, 500 mA. Bulk quantity on request, pan-India delivery. Request a quote.",
  "keywords": [
   "ULN2003",
   "ULN2003A",
+  "ULN2003D",
   "ULN2003 pinout",
   "ULN2003 driver",
   "ULN2003AN",
@@ -20,9 +21,10 @@
   "relay driver IC",
   "ULN2003 price India"
  ],
- "summary": "The ULN2003 packs seven NPN Darlington switches with common emitters and built-in flyback diodes, so a logic output can drive relays, solenoids, lamps, LEDs and small motors. Each channel sinks up to 500 mA and withstands 50 V. This guide compares the Texas Instruments and STMicroelectronics versions using their datasheets: input options, temperature grades, pinout, power limits and order codes.",
+ "summary": "The ULN2003 packs seven NPN Darlington switches with common emitters and built-in flyback diodes, so a logic output can drive relays, solenoids, lamps, LEDs and small motors. Each channel sinks up to 500 mA and withstands 50 V. ULN2003A and ULN2003D are the same circuit in different packages. This guide compares the Texas Instruments and STMicroelectronics versions using their datasheets: input options, temperature grades, pinout, power limits and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/integrated-circuit/uln2003ld16t",
   "/product/integrated-circuit/uln2003d"
@@ -371,6 +373,14 @@
   }
  ],
  "faqs": [
+  {
+   "q": "What is the difference between ULN2003A and ULN2003D?",
+   "sources": [
+    "ti",
+    "st"
+   ],
+   "a": "The package. In ST's datasheet the ULN2003A is the 16-pin DIP version and the ULN2003D the SO-16 surface-mount version, ordered as ULN2003D1013TR. TI calls every version ULN2003A and adds the package letters behind it: ULN2003AN is a PDIP, ULN2003ADR an SOIC on tape and reel. The 50 V and 500 mA ratings and the pin order are the same."
+  },
   {
    "q": "What is the difference between ULN2003 and ULN2004?",
    "sources": [

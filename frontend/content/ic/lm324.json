@@ -6,8 +6,8 @@
  "subcategory": "Quad operational amplifier",
  "name": "LM324 / LM2902",
  "h1": "LM324 and LM2902 Quad Op-Amp: Versions, Specs and Order Codes",
- "metaTitle": "LM324 / LM2902 Quad Op-Amp: Versions & Order Codes | Mirai",
- "metaDescription": "LM324, LM324A, LM324B and LM2902 from TI, onsemi and ST compared from their datasheets: supply, offset, ESD, temperature grades, pinout and order codes.",
+ "metaTitle": "LM324 Quad Op-Amp IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "LM324 quad op-amp (TI, onsemi, ST datasheets): 3-30 V single supply, 14 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "LM324",
   "LM324 pinout",
@@ -25,6 +25,7 @@
  "summary": "The LM324 is a quad op amp for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V to 30 V or more depending on the maker and version. The LM2902, LM224 and LM124 share its 14-pin pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code. It also covers the HA17324, Hitachi's part with the same pin order, from the Renesas datasheet.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-22",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/integrated-circuit/lm2902dt"
  ],

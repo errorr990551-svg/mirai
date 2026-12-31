@@ -361,7 +361,8 @@
    "Supply Voltage": "±15V",
    "FAQ A2": "The LF357N has ±15V supply voltage. See the official LF357N datasheet for complete electrical specifications.",
    "Pinout Image Filename": "lf357n-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "lf357n-application-circuit-v2.webp"
+   "App Circuit Image Filename": "lf357n-application-circuit-v2.webp",
+   "Hero Image Filename": ""
   }
  },
  "OP07CP": {
@@ -399,7 +400,8 @@
    "Supply Voltage": "3V–18V",
    "FAQ A2": "The CD4060BL has 3V–18V supply voltage. See the official CD4060BL datasheet for complete electrical specifications.",
    "Pinout Image Filename": "cd4060bl-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "cd4060bl-application-circuit-v2.webp"
+   "App Circuit Image Filename": "cd4060bl-application-circuit-v2.webp",
+   "Hero Image Filename": ""
   }
  },
  "SN74HCT00N": {
@@ -667,13 +669,15 @@
    "url": "https://www.st.com/resource/en/datasheet/stp55nf06.pdf"
   },
   "set": {
-   "Short Description (50-80 words)": "P55NF06 (ST order code STP55NF06) is a 60V/50A N-channel MOSFET in TO-220 with 18mΩ maximum Rds(on) (15mΩ typical). For DC motor drives, synchronous rectifiers, battery management systems. Excellent value at ₹13/piece.",
+   "Short Description (50-80 words)": "P55NF06 (ST order code STP55NF06) is a 60V/50A N-channel MOSFET in TO-220 with 18mΩ maximum Rds(on) (15mΩ typical). For DC motor drives, synchronous rectifiers, battery management systems. Send the quantity you need for a price.",
    "Key Specifications": "• Package: TO-220\n• Vds: 60V\n• Id: 50A\n• Rds(on): 18mΩ max (15mΩ typ)\n• Qg: 44.5nC typ\n• Pd: 110W\n• Temp: -55°C to +175°C",
    "Current/Output": "50A Id",
    "Meta Title (≤60 chars)": "P55NF06 – N-ch MOSFET, 60V, 50A, TO-220 | Buy India",
    "Meta Description (≤160 chars)": "Buy P55NF06 from Mirai Technologies Mumbai. N-ch MOSFET, 60V, 50A, 18mΩ max Rds(on). ₹13/pc. Authorized distributor. Fast pan-India delivery.",
    "Pinout Image Filename": "p55nf06-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "p55nf06-application-circuit-v2.webp"
+   "App Circuit Image Filename": "p55nf06-application-circuit-v2.webp",
+   "FAQ Q2": "What is the voltage rating of the P55NF06?",
+   "FAQ A2": "The P55NF06 is rated 60V from drain to source (VDS) and 50A of drain current (ID). The datasheet linked on this page lists every limit and test condition."
   }
  },
  "STW4N150": {
@@ -690,7 +694,9 @@
    "Key Specifications": "• Package: TO-247\n• Vds: 1500V\n• Id: 4A\n• Vgs: ±30V\n• Pd: 160W (TO-247)\n• Rds(on): 7Ω max (6Ω typ)\n• Temp: -55°C to +150°C",
    "Alternatives": "STW5N150",
    "Pinout Image Filename": "stw4n150-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "stw4n150-application-circuit-v2.webp"
+   "App Circuit Image Filename": "stw4n150-application-circuit-v2.webp",
+   "FAQ Q2": "What is the voltage rating of the STW4N150?",
+   "FAQ A2": "The STW4N150 is rated 1500V from drain to source (VDS) and 4A of drain current (ID). The datasheet linked on this page lists every limit and test condition."
   },
   "related": [
    {
@@ -748,7 +754,8 @@
    "Meta Title (≤60 chars)": "HCF4097BE – Differential 8-channel analog MUX | Buy India",
    "FAQ A2": "The HCF4097BE works from a 3V to 20V supply, the recommended operating range in ST's HCF4097B datasheet. Input voltages must stay between 0V and the supply voltage.",
    "Pinout Image Filename": "hcf4097be-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Hero Image Filename": ""
   }
  },
  "MJE2955T": {
@@ -773,7 +780,9 @@
   "set": {
    "Key Specifications": "• Package: TO-220\n• Type: PNP\n• Vce: -60V\n• Ic: -10A\n• Pd: 75W\n• hFE: 20 min @ Ic=4A, Vce=4V (max 100 onsemi, 70 ST)\n• fT: 2MHz min\n• Temp: -55°C to +150°C",
    "Pinout Image Filename": "mje2955t-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "mje2955t-application-circuit-v2.webp"
+   "App Circuit Image Filename": "mje2955t-application-circuit-v2.webp",
+   "FAQ Q2": "What is the voltage rating of the MJE2955T?",
+   "FAQ A2": "The MJE2955T is rated -60V from collector to emitter (VCE) and -10A of collector current (IC). The datasheet linked on this page lists every limit and test condition."
   },
   "related": [
    {
@@ -826,7 +835,9 @@
    "FAQ A1": "The FGL60N100 is meant for hard-switching power stages; onsemi names UPS and welder applications. Available from Mirai Technologies, Mumbai – authorized distributor since 1999 with pan-India delivery.",
    "Alternatives": "FGL40N150D",
    "Pinout Image Filename": "fgl60n100-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "fgl60n100-application-circuit-v2.webp"
+   "App Circuit Image Filename": "fgl60n100-application-circuit-v2.webp",
+   "FAQ Q2": "What is the voltage rating of the FGL60N100?",
+   "FAQ A2": "The FGL60N100 is rated 1000V from collector to emitter (VCE) and 60A of collector current (IC). The datasheet linked on this page lists every limit and test condition."
   }
  },
  "AT28C16B": {
@@ -902,25 +913,43 @@
   }
  },
  "K1500": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Alternatives": "",
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Full Name": "K1500 (2SK1500) N-Channel MOSFET",
+   "H1 Tag": "K1500 (2SK1500) N-Channel MOSFET – Buy Online India",
+   "Supply Voltage": "",
+   "Current/Output": "",
+   "Applications": "Industrial power supplies, high-voltage switching",
+   "Short Description (50-80 words)": "K1500 is the short marking of the 2SK1500, an N-channel power MOSFET from NEC in a TO-3P package. Published transistor lists give it 500V and 25A. NEC's own datasheet is no longer online, so we have not checked these figures against it. Send us a photo of the marking, or the voltage and current you need, and we confirm the part before you order.",
+   "Key Specifications": "• Full number: 2SK1500\n• Type: N-channel power MOSFET\n• Package: TO-3P\n• Listed ratings: 500V, 25A (transistor lists, not NEC's datasheet)",
+   "FAQ A1": "The K1500 (2SK1500) is a high-voltage N-channel MOSFET for industrial power supplies and other high-voltage switching. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
+   "FAQ Q2": "What are the ratings of the K1500?",
+   "FAQ A2": "Transistor lists give the 2SK1500 as 500V and 25A in a TO-3P package. NEC's datasheet is no longer online, so send us a photo of your part or the rating you need, and we confirm it before you order.",
+   "Datasheet URL": "",
+   "Hero Image Filename": ""
   }
  },
  "DOPF20N65": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Alternatives": "",
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Package": "TO-220F",
+   "Short Description (50-80 words)": "DOPF20N65 is a 650V/20A N-channel MOSFET from DOINGTER in a fully insulated TO-220F package, with low gate charge for fast switching. For SMPS, inverters, motor drives, and LED driver power stages.",
+   "Key Specifications": "• Package: TO-220F (insulated)\n• Vds: 650V\n• Id: 20A\n• Gate charge: Low\n• Temp: -55°C to +150°C",
+   "FAQ Q2": "What is the voltage rating of the DOPF20N65?",
+   "FAQ A2": "The DOPF20N65 is rated 650V from drain to source (VDS) and 20A of drain current (ID). It comes in a fully insulated TO-220F package.",
+   "Datasheet URL": ""
   }
  },
  "A7847": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Full Name": "A7847 Isolation Amplifier (QCPL-7847)",
@@ -930,13 +959,13 @@
    "Brand": "Broadcom / Avago",
    "Package": "SMD-8 (as pictured)",
    "Pins": "8",
-   "Supply Voltage": "",
+   "Supply Voltage": "4.5V–5.5V",
    "Current/Output": "",
    "Alternatives": "",
    "Applications": "Motor current sensing, inverter current sensing, isolated current measurement",
    "Datasheet URL": "",
-   "Short Description (50-80 words)": "A7847 is the body marking of an 8-pin isolation amplifier from Broadcom (formerly Avago), ordered as QCPL-7847. Broadcom lists it in the same current-sensing group as the HCPL-7840, for measuring current on the power side of a motor drive or inverter while the control side stays isolated. The photo shows the surface-mount version on tape. We have not found a public Broadcom datasheet for this number, so ask us for its ratings before you design it in.",
-   "Key Specifications": "• Marking: A 7847\n• Broadcom order code: QCPL-7847\n• Type: Isolation amplifier for current sensing\n• Package: 8-pin surface mount (as pictured)",
+   "Short Description (50-80 words)": "A7847 is the body marking of the QCPL-7847, an 8-pin isolation amplifier from Broadcom (formerly Avago). It reads the voltage across a shunt resistor on the power side of a motor drive or inverter and sends it across an optical barrier to the control side. Rated isolation is 3,750V RMS for 1 minute (UL 1577), gain tolerance is ±5% and bandwidth is 100kHz. The photo shows the surface-mount version on tape.",
+   "Key Specifications": "• Marking: A 7847\n• Broadcom order code: QCPL-7847\n• Type: Isolation amplifier for current sensing\n• Isolation: 3,750V RMS for 1 minute (UL 1577)\n• Gain tolerance: ±5%\n• Bandwidth: 100kHz\n• Supply: 4.5V–5.5V\n• Package: 8-pin surface mount (as pictured)",
    "Meta Title (≤60 chars)": "A7847 – Isolation amplifier, QCPL-7847, 8-pin | Buy India",
    "Meta Description (≤160 chars)": "Buy A7847 from Mirai Technologies Mumbai. Broadcom QCPL-7847 isolation amplifier for current sensing, 8-pin. GST invoice, pan-India delivery.",
    "FAQ A1": "The A7847 measures current in motor drives and inverters while keeping the control side isolated from the power side. Available from Mirai Technologies, Mumbai, supplying electronic components since 1999 with pan-India delivery.",
@@ -956,7 +985,8 @@
     "label": "HCPL-7800 – Isolation Amplifier for Current Sensing",
     "slug": "integrated-circuit/hcpl-7800"
    }
-  ]
+  ],
+  "updated": "2026-12-31"
  },
  "DS1307": {
   "checked": "2026-12-10",
@@ -1006,23 +1036,42 @@
   ]
  },
  "MB6S": {
-  "checked": "2026-12-10",
-  "verified": false,
+  "checked": "2026-12-31",
+  "verified": true,
   "set": {
    "Category": "Bridge Rectifier",
    "URL Slug": "diode/mb6s",
    "Pinout Image Filename": "mb6s-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "mb6s-application-circuit-v2.webp"
+   "App Circuit Image Filename": "mb6s-application-circuit-v2.webp",
+   "Short Description (50-80 words)": "MB6S is a 600V/0.5A single-phase bridge rectifier in a 4-pin SOIC surface-mount package. The forward voltage is 1.0V maximum per bridge at 0.5A, and it takes a surge of 35A. For low-power AC-DC rectification in chargers, adapters, and instrumentation power supplies.",
+   "Key Specifications": "• Package: SOIC-4 SMD\n• PIV: 600V\n• AC input: 420V RMS max\n• If(AV): 0.5A at 50°C ambient\n• Surge current: 35A\n• Forward voltage: 1.0V max per bridge at 0.5A\n• Temp: -55°C to +150°C",
+   "FAQ Q2": "What are the voltage and current ratings of the MB6S?",
+   "FAQ A2": "onsemi's datasheet gives the MB6S 600V of repetitive reverse voltage, up to 420V RMS at the AC input, and 0.5A of average output current at an ambient temperature of 50°C.",
+   "Datasheet URL": "https://www.onsemi.com/pdf/datasheet/mb8s-d.pdf",
+   "Brand": "Various makers"
+  },
+  "updated": "2026-12-31",
+  "source": {
+   "maker": "onsemi",
+   "title": "Bridge Rectifiers, 0.5 A: MB1S–MB8S",
+   "docNumber": "MB8S/D",
+   "revision": "Rev. 5, August 2021",
+   "url": "https://www.onsemi.com/pdf/datasheet/mb8s-d.pdf"
   }
  },
  "BYQ28E200": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Category": "Rectifier Diode",
    "URL Slug": "diode/byq28e200",
    "Pinout Image Filename": "byq28e200-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": "byq28e200-application-circuit-v2.webp"
+   "App Circuit Image Filename": "byq28e200-application-circuit-v2.webp",
+   "Short Description (50-80 words)": "BYQ28E-200 is a common-cathode dual ultrafast rectifier from WeEn: 200V, 10A with both diodes conducting, and a reverse recovery time of 25ns maximum. TO-220AB. For SMPS output rectifiers, freewheeling diodes, and PFC inverter snubber circuits.",
+   "Key Specifications": "• Package: TO-220AB\n• Configuration: Common cathode dual\n• Vrrm: 200V\n• If(AV): 10A (both diodes)\n• Forward voltage: 0.895V max at 5A, 150°C\n• Trr: 25ns max\n• Junction temperature: 150°C max",
+   "FAQ Q2": "What are the voltage and current ratings of the BYQ28E200?",
+   "FAQ A2": "The BYQ28E-200 blocks 200V in reverse and carries 10A on average with both diodes conducting. Its reverse recovery time is 25ns maximum.",
+   "Datasheet URL": "https://www.ween-semi.com/datasheet/BYQ28E-200%20Product%20Rev.07.pdf"
   }
  },
  "Si2302": {
@@ -1054,11 +1103,17 @@
   }
  },
  "DOPF2N65C": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Category": "MOSFET Transistor",
-   "URL Slug": "mosfet-transistor/dopf2n65c"
+   "URL Slug": "mosfet-transistor/dopf2n65c",
+   "Package": "TO-220F",
+   "Short Description (50-80 words)": "DOPF2N65C is a 650V/2A N-channel MOSFET from DOINGTER in a fully insulated TO-220F package, with low gate charge. For small offline SMPS, flyback converters, and LED driver power stages.",
+   "Key Specifications": "• Package: TO-220F (insulated)\n• Vds: 650V\n• Id: 2A\n• Gate charge: Low\n• Temp: -55°C to +150°C",
+   "FAQ Q2": "What is the voltage rating of the DOPF2N65C?",
+   "FAQ A2": "The DOPF2N65C is rated 650V from drain to source (VDS) and 2A of drain current (ID). It comes in a fully insulated TO-220F package.",
+   "Datasheet URL": ""
   }
  },
  "HEF4081BP": {
@@ -1101,13 +1156,21 @@
   ]
  },
  "F4N65": {
-  "checked": "2026-12-10",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Category": "MOSFET Transistor",
    "URL Slug": "mosfet-transistor/f4n65",
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Package": "TO-220F",
+   "Alternatives": "",
+   "Short Description (50-80 words)": "F4N65 is a 650V/4A N-channel MOSFET in a fully insulated TO-220F package, made for fast switching in offline power supplies. The part in the photo is from WXDH (Donghai Semiconductor). For flyback converters, LED drivers, and offline power supplies.",
+   "Key Specifications": "• Package: TO-220F (insulated)\n• Vds: 650V\n• Id: 4A\n• Temp: -55°C to +150°C",
+   "FAQ Q2": "What is the voltage rating of the F4N65?",
+   "FAQ A2": "The F4N65 is rated 650V from drain to source (VDS) and 4A of drain current (ID). It comes in a fully insulated TO-220F package.",
+   "Datasheet URL": "",
+   "Brand": "Various makers"
   }
  },
  "IRFP4668": {
@@ -1118,7 +1181,7 @@
    "title": "IRFP4668PbF HEXFET Power MOSFET",
    "docNumber": "",
    "revision": "Rev. 2.2, 2024-10-30",
-   "url": "https://www.infineon.com/dgdl/irfp4668pbf.pdf"
+   "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irfp4668-datasheet-en.pdf"
   },
   "set": {
    "Short Description (50-80 words)": "IRFP4668 (Infineon order code IRFP4668PbF) is a 200V/130A N-channel HEXFET power MOSFET in TO-247AC. RDS(on) is 8.0mΩ typical and 9.7mΩ maximum at VGS 10V, and total gate charge is 161nC typical. Infineon lists synchronous rectification in switch-mode supplies, UPS, high-speed power switching and hard-switched, high-frequency circuits as applications.",
@@ -1142,7 +1205,7 @@
    "title": "IRFB4227PbF HEXFET Power MOSFET",
    "docNumber": "",
    "revision": "Rev. 2.1, 2026-08-03",
-   "url": "https://www.infineon.com/dgdl/irfb4227pbf.pdf"
+   "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irfb4227-datasheet-en.pdf"
   },
   "set": {
    "Full Name": "IRFB4227 N-Channel Power MOSFET 200V 65A",
@@ -1169,7 +1232,7 @@
    "title": "IRFZ24NPbF HEXFET Power MOSFET",
    "docNumber": "",
    "revision": "Rev. 2.1, 2026-08-14",
-   "url": "https://www.infineon.com/dgdl/irfz24npbf.pdf"
+   "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irfz24n-datasheet-en.pdf"
   },
   "set": {
    "Brand": "Infineon / IR",
@@ -1206,7 +1269,7 @@
    "title": "IRF9Z24NPbF HEXFET Power MOSFET",
    "docNumber": "",
    "revision": "Rev. 2.1, 2026-08-19",
-   "url": "https://www.infineon.com/dgdl/irf9z24npbf.pdf"
+   "url": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irf9z24npbf-datasheet-en.pdf"
   },
   "set": {
    "Brand": "Infineon / IR",
@@ -1450,11 +1513,14 @@
   }
  },
  "74HC245D": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Pinout Image Filename": "74hc245d-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Current/Output": "3-state",
+   "Key Specifications": "• Package: SOIC-20 SMD\n• Channels: 8 bidirectional\n• Output: 3-state\n• Supply: 2V–6V",
+   "Datasheet URL": "https://assets.nexperia.com/documents/data-sheet/74HC_HCT245.pdf"
   }
  },
  "AD633JN": {
@@ -1539,11 +1605,14 @@
   ]
  },
  "HCF4075BEY": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Pinout Image Filename": "hcf4075bey-pinout-diagram-v2.webp",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Key Specifications": "• Package: DIP-14\n• Gates: 3 × 3-input OR\n• Supply: 3V–15V\n• Temp: -55°C to +125°C",
+   "FAQ A2": "The HCF4075BEY works from a 3V to 15V supply.",
+   "Datasheet URL": ""
   }
  },
  "LNK364PN": {
@@ -1594,11 +1663,20 @@
   ]
  },
  "M57962L": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Package": "SIP module, 12 leads",
+   "Pins": "12",
+   "Supply Voltage": "+15V / −10V",
+   "Current/Output": "",
+   "Short Description (50-80 words)": "M57962L is a hybrid gate driver from Mitsubishi Electric for N-channel IGBT modules, built as a single-in-line (SIP) module with 12 leads. An optocoupler isolates the input. The driver runs from +15V and −10V, and it switches the IGBT off and sends a fault signal when it detects a short circuit. For industrial inverters and motor drives, and for repairing equipment that already uses it.",
+   "Key Specifications": "• Package: Single-in-line hybrid module, 12 leads\n• Supply: +15V and −10V (absolute maximum +18V and −15V)\n• Isolation: 2,500V RMS for 1 minute, by optocoupler\n• Protection: Short circuit, by desaturation detection\n• Fault output: Yes",
+   "FAQ Q2": "What supply does the M57962L need?",
+   "FAQ A2": "The M57962L needs two supplies: +15V to turn the IGBT on and −10V to hold it off. The absolute maximum values are +18V and −15V.",
+   "Datasheet URL": "https://www.pwrx.com//pwrx/docs/M57962L-71R-02.pdf"
   }
  },
  "NSIP83086CD": {
@@ -1770,8 +1848,8 @@
   ]
  },
  "17N80C3": {
-  "checked": "2026-12-29",
-  "updated": "2026-12-29",
+  "checked": "2026-12-31",
+  "updated": "2026-12-31",
   "verified": false,
   "set": {
    "Alternatives": "SPP17N80C3, SPA17N80C3, STP18NM80, FCPF290N80",
@@ -1780,7 +1858,10 @@
    "FAQ Q2": "What are the voltage and current ratings of the 17N80C3?",
    "FAQ A2": "800V from drain to source and 17A of drain current at a case temperature of 25°C, with a maximum on-resistance of 0.29 ohm.",
    "Pinout Image Filename": "17n80c3-pinout-diagram-v2.webp",
-   "Datasheet URL": ""
+   "Datasheet URL": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-spp17n80c3-datasheet-en.pdf",
+   "Package": "TO-220 FullPAK (insulated)",
+   "Short Description (50-80 words)": "17N80C3 is an Infineon CoolMOS 800V/17A N-channel MOSFET with very low switching losses, for high-efficiency SMPS and PFC converters. The part in the photo is the fully insulated TO-220 version, whose full number is SPA17N80C3. If you need the version with a metal tab, say so in your quote request.",
+   "Key Specifications": "• Package: TO-220 FullPAK, insulated (as pictured)\n• Vds: 800V\n• Id: 17A\n• Rds(on): 0.29Ω\n• CoolMOS: Low capacitance\n• Temp: -55°C to +150°C"
   },
   "guideSources": [
    {
@@ -1905,19 +1986,32 @@
   }
  },
  "75N60": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Alternatives": "FGH75N60UF, FGW75N60HD, IGW75N60T",
+   "Short Description (50-80 words)": "75N60 is the short number for 600V, 75A N-channel IGBTs in TO-247, which several makers offer: for example FGH75N60UF from onsemi, FGW75N60HD from Fuji Electric and IGW75N60T from Infineon. The part in the photo is marked 75G60HD. Used in inverter and UPS repair, induction cookers and welding machines. Send the full marking of your part and we quote the matching type.",
+   "Key Specifications": "• Package: TO-247\n• Vce: 600V\n• Ic: 75A\n• Type: N-channel IGBT\n• Marking of the part in the photo: 75G60HD",
+   "FAQ Q2": "What is the voltage rating of the 75N60?",
+   "FAQ A2": "The 75N60 types are rated 600V from collector to emitter (VCE) and 75A of collector current (IC). Saturation voltage and switching speed differ from maker to maker, so send us the full marking of the part you are replacing.",
+   "Datasheet URL": "",
+   "Brand": "Various makers"
   }
  },
  "BT139": {
-  "checked": "2026-12-23",
+  "checked": "2026-12-31",
   "verified": false,
   "set": {
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Short Description (50-80 words)": "BT139-600 is a 16A, 600V TRIAC in TO-220AB for mains switching and phase control. The gate triggers at 35mA or less in quadrants I to III, and at 70mA or less in quadrant IV. The part in the photo is marked NXP; WeEn Semiconductors now makes NXP's triac range. For lamp dimmers, heater controllers, and motor speed control.",
+   "Key Specifications": "• Package: TO-220AB\n• Vdrm: 600V\n• It(RMS): 16A\n• Itsm: 155A (20ms)\n• IGT: 35mA max in quadrants I–III, 70mA max in quadrant IV\n• Junction temperature: 125°C max",
+   "Alternatives": "BTA16",
+   "FAQ Q2": "What are the voltage and current ratings of the BT139?",
+   "FAQ A2": "The BT139-600 is rated 600V peak off-state voltage (VDRM) and 16A RMS on-state current. It takes a 155A surge for one 20ms cycle.",
+   "Datasheet URL": "https://www.ween-semi.com/datasheet/BT139-600.pdf"
   }
  },
  "DOP90NF06": {
@@ -1925,7 +2019,10 @@
   "verified": false,
   "set": {
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Datasheet URL": "",
+   "FAQ Q2": "What is the voltage rating of the DOP90NF06?",
+   "FAQ A2": "The DOP90NF06 is rated 60V from drain to source (VDS) and 90A of drain current (ID)."
   }
  },
  "GT40J121": {
@@ -1961,7 +2058,7 @@
    "Supply Voltage": "",
    "Current/Output": "200V, 130A",
    "Alternatives": "IRFP4668",
-   "Datasheet URL": "",
+   "Datasheet URL": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-irfp4668-datasheet-en.pdf",
    "Applications": "Synchronous rectification in SMPS, UPS, high-speed power switching",
    "Short Description (50-80 words)": "IRF4668 usually means the IRFP4668, the 200V, 130A N-channel MOSFET from International Rectifier, now Infineon. The part in the photo carries the full number and comes in the TO-247AC package. We have found no maker's datasheet for a part marked only IRF4668. The IRFP4668 page on this site has the checked ratings, pinout and datasheet. If your board or parts list names a different package, tell us and we will check it before you order.",
    "Key Specifications": "• Full number: IRFP4668 (the ratings below are for this part)\n• Package: TO-247AC\n• Vds: 200V\n• Id: 130A at 25°C case\n• Rds(on): 9.7mΩ max at VGS 10V",
@@ -1985,7 +2082,10 @@
   "checked": "2026-12-23",
   "verified": false,
   "set": {
-   "Pinout Image Filename": "utc4n80l-pinout-diagram-v2.webp"
+   "Pinout Image Filename": "utc4n80l-pinout-diagram-v2.webp",
+   "Datasheet URL": "https://datasheet.lcsc.com/lcsc/1912111437_UTC-Unisonic-Tech-4N80L-TF1-T_C427624.pdf",
+   "FAQ Q2": "What is the voltage rating of the UTC4N80L?",
+   "FAQ A2": "The UTC4N80L is rated 800V from drain to source (VDS) and 4A of drain current (ID)."
   }
  },
  "A2031": {
@@ -2029,7 +2129,8 @@
   "verified": false,
   "set": {
    "Pinout Image Filename": "",
-   "App Circuit Image Filename": ""
+   "App Circuit Image Filename": "",
+   "Datasheet URL": ""
   }
  }
 }

@@ -6,8 +6,8 @@
  "subcategory": "Memory: I2C serial EEPROM, 1 Kbit to 16 Kbit",
  "name": "AT24C02 / 24C02 to 24C16 I2C serial EEPROM",
  "h1": "AT24C02, 24C04, 24C08 and 24C16 I2C EEPROMs: Address, Page Size, Pinout and Which Versions Take 5 V",
- "metaTitle": "AT24C02 & 24C16 EEPROM: I2C Address, Page Size, 5 V | Mirai",
- "metaDescription": "24C01–24C16 I2C EEPROMs from Microchip, ST and onsemi datasheets: I2C address bits, 8- vs 16-byte pages, 5 ms writes, which versions stop at 3.6 V.",
+ "metaTitle": "24C02 & 24C16 EEPROM (AT24C02) - Buy in India | In Stock",
+ "metaDescription": "24C02 to 24C16 I2C EEPROM (Microchip, ST, onsemi datasheets): 2 to 16 Kbit, 400 kHz. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "AT24C02",
   "24C02",
@@ -27,6 +27,7 @@
  "summary": "The 24C02 is a 2-Kbit EEPROM on the two-wire I2C bus: 256 bytes that keep their contents without power, written a byte or a page at a time. The same number is sold by several makers and in several letter revisions, and they are not all alike. This page compares the datasheets of Microchip's AT24C01D/AT24C02D and AT24C16D, the Atmel datasheet of the AT24C01C/AT24C02C, ST's M24C01, M24C02 and M24C16, and onsemi's CAT24C02 to CAT24C16. The differences that break designs are the supply range (the AT24C01D, AT24C02D and AT24C16D stop at 3.6 V), the page size (8 or 16 bytes) and what the chip does when a write is blocked.",
  "published": "2026-12-10",
  "lastReviewed": "2026-12-10",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/integrated-circuit/at24c16"
  ],

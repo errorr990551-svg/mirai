@@ -6,8 +6,8 @@
  "subcategory": "Analog switch: 8-channel analog multiplexer/demultiplexer (4000 and 74HC series)",
  "name": "CD4051B / MC14051B / 74HC4051 8-channel analog multiplexer",
  "h1": "CD4051 8-Channel Analog Multiplexer (CD4051B, MC14051B, 74HC4051): Pinout, ON Resistance and Order Codes",
- "metaTitle": "CD4051 Multiplexer: Pinout, Truth Table & 74HC4051 | Mirai",
- "metaDescription": "CD4051 8-channel analog multiplexer from TI and onsemi datasheets: pinout, truth table, ON resistance, negative signals via VEE, 3.3 V logic, order codes.",
+ "metaTitle": "CD4051 Analog Multiplexer - Buy in India | In Stock | Mirai",
+ "metaDescription": "CD4051 8-channel analog multiplexer (TI, onsemi datasheets): 3-20 V, 16 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "CD4051",
   "CD4051BE",
@@ -25,6 +25,7 @@
  "summary": "The CD4051 is an 8-channel analog multiplexer/demultiplexer: a 3-bit address connects one common pin to any one of eight channels, and signals can pass in either direction. This guide compares TI's CD4051B, onsemi's MC14051B and TI's high-speed CD74HC4051 from their datasheets: pinout and truth table, supplies and negative signals, ON resistance at each supply, current limits, 3.3 V logic and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/mosfet-transistor/cd4051be"
  ],

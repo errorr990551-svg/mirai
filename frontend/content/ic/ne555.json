@@ -6,8 +6,8 @@
  "subcategory": "555 timer",
  "name": "NE555 / LM555 (555 timer)",
  "h1": "NE555 and LM555 Timer: Grades, Pinout, Timing Formulas and Order Codes",
- "metaTitle": "NE555 Timer IC: Pinout, Formulas & Order Codes | Mirai",
- "metaDescription": "NE555, SA555, SE555 and LM555 compared from TI and onsemi datasheets: 4.5 to 16 V supply, 200 mA output, grades, pinout, timing formulas, order codes.",
+ "metaTitle": "NE555 Timer IC - Buy in India | Mirai Technologies",
+ "metaDescription": "NE555 timer IC (TI and onsemi datasheets): 4.5-16 V supply, 200 mA output, DIP-8 and SO-8. Bulk quantity on request, pan-India delivery. Request a quote.",
  "keywords": [
   "NE555",
   "555 timer IC",
@@ -23,6 +23,7 @@
  "summary": "The 555 timer produces a single timed pulse (monostable) or a continuous square wave (astable) from one or two resistors and a capacitor, and its output sinks or sources up to 200 mA. This guide uses the Texas Instruments NE555/SA555/NA555/SE555 and LM555 datasheets and the onsemi LM555 datasheet to explain the temperature grades, pinout, timing formulas, electrical limits and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^(NE|SA|SE|NA|LM)555(?![0-9])",
  "related": [

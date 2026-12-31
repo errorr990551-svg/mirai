@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ChevronRight, FileText, ShieldCheck, Search, ArrowRight, Info } from 'lucide-react';
 import { icFamilies, AUTHORIZED_MAKERS } from '../data/icFamilies';
@@ -68,6 +68,7 @@ export default function IcFamilyPage({ id }) {
   const authorized = makers.filter(isAuthorized);
   const related = (fam?.related || []).map(r => icFamilies.find(f => f.id === r)).filter(Boolean);
   const quoteHref = `/contact?part=${encodeURIComponent(meta.name)}`;
+  const datasheets = sources.filter(s => (s.kind || 'datasheet') === 'datasheet');
 
   return (
     <main className="bg-white pt-24 pb-16">
@@ -121,6 +122,17 @@ export default function IcFamilyPage({ id }) {
 
         {fam && (
           <>
+            {datasheets.length > 0 && (
+              <div className="mb-8 flex flex-wrap items-center gap-2 text-sm">
+                <span className="font-bold text-slate-900">{datasheets.length > 1 ? 'Datasheets:' : 'Datasheet:'}</span>
+                {datasheets.map(s => (
+                  <a key={s.id} href={s.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 border border-slate-300 hover:border-mirai-primary text-slate-700 font-semibold px-3 py-1.5 rounded-lg transition-colors">
+                    <FileText className="w-4 h-4 text-red-600" /> {s.maker}{s.docNumber ? ` ${s.docNumber}` : ''}{/\.pdf/i.test(s.url) ? ' (PDF)' : ''}
+                  </a>
+                ))}
+              </div>
+            )}
+
             {fam.keyFacts?.length > 0 && (
               <section className="mb-10" aria-labelledby="key-facts">
                 <h2 id="key-facts" className="text-2xl font-black text-slate-900 mb-4">Key facts</h2>

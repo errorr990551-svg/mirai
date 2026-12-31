@@ -1,5 +1,6 @@
 import { fitTitle, fitDescription } from './metaFit';
 import { ORG_SCHEMA, LOCAL_BUSINESS_SCHEMA } from '../data/business';
+import { productSchemas } from './productSchema';
 
 export function updatePageSEO(title, description, canonical, robots, ogTitle, ogDescription, keywords, author, publisher) {
   const finalTitle = fitTitle(title || 'Mirai Technologies');
@@ -148,85 +149,8 @@ export function injectOrganizationSchema() {
   updateSchemaScripts([ORG_SCHEMA, LOCAL_BUSINESS_SCHEMA]);
 }
 
-export function injectProductSchema(product, categorySlug) {
-  const productSchema = {
-    "@context": "https://schema.org/",
-    "@type": "Product",
-    "name": product.partNumber && !String(product.name || '').startsWith(product.partNumber) ? `${product.partNumber} ${product.name || ''}`.trim() : product.name,
-    // Product photos are served from the site root; a part without a photo has no image
-    // (the old /images/ paths and default.webp do not exist).
-    ...(product.heroImage?.filename ? { "image": [`https://miraitechnologies.net/${product.heroImage.filename}`] } : {}),
-    "description": product.shortDescription || product.description,
-    "sku": product.partNumber,
-    "mpn": product.partNumber,
-    // A part sold without a named maker has no brand to report.
-    ...(product.brand ? { "brand": { "@type": "Brand", "name": product.brand } } : {}),
-    // Prices are quoted on request: only emit an Offer when a real price exists (same rule as prerender.mjs)
-    ...(Number(product.price) > 0 ? {
-      "offers": {
-        "@type": "Offer",
-        "url": `https://miraitechnologies.net/product/${product.fullSlug || product.slug}`,
-        "priceCurrency": "INR",
-        "price": Number(product.price),
-        "itemCondition": "https://schema.org/NewCondition",
-        "availability": product.stockStatus === 'In Stock' ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-        "seller": {
-          "@type": "Organization",
-          "name": "Mirai Technologies",
-          "url": "https://miraitechnologies.net"
-        }
-      }
-    } : {})
-  };
-
-  const schemas = [productSchema];
-
-  if (product.faqs && product.faqs.length > 0) {
-    schemas.push({
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": product.faqs.map(faq => ({
-        "@type": "Question",
-        "name": faq.q,
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": faq.a
-        }
-      }))
-    });
-  }
-
-  schemas.push({
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://miraitechnologies.net/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Products",
-        "item": "https://miraitechnologies.net/products"
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": product.categoryLabel || categorySlug || "Catalog",
-        "item": `https://miraitechnologies.net/products/${categorySlug || 'catalog'}`
-      },
-      {
-        "@type": "ListItem",
-        "position": 4,
-        "name": product.partNumber || product.name
-      }
-    ]
-  });
-
-  updateSchemaScripts(schemas);
+export function injectProductSchema(product, categoryName) {
+  updateSchemaScripts(productSchemas(product, categoryName));
 }
 
 export function injectCategorySchema(category, categoryProducts = [], faqs = []) {

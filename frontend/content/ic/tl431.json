@@ -6,8 +6,8 @@
  "subcategory": "Adjustable shunt voltage reference",
  "name": "TL431 / TL432",
  "h1": "TL431 and TL432 Shunt Regulator: Grades, Pinouts and Order Codes",
- "metaTitle": "TL431 Shunt Regulator: Grades, Pinouts, Order Codes | Mirai",
- "metaDescription": "TL431 and TL432 from TI, onsemi and ST compared using their datasheets: 0.5%, 1% and 2% grades, temperature suffixes, pinouts and order codes.",
+ "metaTitle": "TL431 & TL432 Shunt Regulator - Buy in India | Mirai",
+ "metaDescription": "TL431 and TL432 shunt regulators (TI, onsemi, ST datasheets): 2.5-36 V, 100 mA, 0.5-2%. Bulk quantity on request, pan-India delivery. Request a quote.",
  "keywords": [
   "TL431",
   "TL431 pinout",
@@ -23,6 +23,7 @@
  "summary": "The TL431 is a three-terminal adjustable shunt regulator. Two resistors set its cathode voltage anywhere from its internal reference (2.495 V typical) up to 36 V, and it sinks 1 mA to 100 mA. This guide compares the Texas Instruments, onsemi and STMicroelectronics versions using their datasheets: accuracy grades, temperature ranges, pinouts, thermal data and how to read an order code.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "partRegex": "^(TL43[12]|NCV431|SCV431)(?![0-9])",
  "related": [
   "78xx",

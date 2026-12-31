@@ -6,8 +6,8 @@
  "subcategory": "Low-dropout (LDO) linear regulator",
  "name": "LM1117 / NCP1117 / LD1117 (1117 LDO)",
  "h1": "LM1117, NCP1117 and LD1117 (1117 LDO Regulator): Specs, Pinout and Order Codes",
- "metaTitle": "LM1117, NCP1117 & LD1117 LDO: Specs & Pinout | Mirai",
- "metaDescription": "1117 LDO regulators from TI, onsemi and ST compared from their datasheets: 800 mA vs 1 A, dropout, pinout, capacitor ESR limits, heatsinking and order codes.",
+ "metaTitle": "LM1117 LDO Regulator IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "LM1117 LDO regulator (TI, onsemi, ST datasheets): 800 mA, 3.3 V, 5 V or adjustable output. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "LM1117",
   "LM1117 pinout",
@@ -23,6 +23,7 @@
  "summary": "The 1117 is a family of low-dropout positive regulators sold by several makers under their own names: TI's LM1117, onsemi's NCP1117 and ST's LD1117. All have a 1.25 V reference, fixed and adjustable versions, and the same pin order, but they differ in output current, input limit and, importantly, the output capacitor they need. This guide compares the three datasheets side by side.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^(LM1117|NCP1117|NCV1117|LD1117)(?![0-9])",
  "related": [

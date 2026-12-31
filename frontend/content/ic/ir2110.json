@@ -6,8 +6,8 @@
  "subcategory": "Power management: 500 V / 600 V high- and low-side gate driver for MOSFETs and IGBTs",
  "name": "IR2110 / IR2113 high- and low-side gate driver",
  "h1": "IR2110 and IR2113 High- and Low-Side Gate Driver: Pinout, Bootstrap Supply, Logic Levels and Order Codes",
- "metaTitle": "IR2110 vs IR2113: Pinout, Bootstrap & 3.3 V Logic | Mirai",
- "metaDescription": "IR2110 and IR2113 half-bridge gate driver from Infineon's datasheet: 500 V vs 600 V, pinout, bootstrap capacitor sizing, 3.3 V logic wiring, order codes.",
+ "metaTitle": "IR2110, IR2113 Gate Driver - Buy in India | In Stock | Mirai",
+ "metaDescription": "IR2110 and IR2113 high- and low-side gate drivers from Infineon: 500 V or 600 V, 2 A. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "IR2110",
   "IR2113",
@@ -24,6 +24,7 @@
  "summary": "The IR2110 drives the gates of two N-channel MOSFETs or IGBTs from logic signals: a low-side one referenced to ground and a high-side one that floats on the switching node of a bridge. The IR2113 is the same driver rated for a 600 V offset instead of 500 V. This guide covers Infineon's IR2110(S)PbF/IR2113(S)PbF datasheet and its application note on switching transients: pinout for the 14-pin DIP and 16-pin SOIC, logic supply and input thresholds, the bootstrap supply for the high side, shutdown, undervoltage lockout, negative VS spikes, heat and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^IR211[03](?![0-9])",
  "related": [

@@ -6,8 +6,8 @@
  "subcategory": "Logic: 8-bit shift register with output latch",
  "name": "74HC595 / 74HCT595 8-bit shift register",
  "h1": "74HC595 Shift Register: Pinout, Specs, HC vs HCT and Order Codes",
- "metaTitle": "74HC595 Shift Register: Pinout, Specs & HC vs HCT | Mirai",
- "metaDescription": "74HC595 shift register from TI, onsemi and ST compared from their datasheets: pinout, cascading, LED current limits, 3.3 V use, HC vs HCT and order codes.",
+ "metaTitle": "74HC595 Shift Register IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "74HC595 8-bit shift register (TI, onsemi, ST datasheets): 2-6 V, serial in, parallel out. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "74HC595",
   "74HC595 pinout",
@@ -25,6 +25,7 @@
  "summary": "The 74HC595 is an 8-bit serial-in, parallel-out shift register with a separate storage register and 3-state outputs: a few microcontroller pins drive eight outputs, and chips can be chained for more. This guide compares the TI, onsemi and ST datasheets: pin names, timing, output current limits, 3.3 V operation, HC versus HCT, and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^(SN|SNJ|CD|MC|NLV|XNLV|SC|MM|M|TC|PT|NTE)?(54|74)HCT?595(?![0-9])",
  "related": [
@@ -630,6 +631,5 @@
    ],
    "a": "The 74HC165, a parallel-in, serial-out shift register. It reads eight inputs, such as switches, and passes them to the microcontroller on one data line. TI's SN74HC165 also runs from 2 V to 6 V in 16-pin packages, but its pin-out is different."
   }
- ],
- "updated": "2026-12-29"
+ ]
 }

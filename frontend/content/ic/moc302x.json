@@ -6,8 +6,8 @@
  "subcategory": "Optocoupler: random-phase triac driver output, 400 V peak (250 V for MOC301xM)",
  "name": "MOC3021 / MOC3022 / MOC3023 triac driver optocoupler",
  "h1": "MOC3021, MOC3022 and MOC3023 Random-Phase Triac Driver Optocouplers: Pinout, Trigger Current, Circuits and Order Codes",
- "metaTitle": "MOC3021 vs MOC3023: Pinout, Trigger Current, Circuit | Mirai",
- "metaDescription": "MOC3020M–MOC3023M triac driver optocouplers from onsemi's datasheet: 5–30 mA trigger current, 400 V output, pinout, resistors for 230 V mains, order codes.",
+ "metaTitle": "MOC3021, MOC3023 Triac Driver - Buy in India | In Stock",
+ "metaDescription": "MOC3021, MOC3022 and MOC3023 triac driver optocouplers (onsemi datasheet): 400 V, 5-15 mA. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "MOC3021",
   "MOC3023",
@@ -24,6 +24,7 @@
  "summary": "The MOC3021 lets a low-voltage circuit fire a power triac on the AC mains through an optical barrier: an infrared LED switches a light-activated silicon bilateral switch that works like a small triac. The MOC3020M to MOC3023M differ only in the LED current needed to trigger them, 30 mA down to 5 mA; the MOC3010M to MOC3012M are 250 V versions. This guide covers onsemi's datasheet: pinout, trigger currents, isolation ratings, the basic and snubbed driver circuits with resistor values for 230 V mains, and order codes.",
  "published": "2026-12-10",
  "lastReviewed": "2026-12-10",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/integrated-circuit/moc3023m"
  ],

@@ -6,8 +6,8 @@
  "subcategory": "8-bit 8051-compatible microcontroller with in-system programmable Flash",
  "name": "AT89S52 / AT89S51 8051 microcontroller",
  "h1": "AT89S52 and AT89S51 8051 Microcontrollers: Pinout, Speed Grades, Port Limits, Watchdog and ISP Programming",
- "metaTitle": "AT89S52 vs AT89S51: Pinout, ISP, Ports, Watchdog | Mirai",
- "metaDescription": "AT89S51 and AT89S52 8051 microcontrollers from Microchip's datasheets: 4K vs 8K Flash, -24 vs -33 speed grades, pinout, port current limits, ISP, watchdog.",
+ "metaTitle": "AT89S52 & AT89S51 Microcontroller - Buy in India | Mirai",
+ "metaDescription": "AT89S52 and AT89S51 8051 microcontrollers from Microchip: 8 KB or 4 KB Flash, 24 or 33 MHz. Bulk quantity on request, pan-India delivery. Request a quote.",
  "keywords": [
   "AT89S52",
   "AT89S51",
@@ -24,6 +24,7 @@
  "summary": "The AT89S52 and AT89S51 are 8-bit microcontrollers that run the standard 8051 (MCS-51) instruction set and use the classic 40-pin 8051 pinout. Both have on-chip Flash that can be reprogrammed in the circuit over a three-pin serial (SPI) interface, a full-duplex UART, a watchdog timer and 32 I/O lines. The AT89S52 doubles the AT89S51's memory (8 KB Flash and 256 bytes RAM instead of 4 KB and 128 bytes) and adds a third timer. This page covers both from the original Atmel datasheets, now published by Microchip: the speed grades, the port current limits, the reset and EA pins, baud-rate arithmetic, the watchdog and programming.",
  "published": "2026-12-10",
  "lastReviewed": "2026-12-10",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/microcontroller/at89s5224pu"
  ],

@@ -37980,7 +37980,7 @@
    "currentOutput": "",
    "applications": "Compact fluorescent lamps (CFLs), Electronic fluorescent lamp ballasts",
    "alternatives": "",
-   "datasheetUrl": "https://www.infineon.com/dgdl/ir2520d.pdf",
+   "datasheetUrl": "https://www.infineon.com/dgdl/ir2520d.pdf?fileId=5546d462533600a4015355c9af7e16e4",
    "priority": "Medium",
    "shortDescription": "IR2520D adaptive ballast controller with 600 V half-bridge driver, DIP-8. In stock in India at ₹155 + 18% GST for 1–9 pieces.",
    "longDescription": "",
@@ -38063,7 +38063,7 @@
       "title": "IR2520D(S) & (PbF) Adaptive Ballast Control IC (International Rectifier datasheet)",
       "docNumber": "PD60212",
       "revision": "Rev. C",
-      "url": "https://www.infineon.com/dgdl/ir2520d.pdf"
+      "url": "https://www.infineon.com/dgdl/ir2520d.pdf?fileId=5546d462533600a4015355c9af7e16e4"
      }
     ]
    },

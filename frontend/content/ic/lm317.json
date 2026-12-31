@@ -6,8 +6,8 @@
  "subcategory": "Adjustable positive linear regulator",
  "name": "LM317 / LM317B / LM217",
  "h1": "LM317 Adjustable Voltage Regulator: Specs, Resistor Values and Order Codes",
- "metaTitle": "LM317 Adjustable Regulator: Specs & Order Codes | Mirai",
- "metaDescription": "LM317 from TI, onsemi and ST compared from their datasheets: 1.25 V to 37 V, 1.5 A, resistor values for common outputs, pinout, minimum load and order codes.",
+ "metaTitle": "LM317 Voltage Regulator IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "LM317 adjustable regulator (TI, onsemi, ST datasheets): 1.25-37 V output, 1.5 A. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "LM317",
   "LM317 pinout",
@@ -26,6 +26,7 @@
  "summary": "The LM317 is a three-terminal adjustable positive regulator: two resistors set its output anywhere from about 1.25 V to 37 V, and it supplies 1.5 A or more with internal current limiting and thermal protection. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets, gives resistor values for common outputs, and decodes the order codes. It also covers TI's LM117, the version for −55 to 150 °C in TO-3 and TO-39 metal cans.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-22",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^(LM[123]17|NCV317)(?![0-9]|L|M|HV|A)",
  "related": [

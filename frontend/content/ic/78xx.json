@@ -6,8 +6,8 @@
  "subcategory": "Fixed positive linear regulator",
  "name": "78xx (7805 to 7824)",
  "h1": "78xx Fixed Voltage Regulators (7805, 7812, 7815, 7824): Grades, Pinout and Order Codes",
- "metaTitle": "7805, 7812 & 78xx Regulators: Pinout, Order Codes | Mirai",
- "metaDescription": "7805, 7809, 7812, 7815 and 7824 regulators from ST, onsemi and TI compared from their datasheets: input limits, 2% and 4% grades, pinout and order codes.",
+ "metaTitle": "7805, 7812 & 78xx Regulators - Buy in India | In Stock",
+ "metaDescription": "7805, 7809, 7812 and 7824 regulators (ST, onsemi, TI datasheets): 5-24 V, up to 1.5 A. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "7805",
   "7805 voltage regulator",
@@ -27,6 +27,7 @@
  "summary": "The 78xx series are three-terminal linear regulators with a fixed positive output: the last two digits give the voltage, so a 7805 delivers 5 V and a 7812 delivers 12 V. They supply over 1 A with a heat sink and protect themselves with current limiting and thermal shutdown. This guide compares the STMicroelectronics, onsemi, Texas Instruments and Fairchild (KA78xx) versions using their datasheets: voltage options, input limits, accuracy grades, pinout and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-22",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/mosfet-transistor/l7824cv"
  ],

@@ -19,6 +19,8 @@ import { distributorForProduct, distributorsForCategory, distributorNoteHtml } f
 import { fitTitle, fitDescription } from '../src/utils/metaFit.js';
 import { parseCityBody, inlineParts, supplyCategories, trustParagraphs } from '../src/utils/cityContent.js';
 import { CONTACT_LABELS, CONTACT_MARK } from '../src/utils/contactDetails.js';
+import { isOwnListing, specRows } from '../src/utils/specRows.js';
+import { productSchemas } from '../src/utils/productSchema.js';
 import { htmlToMarkdown, withoutContactDetails } from './html_to_markdown.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -1470,10 +1472,6 @@ function specCheckNote(product) {
   return `<p>Specifications checked against ${docs.join(' and ')} on ${date}.</p>`;
 }
 products.forEach(product => {
-  const specList = Object.entries(product.specs || {})
-    .map(([key, val]) => `<li><strong>${key}:</strong> ${val}</li>`)
-    .join('\n');
-
   const faqList = (product.faqs || [])
     .map(faq => `<div><h3>${faq.q}</h3><p>${faq.a}</p></div>`)
     .join('\n');
@@ -1498,18 +1496,20 @@ products.forEach(product => {
   ].join('')).join('\n    ') + (g.sources?.length
     ? `<p>Sources: ${g.sources.map(src => `<a href="${escH(src.url)}" target="_blank" rel="noopener">${escH(src.maker)}, ${escH(src.title)}</a> (${escH([src.docNumber, src.revision].filter(Boolean).join(', '))})`).join('; ')}.</p>`
     : '') : '';
+  // Resistors, capacitors and connectors are searched by value, so their stock code says little in a heading.
+  const partLabel = escH(isOwnListing(product) ? product.h1.replace(` (${product.partNumber})`, '') : product.partNumber);
+  const specTable = specRows(product).map(([k, v]) => `<tr><th scope="row">${escH(k)}</th><td>${escH(v)}</td></tr>`).join('');
   const prodBody = `
-    <h1>${product.h1}</h1>
-    <p><strong>Category:</strong> <a href="/products/${product.category}">${product.categoryLabel}</a>${product.brand ? ` | <strong>Manufacturer:</strong> ${product.brand}` : ''}${product.package ? ` | <strong>Package:</strong> ${product.package}` : ''}</p>
+    <h1>${escH(product.h1)}</h1>
+    <p><strong>Category:</strong> <a href="/products/${product.category}">${product.categoryLabel}</a>${product.brand ? ` | <strong>${isOwnListing(product) ? 'Supplier' : 'Manufacturer'}:</strong> ${product.brand}` : ''}${product.package ? ` | <strong>Package:</strong> ${product.package}` : ''}</p>
+    <p><strong>Availability:</strong> ${product.stockStatus} | <a href="/contact">Request a quote for ${partLabel}</a>${product.datasheetUrl ? ` | <a href="${product.datasheetUrl}" target="_blank" rel="noopener">${escH(product.partNumber)} datasheet (PDF)</a>` : ''}</p>
 
     ${product.overview?.length
       ? `<h2>${escH(product.partNumber)} overview</h2>\n    ${product.overview.map(p => `<p>${escH(p)}</p>`).join('\n    ')}`
       : `<h2>Short Description</h2>\n    <p>${product.shortDescription}</p>`}
 
-    <h2>Key Specifications</h2>
-    <ul>
-      ${specList}
-    </ul>
+    <h2>${partLabel} specifications</h2>
+    <table><tbody>${specTable}</tbody></table>
     ${specCheckNote(product)}
     ${product.specNote ? `<p>${escH(product.specNote)}</p>` : ''}
     ${guideHtml}
@@ -1521,6 +1521,7 @@ products.forEach(product => {
     <p><strong>Price:</strong> ${product.priceDisplay ? `${product.priceDisplay}${product.stockItems?.length ? ' per piece (1–9 pcs)' : ''}` : (product.stockStatus === 'On request' ? 'Quoted on request' : 'Request pricing for large orders')}</p>
     <p><strong>Stock Position:</strong> ${product.stockStatus}</p>
     <p><strong>GST Compliance:</strong> ${product.gstRate}</p>
+    <p>Need a bulk quantity? <a href="/contact">Request a quote</a> with the part number and quantity. We reply within 24 hours and deliver across India with a GST invoice.</p>
 
     ${product.datasheetUrl ? `<h2>Datasheet Link</h2><p><a href="${product.datasheetUrl}" target="_blank" rel="noopener">Download official ${product.partNumber} Datasheet (PDF)</a></p>` : ''}
     ${related.length ? `<h2>Related parts</h2><ul>${related.map(l => `<li><a href="/product/${l.toSlug}">${escH(l.anchorText)}</a></li>`).join('')}</ul>` : ''}
@@ -1529,83 +1530,12 @@ products.forEach(product => {
     ${faqList ? `<h2>Frequently Asked Questions</h2>${faqList}` : ''}
   `;
 
-  const productSchema = {
-    "@context": "https://schema.org/",
-    "@type": "Product",
-    // Product names usually start with the part number already; it is not repeated.
-    "name": String(product.name || '').startsWith(product.partNumber) ? product.name : `${product.partNumber} ${product.name}`,
-    // Product photos are served from the site root; a part without a photo has no image
-    // (the old /images/ paths and default.webp do not exist).
-    ...(product.heroImage?.filename ? { "image": [`https://miraitechnologies.net/${product.heroImage.filename}`] } : {}),
-    "description": product.shortDescription,
-    "sku": product.partNumber,
-    "mpn": product.partNumber,
-    // A part sold without a named maker has no brand to report.
-    ...(product.brand ? { "brand": { "@type": "Brand", "name": product.brand } } : {}),
-    // Prices are quoted on request, so an Offer is only emitted when a real price exists.
-    // No aggregateRating: the site has no customer reviews to report.
-    ...(Number(product.price) > 0 ? {
-      "offers": {
-        "@type": "Offer",
-        "url": `https://miraitechnologies.net/product/${product.fullSlug}`,
-        "priceCurrency": "INR",
-        "price": Number(product.price),
-        "itemCondition": "https://schema.org/NewCondition",
-        "availability": product.stockStatus === 'In Stock' ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-        "seller": {
-          "@type": "Organization",
-          "name": "Mirai Technologies",
-          "url": "https://miraitechnologies.net"
-        }
-      }
-    } : {})
-  };
-
-  const faqSchema = (product.faqs || []).length > 0 ? {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": product.faqs.map(faq => ({
-      "@type": "Question",
-      "name": faq.q,
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": faq.a
-      }
-    }))
-  } : null;
-
-  const breadcrumbSchema = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Home",
-        "item": "https://miraitechnologies.net/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": (categories.find(c => c.slug === product.category) || {}).name || product.categoryLabel,
-        "item": `https://miraitechnologies.net/products/${product.category}`
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "name": product.partNumber,
-        "item": `https://miraitechnologies.net/product/${product.fullSlug}`
-      }
-    ]
-  };
-
-  const schemas = [productSchema, breadcrumbSchema];
-  if (faqSchema) schemas.push(faqSchema);
+  const categoryName = (categories.find(c => c.slug === product.category) || {}).name;
 
   prerenderPage(`/product/${product.fullSlug}`, {
     title: product.metaTitle || `${product.partNumber} - Mirai Technologies`,
     description: product.metaDescription || `Get specs and quote for ${product.partNumber} ${product.name} from Mirai Technologies Mumbai.`
-  }, prodBody, schemas);
+  }, prodBody, productSchemas(product, categoryName));
 });
 console.log(`✅ Prerendered: ${products.length} product detail pages`);
 

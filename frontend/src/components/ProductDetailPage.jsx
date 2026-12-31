@@ -10,6 +10,7 @@ import { getCategoryById } from '../data/productCategories';
 import { updateMeta, injectProductSchema } from '../utils/seo';
 import { isAuthorizedBrand } from '../utils/brandAuth';
 import { distributorForProduct } from '../utils/distributorLinks';
+import { isOwnListing, keySpecRows, specRows } from '../utils/specRows';
 import DistributorNote from './DistributorNote';
 import { getDataFile, isDataSlug } from '../utils/dataFiles';
 
@@ -76,6 +77,7 @@ function ImagePanel({ product }) {
             src={`/${current.img.filename}`}
             alt={altFor(current.key)}
             title={current.img.title || product.name}
+            fetchPriority="high"
             className="w-full h-full object-contain p-6 transition-transform duration-500 ease-out group-hover:scale-105 relative z-10"
             onError={() => handleImageError(current.key)}
           />
@@ -111,6 +113,8 @@ function ImagePanel({ product }) {
               <img
                 src={`/${img.img.filename}`}
                 alt={altFor(img.key)}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-full object-contain p-1.5 transition-transform duration-300 hover:scale-105"
                 onError={() => handleImageError(img.key)}
               />
@@ -301,7 +305,7 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
         'Mirai Technologies',
         'Mirai Technologies'
       );
-      injectProductSchema(product, product.category);
+      injectProductSchema(product, getCategoryById(product.category)?.name);
     }
   }, [product]);
 
@@ -329,6 +333,48 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
   const triggerRFQ = () => {
     window.dispatchEvent(new CustomEvent('open-rfq', { detail: { product: product.name } }));
   };
+
+  const heading = product.h1 || product.name || product.partNumber;
+  const stockCode = isOwnListing(product) && heading.endsWith(` (${product.partNumber})`) ? product.partNumber : '';
+  const headingText = stockCode ? heading.slice(0, -(stockCode.length + 3)) : heading;
+  const allRows = specRows(product);
+  const keyRows = keySpecRows(product);
+  const showAllSpecs = () => {
+    setActiveTab('technical');
+    // The panel is hidden until the tab is chosen, so scroll once it is on the page.
+    window.requestAnimationFrame(() => document.getElementById('product-tab-technical')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+  };
+
+  // A resistor, capacitor or connector has no photo: its key specifications take that place.
+  const hasPictures = [product.heroImage, product.pinoutImage, product.appCircuitImage].some((img) => img?.filename);
+  const description = (
+    <p className="text-sm text-slate-600 leading-relaxed mb-4 font-sans line-clamp-4">{product.shortDescription}</p>
+  );
+  const keySpecs = (
+    <div className="border border-slate-200/80 rounded-xl overflow-hidden">
+      <h2 className="bg-slate-50 px-4 py-2.5 text-xs font-black text-slate-700 uppercase tracking-wider border-b border-slate-200/80">Key specifications</h2>
+      <table className="w-full text-left border-collapse">
+        <tbody>
+          {keyRows.map(([label, value]) => (
+            <tr key={label} className="border-b border-slate-100 last:border-0">
+              <th scope="row" className="px-4 py-2 text-xs font-bold text-slate-700 align-top w-2/5">{label}</th>
+              <td className="px-4 py-2 text-xs text-slate-600">{value}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      {allRows.length > keyRows.length + 1 && (
+        <button
+          type="button"
+          onClick={showAllSpecs}
+          className="w-full text-left px-4 py-2.5 text-xs font-bold text-mirai-primary hover:bg-slate-50 border-t border-slate-200/80 flex items-center gap-1.5"
+        >
+          All {allRows.length} specifications
+          <ArrowRight className="w-3.5 h-3.5" />
+        </button>
+      )}
+    </div>
+  );
 
   const tabs = [
     { id: 'description',  label: 'Overview' },
@@ -370,34 +416,36 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
 
         {/* ── MAIN PRODUCT DETAIL CARD ───────────────────────────── */}
         <div className="bg-white border border-slate-200/60 rounded-3xl p-6 sm:p-8 shadow-sm mb-6">
-          <div className="grid md:grid-cols-12 gap-6 lg:gap-10">
+          {/* On a phone the heading, stock and quote button come first and the picture after them. */}
+          <div className="grid md:grid-cols-12 md:grid-rows-[auto_1fr] gap-x-6 lg:gap-x-10 gap-y-5">
 
-            {/* LEFT: Images */}
-            <div className="md:col-span-5">
-              <ImagePanel product={product} />
-            </div>
+            {/* Heading, stock, quote and datasheet */}
+            <div className={`md:col-span-7 md:row-start-1 ${hasPictures ? 'md:col-start-6' : 'md:col-start-1'}`}>
 
-            {/* RIGHT: Info panel */}
-            <div className="md:col-span-7 flex flex-col">
-
-              {/* Category + Priority */}
+              {/* Category + maker */}
               <div className="flex items-center gap-2 mb-2 flex-wrap">
                 <span className="bg-slate-100 text-slate-600 text-[10px] font-bold tracking-wider px-2.5 py-1 rounded-lg uppercase">
                   {product.categoryLabel || product.category}
                 </span>
-                <span className="text-xs font-bold text-slate-400">{product.brand}</span>
+                <span className="text-xs font-bold text-slate-500">{product.brand}</span>
               </div>
 
-              {/* H1 Title. Names such as '6N135 / 6N136 …' or 'HCPL-7840 (A7840) …' already lead with the
-                  part number, so they are shown as they are instead of as 'part number – rest'. */}
+              {/* H1: the exact part number and what it is. The stock code of a resistor, capacitor or
+                  connector follows its value on a line of its own. */}
               <h1 className="text-xl sm:text-2xl font-heading font-extrabold text-slate-900 leading-tight mb-3">
-                {/^[/(]/.test(product.name.replace(product.partNumber, '').trim())
-                  ? product.name
-                  : <>{product.partNumber} – {product.name.replace(product.partNumber, '').trim() || product.name}</>}
+                {headingText}
+                {stockCode && <span className="block text-xs font-mono font-bold text-slate-500 mt-1.5 break-all">{' '}({stockCode})</span>}
               </h1>
 
               {/* Key spec pills */}
-              <div className="flex flex-wrap gap-2 mb-4">
+              <div className="flex flex-wrap gap-2">
+                <span className={`flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-lg border ${
+                  product.stockStatus === 'In Stock'
+                    ? 'bg-green-50 text-green-700 border-green-200'
+                    : 'bg-yellow-50 text-yellow-700 border-yellow-200'
+                }`}>
+                  • {product.stockStatus}
+                </span>
                 {product.package && (
                   <span className="flex items-center gap-1 bg-blue-50 text-blue-700 border border-blue-100 text-[11px] font-bold px-2.5 py-1 rounded-lg">
                     <Package className="w-3 h-3" />
@@ -424,54 +472,67 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                 )}
               </div>
 
-              {/* Short description */}
-              <p className="text-sm text-slate-500 leading-relaxed mb-5 font-sans line-clamp-3">
-                {product.shortDescription}
-              </p>
-
-              {/* Stock + delivery badges — compact row */}
-              <div className="flex flex-wrap items-center gap-2 mb-5">
-                <span className={`flex items-center gap-1 text-[11px] font-bold px-3 py-1 rounded-full border ${
-                  product.stockStatus === 'In Stock'
-                    ? 'bg-green-50 text-green-700 border-green-200'
-                    : 'bg-yellow-50 text-yellow-700 border-yellow-200'
-                }`}>
-                  • {product.stockStatus}
-                </span>
-              </div>
-
-              {/* Price + CTA block */}
-              <div className="bg-transparent py-4 border-t border-slate-100 mt-4 space-y-3">
-                <div className="flex items-center justify-between flex-wrap gap-3">
-                  <div>
-                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">Price</span>
-                    <span className="text-2xl font-heading font-black text-mirai-primary block">
-                      {product.priceDisplay || 'On Request'}
-                    </span>
-                    {product.stockItems?.length > 0 && (
-                      <span className="text-[11px] text-slate-500 block">per piece, 1–9 pcs, excl. GST</span>
-                    )}
-                  </div>
+              {/* Price, quote and datasheet */}
+              <div className="flex items-center justify-between flex-wrap gap-x-6 gap-y-3 pt-4 mt-4 border-t border-slate-100">
+                <div>
+                  <span className="text-[10px] font-bold text-slate-500 uppercase tracking-wider block">Price</span>
+                  <span className="text-2xl font-heading font-black text-mirai-primary block">
+                    {product.priceDisplay || 'On Request'}
+                  </span>
+                  {product.stockItems?.length > 0 && (
+                    <span className="text-[11px] text-slate-500 block">per piece, 1–9 pcs, excl. GST</span>
+                  )}
+                </div>
+                <div className="flex items-center gap-2.5 w-full sm:w-auto">
+                  {product.datasheetUrl && (
+                    <a
+                      href={product.datasheetUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="order-2 sm:order-1 bg-white border border-slate-300 hover:border-mirai-primary text-slate-700 hover:text-mirai-primary text-sm font-bold px-3.5 sm:px-4 py-3 rounded-xl transition-all flex items-center gap-2"
+                    >
+                      <FileText className="w-4 h-4" />
+                      Datasheet
+                    </a>
+                  )}
                   <button
+                    type="button"
                     onClick={triggerRFQ}
-                    className="bg-mirai-primary hover:bg-opacity-90 text-white text-sm font-bold px-6 py-3.5 rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center gap-2"
+                    className="order-1 sm:order-2 flex-1 sm:flex-none justify-center whitespace-nowrap bg-mirai-primary hover:bg-opacity-90 text-white text-sm font-bold px-4 sm:px-6 py-3.5 rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center gap-2"
                   >
                     Request a Quote
                     <ArrowRight className="w-4 h-4" />
                   </button>
                 </div>
               </div>
-
             </div>
+
+            {hasPictures && (
+              <div className="md:col-span-5 md:col-start-1 md:row-start-1 md:row-span-2">
+                <ImagePanel product={product} />
+              </div>
+            )}
+
+            {hasPictures ? (
+              <div className="md:col-span-7 md:col-start-6 md:row-start-2">
+                {description}
+                {keySpecs}
+              </div>
+            ) : (
+              <>
+                <div className="md:col-span-7 md:col-start-1 md:row-start-2">{description}</div>
+                <div className="md:col-span-5 md:col-start-8 md:row-start-1 md:row-span-2">{keySpecs}</div>
+              </>
+            )}
           </div>
         </div>
 
         {/* ── Frequently Bought Together ─────────────────────────────────── */}
         {product.fbtLinks?.length > 0 && (
           <div className="bg-gradient-to-r from-slate-900 to-slate-800 text-white rounded-3xl p-6 sm:p-8 shadow-md mb-8">
-            <h3 className="text-sm font-black uppercase tracking-wider text-mirai-accent mb-4">
+            <h2 className="text-sm font-black uppercase tracking-wider text-mirai-accent mb-4">
               Frequently Bought Together
-            </h3>
+            </h2>
             <div className="flex flex-col md:flex-row items-center gap-6">
               <div className="flex flex-wrap items-center gap-4">
                 {/* Main Product Card */}
@@ -552,7 +613,7 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
             {/* Overview */}
             {(
               <div id="product-panel-description" role="tabpanel" aria-labelledby="product-tab-description" hidden={activeTab !== 'description'} className="space-y-4">
-                <h3 className="text-lg font-black text-slate-800 mb-2">Product Overview</h3>
+                <h2 className="text-lg font-black text-slate-800 mb-2">Product Overview</h2>
                 {product.overview?.length > 0 ? (
                   product.overview.map((para, i) => (
                     <p key={i} className="text-sm text-slate-600 leading-relaxed font-sans">{para}</p>
@@ -627,8 +688,8 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                     <div className="flex items-start gap-2.5">
                       <span className="text-mirai-primary font-bold">✓</span>
                       <div>
-                        <span className="text-xs font-bold text-slate-700 block">{isAuthorizedBrand(product.brand) ? 'Authorized Distributor Since 1999' : 'Supplying Components Since 1999'}</span>
-                        <span className="text-[10px] text-slate-500 block">Over 25 years of semiconductor sourcing experience.</span>
+                        <span className="text-xs font-bold text-slate-700 block">{isAuthorizedBrand(product.brand) ? 'Authorized Distributor' : 'Supplying Components Since 1999'}</span>
+                        <span className="text-[10px] text-slate-500 block">{isAuthorizedBrand(product.brand) ? 'For this brand. In business since 1999.' : 'Over 25 years of semiconductor sourcing experience.'}</span>
                       </div>
                     </div>
                     <div className="flex items-start gap-2.5">
@@ -705,7 +766,7 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
             {/* Technical Specifications */}
             {(
               <div id="product-panel-technical" role="tabpanel" aria-labelledby="product-tab-technical" hidden={activeTab !== 'technical'} className="overflow-x-auto">
-                <h3 className="text-lg font-black text-slate-800 mb-4">Technical Specifications</h3>
+                <h2 className="text-lg font-black text-slate-800 mb-4">Technical Specifications</h2>
                 <table className="w-full text-left border-collapse">
                   <thead>
                     <tr className="bg-slate-50 border-b border-slate-200">
@@ -714,44 +775,10 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                     </tr>
                   </thead>
                   <tbody>
-                    <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                      <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Part Number</td>
-                      <td className="px-4 py-2.5 text-xs text-slate-600 font-mono">{product.partNumber}</td>
-                    </tr>
-                    {product.brand && (
-                      <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Manufacturer / Brand</td>
-                        <td className="px-4 py-2.5 text-xs text-slate-600">{product.brand}</td>
-                      </tr>
-                    )}
-                    {product.package && !product.specs?.['Package in stock'] && (
-                      <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Package</td>
-                        <td className="px-4 py-2.5 text-xs text-slate-600">{product.package}</td>
-                      </tr>
-                    )}
-                    {product.pins && !product.specs?.Pins && (
-                      <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Pin Count</td>
-                        <td className="px-4 py-2.5 text-xs text-slate-600">{product.pins}</td>
-                      </tr>
-                    )}
-                    {product.supplyVoltage && product.supplyVoltage !== '—' && !Object.keys(product.specs || {}).some(k => /^Supply voltage/i.test(k)) && (
-                      <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Supply Voltage</td>
-                        <td className="px-4 py-2.5 text-xs text-slate-600">{product.supplyVoltage}</td>
-                      </tr>
-                    )}
-                    {product.currentOutput && product.currentOutput !== '—' && (
-                      <tr className="border-b border-slate-100 hover:bg-slate-50/50">
-                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">Current / Output</td>
-                        <td className="px-4 py-2.5 text-xs text-slate-600">{product.currentOutput}</td>
-                      </tr>
-                    )}
-                    {Object.entries(product.specs || {}).map(([key, val]) => (
-                      <tr key={key} className="border-b border-slate-100 hover:bg-slate-50/50">
-                        <td className="px-4 py-2.5 text-xs font-bold text-slate-700">{key}</td>
-                        <td className="px-4 py-2.5 text-xs text-slate-600">{val}</td>
+                    {allRows.map(([label, value]) => (
+                      <tr key={label} className="border-b border-slate-100 hover:bg-slate-50/50">
+                        <th scope="row" className="px-4 py-2.5 text-xs font-bold text-slate-700 align-top">{label}</th>
+                        <td className={`px-4 py-2.5 text-xs text-slate-600 ${label === 'Part number' ? 'font-mono' : ''}`}>{value}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -764,7 +791,7 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
             {/* Applications */}
             {(
               <div id="product-panel-applications" role="tabpanel" aria-labelledby="product-tab-applications" hidden={activeTab !== 'applications'}>
-                <h3 className="text-lg font-black text-slate-800 mb-4">Typical Applications</h3>
+                <h2 className="text-lg font-black text-slate-800 mb-4">Typical Applications</h2>
                 {product.applications ? (
                   <div className="grid sm:grid-cols-2 gap-3">
                     {product.applications.split(',').map(app => (
@@ -787,6 +814,8 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                         <img
                           src={`/${product.pinoutImage.filename}`}
                           alt={`${product.partNumber} pinout diagram`}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                           onError={(e) => {
                             e.target.style.display = 'none';
@@ -799,7 +828,6 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                           <span className="text-[10px] uppercase font-bold tracking-wider">Image Not Available</span>
                         </div>
                       </div>
-                      <span className="text-[10px] text-slate-400 font-mono">{product.pinoutImage.filename}</span>
                     </div>
                   )}
                   {product.appCircuitImage?.filename && (
@@ -809,6 +837,8 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                         <img
                           src={`/${product.appCircuitImage.filename}`}
                           alt={`${product.partNumber} application circuit`}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                           onError={(e) => {
                             e.target.style.display = 'none';
@@ -821,7 +851,6 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                           <span className="text-[10px] uppercase font-bold tracking-wider">Image Not Available</span>
                         </div>
                       </div>
-                      <span className="text-[10px] text-slate-400 font-mono">{product.appCircuitImage.filename}</span>
                     </div>
                   )}
                 </div>
@@ -831,9 +860,9 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
             {/* FAQ */}
             {(
               <div id="product-panel-faq" role="tabpanel" aria-labelledby="product-tab-faq" hidden={activeTab !== 'faq'}>
-                <h3 className="text-lg font-black text-slate-800 mb-4">
+                <h2 className="text-lg font-black text-slate-800 mb-4">
                   Frequently Asked Questions – {product.partNumber}
-                </h3>
+                </h2>
                 {product.faqs?.length > 0 ? (
                   <div className="divide-y divide-slate-100">
                     {product.faqs.map((faq, idx) => (
@@ -849,7 +878,7 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
             {/* Downloads */}
             {(
               <div id="product-panel-downloads" role="tabpanel" aria-labelledby="product-tab-downloads" hidden={activeTab !== 'downloads'} className="space-y-4">
-                <h3 className="text-lg font-black text-slate-800 mb-2">Documentation & Datasheets</h3>
+                <h2 className="text-lg font-black text-slate-800 mb-2">Documentation & Datasheets</h2>
                 <p className="text-sm text-slate-500 mb-4">
                   Download technical datasheets and application notes for {product.partNumber}.
                 </p>
@@ -866,20 +895,24 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                       </div>
                       <div className="flex-1">
                         <span className="text-xs font-bold text-slate-700 block">Official Datasheet</span>
-                        <span className="text-[10px] text-slate-400 block mt-0.5">{product.brand} – PDF</span>
+                        <span className="text-[10px] text-slate-400 block mt-0.5">{product.specCheck?.sources?.[0]?.maker || product.brand} – PDF</span>
                       </div>
                       <Download className="w-4 h-4 text-slate-400 group-hover:text-mirai-primary transition-all" />
                     </a>
                   ) : (
-                    <div className="flex items-center gap-3 p-4 border border-dashed border-slate-200 rounded-2xl bg-slate-50 w-full sm:w-80">
-                      <div className="w-10 h-10 bg-slate-100 rounded-xl flex items-center justify-center">
-                        <FileText className="w-5 h-5 text-slate-300" />
-                      </div>
-                      <div>
-                        <span className="text-xs font-bold text-slate-400 block">Datasheet not linked yet</span>
-                        <span className="text-[10px] text-slate-400 block mt-0.5">Contact us for the PDF</span>
-                      </div>
-                    </div>
+                    <button
+                      type="button"
+                      onClick={triggerRFQ}
+                      className="flex items-center gap-3 p-4 border border-dashed border-slate-300 hover:border-mirai-primary/40 rounded-2xl bg-slate-50 w-full sm:w-80 text-left transition-all"
+                    >
+                      <span className="w-10 h-10 bg-slate-100 rounded-xl flex items-center justify-center shrink-0">
+                        <FileText className="w-5 h-5 text-slate-400" />
+                      </span>
+                      <span>
+                        <span className="text-xs font-bold text-slate-700 block">Ask for the datasheet</span>
+                        <span className="text-[11px] text-slate-500 block mt-0.5">Add it to your quote request</span>
+                      </span>
+                    </button>
                   )}
                 </div>
               </div>
@@ -908,6 +941,8 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                           src={`/${rp.heroImage.filename}`}
                           alt={rp.name || rp.partNumber}
                           title={rp.heroImage.title || rp.name}
+                          loading="lazy"
+                          decoding="async"
                           className="w-full h-full object-contain p-4 transition-transform duration-500 ease-out group-hover:scale-105 relative z-10"
                         />
                       ) : (

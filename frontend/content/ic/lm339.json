@@ -6,8 +6,8 @@
  "subcategory": "Quad voltage comparator",
  "name": "LM339 / LM2901",
  "h1": "LM339 and LM2901 Quad Comparator: Versions, Specs and Order Codes",
- "metaTitle": "LM339 / LM2901 Quad Comparator: Specs & Order Codes | Mirai",
- "metaDescription": "LM339, LM339A, LM339B and LM2901 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+ "metaTitle": "LM339 Quad Comparator IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "LM339 quad comparator (TI, onsemi, ST datasheets): 2-30 V supply, open collector, 14 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "LM339",
   "LM339 pinout",
@@ -25,6 +25,7 @@
  "summary": "The LM339 holds four voltage comparators with open-collector outputs that run from a single supply, with an input range that includes ground. The LM2901, LM239 and LM139 share its 14-pin pinout with different temperature ratings, and TI's LM339B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code. It also covers the HA17339, Hitachi's part with the same pin order, from the Renesas datasheet.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-22",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/integrated-circuit/lm339ld14t"
  ],

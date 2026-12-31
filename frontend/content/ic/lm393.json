@@ -6,8 +6,8 @@
  "subcategory": "Dual voltage comparator",
  "name": "LM393 / LM2903",
  "h1": "LM393 and LM2903 Dual Comparator: Versions, Specs and Order Codes",
- "metaTitle": "LM393 / LM2903 Dual Comparator: Specs & Order Codes | Mirai",
- "metaDescription": "LM393, LM393A, LM393B and LM2903 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+ "metaTitle": "LM393 Dual Comparator IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "LM393 dual comparator (TI, onsemi, ST datasheets): 2-30 V supply, open collector, 8 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "LM393",
   "LM393 pinout",
@@ -23,6 +23,7 @@
  "summary": "The LM393 holds two voltage comparators with open-collector outputs in an 8-pin package. It runs from a single supply of 2 V to 36 V or so, with an input range that includes ground. The LM2903, LM293 and LM193 share its pinout with different temperature ratings, and TI's LM393B is a newer drop-in version. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)",
  "related": [

@@ -6,8 +6,8 @@
  "subcategory": "Step-down (buck) switching regulator",
  "name": "LM2596 (3.3 V, 5 V, 12 V and adjustable)",
  "h1": "LM2596 3 A Step-Down Switching Regulator: Specs, Design Values and Order Codes",
- "metaTitle": "LM2596 Buck Regulator: Specs, Pinout & Order Codes | Mirai",
- "metaDescription": "LM2596 3 A, 150 kHz buck regulator from TI and onsemi compared from their datasheets: versions, pinout, inductor and diode choice, resistors and order codes.",
+ "metaTitle": "LM2596 Step-Down (Buck) Regulator - Buy in India | Mirai",
+ "metaDescription": "LM2596 step-down regulator (TI, onsemi datasheets): 3 A, 150 kHz, 4.5-40 V input. Bulk quantity on request, pan-India delivery. Request a quote.",
  "keywords": [
   "LM2596",
   "LM2596 pinout",
@@ -23,6 +23,7 @@
  "summary": "The LM2596 is a 3 A step-down (buck) switching regulator with the power switch built in. It runs at a fixed 150 kHz from inputs up to 40 V and comes in 3.3 V, 5 V, 12 V and adjustable versions. This guide compares the Texas Instruments and onsemi datasheets and pulls out the design values you need: inductor, diode, capacitors, feedback resistors and heatsinking.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/transistor/lm2596r5",
   "/product/transistor/lm2596r5v2"

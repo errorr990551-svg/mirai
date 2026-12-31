@@ -6,8 +6,8 @@
  "subcategory": "Power management: fixed-frequency PWM controller for switching power supplies",
  "name": "TL494 / KA7500C PWM controller",
  "h1": "TL494 PWM Controller (TI, onsemi, KA7500C): Pinout, Frequency, Dead Time and Order Codes",
- "metaTitle": "TL494 PWM Controller: Pinout, Frequency & Dead Time | Mirai",
- "metaDescription": "TL494 PWM controller from TI and onsemi datasheets: pinout, RT/CT frequency, dead time and soft start, push-pull vs single-ended, KA7500C, order codes.",
+ "metaTitle": "TL494 PWM Controller IC - Buy in India | Mirai Technologies",
+ "metaDescription": "TL494 PWM controller (TI and onsemi datasheets): 7-40 V supply, up to 300 kHz, 16 pins. Bulk quantity on request, pan-India delivery. Request a quote.",
  "keywords": [
   "TL494",
   "TL494CN",
@@ -24,6 +24,7 @@
  "summary": "The TL494 is a fixed-frequency PWM controller for switching power supplies: an oscillator, two error amplifiers, dead-time control, a 5 V reference and two uncommitted output transistors in one 16-pin package. This guide compares TI's and onsemi's TL494 and Fairchild's KA7500C from their datasheets: pinout, setting the frequency, dead time and soft start, push-pull and single-ended outputs, where the datasheets differ, and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])",
  "related": [

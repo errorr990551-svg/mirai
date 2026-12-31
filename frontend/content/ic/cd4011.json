@@ -6,8 +6,8 @@
  "subcategory": "Logic: CMOS quad 2-input NAND gate (4000 series)",
  "name": "CD4011B / CD4011UB / MC14011B quad 2-input NAND gate",
  "h1": "CD4011 Quad NAND Gate (CD4011B, CD4011UB, MC14011B): Pinout, Specs and Order Codes",
- "metaTitle": "CD4011 Quad NAND Gate: Pinout, Specs & B vs UB | Mirai",
- "metaDescription": "CD4011 quad 2-input CMOS NAND gate from TI and onsemi datasheets: pinout, 3 V to 18 V supply, output current, B vs UB, why a 74HC00 is not a drop-in swap.",
+ "metaTitle": "CD4011 Quad NAND Gate IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "CD4011 quad 2-input NAND gate (TI, onsemi datasheets): 3-18 V CMOS, 14 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "CD4011",
   "CD4011BE",
@@ -23,6 +23,7 @@
  "summary": "The CD4011 is a quad 2-input NAND gate in 4000-series CMOS: four independent gates in a 14-pin package that run from 3 V to 18 V and draw almost no current when idle. This guide compares TI's CD4011B and CD4011UB with onsemi's MC14011B from their datasheets: pinout, input thresholds, output current, speed and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/integrated-circuit/cd4011be"
  ],

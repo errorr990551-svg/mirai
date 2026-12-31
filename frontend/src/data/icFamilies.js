@@ -14,10 +14,10 @@ export const icFamilies = [
    "onsemi",
    "STMicroelectronics"
   ],
-  "metaTitle": "74HC595 Shift Register: Pinout, Specs & HC vs HCT | Mirai",
-  "metaDescription": "74HC595 shift register from TI, onsemi and ST compared from their datasheets: pinout, cascading, LED current limits, 3.3 V use, HC vs HCT and order codes.",
+  "metaTitle": "74HC595 Shift Register IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "74HC595 8-bit shift register (TI, onsemi, ST datasheets): 2-6 V, serial in, parallel out. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "partRegex": "^(SN|SNJ|CD|MC|NLV|XNLV|SC|MM|M|TC|PT|NTE)?(54|74)HCT?595(?![0-9])",
   "searchQuery": "74HC595",
   "partCount": 156
@@ -36,9 +36,10 @@ export const icFamilies = [
    "onsemi",
    "Texas Instruments"
   ],
-  "metaTitle": "7805, 7812 & 78xx Regulators: Pinout, Order Codes | Mirai",
-  "metaDescription": "7805, 7809, 7812, 7815 and 7824 regulators from ST, onsemi and TI compared from their datasheets: input limits, 2% and 4% grades, pinout and order codes.",
+  "metaTitle": "7805, 7812 & 78xx Regulators - Buy in India | In Stock",
+  "metaDescription": "7805, 7809, 7812 and 7824 regulators (ST, onsemi, TI datasheets): 5-24 V, up to 1.5 A. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-22",
+  "updated": "2026-12-31",
   "partRegex": "^(L78(05|06|08|85|09|10|12|15|18|24)|MC78(05|06|08|09|12|15|18|24)|NCV78(05|06|08|09|12|15|18|24)|UA78(05|08|10|12|15|24)|(KA|LM)78(05|06|08|09|10|12|15|18|24)|LM340)(?![0-9])",
   "searchQuery": "7805",
   "partCount": 559
@@ -57,9 +58,10 @@ export const icFamilies = [
    "STMicroelectronics",
    "onsemi"
   ],
-  "metaTitle": "AT24C02 & 24C16 EEPROM: I2C Address, Page Size, 5 V | Mirai",
-  "metaDescription": "24C01–24C16 I2C EEPROMs from Microchip, ST and onsemi datasheets: I2C address bits, 8- vs 16-byte pages, 5 ms writes, which versions stop at 3.6 V.",
+  "metaTitle": "24C02 & 24C16 EEPROM (AT24C02) - Buy in India | In Stock",
+  "metaDescription": "24C02 to 24C16 I2C EEPROM (Microchip, ST, onsemi datasheets): 2 to 16 Kbit, 400 kHz. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-10",
+  "updated": "2026-12-31",
   "partRegex": "^(AT24C(01|02)[CD]|AT24C16D|M24C(01|02|16)|CAT24C(02|04|08|16))(?![0-9])",
   "searchQuery": "24C02",
   "partCount": 269
@@ -76,9 +78,10 @@ export const icFamilies = [
   "makers": [
    "Microchip Technology"
   ],
-  "metaTitle": "AT89S52 vs AT89S51: Pinout, ISP, Ports, Watchdog | Mirai",
-  "metaDescription": "AT89S51 and AT89S52 8051 microcontrollers from Microchip's datasheets: 4K vs 8K Flash, -24 vs -33 speed grades, pinout, port current limits, ISP, watchdog.",
+  "metaTitle": "AT89S52 & AT89S51 Microcontroller - Buy in India | Mirai",
+  "metaDescription": "AT89S52 and AT89S51 8051 microcontrollers from Microchip: 8 KB or 4 KB Flash, 24 or 33 MHz. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-10",
+  "updated": "2026-12-31",
   "partRegex": "^AT89S5[12](?![0-9])",
   "searchQuery": "AT89S5",
   "partCount": 27
@@ -96,9 +99,10 @@ export const icFamilies = [
    "Texas Instruments",
    "onsemi"
   ],
-  "metaTitle": "CD4011 Quad NAND Gate: Pinout, Specs & B vs UB | Mirai",
-  "metaDescription": "CD4011 quad 2-input CMOS NAND gate from TI and onsemi datasheets: pinout, 3 V to 18 V supply, output current, B vs UB, why a 74HC00 is not a drop-in swap.",
+  "metaTitle": "CD4011 Quad NAND Gate IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "CD4011 quad 2-input NAND gate (TI, onsemi datasheets): 3-18 V CMOS, 14 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4011(?![0-9])",
   "searchQuery": "CD4011",
   "partCount": 78
@@ -116,9 +120,10 @@ export const icFamilies = [
    "Texas Instruments",
    "onsemi"
   ],
-  "metaTitle": "CD4017 Decade Counter: Pinout, Timing & Divide-by-N | Mirai",
-  "metaDescription": "CD4017 decade counter from TI and onsemi datasheets: pinout in count order, clock and reset timing, divide-by-N, cascading, LED drive limits, order codes.",
+  "metaTitle": "CD4017 Decade Counter IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "CD4017 decade counter (TI, onsemi datasheets): ten outputs, 3-18 V CMOS, 16 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(CD|HEF|HCF|MC1|NLV1|TC|BU)4017(?![0-9])",
   "searchQuery": "CD4017",
   "partCount": 42
@@ -136,9 +141,10 @@ export const icFamilies = [
    "Texas Instruments",
    "onsemi"
   ],
-  "metaTitle": "CD4051 Multiplexer: Pinout, Truth Table & 74HC4051 | Mirai",
-  "metaDescription": "CD4051 8-channel analog multiplexer from TI and onsemi datasheets: pinout, truth table, ON resistance, negative signals via VEE, 3.3 V logic, order codes.",
+  "metaTitle": "CD4051 Analog Multiplexer - Buy in India | In Stock | Mirai",
+  "metaDescription": "CD4051 8-channel analog multiplexer (TI, onsemi datasheets): 3-20 V, 16 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^((CD|HEF|HCF|MC1|NLV1|TC|BU|NTE)4051|(SN|SNJ|CD|MC|M|MM|TC|HD)?(54|74)HCT?4051|NLVHC4051)(?![0-9])",
   "searchQuery": "CD4051",
   "partCount": 242
@@ -155,9 +161,10 @@ export const icFamilies = [
   "makers": [
    "Infineon Technologies"
   ],
-  "metaTitle": "IR2110 vs IR2113: Pinout, Bootstrap & 3.3 V Logic | Mirai",
-  "metaDescription": "IR2110 and IR2113 half-bridge gate driver from Infineon's datasheet: 500 V vs 600 V, pinout, bootstrap capacitor sizing, 3.3 V logic wiring, order codes.",
+  "metaTitle": "IR2110, IR2113 Gate Driver - Buy in India | In Stock | Mirai",
+  "metaDescription": "IR2110 and IR2113 high- and low-side gate drivers from Infineon: 500 V or 600 V, 2 A. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^IR211[03](?![0-9])",
   "searchQuery": "IR2110",
   "partCount": 20
@@ -176,9 +183,10 @@ export const icFamilies = [
    "onsemi",
    "STMicroelectronics"
   ],
-  "metaTitle": "LM1117, NCP1117 & LD1117 LDO: Specs & Pinout | Mirai",
-  "metaDescription": "1117 LDO regulators from TI, onsemi and ST compared from their datasheets: 800 mA vs 1 A, dropout, pinout, capacitor ESR limits, heatsinking and order codes.",
+  "metaTitle": "LM1117 LDO Regulator IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "LM1117 LDO regulator (TI, onsemi, ST datasheets): 800 mA, 3.3 V, 5 V or adjustable output. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(LM1117|NCP1117|NCV1117|LD1117)(?![0-9])",
   "searchQuery": "LM1117",
   "partCount": 307
@@ -196,9 +204,10 @@ export const icFamilies = [
    "Texas Instruments",
    "onsemi"
   ],
-  "metaTitle": "LM2596 Buck Regulator: Specs, Pinout & Order Codes | Mirai",
-  "metaDescription": "LM2596 3 A, 150 kHz buck regulator from TI and onsemi compared from their datasheets: versions, pinout, inductor and diode choice, resistors and order codes.",
+  "metaTitle": "LM2596 Step-Down (Buck) Regulator - Buy in India | Mirai",
+  "metaDescription": "LM2596 step-down regulator (TI, onsemi datasheets): 3 A, 150 kHz, 4.5-40 V input. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^LM2596(?![0-9]|HV)",
   "searchQuery": "LM2596",
   "partCount": 60
@@ -217,9 +226,10 @@ export const icFamilies = [
    "onsemi",
    "STMicroelectronics"
   ],
-  "metaTitle": "LM317 Adjustable Regulator: Specs & Order Codes | Mirai",
-  "metaDescription": "LM317 from TI, onsemi and ST compared from their datasheets: 1.25 V to 37 V, 1.5 A, resistor values for common outputs, pinout, minimum load and order codes.",
+  "metaTitle": "LM317 Voltage Regulator IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "LM317 adjustable regulator (TI, onsemi, ST datasheets): 1.25-37 V output, 1.5 A. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-22",
+  "updated": "2026-12-31",
   "partRegex": "^(LM[123]17|NCV317)(?![0-9]|L|M|HV|A)",
   "searchQuery": "LM317",
   "partCount": 80
@@ -239,9 +249,10 @@ export const icFamilies = [
    "STMicroelectronics",
    "Renesas"
   ],
-  "metaTitle": "LM324 / LM2902 Quad Op-Amp: Versions & Order Codes | Mirai",
-  "metaDescription": "LM324, LM324A, LM324B and LM2902 from TI, onsemi and ST compared from their datasheets: supply, offset, ESD, temperature grades, pinout and order codes.",
+  "metaTitle": "LM324 Quad Op-Amp IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "LM324 quad op-amp (TI, onsemi, ST datasheets): 3-30 V single supply, 14 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-22",
+  "updated": "2026-12-31",
   "partRegex": "^(LM[123]24|LM2902|NCV2902|HA17324)(?![0-9]|LV)",
   "searchQuery": "LM324",
   "partCount": 384
@@ -261,9 +272,10 @@ export const icFamilies = [
    "STMicroelectronics",
    "Renesas"
   ],
-  "metaTitle": "LM339 / LM2901 Quad Comparator: Specs & Order Codes | Mirai",
-  "metaDescription": "LM339, LM339A, LM339B and LM2901 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+  "metaTitle": "LM339 Quad Comparator IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "LM339 quad comparator (TI, onsemi, ST datasheets): 2-30 V supply, open collector, 14 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-22",
+  "updated": "2026-12-31",
   "partRegex": "^(LM[123]39|LM2901|NCV2901|MC3302|HA17339)(?![0-9]|LV)",
   "searchQuery": "LM339",
   "partCount": 329
@@ -282,9 +294,10 @@ export const icFamilies = [
    "onsemi",
    "STMicroelectronics"
   ],
-  "metaTitle": "LM358 / LM2904 Dual Op-Amp: Versions & Order Codes | Mirai",
-  "metaDescription": "LM358, LM358A, LM358B and LM2904 from TI, onsemi and ST compared using their datasheets: supply range, offset, temperature grades, pinout and order codes.",
+  "metaTitle": "LM358 Dual Op-Amp IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "LM358 dual op-amp (TI, onsemi, ST datasheets): 3-30 V single supply, 8 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(LM[123]58|LM2904|NCV2904)(?![0-9]|LV)",
   "searchQuery": "LM358",
   "partCount": 421
@@ -303,9 +316,10 @@ export const icFamilies = [
    "onsemi",
    "STMicroelectronics"
   ],
-  "metaTitle": "LM393 / LM2903 Dual Comparator: Specs & Order Codes | Mirai",
-  "metaDescription": "LM393, LM393A, LM393B and LM2903 from TI, onsemi and ST compared from their datasheets: supply, offset, response time, open-collector output and order codes.",
+  "metaTitle": "LM393 Dual Comparator IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "LM393 dual comparator (TI, onsemi, ST datasheets): 2-30 V supply, open collector, 8 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(LM[123]93|LM2903|NCV2903)(?![0-9]|LV)",
   "searchQuery": "LM393",
   "partCount": 350
@@ -323,9 +337,10 @@ export const icFamilies = [
    "Texas Instruments",
    "STMicroelectronics"
   ],
-  "metaTitle": "MAX232 Pinout, Capacitor Values, MAX202 & ST232 | Mirai",
-  "metaDescription": "MAX232 RS-232 driver/receiver from TI and ST datasheets: pinout, 1 µF vs 0.1 µF capacitors, MAX232E and MAX202 ESD versions, ST232, UART wiring, order codes.",
+  "metaTitle": "MAX232 RS-232 Driver IC - Buy in India | In Stock | Mirai",
+  "metaDescription": "MAX232 RS-232 driver and receiver (TI and ST datasheets): 5 V supply, 120 kbit/s, 16 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(MAX232|MAX202|ST232|ICL232|SP232|HIN232|ADM232)(?![0-9])",
   "searchQuery": "MAX232",
   "partCount": 365
@@ -342,9 +357,10 @@ export const icFamilies = [
   "makers": [
    "onsemi"
   ],
-  "metaTitle": "MOC3021 vs MOC3023: Pinout, Trigger Current, Circuit | Mirai",
-  "metaDescription": "MOC3020M–MOC3023M triac driver optocouplers from onsemi's datasheet: 5–30 mA trigger current, 400 V output, pinout, resistors for 230 V mains, order codes.",
+  "metaTitle": "MOC3021, MOC3023 Triac Driver - Buy in India | In Stock",
+  "metaDescription": "MOC3021, MOC3022 and MOC3023 triac driver optocouplers (onsemi datasheet): 400 V, 5-15 mA. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-10",
+  "updated": "2026-12-31",
   "partRegex": "^MOC30(1[0-2]|2[0-3])(?![0-9])",
   "searchQuery": "MOC302",
   "partCount": 0
@@ -362,9 +378,10 @@ export const icFamilies = [
    "Texas Instruments",
    "onsemi"
   ],
-  "metaTitle": "NE555 Timer IC: Pinout, Formulas & Order Codes | Mirai",
-  "metaDescription": "NE555, SA555, SE555 and LM555 compared from TI and onsemi datasheets: 4.5 to 16 V supply, 200 mA output, grades, pinout, timing formulas, order codes.",
+  "metaTitle": "NE555 Timer IC - Buy in India | Mirai Technologies",
+  "metaDescription": "NE555 timer IC (TI and onsemi datasheets): 4.5-16 V supply, 200 mA output, DIP-8 and SO-8. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(NE|SA|SE|NA|LM)555(?![0-9])",
   "searchQuery": "NE555",
   "partCount": 82
@@ -381,9 +398,10 @@ export const icFamilies = [
   "makers": [
    "Texas Instruments"
   ],
-  "metaTitle": "PCF8574 vs PCF8574A: I2C Address, Pinout & Wiring | Mirai",
-  "metaDescription": "PCF8574 and PCF8574A I2C I/O expander from TI datasheets: 0x20–0x27 vs 0x38–0x3F addresses, pinout, quasi-bidirectional ports, INT pin, pull-ups, order codes.",
+  "metaTitle": "PCF8574 & PCF8574A I2C Expander - Buy in India | Mirai",
+  "metaDescription": "PCF8574 and PCF8574A 8-bit I2C I/O expanders (TI datasheets): 2.5-6 V, 100 kHz, 16 pins. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^PCF8574(?![0-9])",
   "searchQuery": "PCF8574",
   "partCount": 41
@@ -402,9 +420,10 @@ export const icFamilies = [
    "onsemi",
    "STMicroelectronics"
   ],
-  "metaTitle": "TL431 Shunt Regulator: Grades, Pinouts, Order Codes | Mirai",
-  "metaDescription": "TL431 and TL432 from TI, onsemi and ST compared using their datasheets: 0.5%, 1% and 2% grades, temperature suffixes, pinouts and order codes.",
+  "metaTitle": "TL431 & TL432 Shunt Regulator - Buy in India | Mirai",
+  "metaDescription": "TL431 and TL432 shunt regulators (TI, onsemi, ST datasheets): 2.5-36 V, 100 mA, 0.5-2%. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(TL43[12]|NCV431|SCV431)(?![0-9])",
   "searchQuery": "TL431",
   "partCount": 578
@@ -422,9 +441,10 @@ export const icFamilies = [
    "Texas Instruments",
    "onsemi"
   ],
-  "metaTitle": "TL494 PWM Controller: Pinout, Frequency & Dead Time | Mirai",
-  "metaDescription": "TL494 PWM controller from TI and onsemi datasheets: pinout, RT/CT frequency, dead time and soft start, push-pull vs single-ended, KA7500C, order codes.",
+  "metaTitle": "TL494 PWM Controller IC - Buy in India | Mirai Technologies",
+  "metaDescription": "TL494 PWM controller (TI and onsemi datasheets): 7-40 V supply, up to 300 kHz, 16 pins. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^(TL494|NCV494|KA7500C)(?![0-9])",
   "searchQuery": "TL494",
   "partCount": 47
@@ -443,9 +463,10 @@ export const icFamilies = [
    "onsemi",
    "STMicroelectronics"
   ],
-  "metaTitle": "UC3842 vs UC3843, UC3844 & UC3845: Pinout, Specs | Mirai",
-  "metaDescription": "UC3842, UC3843, UC3844 and UC3845 from TI, onsemi and ST datasheets: UVLO and duty-cycle differences, A and B versions, pinout, RT/CT frequency, order codes.",
+  "metaTitle": "UC3842, UC3843, UC3844, UC3845 PWM IC - Buy in India | Mirai",
+  "metaDescription": "UC3842, UC3843, UC3844 and UC3845 PWM controllers (TI, onsemi, ST datasheets): 1 A, 500 kHz. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^UC[123]84[2-5](?![0-9])",
   "searchQuery": "UC384",
   "partCount": 456
@@ -454,8 +475,8 @@ export const icFamilies = [
   "id": "uln2003",
   "url": "/product/integrated-circuit/uln2003",
   "name": "ULN2003",
-  "h1": "ULN2003 Darlington Transistor Array: Pinout, Versions and Order Codes",
-  "summary": "The ULN2003 packs seven NPN Darlington switches with common emitters and built-in flyback diodes, so a logic output can drive relays, solenoids, lamps, LEDs and small motors. Each channel sinks up to 500 mA and withstands 50 V. This guide compares the Texas Instruments and STMicroelectronics versions using their datasheets: input options, temperature grades, pinout, power limits and order codes.",
+  "h1": "ULN2003, ULN2003A and ULN2003D Darlington Arrays: Pinout, Versions and Order Codes",
+  "summary": "The ULN2003 packs seven NPN Darlington switches with common emitters and built-in flyback diodes, so a logic output can drive relays, solenoids, lamps, LEDs and small motors. Each channel sinks up to 500 mA and withstands 50 V. ULN2003A and ULN2003D are the same circuit in different packages. This guide compares the Texas Instruments and STMicroelectronics versions using their datasheets: input options, temperature grades, pinout, power limits and order codes.",
   "category": "integrated-circuit",
   "categoryLabel": "Integrated Circuits",
   "subcategory": "Seven-channel Darlington driver",
@@ -463,9 +484,10 @@ export const icFamilies = [
    "Texas Instruments",
    "STMicroelectronics"
   ],
-  "metaTitle": "ULN2003 Darlington Driver: Pinout & Order Codes | Mirai",
-  "metaDescription": "ULN2003A from TI and ST compared using their datasheets: seven 500 mA, 50 V Darlington outputs, input versions, temperature grades, pinout and order codes.",
+  "metaTitle": "ULN2003 / ULN2003D Darlington Driver - Buy in India | Mirai",
+  "metaDescription": "ULN2003, ULN2003A and ULN2003D Darlington arrays (TI, ST datasheets): 7 outputs, 50 V, 500 mA. Bulk quantity on request, pan-India delivery. Request a quote.",
   "lastReviewed": "2026-12-09",
+  "updated": "2026-12-31",
   "partRegex": "^UL[NQ]200[1-4](?![0-9]|LV|V12)",
   "searchQuery": "ULN2003",
   "partCount": 90

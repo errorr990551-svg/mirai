@@ -75,9 +75,11 @@ activeCategories.forEach(category => {
   addUrl(`/products/${category.slug}`, '0.7', 'weekly', categoryGuides[category.id]?.updated);
 });
 
-// Add product pages
+// Add product pages. On this day every product page got its new title, description, heading,
+// specification table and product data (scripts/product_meta.mjs, src/utils/specRows.js).
+const PRODUCT_PAGES_UPDATED = '2026-12-31';
 products.forEach(product => {
-  addUrl(`/product/${product.fullSlug}`, '0.6', 'weekly', product.updated);
+  addUrl(`/product/${product.fullSlug}`, '0.6', 'weekly', [product.updated, PRODUCT_PAGES_UPDATED].filter(Boolean).sort().pop());
 });
 
 // Add IC family guides and the IC part search page

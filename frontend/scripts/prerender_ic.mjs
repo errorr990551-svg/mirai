@@ -29,6 +29,45 @@ function srcLine(ids, sources) {
   return `<p><small>Source: ${list.map(s => `<a href="${esc(s.url)}" rel="noopener">${esc(s.maker)} ${esc(s.docNumber || s.kind || 'datasheet')}</a>`).join('; ')}</small></p>`;
 }
 
+// The makers' datasheets, linked near the top of the guide (application notes stay in the source list).
+export function datasheetLinks(sources) {
+  return (sources || []).filter(s => (s.kind || 'datasheet') === 'datasheet')
+    .map(s => ({ url: s.url, label: `${s.maker}${s.docNumber ? ` ${s.docNumber}` : ''}${/\.pdf/i.test(s.url) ? ' (PDF)' : ''}` }));
+}
+
+// Product data for a guide. The parts in the "In stock at Mirai" table carry the price shown there, before GST.
+// The maker of those parts is confirmed with the quote, so they name no brand. A family without that table has no
+// offer, because the page does not say that we hold it.
+function productData(f, meta, stock, url) {
+  const context = { '@context': 'https://schema.org' };
+  if (!stock.length) {
+    const number = meta.name.split(/[\s/(]/)[0];
+    return {
+      ...context, '@type': 'Product', name: meta.name, description: f.summary, url, sku: number, mpn: number, category: meta.categoryLabel,
+      ...(meta.makers.length === 1 ? { brand: { '@type': 'Brand', name: meta.makers[0] } } : {}),
+    };
+  }
+  const items = stock.map(i => ({
+    '@type': 'Product',
+    name: [i.pn, i.package].filter(Boolean).join(' '),
+    description: `${i.pn}: ${meta.subcategory || meta.name}${i.package ? `, ${i.package} package` : ''}`,
+    sku: [i.pn, i.package].filter(Boolean).join('-'),
+    mpn: i.pn,
+    offers: {
+      '@type': 'Offer',
+      url,
+      priceCurrency: 'INR',
+      price: i.price,
+      priceSpecification: { '@type': 'UnitPriceSpecification', priceCurrency: 'INR', price: i.price, valueAddedTaxIncluded: false },
+      itemCondition: 'https://schema.org/NewCondition',
+      availability: 'https://schema.org/InStock',
+      seller: { '@type': 'Organization', name: 'Mirai Technologies', url: BASE + '/' },
+    },
+  }));
+  if (items.length === 1) return { ...context, ...items[0], description: f.summary, url, category: meta.categoryLabel };
+  return { ...context, '@type': 'ProductGroup', name: meta.name, description: f.summary, url, productGroupID: meta.id, category: meta.categoryLabel, hasVariant: items };
+}
+
 // Stock from the owner's product data sheet, written by build_products.mjs (part number, package, 1–9 pcs price).
 const familyStockPath = path.join(ROOT, 'src', 'data', 'icFamilyStock.json');
 const familyStock = fs.existsSync(familyStockPath) ? JSON.parse(fs.readFileSync(familyStockPath, 'utf8')) : {};
@@ -47,6 +86,8 @@ export function renderIcFamily(meta) {
   parts.push(`<p><strong>Makers covered:</strong> ${meta.makers.map(m => esc(m) + (isAuthorized(m) ? ' (authorized)' : '')).join(', ')}.</p>`);
   if (authorized.length) parts.push(`<p>Mirai Technologies is an authorized distributor for ${esc(listJoin(authorized))}. Send the exact part number and quantity for price and delivery.</p>`);
   parts.push(`<p><a href="/contact?part=${encodeURIComponent(meta.name)}">Request a quote</a> · <a href="/ic-part-search">Search all IC part numbers</a></p>`);
+  const datasheets = datasheetLinks(sources);
+  if (datasheets.length) parts.push(`<p><strong>${datasheets.length > 1 ? 'Datasheets' : 'Datasheet'}:</strong> ${datasheets.map(d => `<a href="${esc(d.url)}" rel="noopener">${esc(d.label)}</a>`).join(', ')}</p>`);
   if (stock.length) {
     parts.push(`<h2>In stock at Mirai</h2>`);
     parts.push(table(['Part number', 'Package', 'Price (1–9 pcs)'], stock.map(i => [i.pn, i.package || 'Ask', `${rupees(i.price)} + ${i.gst ? `${i.gst}% ` : ''}GST`])));
@@ -92,17 +133,23 @@ export function renderIcFamily(meta) {
       mainEntityOfPage: url,
       inLanguage: 'en-IN',
       datePublished: f.published || f.lastReviewed,
-      dateModified: f.lastReviewed,
+      dateModified: f.updated || f.lastReviewed,
       about: { '@type': 'Thing', name: meta.name },
       author: { '@type': 'Organization', name: 'Mirai Technologies', url: BASE + '/' },
       publisher: { '@type': 'Organization', name: 'Mirai Technologies', url: BASE + '/', logo: { '@type': 'ImageObject', url: BASE + '/images/mirai-technologies-logo.webp' } },
       citation: sources.map(s => ({ '@type': 'CreativeWork', name: s.title, url: s.url, publisher: { '@type': 'Organization', name: s.maker } })),
     },
+    productData(f, meta, stock, url),
+    ...(f.faqs?.length ? [{
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: f.faqs.map(q => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })),
+    }] : []),
     {
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: BASE },
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE}/` },
         { '@type': 'ListItem', position: 2, name: 'Products', item: BASE + '/products' },
         { '@type': 'ListItem', position: 3, name: meta.categoryLabel, item: `${BASE}/products/${meta.category}` },
         { '@type': 'ListItem', position: 4, name: meta.name, item: url },

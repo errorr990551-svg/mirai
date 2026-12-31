@@ -6,8 +6,8 @@
  "subcategory": "Dual operational amplifier",
  "name": "LM358 / LM2904",
  "h1": "LM358 and LM2904 Dual Op-Amp: Versions, Specs and Order Codes",
- "metaTitle": "LM358 / LM2904 Dual Op-Amp: Versions & Order Codes | Mirai",
- "metaDescription": "LM358, LM358A, LM358B and LM2904 from TI, onsemi and ST compared using their datasheets: supply range, offset, temperature grades, pinout and order codes.",
+ "metaTitle": "LM358 Dual Op-Amp IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "LM358 dual op-amp (TI, onsemi, ST datasheets): 3-30 V single supply, 8 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "LM358",
   "LM358 pinout",
@@ -23,6 +23,7 @@
  "summary": "The LM358 is a dual op amp built for single-supply circuits: its inputs and output work down to ground, and it runs from 3 V up to 30 V or more depending on the version. The LM2904, LM258 and LM158 share its pinout with different temperature and supply ratings. This guide compares the Texas Instruments, onsemi and STMicroelectronics datasheets so you can pick the right version and order code.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [
   "/product/integrated-circuit/lm358ld08t"
  ],

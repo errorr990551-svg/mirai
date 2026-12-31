@@ -6,8 +6,8 @@
  "subcategory": "Interface: dual RS-232 driver and receiver with charge pump, single 5 V supply",
  "name": "MAX232 / MAX232E / MAX202 / ST232 RS-232 transceivers",
  "h1": "MAX232 RS-232 Driver and Receiver (TI MAX232, MAX232E, MAX202 and ST ST232): Pinout, Capacitors and Order Codes",
- "metaTitle": "MAX232 Pinout, Capacitor Values, MAX202 & ST232 | Mirai",
- "metaDescription": "MAX232 RS-232 driver/receiver from TI and ST datasheets: pinout, 1 µF vs 0.1 µF capacitors, MAX232E and MAX202 ESD versions, ST232, UART wiring, order codes.",
+ "metaTitle": "MAX232 RS-232 Driver IC - Buy in India | In Stock | Mirai",
+ "metaDescription": "MAX232 RS-232 driver and receiver (TI and ST datasheets): 5 V supply, 120 kbit/s, 16 pins. In stock, bulk quantity rates, pan-India delivery. Request a quote.",
  "keywords": [
   "MAX232",
   "MAX232 pinout",
@@ -24,6 +24,7 @@
  "summary": "The MAX232 is a dual RS-232 driver and receiver that runs from a single 5 V supply: an internal charge pump with four external capacitors makes the positive and negative voltages the RS-232 outputs need. This guide compares TI's MAX232, MAX232E and MAX202 with ST's ST232B and ST232C from their datasheets: pinout, which capacitor values each needs, output levels, data rates, ESD protection, wiring to a microcontroller UART and order codes.",
  "published": "2026-12-09",
  "lastReviewed": "2026-12-09",
+ "updated": "2026-12-31",
  "replaces": [],
  "partRegex": "^(MAX232|MAX202|ST232|ICL232|SP232|HIN232|ADM232)(?![0-9])",
  "related": [
