@@ -196,7 +196,7 @@ function getBreadcrumbSchema(route, name) {
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://miraitechnologies.net"
+      "item": "https://miraitechnologies.net/"
     }
   ];
   
@@ -551,7 +551,7 @@ function prerenderPage(route, seoDetails, body, schemas = []) {
     fs.writeFileSync(flatFile, html, 'utf8');
   }
 
-  // The page as Markdown, for AI agents that ask for it (rule 8 in public/.htaccess)
+  // The page as Markdown, for AI agents that ask for it (rule 9 in public/.htaccess)
   const markdownFile = path.join(DIST, '_md', `${cleanRoute || 'index'}.md`);
   fs.mkdirSync(path.dirname(markdownFile), { recursive: true });
   const withoutDetails = (text) => withoutContactDetails(text, cleanRoute || 'home page');
@@ -1417,7 +1417,7 @@ categories.forEach(category => {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://miraitechnologies.net"
+        "item": "https://miraitechnologies.net/"
       },
       {
         "@type": "ListItem",
@@ -1582,7 +1582,7 @@ products.forEach(product => {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://miraitechnologies.net"
+        "item": "https://miraitechnologies.net/"
       },
       {
         "@type": "ListItem",
@@ -1662,7 +1662,7 @@ blogPosts.forEach(post => {
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://miraitechnologies.net"
+        "item": "https://miraitechnologies.net/"
       },
       {
         "@type": "ListItem",
