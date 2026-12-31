@@ -17,15 +17,15 @@ ErrorDocument 404 /404.html
     Header append Vary Accept
   </FilesMatch>
   <FilesMatch "\.html$">
-    # Tells AI agents where the guide to this site is
-    Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+    # Tells AI agents where the guide to this site is. No quotes inside the value: LiteSpeed sends
+    # the backslash of \" along with them.
+    Header set Link "</llms.txt>; rel=describedby"
   </FilesMatch>
   <FilesMatch "^(llms\.txt|server-card\.json)$">
     Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
 </IfModule>
 AddType "text/markdown; charset=utf-8" .md
-AddType "text/plain; charset=utf-8" .txt
 
 # Turn off mod_dir automatic trailing slash redirect for directories
 <IfModule mod_dir.c>

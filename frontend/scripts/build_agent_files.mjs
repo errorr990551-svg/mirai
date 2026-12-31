@@ -126,7 +126,7 @@ write('llms.txt', `# Mirai Technologies
 > Electronic components distributor in Mumbai, India, since 1999. Supplies ICs, MOSFETs, transistors, IGBTs, optocouplers, voltage regulators, microcontrollers, diodes, resistors, capacitors, inductors, connectors, switches and relays to manufacturers, repairers and labs across India, with a GST invoice.
 
 - Quotes: buyers send a part list or BOM through the [contact page](${SITE}/contact), and the team replies within 24 hours. Phone numbers and email are shown after an enquiry is sent.
-- Stock and prices: each product page says "In Stock" or "On request". Where a price is published it is in rupees, per piece for 1–9 pieces, plus 18% GST.
+- Stock and prices: each product page says "In Stock" or "On request". Where a price is published it is in rupees, per piece for 1 to 9 pieces, plus 18% GST.
 - Office and trade counter: 401, Aditya Residency, Chunam Lane, Lamington Road, Mumbai 400 007.
 - Authorized lines: Texas Instruments, STMicroelectronics, Microchip (including Atmel) and onsemi (including Fairchild).
 - Markdown: every page is also served as Markdown. Request the same address with the header "Accept: text/markdown".
