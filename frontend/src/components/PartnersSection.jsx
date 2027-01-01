@@ -16,34 +16,34 @@ import img13 from '../assets/13.png';
 
 const PartnersSection = () => {
   const gridLogos = [
-    { src: img1, invert: false }, // onsemi
-    { src: img3, invert: false, scale: 1.35 }, // Samsung
-    { src: img4, invert: false }, // Weidy
-    { src: img5, invert: false }, // Yageo
-    { src: img6, invert: false }, // Nexperia
-    { src: img7, invert: false }, // Toshiba
-    { src: img8, invert: false }, // NXP
-    { src: img10, invert: false, scale: 1.25 }, // Analog Devices
-    { src: img13, invert: false }, // Infineon
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.28 AM (3).webp", invert: true }, // On-Bright
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.29 AM (1).webp", invert: true }, // BPS
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM (1).webp", invert: true }, // Silergy
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM (2).webp", invert: true }, // Lite-On
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM (3).webp", invert: true }, // Everlight
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM.webp", invert: true }, // Silan
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.31 AM (3).webp", invert: true }, // Zoetic Power
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.31 AM.webp", invert: true }, // XL Smart
-    { src: "/WhatsApp Image 2026-06-11 at 11.33.32 AM (3).webp", invert: true }, // Renesas
-    { src: "/Walsin.webp", invert: false, scale: 1.3 }, // Walsin
-    { src: "/bourns.webp", invert: false, scale: 1.25 }, // Bourns
-    { src: "/hornby.webp", invert: false, scale: 1.25 }, // Hornby
-    { src: "/iksemicon.webp", invert: false, scale: 1.15 }, // KSemicon
-    { src: "/microchip1.webp", invert: false }, // Microchip
-    { src: "/royalohm.webp", invert: false, scale: 1.15 }, // Royalohm
-    { src: "/stmicro.webp", invert: false, scale: 1.3 }, // STMicroelectronics
-    { src: "/taejin.webp", invert: false, scale: 1.6, clipPath: "inset(6.5% 18%)" }, // Taejin
-    { src: "/texas instruments.webp", invert: false }, // Texas Instruments
-    { src: "/utc.webp", invert: false } // UTC
+    { src: img1, invert: false, name: "onsemi" },
+    { src: img3, invert: false, scale: 1.35, name: "Samsung" },
+    { src: img4, invert: false, name: "Weidy" },
+    { src: img5, invert: false, name: "Yageo" },
+    { src: img6, invert: false, name: "Nexperia" },
+    { src: img7, invert: false, name: "Toshiba" },
+    { src: img8, invert: false, name: "NXP" },
+    { src: img10, invert: false, scale: 1.25, name: "Analog Devices" },
+    { src: img13, invert: false, name: "Infineon" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.28 AM (3).webp", invert: true, name: "On-Bright" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.29 AM (1).webp", invert: true, name: "BPS" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM (1).webp", invert: true, name: "Silergy" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM (2).webp", invert: true, name: "Lite-On" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM (3).webp", invert: true, name: "Everlight" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.30 AM.webp", invert: true, name: "Silan" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.31 AM (3).webp", invert: true, name: "Zoetic Power" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.31 AM.webp", invert: true, name: "XL Smart" },
+    { src: "/WhatsApp Image 2026-06-11 at 11.33.32 AM (3).webp", invert: true, name: "Renesas" },
+    { src: "/Walsin.webp", invert: false, scale: 1.3, name: "Walsin" },
+    { src: "/bourns.webp", invert: false, scale: 1.25, name: "Bourns" },
+    { src: "/hornby.webp", invert: false, scale: 1.25, name: "Hornby" },
+    { src: "/iksemicon.webp", invert: false, scale: 1.15, name: "KSemicon" },
+    { src: "/microchip1.webp", invert: false, name: "Microchip" },
+    { src: "/royalohm.webp", invert: false, scale: 1.15, name: "Royal Ohm" },
+    { src: "/stmicro.webp", invert: false, scale: 1.3, name: "STMicroelectronics" },
+    { src: "/taejin.webp", invert: false, scale: 1.6, clipPath: "inset(6.5% 18%)", name: "Taejin" },
+    { src: "/texas instruments.webp", invert: false, name: "Texas Instruments" },
+    { src: "/utc.webp", invert: false, name: "UTC" }
   ];
 
   return (
@@ -85,8 +85,11 @@ const PartnersSection = () => {
               >
                 <div className="w-full h-full flex items-center justify-center transition-transform duration-300 ease-in-out group-hover:scale-105">
                   <img 
-                    src={logo.src} 
-                    alt={`Partner Brand Logo ${idx + 1}`} 
+                    src={logo.src}
+                    alt={logo.name ? `${logo.name} logo` : `Partner brand logo ${idx + 1}`}
+                    title={logo.name || undefined}
+                    loading="lazy"
+                    decoding="async"
                     style={{
                       transform: logo.scale ? `scale(${logo.scale})` : undefined,
                       clipPath: logo.clipPath || undefined

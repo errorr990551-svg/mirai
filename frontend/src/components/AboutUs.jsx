@@ -189,7 +189,8 @@ const AboutUs = () => {
               <div className="w-full rounded-3xl overflow-hidden shadow-2xl border border-slate-100 bg-slate-100 flex items-center justify-center">
                 <img 
                   src="/mirai-office-nameplate-centered.webp" 
-                  alt="Mirai Technologies authorized distributor office nameplate at Lamington Road, Mumbai" 
+                  alt="Mirai Technologies authorized distributor office nameplate at Lamington Road, Mumbai"
+                  title="Mirai Technologies office nameplate, Lamington Road, Mumbai"
                   className="w-full aspect-[4/3] max-h-[380px] sm:max-h-[400px] object-cover object-center"
                 />
               </div>
@@ -266,7 +267,8 @@ const AboutUs = () => {
               <div className="rounded-3xl overflow-hidden shadow-2xl border border-slate-100 bg-slate-100">
                 <img 
                   src="/image 2.jpeg" 
-                  alt="Mirai Technologies Mumbai office operations and workstation" 
+                  alt="Mirai Technologies Mumbai office operations and workstation"
+                  title="Mirai Technologies Mumbai office and sourcing operations"
                   className="w-full h-[460px] object-cover object-center"
                 />
               </div>

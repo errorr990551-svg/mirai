@@ -70,6 +70,7 @@ const IndustriesSection = () => {
                   loading="lazy"
                   decoding="async"
                   alt={`${ind.title} components - Mirai Technologies`}
+                  title={`Electronic components for ${ind.title}`}
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />

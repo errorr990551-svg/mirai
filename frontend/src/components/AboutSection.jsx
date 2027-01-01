@@ -21,7 +21,8 @@ const AboutSection = () => {
                 height="533"
                 loading="lazy"
                 decoding="async"
-                alt="Mirai Sourcing Facility"
+                alt="Mirai Technologies electronic component sourcing and distribution facility"
+                title="Mirai Technologies sourcing facility"
                 className="w-full h-[450px] object-cover object-[12%_center] hover:scale-105 transition-transform duration-700"
               />
             </div>

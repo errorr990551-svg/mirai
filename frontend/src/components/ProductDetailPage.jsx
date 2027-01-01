@@ -111,6 +111,7 @@ function ImagePanel({ product }) {
               <img
                 src={`/${img.img.filename}`}
                 alt={altFor(img.key)}
+                title={altFor(img.key)}
                 className="w-full h-full object-contain p-1.5 transition-transform duration-300 hover:scale-105"
                 onError={() => handleImageError(img.key)}
               />
@@ -787,6 +788,7 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                         <img
                           src={`/${product.pinoutImage.filename}`}
                           alt={`${product.partNumber} pinout diagram`}
+                          title={`${product.partNumber} pinout diagram`}
                           className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                           onError={(e) => {
                             e.target.style.display = 'none';
@@ -809,6 +811,7 @@ const ProductDetailView = ({ cleanSlug, product, relatedProducts }) => {
                         <img
                           src={`/${product.appCircuitImage.filename}`}
                           alt={`${product.partNumber} application circuit`}
+                          title={`${product.partNumber} application circuit`}
                           className="w-full h-full object-contain transition-transform duration-500 ease-out group-hover:scale-105"
                           onError={(e) => {
                             e.target.style.display = 'none';
