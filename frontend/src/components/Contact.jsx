@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { 
   Phone, Mail, Globe, MapPin, Building2,
-  Send
+  Send, Paperclip, FileSpreadsheet
 } from 'lucide-react';
 import { updateMeta } from '../utils/seo';
 import { PAGE_META } from '../data/pageMeta';
@@ -43,6 +43,32 @@ const Contact = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState(null); // 'success' | 'error' | null
   const [statusMessage, setStatusMessage] = useState('');
+  const [bomFile, setBomFile] = useState(null);
+  const [fileError, setFileError] = useState('');
+
+  const fileToBase64 = (file) => new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => resolve(String(reader.result).split(',')[1] || '');
+    reader.onerror = () => reject(new Error('read failed'));
+    reader.readAsDataURL(file);
+  });
+
+  const handleFile = (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (!f) { setBomFile(null); return; }
+    if (!/\.(xlsx|xls|csv)$/i.test(f.name)) {
+      setFileError('Please upload an Excel (.xlsx, .xls) or CSV file.');
+      setBomFile(null);
+      return;
+    }
+    if (f.size > 5 * 1024 * 1024) {
+      setFileError('That file is over 5 MB. Please compress it or email it to us directly.');
+      setBomFile(null);
+      return;
+    }
+    setFileError('');
+    setBomFile(f);
+  };
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -55,7 +81,21 @@ const Contact = () => {
     setSubmitStatus(null);
     setStatusMessage('');
 
-    const { sent, message } = await sendEnquiry(formData);
+    let attachment;
+    if (bomFile) {
+      try {
+        attachment = { filename: bomFile.name, content: await fileToBase64(bomFile) };
+      } catch {
+        setFileError('Could not read that file. Please try again or remove it.');
+        setIsSubmitting(false);
+        return;
+      }
+    }
+
+    const { sent, message } = await sendEnquiry({
+      ...formData,
+      ...(attachment ? { attachment } : {})
+    });
     setSubmitStatus(sent ? 'success' : 'error');
     setStatusMessage(message);
     if (sent) {
@@ -67,6 +107,8 @@ const Contact = () => {
         company: '',
         message: ''
       });
+      setBomFile(null);
+      setFileError('');
       unlockDetails();
       track('generate_lead', { source: 'contact' });
     }
@@ -284,6 +326,36 @@ const Contact = () => {
                       placeholder="Tell us about the parts or quantities you need..." 
                       className="w-full bg-slate-50 border border-slate-200 text-slate-900 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-mirai-primary/50 focus:border-mirai-primary transition-all placeholder-slate-400 resize-none disabled:opacity-75 disabled:cursor-not-allowed"
                     ></textarea>
+                  </div>
+
+                  <div className="space-y-2">
+                    <label className="text-sm font-bold text-slate-700 block">
+                      Upload your BOM <span className="text-slate-400 text-xs font-normal">(Excel or CSV — optional, for a faster bulk quote)</span>
+                    </label>
+                    <label className={`flex items-center gap-2.5 w-full bg-slate-50 border border-dashed ${fileError ? 'border-rose-400' : 'border-slate-300'} rounded-xl px-4 py-3 cursor-pointer hover:border-mirai-primary hover:bg-blue-50/40 transition-all ${isSubmitting ? 'opacity-75 pointer-events-none' : ''}`}>
+                      {bomFile ? <FileSpreadsheet className="w-5 h-5 text-emerald-600 shrink-0" /> : <Paperclip className="w-5 h-5 text-slate-400 shrink-0" />}
+                      <span className={`truncate ${bomFile ? 'text-slate-800 font-medium' : 'text-slate-400'}`}>
+                        {bomFile ? bomFile.name : 'Attach .xlsx, .xls or .csv (max 5 MB)'}
+                      </span>
+                      <input
+                        type="file"
+                        name="bom"
+                        accept=".xlsx,.xls,.csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,text/csv"
+                        onChange={handleFile}
+                        disabled={isSubmitting}
+                        className="hidden"
+                      />
+                    </label>
+                    {bomFile && (
+                      <button
+                        type="button"
+                        onClick={() => { setBomFile(null); setFileError(''); }}
+                        className="text-xs text-slate-400 hover:text-rose-500 font-medium"
+                      >
+                        Remove file
+                      </button>
+                    )}
+                    {fileError && <p className="text-xs text-rose-500 font-medium">{fileError}</p>}
                   </div>
 
                   {submitStatus && (

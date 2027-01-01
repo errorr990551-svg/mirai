@@ -539,6 +539,7 @@ const CitySEOPage = ({ page }) => {
                 <img loading="lazy" decoding="async" 
                   src="/irfp460-mirai-technologies.webp" 
                   alt={page.altProduct1 || "Power MOSFET Transistors"}
+                  title={page.altProduct1 || "Power MOSFET transistors"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
               </div>
@@ -561,6 +562,7 @@ const CitySEOPage = ({ page }) => {
                 <img loading="lazy" decoding="async" 
                   src="/75n60-mirai-technologies.webp" 
                   alt={page.altProduct2 || "IGBT Transistors"}
+                  title={page.altProduct2 || "IGBT transistors and thyristors"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
               </div>
@@ -583,6 +585,7 @@ const CitySEOPage = ({ page }) => {
                 <img loading="lazy" decoding="async" 
                   src="/lm358ld08t-mirai-technologies.webp" 
                   alt={page.altProduct3 || "Integrated Circuits"}
+                  title={page.altProduct3 || "Integrated circuits"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
               </div>
@@ -605,6 +608,7 @@ const CitySEOPage = ({ page }) => {
                 <img loading="lazy" decoding="async" 
                   src="/mb6s-mirai-technologies.webp" 
                   alt={page.altProduct4 || "Diodes and bridge rectifiers"}
+                  title={page.altProduct4 || "Diodes and bridge rectifiers"}
                   className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500 ease-out"
                 />
               </div>
