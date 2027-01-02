@@ -29,6 +29,7 @@ export async function sendEnquiry(form) {
       });
       const reply = await response.json();
       if (response.ok && reply.success) {
+        window.dispatchEvent(new Event('enquiry-sent')); // the popup stops opening by itself
         return { sent: true, message: reply.message || 'Request received! Our sales team will reply within 24 hours.' };
       }
       console.error('Enquiry refused by', url, response.status, reply.message);
