@@ -6,14 +6,15 @@ import { useContact } from '../context/ContactContext';
 // popup opens by itself), so their code and the animation library they use stay out of the first
 // download of every page.
 
-// The popup opens by itself on every page, after this many seconds of looking at the site.
+// The popup opens by itself as soon as a visitor lands on the site. On the pages they open after that,
+// it opens again after this many seconds.
 const OPEN_AFTER = 10;
 // These addresses show the contact page, which already has the same form.
 const HAS_OWN_FORM = ['/contact', '/rfq', '/bom-upload', '/quote'];
 
-// Has this visitor already sent a request? Kept per browser tab; a browser that blocks site
-// storage throws, which counts as "no".
-const SENT_KEY = 'mirai_request_sent';
+// Has this visitor already sent a request that went through (sendEnquiry.js)? Kept per browser tab; a
+// browser that blocks site storage throws, which counts as "no".
+const SENT_KEY = 'mirai_enquiry_sent';
 const requestSent = () => {
   try { return sessionStorage.getItem(SENT_KEY) === '1'; } catch { return false; }
 };
@@ -44,6 +45,7 @@ export default function DeferredModals() {
   const doneOn = useRef(new Set()); // pages where the popup has been open or a form is in use
   const waited = useRef(0); // seconds counted towards the next automatic opening
   const lastTyped = useRef(0);
+  const landed = useRef(false); // has the first page of this visit been shown?
 
   // Contact-details form: load it the first time it is opened, then keep it mounted.
   if (isModalOpen && !unlockWanted) setUnlockWanted(true);
@@ -65,7 +67,7 @@ export default function DeferredModals() {
       ['rfq-closed', doneHere],
       ['focusin', onFocus],
       ['input', onInput],
-      ['submit', rememberSent],
+      ['enquiry-sent', rememberSent],
     ];
     listeners.forEach(([type, fn]) => window.addEventListener(type, fn));
     window.openMiraiRFQ = (product) => window.dispatchEvent(
@@ -74,22 +76,29 @@ export default function DeferredModals() {
     return () => listeners.forEach(([type, fn]) => window.removeEventListener(type, fn));
   }, []);
 
-  // Open the popup by itself: once per page, and not after the visitor has sent a request. Until it
-  // has been open once, the count runs on from page to page, so someone who keeps browsing sees it
-  // too. It waits while the tab is in the background or the visitor is typing.
+  // Open the popup by itself: at once on the page the visitor lands on, later on the others, once per
+  // page, and not after the visitor has sent a request. Until it has been open once, the count runs on
+  // from page to page, so someone who keeps browsing sees it too. It waits while the tab is in the
+  // background or the visitor is typing.
   useEffect(() => {
+    const landing = !landed.current;
+    landed.current = true;
     if (isModalOpen || HAS_OWN_FORM.includes(pathname.replace(/\/+$/, ''))) return undefined;
     if (doneOn.current.size) waited.current = 0;
     let onPage = 0;
-    const timer = setInterval(() => {
+    let timer;
+    const check = () => {
       if (document.hidden) return;
       waited.current += 1;
       onPage += 1;
-      if (waited.current < OPEN_AFTER || onPage < 3 || Date.now() - lastTyped.current < 5000) return;
+      if (!landing && (waited.current < OPEN_AFTER || onPage < 3)) return;
+      if (Date.now() - lastTyped.current < 5000) return;
       clearInterval(timer);
       if (doneOn.current.has(window.location.pathname) || requestSent()) return;
       window.dispatchEvent(new CustomEvent('open-rfq', { detail: { auto: true } }));
-    }, 1000);
+    };
+    timer = setInterval(check, 1000);
+    if (landing) check();
     return () => clearInterval(timer);
   }, [pathname, isModalOpen]);
 
