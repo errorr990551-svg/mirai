@@ -171,7 +171,7 @@ const authorizedBrands = {
     },
     {
       q: 'How quickly do you reply to a quote request?',
-      a: 'We reply with pricing and availability within 24 hours. Send part numbers, quantities and the date you need the parts, or upload your BOM through the contact page.'
+      a: 'We reply with pricing and availability within 24 hours. Send part numbers, quantities and the date you need the parts, or paste your part list into the form on the contact page.'
     }
   ],
 
