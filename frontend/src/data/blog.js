@@ -369,7 +369,7 @@ export const blogPosts = [
     "publishDate": "2026-06-10",
     "author": "Mirai Sourcing Desk",
     "category": "Semiconductors",
-    "updatedDate": "2026-12-17"
+    "updatedDate": "2027-01-01"
   },
   {
     "id": 7,
@@ -426,7 +426,7 @@ export const blogPosts = [
     "publishDate": "2026-06-10",
     "author": "Mirai Sourcing Desk",
     "category": "Semiconductors",
-    "updatedDate": "2026-12-17"
+    "updatedDate": "2027-01-01"
   },
   {
     "id": 8,
@@ -482,7 +482,7 @@ export const blogPosts = [
     "publishDate": "2026-06-10",
     "author": "Mirai Sourcing Desk",
     "category": "Semiconductors",
-    "updatedDate": "2026-12-17"
+    "updatedDate": "2027-01-01"
   },
   {
     "id": 9,
@@ -683,7 +683,7 @@ export const blogPosts = [
     "publishDate": "2026-06-10",
     "author": "Mirai Sourcing Desk",
     "category": "Quality & Procurement",
-    "updatedDate": "2026-12-17"
+    "updatedDate": "2027-01-01"
   },
   {
     "id": 13,
