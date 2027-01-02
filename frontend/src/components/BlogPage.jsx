@@ -234,7 +234,7 @@ const BlogPage = () => {
             Looking for a Semiconductor Supply Partner?
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 max-w-lg mx-auto mb-6 leading-relaxed">
-            Get genuine active and passive parts directly from authorized sources with full traceability. Upload your BOM and let our Mumbai team quote it within 24 hours.
+            Get genuine active and passive parts directly from authorized sources with full traceability. Send your part list and let our Mumbai team quote it within 24 hours.
           </p>
           
           <div className="flex flex-col sm:flex-row justify-center gap-4 mt-2">
