@@ -87,5 +87,15 @@
   "/rfq": "/contact",
   "/services": "/about",
   "/transistors-optocouplers-supplier-mumbai": "/electronic-component-distributor-in-mumbai",
-  "/voltage-regulators-supplier-mumbai": "/electronic-component-distributor-in-mumbai"
+  "/voltage-regulators-supplier-mumbai": "/electronic-component-distributor-in-mumbai",
+  "/product/capacitor/tantalum-casec-0p1uf-4v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-4v-capacitor",
+  "/product/capacitor/tantalum-cased-0p1uf-4v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-4v-capacitor",
+  "/product/capacitor/tantalum-casec-0p1uf-6.3v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-6.3v-capacitor",
+  "/product/capacitor/tantalum-cased-0p1uf-6.3v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-6.3v-capacitor",
+  "/product/capacitor/tantalum-caseb-0p1uf-10v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-10v-capacitor",
+  "/product/capacitor/tantalum-cased-0p1uf-10v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-10v-capacitor",
+  "/product/capacitor/tantalum-cased-0p1uf-25v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-25v-capacitor",
+  "/product/capacitor/tantalum-caseb-0p1uf-35v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-35v-capacitor",
+  "/product/capacitor/tantalum-cased-0p1uf-35v-capacitor": "/product/capacitor/tantalum-casea-0p1uf-35v-capacitor",
+  "/product/capacitor/tantalum-cased-0p22uf-4v-capacitor": "/product/capacitor/tantalum-casea-0p22uf-4v-capacitor"
 }

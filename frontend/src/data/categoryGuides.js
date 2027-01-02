@@ -781,7 +781,7 @@ export const categoryGuides = {
   "tantalum-capacitor": {
     "updated": "2026-12-29",
     "heading": "Tantalum Capacitor Case Sizes A, B, C, D and E Compared",
-    "intro": "We list 384 SMD tantalum capacitors in cases A to D, from 0.1 µF to 220 µF and 4 V to 35 V. The case letter fixes the footprint. The figures on this page come from Vishay's product table and its datasheets for 293D, TR3 and T55 parts; most makers use the same letters for cases A to D.",
+    "intro": "We list 374 SMD tantalum capacitors in cases A to D, from 0.1 µF to 220 µF and 4 V to 35 V. The case letter fixes the footprint. The figures on this page come from Vishay's product table and its datasheets for 293D, TR3 and T55 parts; most makers use the same letters for cases A to D.",
     "sections": [
       {
         "heading": "Case A vs case B vs case C vs case D",
@@ -1298,7 +1298,7 @@ export const categoryGuides = {
   "passive-components": {
     "updated": "2026-12-29",
     "heading": "Passive Components Distributor and Stockist in Mumbai, India",
-    "intro": "Mirai Technologies has supplied electronic components from Lamington Road, Mumbai since 1999. We list 2,620 passive parts (resistors, capacitors and inductors) for manufacturers, design teams and repair companies in Mumbai, Navi Mumbai and across India.",
+    "intro": "Mirai Technologies has supplied electronic components from Lamington Road, Mumbai since 1999. We list 2,610 passive parts (resistors, capacitors and inductors) for manufacturers, design teams and repair companies in Mumbai, Navi Mumbai and across India.",
     "sections": [
       {
         "heading": "Passive components we list",
@@ -1347,7 +1347,7 @@ export const categoryGuides = {
                 "href": "/products/tantalum-capacitor"
               },
               "Cases A to D, 0.1 µF to 220 µF, 4 V to 35 V",
-              "384"
+              "374"
             ],
             [
               {

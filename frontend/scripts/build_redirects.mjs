@@ -22,7 +22,7 @@ const resolve = (from) => {
 };
 for (const [from, to] of Object.entries(map)) {
   if (!/^\/[a-z0-9./-]+$/.test(from)) errors.push(`bad source path: ${from}`);
-  if (!/^\/[a-z0-9/-]*$/.test(to)) errors.push(`bad target path: ${from} -> ${to}`);
+  if (!/^\/[a-z0-9./-]*$/.test(to)) errors.push(`bad target path: ${from} -> ${to}`);
   if (from === to) errors.push(`self redirect: ${from}`);
 }
 if (errors.length) { console.error('❌ legacyRedirects.json:\n  ' + errors.join('\n  ')); process.exit(1); }

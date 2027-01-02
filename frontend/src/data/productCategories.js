@@ -500,12 +500,12 @@ export const categoryCounts = {
   "through-hole-resistor": 612,
   "smd-resistor": 714,
   "resistor": 1326,
-  "capacitor": 904,
-  "passive-components": 2620,
+  "capacitor": 894,
+  "passive-components": 2610,
   "smd-power-inductor": 390,
   "inductor": 390,
   "electrolytic-capacitor": 136,
-  "tantalum-capacitor": 384,
+  "tantalum-capacitor": 374,
   "zener-diode": 111,
   "rectifier-schottky-diode": 120,
   "tvs-diode": 258,
@@ -523,6 +523,6 @@ export const categoryCounts = {
   "electromechanical": 185
 };
 
-export const totalProducts = 4447;
+export const totalProducts = 4437;
 
 export const getCategoryById = (id) => categories.find(c => c.id === id || c.slug === id);

@@ -20,7 +20,7 @@
 
 ## Products
 
-- [All products](https://miraitechnologies.net/products): 4,470 product pages and part guides
+- [All products](https://miraitechnologies.net/products): 4,460 product pages and part guides
 - [Integrated Circuits](https://miraitechnologies.net/products/integrated-circuit): 208 pages
 - [Logic ICs](https://miraitechnologies.net/products/logic-ic): 229 pages
 - [MOSFET Transistors](https://miraitechnologies.net/products/mosfet-transistor): 81 pages
@@ -31,12 +31,12 @@
 - [Through-Hole Resistors](https://miraitechnologies.net/products/through-hole-resistor): 612 pages
 - [SMD Chip Resistors](https://miraitechnologies.net/products/smd-resistor): 714 pages
 - [Resistors (SMD & Through-Hole)](https://miraitechnologies.net/products/resistor): 1,326 pages
-- [Capacitors (SMD Ceramic & MLCC)](https://miraitechnologies.net/products/capacitor): 904 pages
-- [Passive Components](https://miraitechnologies.net/products/passive-components): 2,620 pages
+- [Capacitors (SMD Ceramic & MLCC)](https://miraitechnologies.net/products/capacitor): 894 pages
+- [Passive Components](https://miraitechnologies.net/products/passive-components): 2,610 pages
 - [SMD Power Inductors](https://miraitechnologies.net/products/smd-power-inductor): 390 pages
 - [Inductors (SMD & Power Chokes)](https://miraitechnologies.net/products/inductor): 390 pages
 - [Radial Electrolytic Capacitors](https://miraitechnologies.net/products/electrolytic-capacitor): 136 pages
-- [SMD Tantalum Capacitors](https://miraitechnologies.net/products/tantalum-capacitor): 384 pages
+- [SMD Tantalum Capacitors](https://miraitechnologies.net/products/tantalum-capacitor): 374 pages
 - [Zener Diodes](https://miraitechnologies.net/products/zener-diode): 111 pages
 - [Rectifier & Schottky Diodes](https://miraitechnologies.net/products/rectifier-schottky-diode): 120 pages
 - [TVS Diodes (Transient Voltage Suppressors)](https://miraitechnologies.net/products/tvs-diode): 258 pages

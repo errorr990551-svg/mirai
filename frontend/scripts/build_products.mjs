@@ -705,7 +705,17 @@ fs.writeFileSync(path.join(ROOT, 'src', 'data', 'icFamilyStock.json'), JSON.stri
 // so they are no longer prerendered, listed or put in the sitemap.
 const icReplacedPath = path.join(ROOT, 'scripts', 'data', 'ic_replaced_slugs.json');
 const icReplaced = new Set(fs.existsSync(icReplacedPath) ? JSON.parse(fs.readFileSync(icReplacedPath, 'utf8')) : []);
-const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
+// Product pages removed from the site: any product address in legacyRedirects.json is dropped too.
+const redirects = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'legacyRedirects.json'), 'utf8'));
+const removed = allProducts.filter(p => redirects[`/product/${p.fullSlug}`]);
+const products = allProducts.filter(p => !icReplaced.has(p.fullSlug) && !removed.includes(p));
+for (const p of removed) {
+  const to = redirects[`/product/${p.fullSlug}`];
+  if (to.startsWith('/product/') && !products.some(q => `/product/${q.fullSlug}` === to)) {
+    throw new Error(`legacyRedirects.json: ${p.fullSlug} redirects to ${to}, which is not a product page`);
+  }
+}
+if (removed.length) console.log(`    Removed and redirected: ${removed.length} product pages`);
 
 // A related link must lead to a product page or an IC family page; any other target stops the build.
 {
@@ -735,7 +745,7 @@ const products = allProducts.filter(p => !icReplaced.has(p.fullSlug));
   console.log(`    Inductor sections: ${addInductorGuides(products, readRef('inductor-reference.json'))} pages`);
   console.log(`    LED sections: ${addLedGuides(products)} pages`);
 }
-if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts.length - products.length} product pages`);
+if (icReplaced.size) console.log(`    Folded into IC family pages: ${allProducts.length - products.length - removed.length} product pages`);
 
 // Product-level wording fixes on the content-brief text:
 // - "authorized distributor" stays only for the owner's authorized makers (isAuthorizedBrand);
